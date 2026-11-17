@@ -368,7 +368,7 @@ const TOOLS = [
   },
   {
     href: "/tools/csv-dashboard",
-    name: "CSV to Instant Dashboard",
+    name: "CSV Dashboard Generator",
     text: "Upload a CSV and get stat tiles, a bar chart and a time-series chart, in your browser.",
     meta: "Free · no sign-up",
     preview: () => `

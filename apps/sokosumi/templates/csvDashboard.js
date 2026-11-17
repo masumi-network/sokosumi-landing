@@ -28,13 +28,13 @@ function render() {
   const crumbs = [
     { label: "Home", href: "/" },
     { label: "Free tools", href: "/tools" },
-    { label: "CSV to Instant Dashboard" },
+    { label: "CSV Dashboard Generator" },
   ];
 
   const appJsonLd = {
     "@type": "SoftwareApplication",
     "@id": `${SITE}${PATH}#software`,
-    name: "Sokosumi CSV to Instant Dashboard",
+    name: "Sokosumi CSV Dashboard Generator",
     applicationCategory: "DeveloperApplication",
     operatingSystem: "Web",
     url: `${SITE}${PATH}`,
@@ -55,30 +55,38 @@ function render() {
 
   return (
     pageStart({
-      title: "CSV to Instant Dashboard | Sokosumi",
-      description: "Free CSV to dashboard tool. Upload a CSV and get stat tiles, a bar chart and a time-series chart, entirely in your browser. No sign-up, no upload.",
+      title: "CSV Dashboard Generator | Sokosumi",
+      description: "Free CSV dashboard generator. Upload a CSV and get summary tiles, bar charts and a time-series chart, entirely in your browser. No sign-up, no upload.",
       path: PATH,
       englishOnly: true,
       breadcrumb: crumbs,
       mainClass: "tk-tool-page",
       stylesheets: ["/assets/tool-kit.css", "/assets/csv-dashboard.css"],
       jsonld: [appJsonLd, faqJsonLd],
-      og: { type: "page", title: "CSV to Instant Dashboard", sub: "Upload a CSV, get a dashboard, in your browser." },
+      og: { type: "page", title: "CSV Dashboard Generator", sub: "Upload a CSV, get a dashboard, in your browser." },
     }) +
     `<section class="tk-head" id="analyzer">
-      <h1>CSV to Instant Dashboard</h1>
-      <p class="tk-lede">Upload a CSV and get stat tiles, a bar chart and: if it has dates: a time-series chart, built entirely in your browser. Nothing is uploaded anywhere.</p>
+      <h1>CSV Dashboard Generator</h1>
+      <p class="tk-lede">Upload a CSV file and get a dashboard in seconds. The tool will give you summary tiles, and bar charts depending on the data sets provided. It runs in your browser, so your file stays private.</p>
 
       <form class="tk-form" id="cdForm" novalidate>
         <input id="cdFile" type="file" accept=".csv,text/csv" required />
         <button class="tk-submit" id="cdSubmit" type="submit">Build the dashboard</button>
       </form>
 
+      <div class="tk-try">
+        <span>No file handy?</span>
+        <button type="button" id="cdSample">Try a sample CSV</button>
+      </div>
+
       <p class="tk-error" id="cdError" role="alert" hidden></p>
     </section>
 
     <section class="tk-result" id="cdResult" aria-label="Results" hidden>
-      <div class="tk-cards" id="cdStats"></div>
+      <div class="cd-result-head">
+        <h2 class="cd-result-title">Your dashboard</h2>
+        <button class="tk-copy" id="cdDownloadPng" type="button">Download as PNG</button>
+      </div>
       <div class="tk-output" id="cdBarWrap" hidden>
         <div class="tk-output-head"><h2 id="cdBarTitle">By category</h2></div>
         <div id="cdBar"></div>
@@ -87,6 +95,7 @@ function render() {
         <div class="tk-output-head"><h2 id="cdLineTitle">Over time</h2></div>
         <div id="cdLine"></div>
       </div>
+      <div class="tk-cards" id="cdStats"></div>
       <div class="tk-output">
         <div class="tk-output-head"><h2>Preview (first 20 rows)</h2></div>
         <div id="cdTable"></div>

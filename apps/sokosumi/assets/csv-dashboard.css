@@ -3,8 +3,41 @@
  * your brand's ramps rather than a generic palette when there's a brand).
  */
 
+/* Results header with the Download-as-PNG action. */
+.cd-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.cd-result-title {
+  font-size: 16px;
+  font-weight: 550;
+}
+
 .cd-stat {
   padding: 16px 18px;
+}
+
+.cd-stat-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* "Total" / "Average" badge so each tile says what its headline number is. */
+.cd-stat-kind {
+  flex: none;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+.cd-stat-kind.is-average {
+  color: var(--primary-ink);
 }
 
 .cd-stat-label {
@@ -65,6 +98,28 @@
   text-align: right;
   font-variant-numeric: tabular-nums;
   color: var(--foreground);
+}
+
+/* A 0 -> max scale under the bars, aligned to the track column. */
+.cd-bar-axis {
+  margin-top: 2px;
+}
+.cd-bar-scale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-foreground);
+}
+
+/* Line-chart axis tick labels (drawn inside the SVG). */
+.cd-axis-label {
+  fill: var(--muted-foreground);
+  font-size: 11px;
+  font-family: var(--mono, ui-monospace, monospace);
+}
+.cd-axis-y {
+  text-anchor: end;
 }
 
 .cd-line-wrap {
