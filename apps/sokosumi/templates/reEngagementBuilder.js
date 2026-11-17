@@ -89,9 +89,9 @@ function render() {
       <h2 id="reb-how">How the sequence works</h2>
       <p class="tk-sub">Three emails over eight days is enough to win someone back without nagging: a gentle reminder, then a reason to return, then a clear last call. Spacing them out gives each message room to land.</p>
       <div class="tk-cards">
-        <div class="tk-card"><h3>Day 1 — Reminder</h3><p>A low-pressure nudge that reminds them who you are and the value they originally signed up for.</p></div>
-        <div class="tk-card"><h3>Day 4 — Incentive</h3><p>A concrete reason to come back: an offer, a resource, or a highlight they may have missed.</p></div>
-        <div class="tk-card"><h3>Day 8 — Last chance</h3><p>A clear final call with a deadline, so the sequence ends on a decision instead of fading out.</p></div>
+        <div class="tk-card"><h3>Day 1: Reminder</h3><p>A low-pressure nudge that reminds them who you are and the value they originally signed up for.</p></div>
+        <div class="tk-card"><h3>Day 4: Incentive</h3><p>A concrete reason to come back: an offer, a resource, or a highlight they may have missed.</p></div>
+        <div class="tk-card"><h3>Day 8: Last chance</h3><p>A clear final call with a deadline, so the sequence ends on a decision instead of fading out.</p></div>
       </div>
     </section>
 
