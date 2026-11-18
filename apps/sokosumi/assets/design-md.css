@@ -1212,23 +1212,22 @@
   height: 300px;
   margin: -20px -20px 0;
   padding: 20px 22px;
-  /* Every preview now sits on the same blue → dark-blue ramp the OG checker
-     draws inside its own social-card shot (.tp-shot). The mock-ups above read
-     against theme variables, so re-skinning them for the dark panel is just a
-     matter of overriding those variables here: a dark-glass palette. The two
-     previews that render a genuine white surface (the share card and the Google
-     result) opt back out below so they stay true to life on the gradient. */
+  /* Light pastel panel matching the Sokosumi app: a soft pink / lavender / blue
+     gradient instead of the old dark glass. The mock-ups above read theme
+     variables, so re-skinning them is just a matter of overriding those
+     variables here to a light palette (dark ink on a frosted-white card). */
   background:
-    radial-gradient(90% 120% at 15% 10%, rgba(0, 164, 250, 0.35) 0%, transparent 60%),
-    linear-gradient(135deg, #ff51ff 0%, #460a23 55%, #0c0c0c 100%);
-  border-bottom: 1px solid rgba(15, 14, 13, 0.12);
-  --background: rgba(255, 255, 255, 0.055);
-  --card: rgba(255, 255, 255, 0.055);
-  --muted: rgba(255, 255, 255, 0.1);
-  --foreground: #eef3f8;
-  --muted-foreground: rgba(228, 238, 247, 0.62);
-  --border: rgba(255, 255, 255, 0.18);
-  --primary: #46b1ff;
+    radial-gradient(90% 120% at 18% 12%, rgba(255, 150, 224, 0.55) 0%, transparent 55%),
+    radial-gradient(85% 115% at 85% 12%, rgba(150, 190, 255, 0.5) 0%, transparent 55%),
+    linear-gradient(135deg, #ece0ff 0%, #ffe0f4 48%, #dcecff 100%);
+  border-bottom: 1px solid rgba(15, 14, 13, 0.1);
+  --background: rgba(255, 255, 255, 0.5);
+  --card: rgba(255, 255, 255, 0.62);
+  --muted: rgba(26, 18, 38, 0.06);
+  --foreground: #2a1f3d;
+  --muted-foreground: rgba(42, 31, 61, 0.62);
+  --border: rgba(42, 31, 61, 0.16);
+  --primary: #c4008f;
 }
 
 /* Every illustration gets the same footprint so the set reads as one family on
@@ -1255,20 +1254,20 @@
   background: var(--card);
 }
 .tool-card-doc .tp-meta {
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(26, 18, 38, 0.04);
   border-top-color: var(--border);
 }
 .tool-card-doc .tp-serp-url {
-  color: #5fd08a;
+  color: #1a7f37;
 }
 .tool-card-doc .tp-serp-title {
-  color: #7db8ff;
+  color: #1a56db;
 }
 
-/* Verdict pills sit directly on the gradient, so the pass/warn inks that were
-   tuned for a light card get brightened to hold contrast on dark. */
-.tool-card-doc .tp-chip.is-pass { color: #4fd08a; }
-.tool-card-doc .tp-chip.is-warn { color: #f0bd57; }
+/* Verdict pills sit directly on the pastel panel, so the pass/warn inks use the
+   standard light-surface greens/ambers. */
+.tool-card-doc .tp-chip.is-pass { color: #2f6b45; }
+.tool-card-doc .tp-chip.is-warn { color: #8a6100; }
 
 .tp {
   display: grid;
@@ -1292,8 +1291,9 @@
   display: block;
   aspect-ratio: 1200 / 470;
   background:
-    radial-gradient(90% 120% at 15% 10%, rgba(0, 164, 250, 0.35) 0%, transparent 60%),
-    linear-gradient(135deg, #ff51ff 0%, #460a23 55%, #0c0c0c 100%);
+    radial-gradient(90% 120% at 18% 12%, rgba(255, 150, 224, 0.6) 0%, transparent 55%),
+    radial-gradient(85% 115% at 85% 15%, rgba(150, 190, 255, 0.55) 0%, transparent 55%),
+    linear-gradient(135deg, #ece0ff 0%, #ffe0f4 48%, #dcecff 100%);
 }
 
 .tp-pill {
