@@ -946,10 +946,10 @@
 }
 
 .dm-bar .dm-submit {
-  background: var(--foreground);
+  background: var(--primary);
   border: 0;
   border-radius: 10px;
-  color: var(--background);
+  color: var(--primary-foreground);
   cursor: pointer;
   font-size: 14px;
   font-weight: 500;
@@ -1212,22 +1212,21 @@
   height: 300px;
   margin: -20px -20px 0;
   padding: 20px 22px;
-  /* Light pastel panel matching the Sokosumi app: a soft pink / lavender / blue
-     gradient instead of the old dark glass. The mock-ups above read theme
-     variables, so re-skinning them is just a matter of overriding those
-     variables here to a light palette (dark ink on a frosted-white card). */
+  /* Dark glass panel (UI unchanged), recoloured from the old navy/blue to iris:
+     one dark plum-to-black gradient with a single soft iris glow (fewer
+     gradients, a pop of iris). The mock-ups read theme variables, so overriding
+     them here to a dark palette re-skins them onto the panel. */
   background:
-    radial-gradient(90% 120% at 18% 12%, rgba(255, 150, 224, 0.55) 0%, transparent 55%),
-    radial-gradient(85% 115% at 85% 12%, rgba(150, 190, 255, 0.5) 0%, transparent 55%),
-    linear-gradient(135deg, #ece0ff 0%, #ffe0f4 48%, #dcecff 100%);
+    radial-gradient(85% 120% at 15% 8%, rgba(255, 81, 255, 0.26) 0%, transparent 58%),
+    linear-gradient(140deg, #241022 0%, #170c18 55%, #0c0c0c 100%);
   border-bottom: 1px solid rgba(15, 14, 13, 0.1);
-  --background: rgba(255, 255, 255, 0.5);
-  --card: rgba(255, 255, 255, 0.62);
-  --muted: rgba(26, 18, 38, 0.06);
-  --foreground: #2a1f3d;
-  --muted-foreground: rgba(42, 31, 61, 0.62);
-  --border: rgba(42, 31, 61, 0.16);
-  --primary: #c4008f;
+  --background: rgba(255, 255, 255, 0.06);
+  --card: rgba(255, 255, 255, 0.06);
+  --muted: rgba(255, 255, 255, 0.1);
+  --foreground: #f3eef7;
+  --muted-foreground: rgba(240, 232, 247, 0.62);
+  --border: rgba(255, 255, 255, 0.16);
+  --primary: #ff8cf0;
 }
 
 /* Every illustration gets the same footprint so the set reads as one family on
@@ -1254,20 +1253,20 @@
   background: var(--card);
 }
 .tool-card-doc .tp-meta {
-  background: rgba(26, 18, 38, 0.04);
+  background: rgba(255, 255, 255, 0.07);
   border-top-color: var(--border);
 }
 .tool-card-doc .tp-serp-url {
-  color: #1a7f37;
+  color: #5fd08a;
 }
 .tool-card-doc .tp-serp-title {
-  color: #1a56db;
+  color: #7db8ff;
 }
 
-/* Verdict pills sit directly on the pastel panel, so the pass/warn inks use the
-   standard light-surface greens/ambers. */
-.tool-card-doc .tp-chip.is-pass { color: #2f6b45; }
-.tool-card-doc .tp-chip.is-warn { color: #8a6100; }
+/* Verdict pills sit directly on the dark panel, so pass/warn inks are
+   brightened to hold contrast. */
+.tool-card-doc .tp-chip.is-pass { color: #4fd08a; }
+.tool-card-doc .tp-chip.is-warn { color: #f0bd57; }
 
 .tp {
   display: grid;
@@ -1291,9 +1290,8 @@
   display: block;
   aspect-ratio: 1200 / 470;
   background:
-    radial-gradient(90% 120% at 18% 12%, rgba(255, 150, 224, 0.6) 0%, transparent 55%),
-    radial-gradient(85% 115% at 85% 15%, rgba(150, 190, 255, 0.55) 0%, transparent 55%),
-    linear-gradient(135deg, #ece0ff 0%, #ffe0f4 48%, #dcecff 100%);
+    radial-gradient(85% 120% at 15% 10%, rgba(255, 81, 255, 0.3) 0%, transparent 58%),
+    linear-gradient(140deg, #241022 0%, #170c18 55%, #0c0c0c 100%);
 }
 
 .tp-pill {

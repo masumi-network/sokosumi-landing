@@ -5,8 +5,10 @@
 
 :root {
   --background: #f5f5f5;
-  --stage-deep: linear-gradient(180deg, #0a0a0a 0%, #0f1c25 45%, #2c4452 100%);
-  --stage: linear-gradient(180deg, #0a0a0a 0%, #0f1c25 22%, #2c4452 52%, #7d8f9b 78%, #d9dee2 94%, #eceef0 100%);
+  /* Same dark stage ramp as before, recoloured from navy to iris/plum: the UI
+     stays the same, only the hue changes (navy -> pink). */
+  --stage-deep: linear-gradient(180deg, #0a0a0a 0%, #1e0f1c 45%, #3f1f38 100%);
+  --stage: linear-gradient(180deg, #0a0a0a 0%, #1e0f1c 22%, #3f1f38 52%, #9b7d92 78%, #e2d9df 94%, #f0eef0 100%);
   --ink: #0f0e0d;
   --card: #ffffff;
   --muted: #ebeae9;
@@ -101,8 +103,8 @@ button { font-family: inherit; }
   transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--ink); color: #fff; }
-.btn-primary:hover { background: #2b2926; }
+.btn-primary { background: var(--primary); color: var(--primary-foreground); }
+.btn-primary:hover { background: var(--primary-hover); }
 .btn-outline { background: transparent; color: var(--foreground); border-color: var(--border); }
 .btn-outline:hover { border-color: rgba(15, 14, 13, 0.4); }
 .btn-ghost { background: transparent; color: var(--muted-foreground); }
@@ -1047,8 +1049,8 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .plan-enterprise .plan-tagline { color: rgba(255, 255, 255, 0.6); max-width: 46ch; margin-top: 6px; }
 .plan-enterprise .plan-price { margin-top: 0; }
 .plan-enterprise .plan-price .per { color: rgba(255, 255, 255, 0.6); }
-.plan-enterprise .btn-primary { background: #fff; color: var(--ink); }
-.plan-enterprise .btn-primary:hover { background: #e9e8e6; }
+.plan-enterprise .btn-primary { background: var(--primary); color: var(--primary-foreground); }
+.plan-enterprise .btn-primary:hover { background: var(--primary-hover); }
 .plan-enterprise :focus-visible { outline-color: var(--primary-on-dark); }
 @media (max-width: 639px) { .plan-enterprise .btn { width: 100%; } }
 @media (min-width: 640px) {
@@ -1141,7 +1143,7 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 }
 .blk-cta h2 { font-weight: 300; font-size: clamp(30px, 3.5vw, 48px); letter-spacing: -0.025em; line-height: 1.1; max-width: 22ch; text-wrap: balance; }
 .blk-cta p { font-size: 16px; color: rgba(255, 255, 255, 0.6); }
-.blk-cta .btn-primary { background: #fff; color: var(--ink); }
+.blk-cta .btn-primary { background: var(--primary); color: var(--primary-foreground); }
 /* a few coworker faces so the ink band reads as people, not a wall.
    No ring: an --ink border drew a hard black outline on every portrait, and
    the band's gradient is nowhere near --ink for most of its height, so it read
@@ -1600,31 +1602,26 @@ html[lang="de"] .tg-article .prose blockquote::before { content: "Prompt"; }
 /* The stage itself is square; only what floats on it is rounded. */
 .grad-band, .pd-feat, .pd-stage, .uc-art.is-grad, .sk-stage { border-radius: 0 !important; }
 
-/* Dark CTA bands share the stage, but stop before the light tail so white
-   copy stays readable. */
-.blk-cta, .sp-bridge { background: #0f1c25 var(--stage-deep) !important; }
+/* CTA bands keep the dark stage (now iris/plum, not navy), with white copy and
+   a pink primary button as the iris pop. */
+.blk-cta, .sp-bridge { background: #1a0f17 var(--stage-deep) !important; }
 
-/* Every ink surface carries the deep stage gradient. */
-.btn-primary, .cw-split-side.is-coworker, .fchip.active, .prose pre, .faq-item[open] summary .faq-x,
+/* Ink surfaces that stay dark for now (code blocks, enterprise plan, product
+   visuals). Primary buttons and the dm-submit are pulled OUT: they are pink in
+   the new branding (see .btn-primary above), not dark. */
+.cw-split-side.is-coworker, .prose pre, .faq-item[open] summary .faq-x,
 .cmp-yes, .plan-enterprise, .skip-link, .sp-nav a.is-current, section.band-dark, .shot-nav:hover,
-.hero.is-aurora .hero-cta-signup, .pd-btn-dark, .pd-btn-dark:hover, .pd-ib-dark, .pd-tab.is-active,
-.pd-mi.is-checked .pd-mi-check-box, .pd-bigsearch-in, .pd-nt-ctx .pd-ctx-chip, .dm-bar .dm-submit,
+.pd-btn-dark, .pd-btn-dark:hover, .pd-ib-dark,
+.pd-mi.is-checked .pd-mi-check-box, .pd-bigsearch-in, .pd-nt-ctx .pd-ctx-chip,
 .sp-map-foundation, .sp-stack-foundation, .sp-chips-row.is-dark {
   background-color: #0f1c25 !important;
   background-image: var(--stage-deep) !important;
 }
-.btn-primary:hover, .dm-bar .dm-submit:hover { filter: brightness(1.18); }
-/* Inside a dark surface the primary button inverts to white: never ink on ink. */
-.blk-cta .btn-primary, .sp-bridge .btn-primary, .plan-enterprise .btn-primary,
-section.band-dark .btn-primary, .cw-split-side.is-coworker .btn-primary,
-.blk-cta .btn, .sp-bridge .btn, .plan-enterprise .btn {
-  background: #fff !important;
-  background-image: none !important;
-  color: var(--ink) !important;
-  border-color: #fff !important;
-}
-.blk-cta .btn-primary:hover, .sp-bridge .btn-primary:hover, .plan-enterprise .btn-primary:hover { background: #e9e8e6 !important; filter: none; }
-.blk-cta .btn-outline, .sp-bridge .btn-outline { background: transparent !important; color: #fff !important; border-color: rgba(255, 255, 255, 0.4) !important; }
+/* Primary buttons are pink on any background (light page or dark band), so the
+   old "invert to white on a dark surface" rule is gone. Outline buttons on the
+   dark bands keep white text. */
+/* Dark bands: outline buttons keep white text/border. */
+.blk-cta .btn-outline, .sp-bridge .btn-outline, .plan-enterprise .btn-outline { background: transparent !important; color: #fff !important; border-color: rgba(255, 255, 255, 0.4) !important; }
 /* The coworker half of the comparison sits on the stage: keep it separated. */
 .grad-band .cw-split-side.is-coworker { border: 1px solid rgba(255, 255, 255, 0.22); }
 
