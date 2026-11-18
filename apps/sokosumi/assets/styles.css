@@ -18,15 +18,19 @@
   --muted-foreground: rgba(15, 14, 13, 0.6);
   --border: rgba(15, 14, 13, 0.12);
   --hairline-dark: rgba(255, 255, 255, 0.16);
-  /* Masumi family brand (shared palette). Iris Flower is the primary, used as a
-     fill/accent/focus colour. It is vivid (luminance ~0.35), so text sitting ON
-     it is black, never white (brand rule: on colour, use black or white), and
-     primary-coloured TEXT on light surfaces uses the darker Electric Pink so it
-     stays legible (--primary-ink). The old Sokosumi blue/purple is retired. */
+  /* Masumi family brand (shared palette). Iris Flower is the primary, used
+     sparingly as a fill/accent/focus colour only (primary buttons, focus rings,
+     active fills), matching the Sokosumi app: neutral surfaces, black text, with
+     magenta reserved for the key action. Text sitting ON an Iris fill is black,
+     never white (brand rule: on colour, use black or white). Link/accent TEXT
+     stays neutral (--primary-ink = foreground) rather than coloured, so the page
+     reads clean instead of pink everywhere. The old Sokosumi blue is retired. */
   --primary: #ff51ff;
   --primary-soft: rgba(255, 81, 255, 0.1);
   --primary-foreground: #0c0c0c;
-  --primary-ink: #fa008c;
+  /* Link/accent text: neutral, like the app. Links carry an underline for
+     affordance rather than a colour. */
+  --primary-ink: var(--foreground);
   /* Hover/darken for an Iris fill (buttons). */
   --primary-hover: #e636e6;
   /* Iris Flower on the dark bands: lightened a touch so it reads on near-black. */
