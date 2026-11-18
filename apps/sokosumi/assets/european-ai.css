@@ -5,7 +5,7 @@
 
 /* ── ink hero ───────────────────────────────────────────────────────────── */
 .eu-hero {
-  background: #0f1c25 var(--stage-deep);
+  background: #1a0f17 var(--stage-deep);
   color: #fff;
   border-top: none;
   padding: clamp(34px, 6vw, 76px) 0 clamp(44px, 6vw, 76px);
@@ -246,7 +246,7 @@
   transition: border-color 0.3s var(--ease), color 0.3s var(--ease);
 }
 .eu-legal-list a .icon { color: var(--muted-foreground); }
-.eu-legal-list a:hover { border-color: rgba(43, 92, 120, 0.45); color: var(--primary-ink); }
+.eu-legal-list a:hover { border-color: rgba(255, 81, 255, 0.45); color: var(--primary-ink); }
 .eu-legal-list a:hover .icon { color: var(--primary-ink); }
 
 

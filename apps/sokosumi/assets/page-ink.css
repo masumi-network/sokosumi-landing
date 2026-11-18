@@ -50,7 +50,7 @@ body:has(main.ink-page) .crumbs a:hover { color: #fff; }
     clamp(24px, 4vw, 56px),
     calc((var(--vw) - 1240px) / 2 + clamp(24px, 4vw, 56px))
   );
-  background: #0f1c25 var(--stage-deep);
+  background: #1a0f17 var(--stage-deep);
   color: #fff;
   border-top: none;
   overflow: hidden;
