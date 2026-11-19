@@ -22,8 +22,8 @@ function kindOf(uc) {
 // All mocks are drawn on a 160x100 canvas, ink on white, accent in blue.
 const INK = "rgba(15,14,13,.22)";
 const INK2 = "rgba(15,14,13,.55)";
-const ACC = "#2b5c78";
-const ACC2 = "rgba(43,92,120,.28)";
+const ACC = "#ff51ff";
+const ACC2 = "rgba(255,81,255,.28)";
 
 const MOCKS = {
   deck: `

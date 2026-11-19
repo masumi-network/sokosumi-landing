@@ -5,7 +5,7 @@
 // no requests, no fonts, no faces, no photography. field() answers "" on any
 // failure, and every caller treats "" as "render a plain surface instead".
 
-const BASE_HUE = 203; // #2b5c78
+const BASE_HUE = 300; // iris #ff51ff
 
 // FNV-1a into a mulberry32-style stream: tiny, deterministic, good enough
 // spread for picking hues and positions.

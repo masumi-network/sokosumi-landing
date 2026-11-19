@@ -45,7 +45,7 @@ const ogPreview = () => `
 // the palette it pulled, the face it found, and one row of tokens.
 // A ramp with one accent, which is what an extracted palette actually looks
 // like. Five unrelated hues read as a colour picker, not as a brand.
-const DM_SWATCHES = ["#0f1c25", "#2b5c78", "#7d8f9b", "#d9dee2", "#00a4fa"];
+const DM_SWATCHES = ["#2a1022", "#ff51ff", "#9b7d92", "#e2d9df", "#fa008c"];
 
 const designMdPreview = () => `
   <span class="tp tp-dm">
