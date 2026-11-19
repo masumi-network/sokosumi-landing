@@ -1142,7 +1142,7 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
   .blk-cta .cta-action { align-items: flex-end; text-align: right; }
 }
 .blk-cta h2 { font-weight: 300; font-size: clamp(30px, 3.5vw, 48px); letter-spacing: -0.025em; line-height: 1.1; max-width: 22ch; text-wrap: balance; }
-.blk-cta p { font-size: 16px; color: rgba(255, 255, 255, 0.6); }
+.blk-cta p { font-size: 16px; color: var(--muted-foreground); }
 .blk-cta .btn-primary { background: var(--primary); color: var(--primary-foreground); }
 /* a few coworker faces so the ink band reads as people, not a wall.
    No ring: an --ink border drew a hard black outline on every portrait, and
@@ -1602,9 +1602,14 @@ html[lang="de"] .tg-article .prose blockquote::before { content: "Prompt"; }
 /* The stage itself is square; only what floats on it is rounded. */
 .grad-band, .pd-feat, .pd-stage, .uc-art.is-grad, .sk-stage { border-radius: 0 !important; }
 
-/* CTA bands keep the dark stage (now iris/plum, not navy), with white copy and
-   a pink primary button as the iris pop. */
-.blk-cta, .sp-bridge { background: #1a0f17 var(--stage-deep) !important; }
+/* CTA bands: light, soft brand-pink panel (Peach Blossom base, Vivid Sakura
+   glow) with dark copy and an Iris primary button, matching the app. */
+.blk-cta, .sp-bridge {
+  background:
+    radial-gradient(90% 150% at 12% 0%, rgba(255, 110, 210, 0.28) 0%, transparent 55%),
+    linear-gradient(135deg, #ffe7f6 0%, #ffd9f1 55%, #ffeafb 100%) !important;
+  color: var(--foreground) !important;
+}
 
 /* Ink surfaces that stay dark for now (code blocks, enterprise plan, product
    visuals). Primary buttons and the dm-submit are pulled OUT: they are pink in
@@ -1621,7 +1626,10 @@ html[lang="de"] .tg-article .prose blockquote::before { content: "Prompt"; }
    old "invert to white on a dark surface" rule is gone. Outline buttons on the
    dark bands keep white text. */
 /* Dark bands: outline buttons keep white text/border. */
-.blk-cta .btn-outline, .sp-bridge .btn-outline, .plan-enterprise .btn-outline { background: transparent !important; color: #fff !important; border-color: rgba(255, 255, 255, 0.4) !important; }
+/* Light CTA bands: outline buttons take dark text/border. Enterprise plan card
+   stays dark, so its outline keeps white. */
+.blk-cta .btn-outline, .sp-bridge .btn-outline { background: transparent !important; color: var(--foreground) !important; border-color: var(--border) !important; }
+.plan-enterprise .btn-outline { background: transparent !important; color: #fff !important; border-color: rgba(255, 255, 255, 0.4) !important; }
 /* The coworker half of the comparison sits on the stage: keep it separated. */
 .grad-band .cw-split-side.is-coworker { border: 1px solid rgba(255, 255, 255, 0.22); }
 

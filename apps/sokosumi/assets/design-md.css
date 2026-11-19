@@ -1212,21 +1212,21 @@
   height: 300px;
   margin: -20px -20px 0;
   padding: 20px 22px;
-  /* Dark glass panel (UI unchanged), recoloured from the old navy/blue to iris:
-     one dark plum-to-black gradient with a single soft iris glow (fewer
-     gradients, a pop of iris). The mock-ups read theme variables, so overriding
-     them here to a dark palette re-skins them onto the panel. */
+  /* Light, soft panel from the brand pinks (Peach Blossom base, a soft Vivid
+     Sakura glow) matching the Sokosumi app. The mock-ups read theme variables,
+     so overriding them here to a light palette (dark crimson ink on a
+     frosted-white card) re-skins them onto the panel. */
   background:
-    radial-gradient(85% 120% at 15% 8%, rgba(255, 81, 255, 0.26) 0%, transparent 58%),
-    linear-gradient(140deg, #241022 0%, #170c18 55%, #0c0c0c 100%);
-  border-bottom: 1px solid rgba(15, 14, 13, 0.1);
-  --background: rgba(255, 255, 255, 0.06);
-  --card: rgba(255, 255, 255, 0.06);
-  --muted: rgba(255, 255, 255, 0.1);
-  --foreground: #f3eef7;
-  --muted-foreground: rgba(240, 232, 247, 0.62);
-  --border: rgba(255, 255, 255, 0.16);
-  --primary: #ff8cf0;
+    radial-gradient(110% 130% at 15% 0%, rgba(255, 110, 210, 0.3) 0%, transparent 58%),
+    linear-gradient(135deg, #ffe7f6 0%, #ffd9f1 55%, #ffeafb 100%);
+  border-bottom: 1px solid rgba(70, 10, 35, 0.12);
+  --background: rgba(255, 255, 255, 0.55);
+  --card: rgba(255, 255, 255, 0.68);
+  --muted: rgba(70, 10, 35, 0.06);
+  --foreground: #3a0a28;
+  --muted-foreground: rgba(58, 10, 40, 0.62);
+  --border: rgba(70, 10, 35, 0.16);
+  --primary: #c4008f;
 }
 
 /* Every illustration gets the same footprint so the set reads as one family on
@@ -1253,20 +1253,20 @@
   background: var(--card);
 }
 .tool-card-doc .tp-meta {
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(70, 10, 35, 0.04);
   border-top-color: var(--border);
 }
 .tool-card-doc .tp-serp-url {
-  color: #5fd08a;
+  color: #1a7f37;
 }
 .tool-card-doc .tp-serp-title {
-  color: #7db8ff;
+  color: #1a56db;
 }
 
-/* Verdict pills sit directly on the dark panel, so pass/warn inks are
-   brightened to hold contrast. */
-.tool-card-doc .tp-chip.is-pass { color: #4fd08a; }
-.tool-card-doc .tp-chip.is-warn { color: #f0bd57; }
+/* Verdict pills sit on the light panel, so pass/warn inks use the standard
+   light-surface green/amber. */
+.tool-card-doc .tp-chip.is-pass { color: #2f6b45; }
+.tool-card-doc .tp-chip.is-warn { color: #8a6100; }
 
 .tp {
   display: grid;
@@ -1290,8 +1290,8 @@
   display: block;
   aspect-ratio: 1200 / 470;
   background:
-    radial-gradient(85% 120% at 15% 10%, rgba(255, 81, 255, 0.3) 0%, transparent 58%),
-    linear-gradient(140deg, #241022 0%, #170c18 55%, #0c0c0c 100%);
+    radial-gradient(110% 130% at 15% 0%, rgba(255, 110, 210, 0.35) 0%, transparent 58%),
+    linear-gradient(135deg, #ffe7f6 0%, #ffd9f1 55%, #ffeafb 100%);
 }
 
 .tp-pill {
