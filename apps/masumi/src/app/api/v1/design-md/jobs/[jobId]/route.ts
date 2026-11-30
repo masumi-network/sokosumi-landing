@@ -21,7 +21,7 @@ export async function GET(
   // kickWorker call was lost to a process restart, and times out stale rows.
   kickWorker();
 
-  const job = getJob(jobId);
+  const job = await getJob(jobId);
   if (!job) {
     return NextResponse.json({ error: "Job not found" }, { status: 404 });
   }
@@ -29,7 +29,7 @@ export async function GET(
   if (job.status === "done" && job.resultMd) {
     const parsed = parseDesignMd(job.resultMd);
     const extraction =
-      job.extractionId != null ? getById(job.extractionId) : null;
+      job.extractionId != null ? await getById(job.extractionId) : null;
     return NextResponse.json({
       status: "done",
       jobId: job.id,

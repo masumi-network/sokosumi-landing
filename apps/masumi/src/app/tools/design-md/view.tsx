@@ -191,11 +191,11 @@ function BelowFold({ faqs, locale }: { faqs: CmsFaq[]; locale: Locale }) {
   );
 }
 
-function RecentGallery({ locale }: { locale: Locale }) {
+async function RecentGallery({ locale }: { locale: Locale }) {
   const st = siteCopy(locale);
   let entries: SavedExtraction[] = [];
   try {
-    entries = getRecent(12);
+    entries = await getRecent(12);
   } catch (e) {
     console.error("[gallery] failed to load recent:", e);
     entries = [];

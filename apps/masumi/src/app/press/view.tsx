@@ -2,21 +2,9 @@ import type { Metadata } from "next";
 import { type Locale, alternatesFor } from "@/lib/i18n";
 import { st as siteCopy } from "@/lib/site-copy";
 import { Header, Footer } from "@summation/shared";
-import { hasData, getDb } from "@/lib/explorer-db";
 
-// Refresh hourly so the transaction count stays current.
-
+// The explorer database is gone; the press kit shows the last published figure.
 function liveTxCount(): string {
-  try {
-    if (hasData("mainnet")) {
-      const n = (
-        getDb("mainnet").prepare("SELECT COUNT(*) as c FROM transactions").get() as { c: number }
-      ).c;
-      if (n > 0) return (Math.floor(n / 1000) * 1000).toLocaleString("en-US");
-    }
-  } catch {
-    /* explorer DB not synced yet — use the fallback below */
-  }
   return "22,000";
 }
 

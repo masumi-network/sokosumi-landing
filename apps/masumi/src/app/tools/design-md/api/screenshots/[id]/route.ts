@@ -12,7 +12,7 @@ export async function GET(
   if (!Number.isFinite(id) || id <= 0) {
     return NextResponse.json({ error: "Invalid id" }, { status: 400 });
   }
-  const shot = getScreenshot(id);
+  const shot = await getScreenshot(id);
   if (!shot) {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }

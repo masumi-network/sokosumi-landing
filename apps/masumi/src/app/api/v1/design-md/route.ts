@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import { parseDesignMd } from "@/app/tools/design-md/lib/design-md";
 import { getRecentByUrl } from "@/app/tools/design-md/lib/extractions-db";
 import { enqueueJob } from "@/app/tools/design-md/lib/jobs-db";
@@ -6,6 +6,7 @@ import { kickWorker } from "@/app/tools/design-md/lib/job-worker";
 import { requireApiKey } from "./_auth";
 
 export const runtime = "nodejs";
+export const maxDuration = 300;
 export const dynamic = "force-dynamic";
 
 // Same TTL as /tools/design-md/api/extract — brand identity rarely changes
@@ -34,7 +35,7 @@ export async function POST(req: Request) {
   // /tools/design-md/api/extract route.
   if (!force) {
     try {
-      const cached = getRecentByUrl(url, CACHE_TTL_MS);
+      const cached = await getRecentByUrl(url, CACHE_TTL_MS);
       if (cached) {
         const parsed = parseDesignMd(cached.designMd);
         return NextResponse.json({
@@ -59,10 +60,11 @@ export async function POST(req: Request) {
     }
   }
 
-  const jobId = enqueueJob(url, force);
+  const jobId = await enqueueJob(url, force);
   // Fire-and-forget — kickWorker starts work in the same process. The
   // response goes out as soon as the job row is committed.
-  kickWorker();
+  // On Vercel the function would be frozen once the response is sent; after() keeps it alive for the work.
+  after(() => kickWorker());
 
   return NextResponse.json(
     {

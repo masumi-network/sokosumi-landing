@@ -8,7 +8,7 @@ export const runtime = "nodejs";
 // loading anything when it is opened on its own.
 export async function GET(_req: Request, ctx: { params: Promise<{ hash: string }> }) {
   const { hash } = await ctx.params;
-  const svg = /^[0-9a-f]{32}$/.test(hash) ? getLogoAsset(hash) : null;
+  const svg = /^[0-9a-f]{32}$/.test(hash) ? await getLogoAsset(hash) : null;
   if (!svg) return NextResponse.json({ error: "Not found" }, { status: 404 });
   return new Response(svg, {
     headers: {

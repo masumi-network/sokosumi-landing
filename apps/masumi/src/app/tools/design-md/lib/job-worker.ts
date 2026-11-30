@@ -21,19 +21,19 @@ const STALE_MS = 5 * 60 * 1000;
 let running = 0;
 let bootReset = false;
 
-export function kickWorker(): void {
+export async function kickWorker(): Promise<void> {
   if (!bootReset) {
     bootReset = true;
-    const orphaned = resetOrphanedRunning();
+    const orphaned = await resetOrphanedRunning();
     if (orphaned > 0) {
       console.log(`[job-worker] reset ${orphaned} orphaned running jobs from previous process`);
     }
   }
 
-  failStaleRunning(STALE_MS);
+  await failStaleRunning(STALE_MS);
 
   while (running < MAX_CONCURRENT) {
-    const job = claimNextJob();
+    const job = await claimNextJob();
     if (!job) return;
     running++;
     runJob(job)
@@ -43,7 +43,7 @@ export function kickWorker(): void {
       .finally(() => {
         running--;
         // Drain anything else that's queued.
-        kickWorker();
+        void kickWorker();
       });
   }
 }
@@ -65,7 +65,7 @@ async function runJob(job: Job): Promise<void> {
     // Every result is saved so callers always get an extractionId and a
     // preview link. Heuristic rows stay out of the gallery and the URL cache
     // (see extractions-db), so a fallback never displaces a real analysis.
-    const extractionId = saveExtraction({
+    const extractionId = await saveExtraction({
       url: job.url,
       name: result.frontmatter.name ?? null,
       primaryColor: result.frontmatter.colors?.primary ?? null,
@@ -75,11 +75,11 @@ async function runJob(job: Job): Promise<void> {
       source: result.source,
     });
 
-    completeJob(job.id, extractionId, designMd, result.source);
+    await completeJob(job.id, extractionId, designMd, result.source);
     console.log(`[job-worker] done ${job.id} (extraction=${extractionId}, source=${result.source})`);
   } catch (e) {
     const message = e instanceof Error ? e.message : String(e);
-    failJob(job.id, message);
+    await failJob(job.id, message);
     console.error(`[job-worker] failed ${job.id}:`, message);
   }
 }

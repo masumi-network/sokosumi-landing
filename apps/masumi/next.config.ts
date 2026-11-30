@@ -19,7 +19,7 @@ const nextConfig: NextConfig = {
     config.experiments = { ...config.experiments, asyncWebAssembly: true, topLevelAwait: true, layers: true };
     return config;
   },
-  serverExternalPackages: ["better-sqlite3", "@emurgo/cardano-serialization-lib-nodejs"],
+  serverExternalPackages: ["@emurgo/cardano-serialization-lib-nodejs"],
   // Developer portal (apps/dev) is a separate deployment served under /dev.
   // Set DEV_PORTAL_URL to its origin (e.g. the Railway service URL).
   async rewrites() {

@@ -10,7 +10,7 @@ export async function GET() {
     // whole list now, and a cap there silently dropped older brands out of the
     // gallery AND out of the sitemap, so pages that had been indexed
     // disappeared. Consumers that want fewer can slice.
-    const entries = getAll(5000).map((entry) => ({
+    const entries = (await getAll(5000)).map((entry) => ({
       ...entry,
       screenshotUrl: entry.hasScreenshot
         ? `/tools/design-md/api/screenshots/${entry.id}`

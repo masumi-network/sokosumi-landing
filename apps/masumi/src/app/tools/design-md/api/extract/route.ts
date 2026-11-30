@@ -84,7 +84,7 @@ export async function POST(req: Request) {
   // explicit Regenerate.
   if (!force) {
     try {
-      const cached = getRecentByUrl(url, CACHE_TTL_MS);
+      const cached = await getRecentByUrl(url, CACHE_TTL_MS);
       if (cached) {
         const parsed = parseDesignMd(cached.designMd);
         const ageMs = Date.now() - cached.createdAt;
@@ -113,7 +113,7 @@ export async function POST(req: Request) {
     // rows stay out of the gallery and the URL cache (see extractions-db).
     let savedId: number | undefined;
     try {
-      savedId = saveExtraction({
+      savedId = await saveExtraction({
         url,
         name: result.frontmatter.name ?? null,
         primaryColor: result.frontmatter.colors?.primary ?? null,

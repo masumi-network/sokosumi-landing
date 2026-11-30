@@ -95,9 +95,9 @@ export async function extractFromUrl(
   const screenshot =
     thumbBase64 && thumbMime ? { mime: thumbMime, base64: thumbBase64 } : undefined;
 
-  const hosted = (result: ExtractResult): ExtractResult =>
+  const hosted = async (result: ExtractResult): Promise<ExtractResult> =>
     result.frontmatter.logo
-      ? { ...result, frontmatter: { ...result.frontmatter, logo: hostLogo(result.frontmatter.logo) } }
+      ? { ...result, frontmatter: { ...result.frontmatter, logo: await hostLogo(result.frontmatter.logo) } }
       : result;
 
   if (llm) {
@@ -131,16 +131,17 @@ const INLINE_SVG = "data:image/svg+xml;utf8,";
  * The logo with every inline SVG stored here and named by its address: a
  * drawing of tens of kilobytes does not belong in a DESIGN.md.
  */
-function hostLogo(logo: Logo): Logo {
-  const host = (url: string | undefined) =>
+async function hostLogo(logo: Logo): Promise<Logo> {
+  const host = async (url: string | undefined) =>
     url?.startsWith(INLINE_SVG)
-      ? `${LOGO_ASSET_BASE}/${saveLogoAsset(decodeURIComponent(url.slice(INLINE_SVG.length)))}`
+      ? `${LOGO_ASSET_BASE}/${await saveLogoAsset(decodeURIComponent(url.slice(INLINE_SVG.length)))}`
       : url;
+  const [src, srcDark, mark] = await Promise.all([host(logo.src), logo.srcDark ? host(logo.srcDark) : undefined, logo.mark ? host(logo.mark) : undefined]);
   return {
     ...logo,
-    src: host(logo.src) ?? logo.src,
-    ...(logo.srcDark ? { srcDark: host(logo.srcDark) } : {}),
-    ...(logo.mark ? { mark: host(logo.mark) } : {}),
+    src: src ?? logo.src,
+    ...(srcDark ? { srcDark } : {}),
+    ...(mark ? { mark } : {}),
   };
 }
 

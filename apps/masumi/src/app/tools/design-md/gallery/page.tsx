@@ -18,10 +18,10 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default function Page() {
+export default async function Page() {
   let entries: SavedExtraction[] = [];
   try {
-    entries = getAll(120);
+    entries = await getAll(120);
   } catch {
     entries = [];
   }

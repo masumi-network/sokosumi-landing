@@ -13,7 +13,7 @@ export async function GET(
   if (!Number.isFinite(id) || id <= 0) {
     return NextResponse.json({ error: "Invalid id" }, { status: 400 });
   }
-  const entry = getById(id);
+  const entry = await getById(id);
   if (!entry) {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
