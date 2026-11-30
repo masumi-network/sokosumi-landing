@@ -1,0 +1,96 @@
+{
+  "plans": {
+    "en": [
+      {
+        "name": "Free",
+        "price": "Free",
+        "per": null,
+        "credits": "250 credits per seat",
+        "featured": false,
+        "tagline": "250 credits per seat at no charge."
+      },
+      {
+        "name": "Starter",
+        "price": "€25",
+        "per": "per month",
+        "credits": "1,500 credits per seat",
+        "featured": false,
+        "tagline": "1,500 credits per seat each month."
+      },
+      {
+        "name": "Standard",
+        "price": "€75",
+        "per": "per month",
+        "credits": "5,000 credits per seat",
+        "featured": true,
+        "tagline": "5,000 credits per seat each month."
+      },
+      {
+        "name": "Pro",
+        "price": "€200",
+        "per": "per month",
+        "credits": "15,000 credits per seat",
+        "featured": false,
+        "tagline": "15,000 credits per seat each month."
+      }
+    ],
+    "de": [
+      {
+        "name": "Free",
+        "price": "Free",
+        "per": null,
+        "credits": "250 credits per seat",
+        "featured": false,
+        "tagline": "250 Credits pro Seat ohne Gebühr."
+      },
+      {
+        "name": "Starter",
+        "price": "€25",
+        "per": "per month",
+        "credits": "1,500 credits per seat",
+        "featured": false,
+        "tagline": "1.500 Credits pro Seat und Monat."
+      },
+      {
+        "name": "Standard",
+        "price": "€75",
+        "per": "per month",
+        "credits": "5,000 credits per seat",
+        "featured": true,
+        "tagline": "5.000 Credits pro Seat und Monat."
+      },
+      {
+        "name": "Pro",
+        "price": "€200",
+        "per": "per month",
+        "credits": "15,000 credits per seat",
+        "featured": false,
+        "tagline": "15.000 Credits pro Seat und Monat."
+      }
+    ]
+  },
+  "enterprise": {
+    "en": {
+      "name": "Enterprise",
+      "tagline": "Custom seats, credits, and support.",
+      "price": "Custom",
+      "per": "per month"
+    },
+    "de": {
+      "name": "Enterprise",
+      "tagline": "Individuelle Seats, Credits und Support.",
+      "price": "Custom",
+      "per": "per month"
+    }
+  },
+  "commitments": {
+    "en": {
+      "salesResponse": "A reply within one working day, from someone who knows the product.",
+      "supportResponse": "We reply by email, usually within one working day."
+    },
+    "de": {
+      "salesResponse": "Eine Antwort innerhalb eines Werktags, von jemandem, der das Produkt kennt.",
+      "supportResponse": "Wir antworten per E-Mail, in der Regel innerhalb eines Werktags."
+    }
+  }
+}

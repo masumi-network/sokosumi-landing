@@ -4,6 +4,7 @@ import { getAllTerms } from "@/lib/glossary";
 import { cmsFetch } from "@/lib/cms";
 import { getAllPairs } from "@/lib/compare-pairs";
 import { getCoworkers, getOffers } from "@/lib/coworkers";
+import { loadCollection } from "@/lib/cms-files";
 import { LEGAL_ORDER } from "@/lib/legal";
 import { archivePath, isIndexable, listArchive } from "@/app/tools/design-md/lib/archive";
 import {
@@ -35,7 +36,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/blogs",
     "/press",
     "/contact",
-    "/explorer",
   ];
 
   const withAlternates = (path: string, locale: Locale, rest: Omit<MetadataRoute.Sitemap[number], "url" | "alternates">) => ({
@@ -49,11 +49,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...rest,
   });
 
+  // Pages ported from sokosumi.com that live in code (see apps/sokosumi/server.js for the old route table).
+  const PORTED = [
+    ["/pricing", 0.9], ["/product", 0.8], ["/product/cli", 0.6], ["/product/mcp", 0.6], ["/enterprise", 0.7],
+    ["/ai-employees", 0.6], ["/agency-run-by-ai", 0.6], ["/european-ai", 0.6], ["/contact/sales", 0.5], ["/contact/support", 0.5],
+    ["/list-your-agent", 0.5], ["/vendors", 0.6], ["/tasks", 0.7], ["/about", 0.5],
+    ["/tools/calculators", 0.5], ["/tools/linkedin-formatter", 0.5], ["/tools/og-checker", 0.5], ["/tools/llms-txt", 0.5], ["/tools/seo-md", 0.5], ["/tools/meta-description-generator", 0.5],
+    ...["cac", "cpa", "cpc", "cpm", "ctr", "ltv", "roas", "engagement-rate"].map((c) => [`/tools/${c}-calculator`, 0.4] as [string, number]),
+  ] as [string, number][];
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: `${baseUrl}/learn`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/imprint`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/privacy`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
-    { url: `${baseUrl}/register`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+    ...PORTED.map(([path, priority]) => ({ url: `${baseUrl}${path}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority })),
   ];
 
   const posts = await getAllPosts();
@@ -175,6 +182,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/ai-coworkers`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.8 },
     ...getCoworkers().map((c) => ({ url: `${baseUrl}/ai-coworkers/${c.slug}`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 })),
     ...getOffers().map((o) => ({ url: `${baseUrl}/ai-coworkers/${o.agentSlug}/tasks/${o.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.5 })),
+    ...loadCollection("vendors", "en").filter((v) => v.active !== false && typeof v.slug === "string").map((v) => ({ url: `${baseUrl}/vendors/${v.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.5 })),
     { url: `${baseUrl}/legal`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.2 },
     ...LEGAL_ORDER.map((slug) => ({ url: `${baseUrl}/legal/${slug}`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.2 })),
   ];

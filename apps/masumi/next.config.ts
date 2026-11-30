@@ -30,9 +30,8 @@ const nextConfig: NextConfig = {
       { source: "/dev/:path*", destination: `${devPortalUrl}/dev/:path*` },
     ];
   },
-  // Legacy Masumi Learn routes moved under /learn/course and /learn/library.
+  // Old URLs of both sites (masumi.network and sokosumi.com) keep working.
   async redirects() {
-    const unitSlugs = ["agentic-economy", "masumi-fundamentals", "blockchain-basics", "trust-and-payments"];
     return [
       // The x402 page originally lived at /x402-cardano on the relaunch branch.
       { source: "/x402-cardano", destination: "/x402", permanent: true },
@@ -41,14 +40,54 @@ const nextConfig: NextConfig = {
       { source: "/ai-agents/:slug*", destination: "/ai-coworkers/:slug*", permanent: true },
       { source: "/agents", destination: "/ai-coworkers", permanent: true },
       { source: "/research-agents", destination: "/ai-coworkers", permanent: true },
-      // Small Sokosumi tools not ported (about 60 clicks a year combined); their URLs land on the tools index.
-      ...["seo-md", "og-checker", "llms-txt", "linkedin-formatter", "meta-description-generator", "calculators", "ai-visibility"].map((slug) => ({ source: `/tools/${slug}`, destination: "/tools", permanent: false })),
-      { source: "/tools/calculators/:slug*", destination: "/tools", permanent: false },
-      { source: "/tools/:slug(engagement-rate-calculator|cpm-calculator|roas-calculator|cac-calculator|ctr-calculator)", destination: "/tools", permanent: false },
+      // Old sokosumi.com slugs and sections (ported from apps/sokosumi/lib/legacyRedirects.js).
+      ...Object.entries({
+        "ask-the-crowd": "ask-the-crowd-survey",
+        "ask-the-crowd---opinion": "ask-the-crowd-opinion",
+        "basic-company-researcher": "company-researcher",
+        "basic-news-research": "news-research",
+        "deepfake-detector---knight": "deepfake-detector-knight",
+        "meme-creator": "meme-creator-agent",
+        "product-reality-check": "product-reality-check-bansumi",
+        "attention-insight": "attentioninsight-analysis-agent",
+        "movie-ideation-helper": "movie-production-agent",
+        "statista-single-answer": "statista-key-insight",
+      }).flatMap(([from, to]) => [
+        { source: `/ai-agents/${from}`, destination: `/ai-coworkers/${to}`, permanent: true },
+        { source: `/de/ai-agents/${from}`, destination: `/de/ai-coworkers/${to}`, permanent: true },
+        { source: `/ai-coworkers/${from}`, destination: `/ai-coworkers/${to}`, permanent: true },
+        { source: `/de/ai-coworkers/${from}`, destination: `/de/ai-coworkers/${to}`, permanent: true },
+      ]),
+      { source: "/ai-agents/:slug(page-content-identifier-beta|x-analyst-for-businesses)", destination: "/ai-coworkers", permanent: true },
+      { source: "/de/ai-agents", destination: "/de/ai-coworkers", permanent: true },
+      { source: "/de/ai-agents/:slug*", destination: "/de/ai-coworkers/:slug*", permanent: true },
+      { source: "/category/:slug*", destination: "/ai-coworkers", permanent: true },
+      { source: "/de/category/:slug*", destination: "/de/ai-coworkers", permanent: true },
+      { source: "/press-coverage/:slug*", destination: "/press", permanent: true },
+      { source: "/de/press-coverage/:slug*", destination: "/de/press", permanent: true },
+      { source: "/:slug(ai-solutions|agentic-solutions)", destination: "/product", permanent: true },
+      { source: "/de/:slug(ai-solutions|agentic-solutions)", destination: "/de/product", permanent: true },
+      { source: "/:slug(home|Home|home-new|new-lp|webinar|webinar-b|webinar-live|webinar-thank-you|register-for-webinar|faq)", destination: "/", permanent: true },
+      { source: "/de/:slug(webinar|register-for-webinar)", destination: "/de", permanent: true },
+      { source: "/marketing", destination: "/use-cases", permanent: true },
+      { source: "/serviceplan-ai/ai-marketing-agency", destination: "/ai-marketing-agency", permanent: true },
+      { source: "/talk-to-sales", destination: "/contact/sales", permanent: true },
+      { source: "/support", destination: "/contact/support", permanent: true },
+      { source: "/cli", destination: "/product/cli", permanent: true },
+      { source: "/coworkers/:slug*", destination: "/ai-coworkers/:slug*", permanent: true },
+      { source: "/product-releases", destination: "/releases", permanent: true },
+      { source: "/:slug(sign-up|signup)", destination: "https://app.sokosumi.com/signup", permanent: false },
+      { source: "/de/sign-up", destination: "https://app.sokosumi.com/signup", permanent: false },
+      { source: "/forgot-password", destination: "https://app.sokosumi.com/forgot-password", permanent: false },
+      { source: "/de/:slug(terms-of-service|privacy-policy|cookie-policy|dpa|acceptable-use|imprint)", destination: "/legal/:slug", permanent: true },
+      // Retired masumi.network sections (decision 2026-11-30): community and docs pages land on the network page.
+      { source: "/:slug(developers|register|mcp|tum-hackathon|token2049|learn|explorer|agent-explorer)", destination: "/network", permanent: true },
+      { source: "/:slug(register|tum-hackathon|token2049|learn|explorer)/:rest*", destination: "/network", permanent: true },
+      { source: "/de/explorer", destination: "/de", permanent: true },
+      // The AI visibility checker shipped on 2026-09-12 and was pulled the same day.
+      { source: "/tools/ai-visibility", destination: "/tools", permanent: false },
       // Legal URLs the product app and emails link to.
       ...["terms-of-service", "privacy-policy", "cookie-policy", "dpa", "acceptable-use"].map((slug) => ({ source: `/${slug}`, destination: `/legal/${slug}`, permanent: true })),
-      // The explorer briefly lived at /agent-explorer (Sept 2026).
-      { source: "/agent-explorer", destination: "/explorer", permanent: true },
       // Two copies of the same post went out on 2026-07-31 under different
       // keyword-shaped slugs, with an identical <title>. Both were indexed and
       // competing with each other; the shorter one is unpublished and folds
@@ -58,21 +97,6 @@ const nextConfig: NextConfig = {
         destination: "/blogs/test-agentic-payments-x402-http-402-cardano",
         permanent: true,
       },
-      { source: "/learn/start", destination: "/learn", permanent: true },
-      { source: "/learn/completion", destination: "/learn/course", permanent: true },
-      { source: "/learn/concepts", destination: "/learn/library#concepts", permanent: true },
-      { source: "/learn/glossary", destination: "/learn/library#glossary", permanent: true },
-      { source: "/learn/deep-dives", destination: "/learn/library#deep-dives", permanent: true },
-      { source: "/learn/patterns", destination: "/learn/library#patterns", permanent: true },
-      { source: "/learn/concepts/:slug", destination: "/learn/library/:slug", permanent: true },
-      { source: "/learn/dashboard", destination: "/learn/course", permanent: true },
-      { source: "/learn/assessment", destination: "/learn/course/assessment", permanent: true },
-      { source: "/learn/builder", destination: "/learn/course", permanent: true },
-      { source: "/learn/builder/assessment", destination: "/learn/course", permanent: true },
-      ...unitSlugs.flatMap((slug) => [
-        { source: `/learn/${slug}`, destination: `/learn/course/${slug}`, permanent: true },
-        { source: `/learn/${slug}/quiz`, destination: `/learn/course/${slug}/quiz`, permanent: true },
-      ]),
     ];
   },
   images: {

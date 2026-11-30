@@ -8,6 +8,8 @@ export type Coworker = {
   id: number;
   name: string;
   slug: string;
+  /** The product's internal slug; offers are keyed by it when it differs from the public slug (igni ↔ cline-coding-agent). */
+  catalogSlug?: string | null;
   kind: "coworker" | "agent";
   vendor?: Vendor | number | null;
   role?: string | null;
@@ -50,6 +52,8 @@ export function getCoworkers(): Coworker[] {
 export const isDelisted = (slug: string): boolean => allCoworkers().some((c) => c.slug === slug && c.active === false);
 export const getCoworker = (slug: string): Coworker | undefined => getCoworkers().find((c) => c.slug === slug);
 export const vendorOf = (c: Coworker): Vendor | null => (c.vendor && typeof c.vendor === "object" ? c.vendor : null);
+/** The key an offer's `agentSlug` carries for this coworker. */
+export const offerKey = (c: Coworker): string => c.catalogSlug || c.slug;
 
 export function getOffers(agentSlug?: string): Offer[] {
   const all = queryFiles<Offer>("/offers?limit=500&sort=order", getRequestLocale()).docs.filter((o) => o.active !== false);

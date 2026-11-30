@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getCoworker, getCoworkers, getOffers, isDelisted, vendorOf, SIGNUP } from "@/lib/coworkers";
+import { getCoworker, getCoworkers, getOffers, isDelisted, offerKey, vendorOf, SIGNUP } from "@/lib/coworkers";
 
 export function generateStaticParams() {
   return getCoworkers().map((c) => ({ slug: c.slug }));
@@ -26,7 +26,7 @@ export default async function CoworkerPage({ params }: { params: Promise<{ slug:
   if (!c && isDelisted(slug)) permanentRedirect("/ai-coworkers");
   if (!c) notFound();
   const vendor = vendorOf(c);
-  const offers = getOffers(c.slug);
+  const offers = getOffers(offerKey(c));
   const facts: [string, string][] = [
     ["Kind", c.kind === "coworker" ? "AI coworker, briefed in chat" : "AI agent, one defined capability"],
     ["Made by", vendor?.name ?? "Independent maker"],

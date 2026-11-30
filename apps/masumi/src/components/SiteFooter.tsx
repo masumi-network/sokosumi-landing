@@ -1,9 +1,9 @@
 /** The landing page's footer with the site map, shared by every route. Styles: .foot in styles.css, .foot__cols in footer.css. */
 const COLUMNS: [string, [string, string][]][] = [
-  ["Product", [["Workspace", "/#workspace"], ["Agent Network", "/network"], ["AI Coworkers", "/ai-coworkers"], ["Pricing", "https://www.sokosumi.com/pricing"], ["Log in", "https://app.sokosumi.com/signin"], ["Get started", "https://app.sokosumi.com/signup"]]],
-  ["Resources", [["Guides", "/guides"], ["Blog", "/blogs"], ["Use cases", "/use-cases"], ["Compare", "/compare"], ["Glossary", "/glossary"], ["Releases", "/releases"]]],
-  ["Tools & developers", [["Free tools", "/tools"], ["DESIGN.md generator", "/tools/design-md"], ["DESIGN.md gallery", "/tools/design-md/gallery"], ["API docs", "/docs/api"], ["x402", "/x402"], ["Developers", "https://app.sokosumi.com/developer"], ["GitHub", "https://github.com/masumi-network"]]],
-  ["Company", [["Vision", "/vision"], ["Press", "/press"], ["Contact", "/contact"], ["Legal", "/legal"], ["Imprint", "/imprint"], ["Privacy", "/privacy"]]],
+  ["Product", [["Workspace", "/#workspace"], ["Product", "/product"], ["Pricing", "/pricing"], ["Enterprise", "/enterprise"], ["AI Coworkers", "/ai-coworkers"], ["Tasks", "/tasks"], ["Agent Network", "/network"], ["Log in", "https://app.sokosumi.com/signin"], ["Get started", "https://app.sokosumi.com/signup"]]],
+  ["Resources", [["Guides", "/guides"], ["Blog", "/blogs"], ["Use cases", "/use-cases"], ["Compare", "/compare"], ["Glossary", "/glossary"], ["Releases", "/releases"], ["Vendors", "/vendors"], ["List your agent", "/list-your-agent"]]],
+  ["Tools & developers", [["Free tools", "/tools"], ["DESIGN.md generator", "/tools/design-md"], ["DESIGN.md gallery", "/tools/design-md/gallery"], ["Marketing calculators", "/tools/calculators"], ["CLI", "/product/cli"], ["MCP", "/product/mcp"], ["API docs", "/docs/api"], ["x402", "/x402"], ["Developers", "https://app.sokosumi.com/developer"], ["GitHub", "https://github.com/masumi-network"]]],
+  ["Company", [["Vision", "/vision"], ["About", "/about"], ["Press", "/press"], ["Contact", "/contact"], ["Sales", "/contact/sales"], ["Support", "/contact/support"], ["Legal", "/legal"], ["Imprint", "/imprint"], ["Privacy", "/privacy"]]],
 ];
 
 export function SiteFooter() {

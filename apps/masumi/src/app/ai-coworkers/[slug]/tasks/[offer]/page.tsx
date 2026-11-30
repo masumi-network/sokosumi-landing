@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getCoworker, getOffer, getOffers, isDelisted, SIGNUP } from "@/lib/coworkers";
+import { SampleOutputs } from "./SampleOutputs";
 
 export function generateStaticParams() {
   return getOffers().map((o) => ({ slug: o.agentSlug, offer: o.slug }));
@@ -10,7 +11,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; offer: string }> }): Promise<Metadata> {
   const { slug, offer } = await params;
   const c = getCoworker(slug);
-  const o = c && getOffer(slug, offer);
+  const o = c && getOffer((c as { catalogSlug?: string | null }).catalogSlug || c.slug, offer);
   if (!c || !o) return { title: "Not found" };
   return {
     title: `${o.title}: a task for ${c.name}`,
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function OfferPage({ params }: { params: Promise<{ slug: string; offer: string }> }) {
   const { slug, offer } = await params;
   const c = getCoworker(slug);
-  const o = c && getOffer(slug, offer);
+  const o = c && getOffer((c as { catalogSlug?: string | null }).catalogSlug || c.slug, offer);
   if (!c && isDelisted(slug)) permanentRedirect("/ai-coworkers");
   if (!c || !o) notFound();
   const outputs = (o.outputs ?? []).filter((x) => x.url || x.text);
@@ -46,17 +47,7 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
           {outputs.length > 0 && (
             <section className="mt-12">
               <h2 className="mb-4">Sample result</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {outputs.map((x, i) =>
-                  x.type === "image" && x.url ? (
-                    <a key={i} href={x.url} target="_blank" rel="noreferrer" className="block shadow-(--shadow-panel) bg-(--color-fill) overflow-hidden rounded-(--radius-xl)"><img src={x.url} alt={`${o.title} sample ${i + 1}`} className="w-full h-auto" loading="lazy" /></a>
-                  ) : x.url ? (
-                    <a key={i} href={x.url} target="_blank" rel="noreferrer" className="block shadow-(--shadow-panel) p-5 text-(length:--text-sm) text-(--color-ink) underline underline-offset-2 rounded-(--radius-xl)">Open sample {i + 1}{x.type ? ` (${x.type})` : ""}</a>
-                  ) : (
-                    <pre key={i} className="shadow-(--shadow-panel) bg-(--color-fill) p-5 text-(length:--text-sm) text-(--color-ink-3) whitespace-pre-wrap rounded-(--radius-xl)">{x.text}</pre>
-                  ),
-                )}
-              </div>
+              <SampleOutputs outputs={outputs} title={o.title} />
             </section>
           )}
 

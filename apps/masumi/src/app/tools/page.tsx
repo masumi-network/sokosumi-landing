@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Free tools",
-  description: "Free tools for teams that build with AI: the DESIGN.md generator turns any website into a design system file your coding agents can read.",
+  description: "Free tools for marketing and design work, no sign-up: DESIGN.md and SEO.md generators, Open Graph and llms.txt checkers, a meta tag generator, marketing calculators and a LinkedIn formatter.",
   alternates: { canonical: "/tools" },
 };
 
@@ -21,6 +21,42 @@ const TOOLS = [
     name: "DESIGN.md gallery",
     text: "Every site the generator has analysed, one page per brand, ready to copy or download.",
     tag: "Archive",
+  },
+  {
+    href: "/tools/seo-md",
+    name: "SEO.md generator",
+    text: "Turn any website into an AI-readable SEO specification.",
+    tag: "Free · no sign-up",
+  },
+  {
+    href: "/tools/og-checker",
+    name: "Open Graph checker",
+    text: "See how any link will look on Facebook, X, LinkedIn, WhatsApp, Slack and Discord.",
+    tag: "Free · no sign-up",
+  },
+  {
+    href: "/tools/llms-txt",
+    name: "llms.txt checker",
+    text: "Validate your llms.txt and find the links inside it that no longer resolve.",
+    tag: "Free · no sign-up",
+  },
+  {
+    href: "/tools/meta-description-generator",
+    name: "Meta tag generator",
+    text: "Titles and descriptions written from your page, measured in pixels.",
+    tag: "Free · no sign-up",
+  },
+  {
+    href: "/tools/calculators",
+    name: "Marketing calculators",
+    text: "CPM, ROAS, CTR, CPC, CPA, LTV, CAC and engagement rate, with formulas and worked examples.",
+    tag: "Free · no sign-up",
+  },
+  {
+    href: "/tools/linkedin-formatter",
+    name: "LinkedIn text formatter",
+    text: "Bold, italics and bullets for LinkedIn posts, with the “see more” fold preview.",
+    tag: "Free · no sign-up",
   },
 ];
 

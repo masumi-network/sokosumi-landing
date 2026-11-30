@@ -12,7 +12,7 @@ export function SiteHeader() {
           <li><a href="/guides">Guides</a></li>
           <li><a href="/tools">Tools</a></li>
           <li><a href="/vision">Vision</a></li>
-          <li><a href="https://www.sokosumi.com/pricing">Pricing</a></li>
+          <li><a href="/pricing">Pricing</a></li>
         </ul>
         <a className="nav__login" href="https://app.sokosumi.com/signin">Log in</a>
         <a className="btn btn--dark btn--sm" href="https://app.sokosumi.com/signup">Get started</a>
