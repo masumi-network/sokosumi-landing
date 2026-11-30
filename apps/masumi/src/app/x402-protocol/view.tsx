@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer } from "@summation/shared";
 import { type Locale, localePath, alternatesFor } from "@/lib/i18n";
 import { LocaleSwitch } from "@/components/LocaleSwitch";
 import { t as copy } from "./copy";
@@ -146,7 +145,6 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="overflow-x-clip">
         <script
           type="application/ld+json"
@@ -312,7 +310,6 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
           </div>
         </Section>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Header, Footer } from "@summation/shared";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
@@ -10,7 +9,6 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <>
-      <Header product="masumi" />
       <main className="pt-[140px] pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <h1 className="text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-16">
@@ -646,7 +644,6 @@ export default function PrivacyPage() {
           </div>
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

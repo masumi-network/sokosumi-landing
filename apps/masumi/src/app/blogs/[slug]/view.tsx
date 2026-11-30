@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Header, Footer } from "@summation/shared";
 import { getAllPosts, getPostBySlug, type Category } from "@/lib/blog";
 import { type Locale, localePath, alternatesFor, ui3, ui4, formatLongDate } from "@/lib/i18n";
 import { LocaleSwitch } from "@/components/LocaleSwitch";
@@ -59,7 +58,6 @@ export async function BlogPostView({
 
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="pt-[160px] pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <Link
@@ -113,7 +111,6 @@ export async function BlogPostView({
           </div>
         </div>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

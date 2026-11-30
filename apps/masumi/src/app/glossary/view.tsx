@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { getAllTerms } from "@/lib/glossary";
 import { type Locale, localePath, alternatesFor, ui } from "@/lib/i18n";
 import { LocaleSwitch } from "@/components/LocaleSwitch";
@@ -26,7 +26,6 @@ export async function GlossaryIndexView({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="pt-[160px] pb-24">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
           <FadeIn>
@@ -70,7 +69,6 @@ export async function GlossaryIndexView({ locale }: { locale: Locale }) {
           )}
         </div>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

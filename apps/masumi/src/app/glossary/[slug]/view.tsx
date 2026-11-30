@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { getAllTerms, getTermBySlug, relatedTerms } from "@/lib/glossary";
 import { type Locale, localePath, alternatesFor, ui, ui2 } from "@/lib/i18n";
 
@@ -70,7 +70,6 @@ export async function GlossaryTermView({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Header product="masumi" locale={locale} />
       <main className="pt-[160px] pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <FadeIn>
@@ -135,7 +134,6 @@ export async function GlossaryTermView({
           </FadeIn>
         </div>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

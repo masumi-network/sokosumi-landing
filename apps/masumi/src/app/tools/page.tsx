@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
@@ -27,8 +27,7 @@ const TOOLS = [
 export default function ToolsPage() {
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Tools" }]} />
@@ -52,7 +51,6 @@ export default function ToolsPage() {
           </div>
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

@@ -5,13 +5,13 @@
  */
 @font-face {
   font-family: "PP Mori";
-  src: url("assets/fonts/mori-regular.woff2") format("woff2");
+  src: url("/landing/assets/fonts/mori-regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "PP Mori";
-  src: url("assets/fonts/mori-semibold.woff2") format("woff2");
+  src: url("/landing/assets/fonts/mori-semibold.woff2") format("woff2");
   font-weight: 600;
   font-display: swap;
 }

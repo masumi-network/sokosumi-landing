@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getCoworker, getCoworkers, getOffers, isDelisted, vendorOf, SIGNUP } from "@/lib/coworkers";
 
@@ -46,8 +45,7 @@ export default async function CoworkerPage({ params }: { params: Promise<{ slug:
   };
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[960px] mx-auto px-4 md:px-8">
           <Breadcrumbs items={[{ label: "AI coworkers", href: "/ai-coworkers" }, { label: c.name }]} />
           <header className="mt-10 flex flex-col md:flex-row gap-8 items-start">
@@ -106,7 +104,6 @@ export default async function CoworkerPage({ params }: { params: Promise<{ slug:
         </div>
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <Footer product="masumi" />
     </>
   );
 }

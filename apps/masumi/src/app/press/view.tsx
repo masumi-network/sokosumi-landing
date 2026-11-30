@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { type Locale, alternatesFor } from "@/lib/i18n";
 import { st as siteCopy } from "@/lib/site-copy";
-import { Header, Footer } from "@summation/shared";
 
 // The explorer database is gone; the press kit shows the last published figure.
 function liveTxCount(): string {
@@ -26,7 +25,6 @@ export function PressPageView({ locale }: { locale: Locale }) {
   const st = siteCopy(locale);
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="pt-[140px] pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <h1 className="text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-6">
@@ -98,7 +96,6 @@ export function PressPageView({ locale }: { locale: Locale }) {
           </div>
         </div>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

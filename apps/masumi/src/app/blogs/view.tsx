@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { getAllPosts, getCategories, type Category } from "@/lib/blog";
 import { type Locale, localePath, alternatesFor, ui3, formatDate } from "@/lib/i18n";
 import { LocaleSwitch } from "@/components/LocaleSwitch";
@@ -50,7 +50,6 @@ export async function BlogIndexView({
 
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="pt-[160px] pb-24">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
           <FadeIn>
@@ -142,7 +141,6 @@ export async function BlogIndexView({
           )}
         </div>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

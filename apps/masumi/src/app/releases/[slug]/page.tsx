@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import {
   getAllReleases,
@@ -49,8 +49,7 @@ export default async function ReleasePage({
 
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <FadeIn>
             <Breadcrumbs
@@ -117,7 +116,6 @@ export default async function ReleasePage({
           )}
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

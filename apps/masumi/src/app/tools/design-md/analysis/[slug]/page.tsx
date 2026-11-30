@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getById } from "../../lib/store";
 import { parseDesignMd } from "../../lib/design-md";
@@ -65,8 +64,7 @@ export default async function AnalysisPage({ params }: { params: Promise<{ slug:
   };
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[1100px] mx-auto px-4 md:px-8">
           <Breadcrumbs items={[{ label: "Tools", href: "/tools" }, { label: "DESIGN.md generator", href: "/tools/design-md" }, { label: name }]} />
           <header className="mt-10 flex flex-col md:flex-row md:items-end gap-6 md:gap-10">
@@ -136,7 +134,6 @@ export default async function AnalysisPage({ params }: { params: Promise<{ slug:
         </div>
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <Footer product="masumi" />
     </>
   );
 }

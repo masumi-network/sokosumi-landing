@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LEGAL_ORDER, getLegalDoc } from "@/lib/legal";
 
@@ -21,8 +20,7 @@ export default async function LegalPage({ params }: { params: Promise<{ slug: st
   if (!doc) notFound();
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <Breadcrumbs items={[{ label: "Legal", href: "/legal" }, { label: doc.title }]} />
           <h1 className="mt-10 text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-12">{doc.title}</h1>
@@ -32,7 +30,6 @@ export default async function LegalPage({ params }: { params: Promise<{ slug: st
           />
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

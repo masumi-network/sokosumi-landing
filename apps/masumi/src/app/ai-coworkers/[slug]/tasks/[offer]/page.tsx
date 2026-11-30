@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getCoworker, getOffer, getOffers, isDelisted, SIGNUP } from "@/lib/coworkers";
 
@@ -29,8 +28,7 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
   const outputs = (o.outputs ?? []).filter((x) => x.url || x.text);
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[960px] mx-auto px-4 md:px-8">
           <Breadcrumbs items={[{ label: "AI coworkers", href: "/ai-coworkers" }, { label: c.name, href: `/ai-coworkers/${c.slug}` }, { label: o.title }]} />
           <p className="mt-10 text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">{o.category ?? "Task"}{o.output ? ` · ${o.output}` : ""} · by {c.name}</p>
@@ -69,7 +67,6 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
           </section>
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer } from "@summation/shared";
 import {
   getAll,
   type SavedExtraction,
@@ -28,7 +27,6 @@ export default async function Page() {
 
   return (
     <>
-      <Header product="masumi" />
       <main className="pt-[130px] md:pt-[140px] pb-20">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
           <header className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 pb-4 mb-8 border-b border-black/[0.06]">
@@ -74,7 +72,6 @@ export default async function Page() {
           )}
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

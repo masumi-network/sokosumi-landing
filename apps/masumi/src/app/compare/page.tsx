@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { cmsFileUrl } from "@/lib/cms";
 import { getAllComparisons, comparisonLogo } from "@/lib/content";
@@ -26,8 +26,7 @@ export default async function ComparePage() {
 
   return (
     <>
-      <Header product="masumi" />
-      <main className="pt-[120px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Compare" }]} />
@@ -111,7 +110,6 @@ export default async function ComparePage() {
           )}
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

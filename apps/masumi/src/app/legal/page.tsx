@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer } from "@summation/shared";
 import { getLegalDocs } from "@/lib/legal";
 
 export const metadata: Metadata = {
@@ -12,7 +11,6 @@ export const metadata: Metadata = {
 export default function LegalIndexPage() {
   return (
     <>
-      <Header product="masumi" />
       <main className="pt-[140px] pb-24">
         <div className="max-w-[720px] mx-auto px-4 md:px-8">
           <h1 className="text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-12">Legal</h1>
@@ -28,7 +26,6 @@ export default function LegalIndexPage() {
           </ul>
         </div>
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

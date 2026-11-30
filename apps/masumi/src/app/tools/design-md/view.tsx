@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { type Locale, alternatesFor, localePath } from "@/lib/i18n";
 import { st as siteCopy } from "@/lib/site-copy";
 import Link from "next/link";
-import { Header, Footer } from "@summation/shared";
 import Creator from "./Creator";
 import { getRecent, type SavedExtraction } from "./lib/extractions-db";
 import { cmsFetch } from "@/lib/cms";
@@ -136,7 +135,6 @@ export async function DesignMdView({ locale }: { locale: Locale }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqJsonLd(faqs)) }}
         />
       )}
-      <Header product="masumi" locale={locale} />
       <main className="pt-[130px] md:pt-[140px] pb-20">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
           <ToolHeader locale={locale} />
@@ -145,7 +143,6 @@ export async function DesignMdView({ locale }: { locale: Locale }) {
           <BelowFold faqs={faqs} locale={locale} />
         </div>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

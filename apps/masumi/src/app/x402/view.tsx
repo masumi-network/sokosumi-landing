@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Header, Footer } from "@summation/shared";
 import VendingHero from "./VendingHero";
 import { type Locale, localePath, alternatesFor } from "@/lib/i18n";
 import { LocaleSwitch } from "@/components/LocaleSwitch";
@@ -122,7 +121,6 @@ export function X402View({ locale }: { locale: Locale }) {
   const t = copy(locale);
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="overflow-x-clip">
         <VendingHero locale={locale} />
 
@@ -321,7 +319,6 @@ export function X402View({ locale }: { locale: Locale }) {
           </div>
         </section>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }

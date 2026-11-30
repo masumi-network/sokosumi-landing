@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RenderBlocks } from "@/components/CmsBlocks";
 import { getAllUseCases, getUseCaseBySlug } from "@/lib/content";
@@ -45,7 +45,6 @@ export default async function UseCasePage({
 
   return (
     <>
-      <Header product="masumi" />
       <main className="relative pb-24">
         <div className="absolute top-[110px] left-0 right-0 z-10">
           <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
@@ -78,7 +77,6 @@ export default async function UseCasePage({
           </section>
         )}
       </main>
-      <Footer product="masumi" />
     </>
   );
 }

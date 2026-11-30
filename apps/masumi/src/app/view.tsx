@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { Header, Footer, FadeIn } from "@summation/shared";
+import { FadeIn } from "@summation/shared";
 import AgentNetworkGraph from "@/components/AgentNetworkGraph";
 import MasumiStats from "@/components/MasumiStats";
 import VolumeTide from "@/components/VolumeTide";
@@ -332,7 +332,6 @@ export async function HomeView({ locale }: { locale: Locale }) {
   const { frameworks, standards } = await getStackPartners();
   return (
     <>
-      <Header product="masumi" locale={locale} />
       <main className="overflow-x-clip">
         {/* Hero */}
         <section className="pt-[176px] pb-0 flex flex-col items-center text-center relative">
@@ -663,7 +662,6 @@ export async function HomeView({ locale }: { locale: Locale }) {
           </div>
         </section>
       </main>
-      <Footer product="masumi" locale={locale} />
     </>
   );
 }
