@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
 import { getAllTerms } from "@/lib/glossary";
 import { cmsFetch } from "@/lib/cms";
+import { getAllPairs } from "@/lib/compare-pairs";
 import {
   getAllUseCases,
   getAllGuides,
@@ -158,6 +159,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   const comparisonRoutes: MetadataRoute.Sitemap = [
+    ...getAllPairs().map((p) => ({
+      url: `${baseUrl}/compare/${p.slug}`,
+      lastModified: p.checked ? new Date(p.checked) : new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     ...(comparisons.length > 0
       ? [{ url: `${baseUrl}/compare`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 }]
       : []),

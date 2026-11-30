@@ -4,10 +4,12 @@ import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RenderBlocks } from "@/components/CmsBlocks";
 import { getAllComparisons, getComparisonBySlug } from "@/lib/content";
+import { getAllPairs, getPair, pairBlocks, pairCopy } from "@/lib/compare-pairs";
 
 export async function generateStaticParams() {
   try {
-    return (await getAllComparisons()).map((c) => ({ slug: c.slug }));
+    const cms = (await getAllComparisons()).map((c) => ({ slug: c.slug }));
+    return [...cms, ...getAllPairs().map((p) => ({ slug: p.slug }))];
   } catch {
     return [];
   }
@@ -20,7 +22,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const comparison = await getComparisonBySlug(slug);
-  if (!comparison) return { title: "Comparison Not Found" };
+  if (!comparison) {
+    const pair = getPair(slug);
+    if (!pair) return { title: "Comparison Not Found" };
+    const { c } = pairCopy(pair, "en");
+    return {
+      title: c.metaTitle || c.title,
+      description: c.description,
+      alternates: { canonical: `https://www.masumi.network/compare/${pair.slug}` },
+      openGraph: { title: c.title, description: c.description, type: "article" },
+    };
+  }
   return {
     title: comparison.title,
     description: comparison.description,
@@ -40,8 +52,10 @@ export default async function ComparisonPage({
 }) {
   const { slug } = await params;
   const comparison = await getComparisonBySlug(slug);
-  if (!comparison) notFound();
-
+  const pair = comparison ? undefined : getPair(slug);
+  if (!comparison && !pair) notFound();
+  const crumb = comparison ? `Masumi vs. ${comparison.competitor}` : `${pair!.a.name} vs ${pair!.b.name}`;
+  const blocks = comparison ? comparison.layout : pairBlocks(pair!, "en");
   return (
     <>
       <Header product="masumi" />
@@ -51,12 +65,12 @@ export default async function ComparisonPage({
             <Breadcrumbs
               items={[
                 { label: "Compare", href: "/compare" },
-                { label: `Masumi vs. ${comparison.competitor}` },
+                { label: crumb },
               ]}
             />
           </div>
         </div>
-        <RenderBlocks blocks={comparison.layout} />
+        <RenderBlocks blocks={blocks} />
       </main>
       <Footer product="masumi" />
     </>
