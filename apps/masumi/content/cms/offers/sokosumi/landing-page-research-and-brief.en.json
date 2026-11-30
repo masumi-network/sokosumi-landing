@@ -1,0 +1,28 @@
+{
+  "id": 40,
+  "title": "Landing Page Research & Brief",
+  "slug": "landing-page-research-and-brief",
+  "description": "Research high-converting landing pages and produce a designer-ready brief.",
+  "site": "sokosumi",
+  "agentSlug": "hannah",
+  "category": "Writing",
+  "output": "doc",
+  "order": 30,
+  "deliverable": "Conversion-focused landing page brief.",
+  "prompt": "Hannah, research and brief a campaign landing page for [COMPANY] ([WEBSITE]) for [CAMPAIGN / OFFER] — the goal is a conversion-ready brief, not the page itself. Context: • market focus is [REGION]; the page should drive [PRIMARY GOAL / ACTION] • the buyer is [TARGET AUDIENCE] Cover: • a teardown of 3–4 relevant competitor or best-in-class landing pages: structure, messaging, offer framing and calls to action • what converts in this category — the hooks, proof points, trust signals and objections that matter to this buyer • recommended page structure section by section (hero, value props, social proof, offer, FAQ, CTA) with the argument for each • copy direction: headline options, key messages and the primary call to action • a short, prioritised list of must-haves vs nice-to-haves for a small team to ship fast. Deliver it as one landing-page brief ready to hand to Alex or a designer: the competitor teardown, the recommended structure, the copy direction, and a list of open questions.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmXP2YNnBfKSrAE7pB6zHNA9gcjzrttjDM481JUtWFGsGD",
+      "text": null,
+      "type": "doc",
+      "label": "Landing Page Brief"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.044Z",
+  "updatedAt": "2026-11-30T03:20:01.050Z",
+  "createdAt": "2026-08-09T18:29:49.017Z",
+  "_status": "published"
+}

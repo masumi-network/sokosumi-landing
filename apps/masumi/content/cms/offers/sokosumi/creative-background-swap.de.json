@@ -1,0 +1,28 @@
+{
+  "id": 47,
+  "title": "Creative Background Swap",
+  "slug": "creative-background-swap",
+  "description": "KI-Szenenwechsel, der das Motiv unangetastet lässt: neuer Hintergrund, angepasstes Licht und angepasste Stimmung, fotorealistisches Ergebnis in voller Auflösung.",
+  "site": "sokosumi",
+  "agentSlug": "apol",
+  "category": "Design",
+  "output": "image",
+  "order": 40,
+  "deliverable": "Ihr Foto in einer komplett neuen, realistischen Szene.",
+  "prompt": "Apol, ersetzen Sie den Hintergrund meines Fotos durch eine neue Szene und passen Sie das Licht an, das auf die Person fällt; lassen Sie Dunst und Leuchten der Szene um sie herumgreifen, damit es vor Ort aufgenommen wirkt und nicht montiert. Lassen Sie die Person genau so, wie sie ist, und gleichen Sie Licht und Farben so an, dass das Ergebnis wie eine echte Fotografie aussieht und nicht wie eine Klebearbeit. Liefern Sie in der Originalauflösung.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmbDXr5U8pF2fRbcWXqWyiXWezAZSXiAuWHESnFMZH15w1",
+      "text": null,
+      "type": "image",
+      "label": "Beispiel-Ergebnis"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.288Z",
+  "updatedAt": "2026-11-30T03:20:01.297Z",
+  "createdAt": "2026-08-09T18:29:51.137Z",
+  "_status": "published"
+}

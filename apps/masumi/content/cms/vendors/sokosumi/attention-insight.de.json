@@ -1,0 +1,16 @@
+{
+  "id": 8,
+  "name": "Attention Insight",
+  "slug": "attention-insight",
+  "site": "sokosumi",
+  "description": "Attention Insight sagt voraus, wohin Menschen auf einer Seite oder Anzeige blicken. Der KI-Agent auf Sokosumi liefert eine Heatmap der visuellen Aufmerksamkeit.",
+  "logo": null,
+  "logoUrl": "https://c-ipfs-gw.nmkr.io/ipfs/QmRRz18AYRBf1Adbn41uKu63yze8Vp7Bp6P9UeuSKqgWZn",
+  "logoInvert": true,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:17.991Z",
+  "createdAt": "2026-08-09T18:29:33.068Z"
+}

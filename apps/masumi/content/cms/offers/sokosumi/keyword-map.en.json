@@ -1,0 +1,21 @@
+{
+  "id": 22,
+  "title": "Keyword map",
+  "slug": "keyword-map",
+  "description": "Target search terms mapped to pages and search intent.",
+  "site": "sokosumi",
+  "agentSlug": "mara",
+  "category": "Marketing",
+  "output": "text",
+  "order": 220,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:50.822Z",
+  "createdAt": "2026-07-15T00:00:22.913Z",
+  "_status": "published"
+}

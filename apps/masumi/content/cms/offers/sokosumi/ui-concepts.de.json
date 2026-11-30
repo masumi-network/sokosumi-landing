@@ -1,0 +1,21 @@
+{
+  "id": 27,
+  "title": "UI concepts",
+  "slug": "ui-concepts",
+  "description": "Mehrere Ansätze für die Benutzeroberfläche auf Basis Ihres Briefings.",
+  "site": "sokosumi",
+  "agentSlug": "nora",
+  "category": "Design",
+  "output": "image",
+  "order": 270,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:52.478Z",
+  "createdAt": "2026-07-15T00:00:24.370Z",
+  "_status": "published"
+}

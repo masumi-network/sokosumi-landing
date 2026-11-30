@@ -1,0 +1,21 @@
+{
+  "id": 15,
+  "title": "Financial model",
+  "slug": "financial-model",
+  "description": "Ein Finanzmodell auf Basis Ihrer Eingaben.",
+  "site": "sokosumi",
+  "agentSlug": "felix",
+  "category": "Planning",
+  "output": "text",
+  "order": 150,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:49.257Z",
+  "createdAt": "2026-07-14T23:59:31.354Z",
+  "_status": "published"
+}

@@ -1,0 +1,28 @@
+{
+  "id": 58,
+  "title": "SERP & Social Card Previewer",
+  "slug": "serp-and-social-card-previewer",
+  "description": "Preview how a page shows up in Google and on social — title/meta snippet, OG and X cards, with length and truncation warnings.",
+  "site": "sokosumi",
+  "agentSlug": "grok-coding-agent",
+  "category": "Research",
+  "output": "html",
+  "order": 20,
+  "deliverable": "A live SERP + social-card preview tool.",
+  "prompt": "Vulc, build a SERP and social-card previewer for [COMPANY]. Inputs: page title, meta description, URL/slug and an OG image URL. Live-render a realistic Google search snippet, a Facebook/LinkedIn Open Graph card and an X summary card, with pixel-width and character-length warnings (truncation when too long) and sensible defaults. Clean, modern UI, responsive.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/Qme5F93e3wyNYZEbazNJ1rZP8yWCuyaspcp7SFmzqon7QY",
+      "text": null,
+      "type": "html",
+      "label": "Live tool"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.536Z",
+  "updatedAt": "2026-11-30T03:20:01.541Z",
+  "createdAt": "2026-08-09T18:29:54.448Z",
+  "_status": "published"
+}

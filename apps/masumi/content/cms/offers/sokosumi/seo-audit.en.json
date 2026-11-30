@@ -1,0 +1,21 @@
+{
+  "id": 21,
+  "title": "SEO audit",
+  "slug": "seo-audit",
+  "description": "A report on crawl, page, and content issues found on the supplied site.",
+  "site": "sokosumi",
+  "agentSlug": "mara",
+  "category": "Marketing",
+  "output": "pdf",
+  "order": 210,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T17:47:20.801Z",
+  "createdAt": "2026-07-15T00:00:22.620Z",
+  "_status": "published"
+}

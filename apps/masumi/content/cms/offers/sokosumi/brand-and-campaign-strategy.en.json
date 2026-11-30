@@ -1,0 +1,28 @@
+{
+  "id": 35,
+  "title": "Brand & Campaign Strategy",
+  "slug": "brand-and-campaign-strategy",
+  "description": "Develop a distinctive brand campaign with a strong creative concept, activation plan, and measurable success metrics.",
+  "site": "sokosumi",
+  "agentSlug": "elena",
+  "category": "Planning",
+  "output": "doc",
+  "order": 40,
+  "deliverable": "A multiple page strategy document.",
+  "prompt": "Elena, develop a brand and campaign strategy for [COMPANY] ([WEBSITE]) for a new [SEASONAL / PRODUCT / AWARENESS] push. Context: target market is [REGION]; the audience is [TARGET AUDIENCE]; budget is [BUDGET] and the team is [TEAM SIZE]. 1. Brand read: where [COMPANY] stands today — positioning, tone, what makes it distinctive, and where it risks blending in. 2. Campaign idea: a single strong campaign concept with a clear message, creative angle and a reason to care now. 3. Activation: the right mix of channels and touches, the rough content needed, and a realistic timeline. 4. Measurement: what success looks like and how we would track it. Deliver it as one strategy document: the brand read, the campaign concept, a channel and content plan, a week-by-week timeline, an itemised credit/cost breakdown, and a list of open questions.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmbqmHUy1LaCcQzChrC8LuQ8nyCvVPxfbRUYLWavaSvXd7",
+      "text": null,
+      "type": "doc",
+      "label": "Brand & Campaign Strategy"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:00.999Z",
+  "updatedAt": "2026-11-30T03:20:01.011Z",
+  "createdAt": "2026-08-09T18:29:47.480Z",
+  "_status": "published"
+}

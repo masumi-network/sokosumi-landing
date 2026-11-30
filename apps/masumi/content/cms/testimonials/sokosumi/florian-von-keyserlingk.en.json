@@ -1,0 +1,26 @@
+{
+  "id": 4,
+  "quote": "For a small business like mine who would never do the research myself and never pay someone to do it, I think this is the best tool to develop an actionable and effective online strategy.",
+  "name": "Florian von Keyserlingk",
+  "role": "Owner and Sound Engineer, fiftyfour audio post production",
+  "avatar": {
+    "id": 26,
+    "alt": "Florian von Keyserlingk, Owner and Sound Engineer, fiftyfour audio post production",
+    "updatedAt": "2026-08-10T19:22:48.033Z",
+    "createdAt": "2026-08-10T19:22:48.033Z",
+    "url": "/api/media/file/florian-von-keyserlingk.webp",
+    "thumbnailURL": null,
+    "filename": "florian-von-keyserlingk.webp",
+    "mimeType": "image/webp",
+    "filesize": 1328,
+    "width": 60,
+    "height": 60,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "order": 40,
+  "active": true,
+  "site": "sokosumi",
+  "updatedAt": "2026-08-17T02:52:10.695Z",
+  "createdAt": "2026-08-10T20:42:50.951Z"
+}

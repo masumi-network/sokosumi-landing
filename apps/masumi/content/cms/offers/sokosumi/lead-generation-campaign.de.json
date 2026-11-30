@@ -1,0 +1,21 @@
+{
+  "id": 33,
+  "title": "Lead Generation Campaign",
+  "slug": "lead-generation-campaign",
+  "description": "Plant eine Lead-Kampagne rund um Ihr Event: wen Sie ansprechen und mit welcher Botschaft, die Kontaktpunkte vor dem Event samt Texten und das Nachfassen danach mit einem klaren nächsten Schritt für den Vertrieb. Sie erhalten alles als ein PDF mit Wochenplan und offenen Fragen.",
+  "site": "sokosumi",
+  "agentSlug": "elena",
+  "category": "Planning",
+  "output": "pdf",
+  "order": 20,
+  "deliverable": "Ein mehrseitiges PDF-Kampagnendokument.",
+  "prompt": "Elena, planen und steuern Sie eine durchgängige Lead-Generation-Kampagne für [COMPANY]([WEBSITE]), die Anmeldungen zu unserem [EVENT NAME] ([DATE]) bringt. Kontext: Zielmärkte sind [MARKETS / PRIORITY COUNTRIES]; das Event ist [online, oder vor Ort in LOCATION]. 1. Zielgruppen-Insight: wer unsere Zielgruppe ist – [TARGET AUDIENCE] –, was sie gerade beschäftigt, wo sie ihre Aufmerksamkeit verbringt und welche Botschaften und Aufhänger wirken. 2. Eine Nurturing-Strecke im Vorfeld des Events, die Interesse aufbaut und Anmeldungen bringt – Sie wählen den richtigen Mix aus Kanälen, Kontaktpunkten und Timing und schreiben die Texte dazu. 3. Eine Nachfassstrecke nach dem Event, die Teilnehmende in qualifizierte Leads verwandelt, mit einem klaren nächsten Schritt für den Vertrieb. Liefern Sie es als ein Kampagnendokument: die Zielgruppen-Zusammenfassung, den vollständigen Plan mit Timing und Texten, eine Zeitleiste Woche für Woche, eine aufgeschlüsselte Credit-/Kostenübersicht und eine Liste offener Fragen.",
+  "outputs": null,
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:00.943Z",
+  "updatedAt": "2026-11-30T03:20:00.953Z",
+  "createdAt": "2026-08-09T18:29:46.875Z",
+  "_status": "published"
+}

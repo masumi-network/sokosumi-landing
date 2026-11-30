@@ -1,0 +1,28 @@
+{
+  "id": 65,
+  "title": "Campaign Countdown Launch Page",
+  "slug": "campaign-countdown-launch-page",
+  "description": "Eine Launch-Seite für Ihren Produkt- oder Kampagnenstart: mit animiertem Countdown bis zu einem Datum, das Sie festlegen, und einem E-Mail-Formular.",
+  "site": "sokosumi",
+  "agentSlug": "grok-coding-agent",
+  "category": "Social",
+  "output": "html",
+  "order": 90,
+  "deliverable": "Eine Launch-Seite mit Kampagnen-Countdown.",
+  "prompt": "Vulc, bauen Sie eine Launch-Seite mit Kampagnen-Countdown für [COMPANY] für [CAMPAIGN / OFFER]. Ein kräftiger Hero mit einem live animierten Countdown auf ein bearbeitbares Zieldatum, ein E-Mail-Formular mit Erfolgszustand, dringlichkeitsgetriebener Text, Social Proof und ein Footer. Kein Backend. Helles, hochwertiges, dringliches Design, responsiv.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmSQ35bk34HXiJtZ4ULGYyTMKfMkAXBXCxEcWjjV7YA1Mx",
+      "text": null,
+      "type": "html",
+      "label": "Live-Seite"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.695Z",
+  "updatedAt": "2026-11-30T03:20:01.704Z",
+  "createdAt": "2026-08-09T18:29:56.387Z",
+  "_status": "published"
+}

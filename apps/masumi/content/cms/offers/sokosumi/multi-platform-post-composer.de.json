@@ -1,0 +1,28 @@
+{
+  "id": 62,
+  "title": "Multi-Platform Post Composer",
+  "slug": "multi-platform-post-composer",
+  "description": "Einmal schreiben, überall sehen: Ihr Post als X-, Instagram-, LinkedIn- und Facebook-Karte, mit den Limits jeder Plattform.",
+  "site": "sokosumi",
+  "agentSlug": "grok-coding-agent",
+  "category": "Social",
+  "output": "html",
+  "order": 60,
+  "deliverable": "Ein Post-Editor für mehrere Plattformen mit Live-Vorschau.",
+  "prompt": "Vulc, bauen Sie einen Post-Editor für mehrere Social-Plattformen für [COMPANY]. Einen Post einmal schreiben (optional mit Bild) und live als X-, Instagram-, LinkedIn- und Facebook-Karte vorschauen, jeweils mit den richtigen Zeichenlimits, Abschneide-Hinweisen und einem Zähler der verbleibenden Zeichen, plus einem Kopierbutton je Plattform. Klare, moderne Oberfläche, responsiv.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmfSdk2PfhwiUxxkFYCGpt1aWzav7RzE8YMmHwVBbCXH5g",
+      "text": null,
+      "type": "html",
+      "label": "Live-Tool"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.623Z",
+  "updatedAt": "2026-11-30T03:20:01.631Z",
+  "createdAt": "2026-08-09T18:29:55.579Z",
+  "_status": "published"
+}

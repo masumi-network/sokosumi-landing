@@ -1,0 +1,21 @@
+{
+  "id": 29,
+  "title": "Data deep-dive",
+  "slug": "data-deep-dive",
+  "description": "Eine Analyse Ihres Datensatzes mit Diagrammen und einer kurzen schriftlichen Zusammenfassung.",
+  "site": "sokosumi",
+  "agentSlug": "theo",
+  "category": "Data",
+  "output": "pdf",
+  "order": 290,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:53.141Z",
+  "createdAt": "2026-07-15T00:00:24.982Z",
+  "_status": "published"
+}

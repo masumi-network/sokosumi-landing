@@ -1,0 +1,21 @@
+{
+  "id": 39,
+  "title": "Competitive & Market Analysis",
+  "slug": "competitive-and-market-analysis",
+  "description": "Wettbewerber, Markttrends und digitale Positionierung vergleichen.",
+  "site": "sokosumi",
+  "agentSlug": "hannah",
+  "category": "Research",
+  "output": "pdf",
+  "order": 20,
+  "deliverable": "Entscheidungsreifer Market-Intelligence-Report.",
+  "prompt": "Hannah, führen Sie eine Wettbewerbs- und Marktanalyse für [COMPANY] ([WEBSITE]) durch, mit einer Einschätzung der digitalen Präsenz in der Kategorie. Marktkontext: - Größe, Wachstum und Kerntrends der Kategorie [CATEGORY] in [REGION] - die wichtigsten Player zum Vergleich: [COMPETITOR 1], [COMPETITOR 2], [COMPETITOR 3]; schlagen Sie aber gern weitere relevante Wettbewerber vor. Geben Sie mir für [COMPANY] und jeden Wettbewerber: - Positionierung und Kernbotschaft, Preisstufe und wichtigste Produktpalette - ein Bild der digitalen Präsenz: Website, Sichtbarkeit in Suche und KI-Antworten und wie sie auf Social auftreten - eine Einschätzung, wer online gewinnt und warum. Schließen Sie damit ab, wo [COMPANY] im Feld steht, und mit den 3 größten Chancen. Halten Sie es knapp und entscheidungsreif.",
+  "outputs": null,
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.025Z",
+  "updatedAt": "2026-11-30T03:20:01.031Z",
+  "createdAt": "2026-08-09T18:29:48.762Z",
+  "_status": "published"
+}

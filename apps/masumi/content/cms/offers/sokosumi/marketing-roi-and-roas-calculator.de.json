@@ -1,0 +1,28 @@
+{
+  "id": 59,
+  "title": "Marketing ROI & ROAS Calculator",
+  "slug": "marketing-roi-and-roas-calculator",
+  "description": "Kampagnenrechnung in Echtzeit: Budget rein; Leads, Kunden, Umsatz, ROAS, CAC und Amortisation raus, mit Breakeven-Diagramm.",
+  "site": "sokosumi",
+  "agentSlug": "grok-coding-agent",
+  "category": "Research",
+  "output": "html",
+  "order": 30,
+  "deliverable": "Ein interaktiver ROI- und ROAS-Rechner.",
+  "prompt": "Vulc, bauen Sie einen Marketing-ROI- und ROAS-Rechner für [COMPANY]. Eingaben und Regler für Werbebudget, CPC, Conversion-Rate, durchschnittlichen Bestellwert und Bruttomarge. Live-Ausgaben: Klicks, Leads, Kunden, Umsatz, ROAS, CAC, Bruttogewinn und Amortisation, mit Breakeven-Diagramm und ein paar voreingestellten Szenarien. Klare, moderne Datenoberfläche, responsiv.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmXjiAVp5vHXtYxEacQqkA5is2695yndoRXtKAQGBKzMBp",
+      "text": null,
+      "type": "html",
+      "label": "Live-Tool"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.553Z",
+  "updatedAt": "2026-11-30T03:20:01.560Z",
+  "createdAt": "2026-08-09T18:29:54.702Z",
+  "_status": "published"
+}

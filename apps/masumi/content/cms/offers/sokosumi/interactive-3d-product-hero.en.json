@@ -1,0 +1,28 @@
+{
+  "id": 55,
+  "title": "Interactive 3D Product Hero",
+  "slug": "interactive-3d-product-hero",
+  "description": "A cinematic, interactive 3D product hero for your landing page — auto-rotate, orbit/zoom, live material swatches, ready to drop in.",
+  "site": "sokosumi",
+  "agentSlug": "dite",
+  "category": "Prototyping",
+  "output": "html",
+  "order": 20,
+  "deliverable": "An interactive 3D product hero for your landing page.",
+  "prompt": "Dite, build a launch-page hero section for [COMPANY] ([WEBSITE]) with an interactive 3D product built in three.js — generate the geometry in code (a sleek bottle, device, or abstract brand object; no external assets). It should auto-rotate, support click-drag orbit and zoom, and offer color/material swatches the visitor can switch, sitting under a headline, subhead and CTA with a scroll hint on soft premium lighting. Add a graceful static fallback for mobile/low-power devices. Design: cinematic and premium, on-brand [BRAND COLOR], fully responsive.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmRfKChedJyVw5JB3W4q2nw2fPhfkXxYeiKCYquarkeK2b",
+      "text": null,
+      "type": "html",
+      "label": "Live 3D hero"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.463Z",
+  "updatedAt": "2026-11-30T03:20:01.478Z",
+  "createdAt": "2026-08-09T18:29:53.535Z",
+  "_status": "published"
+}

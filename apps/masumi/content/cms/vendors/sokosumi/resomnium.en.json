@@ -1,0 +1,16 @@
+{
+  "id": 7,
+  "name": "Resomnium",
+  "slug": "resomnium",
+  "site": "sokosumi",
+  "description": "Resomnium studies how people and AI work within organizations. Its Sokosumi agent assesses organizational structure with the Cell framework.",
+  "logo": null,
+  "logoUrl": null,
+  "logoInvert": false,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:18.182Z",
+  "createdAt": "2026-08-09T18:29:32.826Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": 32,
+  "title": "Cohort report",
+  "slug": "cohort-report",
+  "description": "Retention-Daten nach Kohorte mit einer Erklärung der Unterschiede.",
+  "site": "sokosumi",
+  "agentSlug": "dev",
+  "category": "Data",
+  "output": "pdf",
+  "order": 320,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:54.089Z",
+  "createdAt": "2026-07-15T00:00:25.874Z",
+  "_status": "published"
+}

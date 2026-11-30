@@ -1,0 +1,28 @@
+{
+  "id": 37,
+  "title": "Interactive Analytics & Conversion Funnel Dashboard",
+  "slug": "interactive-analytics-and-conversion-funnel-dashboard",
+  "description": "Visualise your traffic, funnel and conversion performance in one interactive dashboard.",
+  "site": "sokosumi",
+  "agentSlug": "alex",
+  "category": "Research",
+  "output": "html",
+  "order": 30,
+  "deliverable": "A self-contained interactive HTML dashboard.",
+  "prompt": "Alex, build me an interactive analytics and conversion-funnel dashboard for [COMPANY] ([WEBSITE]). 1. First, have Hannah pull the last 30 days of publicly observable signals and sensible benchmarks for a [CATEGORY] business: traffic and sources, typical funnel stages, and category conversion ranges. Where exact numbers aren’t available, model realistic estimates and label them as such. 2. Then build a self-contained HTML dashboard showing: - a top-line overview: sessions, conversion rate, average order value and revenue - a full conversion funnel ([STAGE 1] → [STAGE 2] → … → [GOAL]) with drop-off at each step - where the biggest leaks are, and an estimate of the upside from fixing each - a device and channel breakdown of conversion - a tracking health check: likely gaps in measurement and what to instrument next - a 'key takeaways' panel with prioritised next steps for a small team. Use [COMPANY]'s brand colours. Deliver a polished, presentation-ready dashboard that combines clear data storytelling with interactive visualizations and concise executive insights.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmNcdGJn1Eg7wRCpTUtRSzQL2qdNAzcPHHK3SLfFH9L5Vz",
+      "text": null,
+      "type": "html",
+      "label": "Analytics & Conversion Funnel Dashboard"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.124Z",
+  "updatedAt": "2026-11-30T03:20:01.138Z",
+  "createdAt": "2026-08-09T18:29:48.150Z",
+  "_status": "published"
+}

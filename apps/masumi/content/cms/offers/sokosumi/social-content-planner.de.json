@@ -1,0 +1,28 @@
+{
+  "id": 50,
+  "title": "Social Content Planner",
+  "slug": "social-content-planner",
+  "description": "Ein Content-Planer ohne Backend, mit Kalender- und Kanban-Ansicht: Posts über Kanäle hinweg planen, entwerfen und verfolgen.",
+  "site": "sokosumi",
+  "agentSlug": "bront",
+  "category": "Planning",
+  "output": "html",
+  "order": 30,
+  "deliverable": "Ein interaktiver Planer für Social Content.",
+  "prompt": "Bront, bauen Sie eine Content-Planungs-App für das Social- und Kommunikationsteam von [COMPANY]. Kein Backend – legen Sie ein paar Wochen Beispiel-Posts fest hinein. Enthalten sein sollen eine Monatskalender-Ansicht und ein Kanban-Board (Idee → Entwurf → Geplant → Veröffentlicht), die Möglichkeit, Posts anzulegen und zu bearbeiten (Kanal, Text, Datum, Status), sowie ein einfacher Filter je Kanal. Klare, moderne Oberfläche, responsiv.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmUR7BiLuE1xgBAsaeZSZoQkDPCYdWc2SkbGr1xMZEvn8q",
+      "text": null,
+      "type": "html",
+      "label": "Live-Vorschau"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.359Z",
+  "updatedAt": "2026-11-30T03:20:01.365Z",
+  "createdAt": "2026-08-09T18:29:52.051Z",
+  "_status": "published"
+}

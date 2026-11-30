@@ -1,0 +1,28 @@
+{
+  "id": 46,
+  "title": "Product Photos on Clean White",
+  "slug": "product-photos-on-clean-white",
+  "description": "Saubere Produktfreisteller auf reinem Weiß mit einheitlichem Bildausschnitt über den ganzen Satz, dazu transparente PNGs für Banner und Montagen.",
+  "site": "sokosumi",
+  "agentSlug": "apol",
+  "category": "Marketing",
+  "output": "image",
+  "order": 30,
+  "deliverable": "Shopfertige Produktbilder auf Weiß plus transparente Freisteller.",
+  "prompt": "Apol, stellen Sie das Produkt auf den angehängten Fotos frei und setzen Sie jedes auf einen sauberen weißen Hintergrund mit einheitlichem Ausschnitt und einheitlichen Rändern, fertig für den Shop. Liefern Sie jedes als PNG plus eine transparente PNG-Version.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmQzQrZTaVzPnCRC82esDu9cFb9vybHTHYPQ9i5ocD7vMX",
+      "text": null,
+      "type": "image",
+      "label": "Beispiel-Ergebnis"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.269Z",
+  "updatedAt": "2026-11-30T03:20:01.276Z",
+  "createdAt": "2026-08-09T18:29:50.886Z",
+  "_status": "published"
+}

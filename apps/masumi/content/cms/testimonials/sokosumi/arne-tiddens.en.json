@@ -1,0 +1,26 @@
+{
+  "id": 1,
+  "quote": "Pretty amazing what Hannah is producing. This agent crew is brutally expanding our capabilities for a super fair price tag.",
+  "name": "Arne Tiddens",
+  "role": "CEO & Co-Founder, Lumoview Building Analytics",
+  "avatar": {
+    "id": 23,
+    "alt": "Arne Tiddens, CEO & Co-Founder, Lumoview Building Analytics",
+    "updatedAt": "2026-08-10T19:22:47.658Z",
+    "createdAt": "2026-08-10T19:22:47.658Z",
+    "url": "/api/media/file/arne-tiddens.png",
+    "thumbnailURL": null,
+    "filename": "arne-tiddens.png",
+    "mimeType": "image/png",
+    "filesize": 797728,
+    "width": 800,
+    "height": 800,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "order": 10,
+  "active": true,
+  "site": "sokosumi",
+  "updatedAt": "2026-08-17T02:52:09.579Z",
+  "createdAt": "2026-08-10T20:42:50.536Z"
+}

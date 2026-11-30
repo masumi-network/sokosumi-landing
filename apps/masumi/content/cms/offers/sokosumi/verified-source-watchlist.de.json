@@ -1,0 +1,28 @@
+{
+  "id": 69,
+  "title": "Geprüfte Quellenliste",
+  "slug": "verified-source-watchlist",
+  "description": "Feeds von Behörden ziehen ständig um oder verschwinden. Themis prüft jede Quelle, bevor sie auf Ihre Liste kommt, ersetzt defekte Feeds und sucht auf amtlichen Domains (europa.eu, bund.de, gov.uk, admin.ch, …) nach Lücken in der Abdeckung. So überwachen Sie nie eine Seite, die nicht mehr existiert.",
+  "site": "sokosumi",
+  "agentSlug": "themis",
+  "category": "Planning",
+  "output": "text",
+  "order": 50,
+  "deliverable": "Eine kuratierte Liste amtlicher Quellen, nach Themen gruppiert. Jede Quelle wird geprüft, bevor sie in die Überwachung aufgenommen wird.",
+  "prompt": "Themis, erstellen und prüfen Sie eine Quellenliste für unsere Märkte: Testen Sie, ob jeder Feed noch funktioniert, entfernen Sie die nicht mehr erreichbaren und ergänzen Sie geprüfte amtliche Quellen zu Werbe-, Verbraucherschutz- und Datenschutzregeln für Deutschland und die EU.",
+  "outputs": [
+    {
+      "url": null,
+      "text": "## Verified source watchlist — DE + EU marketing compliance\n\nProbed every candidate before adding — **11 active sources, 0 broken feeds**:\n\n**Green claims / greenwashing**\nEU Commission news · UK CMA · Wettbewerbszentrale · Umweltbundesamt\n\n**DSA & data-driven advertising**\nDG CONNECT digital-strategy news · EU Commission press corner\n\n**Influencer disclosure & unfair practices (UCPD)**\nWettbewerbszentrale · Autorité de la concurrence (FR) · EU Commission\n\n**Price promotions / Omnibus**\nUK CMA · Wettbewerbszentrale · national consumer authorities\n\n**GDPR / ePrivacy / cookies / profiling**\nCNIL (FR) · AEPD (ES) · noyb\n\n---\n\nHousekeeping this run: 8 legacy sources deprecated, 26 stale discovery candidates rejected, every remaining feed probe-verified — you never monitor a 404.\n\nSay the word to add or drop a source (e.g. BMJV, AGCOM, IAB Europe) — I'll probe it before it enters the watchlist.",
+      "type": "text",
+      "label": "Beispiel-Quellenliste"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.777Z",
+  "updatedAt": "2026-11-30T03:20:01.784Z",
+  "createdAt": "2026-09-09T03:20:01.874Z",
+  "_status": "published"
+}

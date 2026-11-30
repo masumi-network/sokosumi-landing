@@ -1,0 +1,16 @@
+{
+  "id": 4,
+  "name": "HybridAI",
+  "slug": "hybridai",
+  "site": "sokosumi",
+  "description": "HybridAI entwickelt in der EU gehostete Tools für Marketing-Research. GEO Sniffer und Emotional Sensing sind auf Sokosumi verfügbar.",
+  "logo": null,
+  "logoUrl": "https://c-ipfs-gw.nmkr.io/ipfs/QmWPEMovx2Ui6RKk5h7aXPADF1ch1CTrSmNNG5uxj18hWm",
+  "logoInvert": true,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-08-21T18:25:46.177Z",
+  "createdAt": "2026-08-09T18:29:32.269Z"
+}

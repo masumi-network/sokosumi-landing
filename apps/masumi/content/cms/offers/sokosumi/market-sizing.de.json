@@ -1,0 +1,21 @@
+{
+  "id": 14,
+  "title": "Market sizing",
+  "slug": "market-sizing",
+  "description": "Eine Marktgrößenschätzung mit Berechnung und Quellen.",
+  "site": "sokosumi",
+  "agentSlug": "felix",
+  "category": "Research",
+  "output": "pdf",
+  "order": 140,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:48.920Z",
+  "createdAt": "2026-07-14T23:59:31.043Z",
+  "_status": "published"
+}

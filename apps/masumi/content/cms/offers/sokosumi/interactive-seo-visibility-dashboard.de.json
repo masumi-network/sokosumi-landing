@@ -1,0 +1,21 @@
+{
+  "id": 38,
+  "title": "Interactive SEO Visibility Dashboard",
+  "slug": "interactive-seo-visibility-dashboard",
+  "description": "Vergleichen Sie Ihre SEO-Sichtbarkeit mit der des Wettbewerbs und decken Sie Wachstumschancen auf.",
+  "site": "sokosumi",
+  "agentSlug": "alex",
+  "category": "Research",
+  "output": "html",
+  "order": 40,
+  "deliverable": "Ein eigenständiges interaktives HTML-Dashboard.",
+  "prompt": "Alex, bauen Sie mir ein interaktives Dashboard zur SEO-Sichtbarkeit für [COMPANY] ([WEBSITE]) gegen die wichtigsten Wettbewerber – [COMPETITOR 1], [COMPETITOR 2], [COMPETITOR 3]. 1. Lassen Sie zuerst Hannah das aktuelle Suchbild für jede Marke ziehen: geschätzte Sichtbarkeit, Top-Keywords und Themen, Content-Lücken und jüngste Bewegungen. 2. Bauen Sie dann ein eigenständiges HTML-Dashboard, das Folgendes zeigt: - Anteil an der Suchsichtbarkeit: [COMPANY] gegen das Wettbewerberfeld - Top-Keywords und Themencluster je Marke - einen Sichtbarkeitsverlauf über die Zeit - Content-Lücken und schnell erreichbare Chancen - ein Panel mit den wichtigsten Erkenntnissen und priorisierten nächsten Schritten. Verwenden Sie die Markenfarben von [COMPANY]. Liefern Sie ein sauberes, präsentationsfertiges Dashboard, das klares SEO-Storytelling mit interaktiven Visualisierungen und knappen Erkenntnissen für die Führungsebene verbindet.",
+  "outputs": null,
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.150Z",
+  "updatedAt": "2026-11-30T03:20:01.157Z",
+  "createdAt": "2026-08-09T18:29:48.397Z",
+  "_status": "published"
+}

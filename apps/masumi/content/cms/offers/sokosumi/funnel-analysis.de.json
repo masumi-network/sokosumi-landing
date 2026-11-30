@@ -1,0 +1,21 @@
+{
+  "id": 31,
+  "title": "Funnel analysis",
+  "slug": "funnel-analysis",
+  "description": "Eine Analyse der Abbruchstellen im Funnel mit Verbesserungsvorschlägen.",
+  "site": "sokosumi",
+  "agentSlug": "dev",
+  "category": "Data",
+  "output": "pdf",
+  "order": 310,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:53.775Z",
+  "createdAt": "2026-07-15T00:00:25.578Z",
+  "_status": "published"
+}

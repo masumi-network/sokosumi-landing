@@ -1,0 +1,28 @@
+{
+  "id": 67,
+  "title": "Wöchentlicher Regulierungsbericht",
+  "slug": "weekly-regulatory-watch",
+  "description": "Jeden Montag: was sich geändert hat, ob es Ihre Kampagnen betrifft und was zu tun ist, mit Fristen und Links zu den amtlichen Quellen. Der Filter lernt mit. Antworten Sie „#N not relevant“, und Themis gewichtet künftige Befunde passend für Ihr Team.",
+  "site": "sokosumi",
+  "agentSlug": "themis",
+  "category": "Writing",
+  "output": "text",
+  "order": 30,
+  "deliverable": "Jeden Montagmorgen ein nach Dringlichkeit sortiertes Briefing in Ihrem Task.",
+  "prompt": "Themis, führen Sie meine wöchentliche Regulierungsbeobachtung durch: Durchsuchen Sie meine geprüften Quellen, gleichen Sie die Änderungen mit unseren Kampagnen und Märkten ab und liefern Sie das Briefing dieser Woche, nach Dringlichkeit sortiert, mit Fristen und konkreten nächsten Schritten.",
+  "outputs": [
+    {
+      "url": null,
+      "text": "## Regulatory Watch — weekly report\n\nCrawled **11 verified sources** · 149 items classified · **15 relevant findings** · 0 errors.\nNext run: Monday 08:00 Europe/Berlin.\n\n### This week's top findings\n\n**#1 [HIGH] (new) — Commission starts enforcing AI Act rules and new transparency requirements on 2 August**\n- Deadline: **2026-08-02** — transparency obligations for AI-generated content in force.\n- Source: [European Commission — Digital Strategy](https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august)\n- **Action**: Audit AI-generated ad content and implement disclosures across campaigns, paid social, email and landing pages before the deadline.\n\n**#3 [HIGH] — US Supreme Court just blew up EU-US Data Transfers**\n- Source: [noyb](https://noyb.eu/en/us-supreme-court-just-blew-eu-us-data-transfers)\n- **Action**: Audit US vendors (Meta, Google, ESPs, CDPs, analytics) relying on the DPF adequacy decision; prepare SCC + TIA fallbacks.\n\n**#13 [HIGH] — Digital Omnibus: EU DPAs reject many proposed changes to the GDPR**\n- EDPB/EDPS oppose weakening — status-quo obligations remain firm.\n- Source: [noyb](https://noyb.eu/en/digital-omnibus-eu-dpas-reject-many-proposed-changes-gdpr)\n\n**#6 [MEDIUM] — ORF.at must correct misleading cookie banner (AT)**\n- Colour-highlighted Accept button ruled a dark pattern — consent invalid.\n- Source: [noyb](https://noyb.eu/en/noyb-success-orfat-must-correct-misleading-cookie-banner)\n- **Action**: Audit banners across AT/DE/NL/BE — Accept and Reject must have equal visual prominence.\n\n*… 11 further findings, severity-ranked.*\n\n---\n\nReply `#N details` for the full text of an item, or `#N not relevant` / `#N critical` to teach me what matters — your feedback tunes next week's scoring.",
+      "type": "text",
+      "label": "Beispiel-Wochenbericht"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.742Z",
+  "updatedAt": "2026-11-30T03:20:01.748Z",
+  "createdAt": "2026-09-09T03:20:01.857Z",
+  "_status": "published"
+}

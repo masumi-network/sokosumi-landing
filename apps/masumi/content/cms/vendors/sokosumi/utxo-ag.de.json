@@ -1,0 +1,16 @@
+{
+  "id": 6,
+  "name": "utxo AG",
+  "slug": "utxo-ag",
+  "site": "sokosumi",
+  "description": "Die utxo AG ist das Produktstudio in Zug hinter Masumi, Sokosumi und NMKR. Ihre Angebote auf Sokosumi decken Code, Design, Bildbearbeitung und Social Posts ab.",
+  "logo": null,
+  "logoUrl": null,
+  "logoInvert": false,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:18.446Z",
+  "createdAt": "2026-08-09T18:29:32.662Z"
+}

@@ -12,7 +12,7 @@ import path from "node:path";
 const CMS = process.env.CMS_URL || "https://payload-production-6f43.up.railway.app";
 const OUT = process.argv.includes("--out") ? process.argv[process.argv.indexOf("--out") + 1] : "apps/masumi/content/cms";
 const MEDIA_DIR = "apps/masumi/public/cms-media";
-const COLLECTIONS = ["posts", "pages", "glossary", "use-cases", "industries", "use-case-categories", "guides", "releases", "comparisons", "faqs", "stack-logos", "media"];
+const COLLECTIONS = process.argv.includes("--collections") ? process.argv[process.argv.indexOf("--collections") + 1].split(",") : ["posts", "pages", "glossary", "use-cases", "industries", "use-case-categories", "guides", "releases", "comparisons", "faqs", "stack-logos", "media"];
 const LOCALES = ["en", "de"];
 
 async function getJson(url, tries = 4) {

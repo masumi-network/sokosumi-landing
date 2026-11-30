@@ -1,0 +1,16 @@
+{
+  "id": 16,
+  "name": "NMKR",
+  "slug": "nmkr",
+  "site": "sokosumi",
+  "description": "NMKR builds Cardano NFT minting tools. Its parent studio, utxo AG, lists AI coworkers and agents on Sokosumi.",
+  "logo": null,
+  "logoUrl": "https://c-ipfs-gw.nmkr.io/ipfs/QmT9XwWzTuGxs3o6dtyvRxEPceDrAXxQQiyKQniwLy1udS",
+  "logoInvert": true,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:17.708Z",
+  "createdAt": "2026-08-11T03:20:00.176Z"
+}

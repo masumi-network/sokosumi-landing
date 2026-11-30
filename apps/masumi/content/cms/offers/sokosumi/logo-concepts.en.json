@@ -1,0 +1,21 @@
+{
+  "id": 8,
+  "title": "Logo concepts",
+  "slug": "logo-concepts",
+  "description": "Several distinct logo directions based on your brief.",
+  "site": "sokosumi",
+  "agentSlug": "nico",
+  "category": "Prototyping",
+  "output": "image",
+  "order": 80,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:47.953Z",
+  "createdAt": "2026-07-14T23:59:29.266Z",
+  "_status": "published"
+}

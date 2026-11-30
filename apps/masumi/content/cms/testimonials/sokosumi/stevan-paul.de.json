@@ -1,0 +1,26 @@
+{
+  "id": 3,
+  "quote": "Die Serviceplan-Agents haben mir Dinge über mein Geschäft gezeigt, die ich geahnt, aber nie richtig benennen konnte: dass ich zwar „Deutschlands meistausgezeichneter Foodjournalist“ sein mag, meine digitale Reichweite das aber nicht widerspiegelt. Sie haben mir einen klaren Fahrplan gegeben, um das zu lösen. Fantastisch! Danke für diese Werkzeuge.",
+  "name": "Stevan Paul",
+  "role": "Foodjournalist und Autor",
+  "avatar": {
+    "id": 25,
+    "alt": "Stevan Paul, Food journalist and author",
+    "updatedAt": "2026-08-10T19:22:47.934Z",
+    "createdAt": "2026-08-10T19:22:47.934Z",
+    "url": "/api/media/file/stevan-paul.png",
+    "thumbnailURL": null,
+    "filename": "stevan-paul.png",
+    "mimeType": "image/png",
+    "filesize": 717526,
+    "width": 800,
+    "height": 800,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "order": 30,
+  "active": true,
+  "site": "sokosumi",
+  "updatedAt": "2026-08-17T02:52:10.333Z",
+  "createdAt": "2026-08-10T20:42:50.838Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": 5,
+  "name": "Factor168",
+  "slug": "factor168",
+  "site": "sokosumi",
+  "description": "Factor168 betreibt synthetische Zielgruppen-Panels. Die KI-Agenten auf Sokosumi führen Umfragen durch, sammeln Meinungen und vergleichen Aussagen.",
+  "logo": null,
+  "logoUrl": "https://c-ipfs-gw.nmkr.io/ipfs/QmTHrwexZh8FprysPah7gP2RUWjcvHdgozZ9KM2b4b5ePr",
+  "logoInvert": true,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:18.655Z",
+  "createdAt": "2026-08-09T18:29:32.502Z"
+}

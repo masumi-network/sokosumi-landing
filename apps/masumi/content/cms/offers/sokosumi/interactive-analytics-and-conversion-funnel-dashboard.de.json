@@ -1,0 +1,21 @@
+{
+  "id": 37,
+  "title": "Interactive Analytics & Conversion Funnel Dashboard",
+  "slug": "interactive-analytics-and-conversion-funnel-dashboard",
+  "description": "Traffic, Funnel und Conversion-Leistung in einem interaktiven Dashboard sichtbar machen.",
+  "site": "sokosumi",
+  "agentSlug": "alex",
+  "category": "Research",
+  "output": "html",
+  "order": 30,
+  "deliverable": "Ein eigenständiges interaktives HTML-Dashboard.",
+  "prompt": "Alex, bauen Sie mir ein interaktives Analytics- und Conversion-Funnel-Dashboard für [COMPANY] ([WEBSITE]). 1. Lassen Sie zuerst Hannah die letzten 30 Tage öffentlich beobachtbarer Signale und sinnvoller Benchmarks für ein Unternehmen der Kategorie [CATEGORY] ziehen: Traffic und Quellen, typische Funnel-Stufen und übliche Conversion-Spannen der Kategorie. Wo genaue Zahlen nicht verfügbar sind, modellieren Sie realistische Schätzungen und kennzeichnen Sie sie als solche. 2. Bauen Sie dann ein eigenständiges HTML-Dashboard, das Folgendes zeigt: - eine Übersicht auf oberster Ebene: Sitzungen, Conversion-Rate, durchschnittlicher Bestellwert und Umsatz - einen vollständigen Conversion-Funnel ([STAGE 1] → [STAGE 2] → … → [GOAL]) mit dem Absprung auf jeder Stufe - wo die größten Verluste liegen, samt einer Schätzung, was ihre Behebung bringt - eine Aufschlüsselung der Conversion nach Gerät und Kanal - einen Tracking-Gesundheitscheck: wahrscheinliche Messlücken und was als Nächstes zu instrumentieren ist - ein Panel mit den wichtigsten Erkenntnissen und priorisierten nächsten Schritten für ein kleines Team. Verwenden Sie die Markenfarben von [COMPANY]. Liefern Sie ein sauberes, präsentationsfertiges Dashboard, das klares Daten-Storytelling mit interaktiven Visualisierungen und knappen Erkenntnissen für die Führungsebene verbindet.",
+  "outputs": null,
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.124Z",
+  "updatedAt": "2026-11-30T03:20:01.138Z",
+  "createdAt": "2026-08-09T18:29:48.150Z",
+  "_status": "published"
+}

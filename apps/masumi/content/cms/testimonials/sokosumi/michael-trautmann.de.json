@@ -1,0 +1,26 @@
+{
+  "id": 2,
+  "quote": "Was Plan.Net Studios machen, ist genau die Haltung, die unsere Branche gerade braucht: Statt zu klagen, dass „Werbung tot ist“ oder dass AI alles ruiniert, bauen sie echte Werkzeuge, die uns besser, schneller und klüger machen.",
+  "name": "Michael Trautmann",
+  "role": "Ehemaliger Global CMO von Audi, Unternehmer, Autor und Podcaster",
+  "avatar": {
+    "id": 24,
+    "alt": "Michael Trautmann, Former Global CMO of Audi, entrepreneur, author, and podcaster",
+    "updatedAt": "2026-08-10T19:22:47.744Z",
+    "createdAt": "2026-08-10T19:22:47.744Z",
+    "url": "/api/media/file/michael-trautmann.webp",
+    "thumbnailURL": null,
+    "filename": "michael-trautmann.webp",
+    "mimeType": "image/webp",
+    "filesize": 1026,
+    "width": 60,
+    "height": 60,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "order": 20,
+  "active": true,
+  "site": "sokosumi",
+  "updatedAt": "2026-08-17T02:52:09.951Z",
+  "createdAt": "2026-08-10T20:42:50.659Z"
+}

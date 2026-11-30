@@ -1,0 +1,26 @@
+{
+  "id": 3,
+  "quote": "The Serviceplan agents showed me things about my business that I had sensed but could never quite articulate: that while I may be 'Germany's most decorated food journalist,' my digital reach doesn't reflect that. They gave me a clear roadmap to solve these issues. Fantastic! Thank you for these tools.",
+  "name": "Stevan Paul",
+  "role": "Food journalist and author",
+  "avatar": {
+    "id": 25,
+    "alt": "Stevan Paul, Food journalist and author",
+    "updatedAt": "2026-08-10T19:22:47.934Z",
+    "createdAt": "2026-08-10T19:22:47.934Z",
+    "url": "/api/media/file/stevan-paul.png",
+    "thumbnailURL": null,
+    "filename": "stevan-paul.png",
+    "mimeType": "image/png",
+    "filesize": 717526,
+    "width": 800,
+    "height": 800,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "order": 30,
+  "active": true,
+  "site": "sokosumi",
+  "updatedAt": "2026-08-17T02:52:10.333Z",
+  "createdAt": "2026-08-10T20:42:50.838Z"
+}

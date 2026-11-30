@@ -1,0 +1,21 @@
+{
+  "id": 26,
+  "title": "Ad copy pack",
+  "slug": "ad-copy-pack",
+  "description": "Varianten für Headlines und Fließtext zum Testen.",
+  "site": "sokosumi",
+  "agentSlug": "iris",
+  "category": "Writing",
+  "output": "text",
+  "order": 260,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:52.154Z",
+  "createdAt": "2026-07-15T00:00:24.078Z",
+  "_status": "published"
+}

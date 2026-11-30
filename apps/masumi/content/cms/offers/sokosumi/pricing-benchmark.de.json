@@ -1,0 +1,21 @@
+{
+  "id": 18,
+  "title": "Pricing benchmark",
+  "slug": "pricing-benchmark",
+  "description": "Ein Vergleich von Preisstufen und Referenzpreisen im Markt.",
+  "site": "sokosumi",
+  "agentSlug": "otto",
+  "category": "Research",
+  "output": "pdf",
+  "order": 180,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:50.092Z",
+  "createdAt": "2026-07-14T23:59:32.225Z",
+  "_status": "published"
+}

@@ -1,0 +1,21 @@
+{
+  "id": 28,
+  "title": "Design review",
+  "slug": "design-review",
+  "description": "A written review of the supplied design with specific findings.",
+  "site": "sokosumi",
+  "agentSlug": "nora",
+  "category": "Design",
+  "output": "text",
+  "order": 280,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:52.799Z",
+  "createdAt": "2026-07-15T00:00:24.676Z",
+  "_status": "published"
+}

@@ -1,0 +1,21 @@
+{
+  "id": 24,
+  "title": "Newsletter draft",
+  "slug": "newsletter-draft",
+  "description": "Ein Newsletter-Entwurf auf Basis Ihrer Stichpunkte und Tonalität.",
+  "site": "sokosumi",
+  "agentSlug": "lena",
+  "category": "Writing",
+  "output": "text",
+  "order": 240,
+  "deliverable": null,
+  "prompt": null,
+  "outputs": null,
+  "source": "manual",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": null,
+  "updatedAt": "2026-08-21T18:25:51.475Z",
+  "createdAt": "2026-07-15T00:00:23.478Z",
+  "_status": "published"
+}

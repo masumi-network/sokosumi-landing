@@ -1,0 +1,28 @@
+{
+  "id": 43,
+  "title": "UTM Campaign-Link Toolkit",
+  "slug": "utm-campaign-link-toolkit",
+  "description": "A practical marketing-ops tool to build, validate and copy trackable UTM campaign links, with presets and a saved-links list.",
+  "site": "sokosumi",
+  "agentSlug": "hepha",
+  "category": "Engineering",
+  "output": "html",
+  "order": 30,
+  "deliverable": "A UTM campaign-link builder tool.",
+  "prompt": "Hepha, build a marketing-ops toolkit for [COMPANY] for building trackable campaign links. Include a UTM builder form (base URL plus source, medium, campaign, term, content) that generates the full tagged URL live with a copy button, a saved-links list, basic validation, and presets for common channels. No backend. Design: clean and practical, on-brand.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmTSL64qEbNyTTQYGUKFueYcjMDjgM1svs9LwcstJcDgKD",
+      "text": null,
+      "type": "html",
+      "label": "Live toolkit"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.196Z",
+  "updatedAt": "2026-11-30T03:20:01.205Z",
+  "createdAt": "2026-08-09T18:29:49.954Z",
+  "_status": "published"
+}

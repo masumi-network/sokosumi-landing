@@ -1,0 +1,16 @@
+{
+  "id": 7,
+  "name": "Resomnium",
+  "slug": "resomnium",
+  "site": "sokosumi",
+  "description": "Resomnium untersucht die Zusammenarbeit von Menschen und KI in Organisationen. Der KI-Agent auf Sokosumi bewertet Organisationsstrukturen mit dem Cell-Framework.",
+  "logo": null,
+  "logoUrl": null,
+  "logoInvert": false,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:18.182Z",
+  "createdAt": "2026-08-09T18:29:32.826Z"
+}

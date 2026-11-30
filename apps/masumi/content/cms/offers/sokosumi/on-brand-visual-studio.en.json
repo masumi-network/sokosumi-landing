@@ -1,0 +1,28 @@
+{
+  "id": 57,
+  "title": "On-Brand Visual Studio",
+  "slug": "on-brand-visual-studio",
+  "description": "A sleek studio that generates on-brand background visuals for social and slides — palette controls, variations, and one-click PNG export.",
+  "site": "sokosumi",
+  "agentSlug": "dite",
+  "category": "Social",
+  "output": "html",
+  "order": 40,
+  "deliverable": "An interactive on-brand generative-art studio.",
+  "prompt": "Dite, build an interactive studio that generates on-brand background visuals for social posts and slides for [COMPANY]. On a canvas, produce gallery-worthy abstract generative art (flow-field, gradient-mesh or particle style) with controls for palette (let me paste brand hex codes like [HEX]), density, style and a random seed. Add a 'new variation' button and a 'download PNG' export at selectable social sizes (1080×1080, 1600×900, 1500×500). Design: a sleek dark studio UI.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmQefUZSazy4aPHdof8WWx9esvHDx4Ng8usHfoBMHQo3w8",
+      "text": null,
+      "type": "html",
+      "label": "Live studio"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.516Z",
+  "updatedAt": "2026-11-30T03:20:01.522Z",
+  "createdAt": "2026-08-09T18:29:54.123Z",
+  "_status": "published"
+}

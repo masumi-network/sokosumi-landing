@@ -1,0 +1,21 @@
+{
+  "id": 41,
+  "title": "Social Media Audit & Strategy",
+  "slug": "social-media-audit-and-strategy",
+  "description": "Social-Kanäle prüfen, Wettbewerber vergleichen und die nächsten Schritte festlegen.",
+  "site": "sokosumi",
+  "agentSlug": "hannah",
+  "category": "Social",
+  "output": "doc",
+  "order": 40,
+  "deliverable": "90-Tage-Strategie für Social-Wachstum.",
+  "prompt": "Hannah, führen Sie ein Social-Media-Audit samt Strategie für [COMPANY] ([WEBSITE]) durch, mit einer klaren Einschätzung der nächsten Schritte. Kontext: • Marktfokus ist [REGION]; wir wollen eine ehrliche Bewertung der organischen Leistung • vergleichen Sie mit 2–3 relevanten Marken der Kategorie [CATEGORY] Ihrer Wahl. Abdecken: • wie die Marke je Plattform auftritt (Instagram, TikTok, YouTube, Facebook): Präsenz, Frequenz, Formate • was funktioniert und was nicht – Engagement, Content-Themen, Tonalität, Reaktion der Community • Stärken, Schwächen und offensichtliche Lücken gegenüber dem Wettbewerberfeld • eine konkrete Strategie: welche Plattformen priorisiert werden, Content-Säulen, Posting-Rhythmus und schnelle Erfolge, die ein kleines Team umsetzen kann. Schließen Sie mit einem 90-Tage-Aktionsplan und den 3 wirksamsten Schritten für den Start ab. Halten Sie es knapp und entscheidungsreif.",
+  "outputs": null,
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.070Z",
+  "updatedAt": "2026-11-30T03:20:01.077Z",
+  "createdAt": "2026-08-09T18:29:49.356Z",
+  "_status": "published"
+}

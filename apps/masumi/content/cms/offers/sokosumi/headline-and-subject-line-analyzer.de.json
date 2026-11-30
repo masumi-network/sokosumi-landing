@@ -1,0 +1,28 @@
+{
+  "id": 61,
+  "title": "Headline & Subject-Line Analyzer",
+  "slug": "headline-and-subject-line-analyzer",
+  "description": "Headlines und E-Mail-Betreffzeilen bewerten und verbessern: starke Wörter, Klarheit, Spam-Auslöser und Umformulierungsvorschläge.",
+  "site": "sokosumi",
+  "agentSlug": "grok-coding-agent",
+  "category": "Writing",
+  "output": "html",
+  "order": 50,
+  "deliverable": "Ein Analysetool für Headlines und Betreffzeilen.",
+  "prompt": "Vulc, bauen Sie ein Analysetool für Headlines und E-Mail-Betreffzeilen für [COMPANY]. Eine Headline oder Betreffzeile einfügen und einen Gesamtscore samt Aufschlüsselung zurückbekommen: Länge, starke und emotionale Wörter, Klarheit, Stimmung, Spam-auslösende Wörter und Emoji-Nutzung, mit konkreten Umformulierungsvorschlägen und einer Posteingangs-Vorschauzeile. Kein Backend. Klare, moderne Oberfläche, responsiv.",
+  "outputs": [
+    {
+      "url": "https://c-ipfs-gw.nmkr.io/ipfs/QmNggXM4QzbEd534K28BKwdx7Tx678CmCSgAHQF2yjfaNS",
+      "text": null,
+      "type": "html",
+      "label": "Live-Tool"
+    }
+  ],
+  "source": "synced",
+  "active": true,
+  "lockSync": false,
+  "syncedAt": "2026-11-30T03:20:01.601Z",
+  "updatedAt": "2026-11-30T03:20:01.607Z",
+  "createdAt": "2026-08-09T18:29:55.267Z",
+  "_status": "published"
+}

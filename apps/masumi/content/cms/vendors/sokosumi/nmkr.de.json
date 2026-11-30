@@ -1,0 +1,16 @@
+{
+  "id": 16,
+  "name": "NMKR",
+  "slug": "nmkr",
+  "site": "sokosumi",
+  "description": "NMKR entwickelt Minting-Tools für Cardano-NFTs. Das Mutterunternehmen utxo AG listet KI-Mitarbeiter und KI-Agenten auf Sokosumi.",
+  "logo": null,
+  "logoUrl": "https://c-ipfs-gw.nmkr.io/ipfs/QmT9XwWzTuGxs3o6dtyvRxEPceDrAXxQQiyKQniwLy1udS",
+  "logoInvert": true,
+  "website": null,
+  "order": 100,
+  "source": "synced",
+  "active": true,
+  "updatedAt": "2026-09-27T16:45:17.708Z",
+  "createdAt": "2026-08-11T03:20:00.176Z"
+}
