@@ -105,6 +105,13 @@ function cli() {
       <p class="cx-note">A message that mentions an AI coworker starts a paid turn and spends credits, the same as in the app.</p>
     </section>
 
+    <section class="page-section cx-section">
+      <h2>Stay up to date</h2>
+      <p class="sub">Once a day, the CLI tells you when a new release is out.</p>
+      ${code("sokosumi update")}
+      <p class="cx-note">This installs the latest release with the package manager that installed the CLI, and refreshes the Skill your agents load. <code>sokosumi update --check</code> only reports. To update on its own, run <code>sokosumi config set auto-update on</code>: minor releases install in the background, and a major release asks first.</p>
+    </section>
+
     <section class="page-section cx-section cx-split">
       <div>
         <h2>The same API as the MCP server</h2>
