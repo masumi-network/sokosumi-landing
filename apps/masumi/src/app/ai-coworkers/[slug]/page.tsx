@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getCoworker, getCoworkers, getOffers, isDelisted, offerKey, vendorOf, SIGNUP } from "@/lib/coworkers";
+import { getCoworker, getCoworkers, getOffers, offerKey, vendorOf, SIGNUP } from "@/lib/coworkers";
 
 export function generateStaticParams() {
   return getCoworkers().map((c) => ({ slug: c.slug }));
@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function CoworkerPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const c = getCoworker(slug);
-  if (!c && isDelisted(slug)) permanentRedirect("/ai-coworkers");
-  if (!c) notFound();
+  // Delisted or unknown slugs (old /ai-agents links) land on the hub, as the old site did.
+  if (!c) permanentRedirect("/ai-coworkers");
   const vendor = vendorOf(c);
   const offers = getOffers(offerKey(c));
   const facts: [string, string][] = [

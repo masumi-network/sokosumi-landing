@@ -9,6 +9,11 @@
 
 @source "../../../../packages/shared/src";
 
+/* Headings keep the ink colour globally; inside a dark band they take the band's white. */
+.bg-black :is(h1, h2, h3) {
+  color: inherit;
+}
+
 @theme inline {
   --color-background: #f5f5f5;
   --color-foreground: #171717;
