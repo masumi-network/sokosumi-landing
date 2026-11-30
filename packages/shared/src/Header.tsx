@@ -494,7 +494,7 @@ export default function Header({
                   x402
                 </Link>
                 <Link href={joinHref(siteRootHref, "/ai-coworkers")} onClick={() => setMobileMenuOpen(false)} className="text-[18px] text-black py-3 border-b border-black/[0.06]">
-                  {nav("H8")}
+                  AI Coworkers
                 </Link>
                 <Link href={joinHref(siteRootHref, "/guides")} onClick={() => setMobileMenuOpen(false)} className="text-[18px] text-black py-3 border-b border-black/[0.06]">
                   {nav("H18")}
