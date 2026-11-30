@@ -267,7 +267,7 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
                   <span className="text-(--text-xs) font-medium text-(--color-ink)">{log.agent}</span>
                   <span className="text-(--text-xs) text-(--color-ink-3) font-mono">{log.hash}</span>
                 </div>
-                <span className={` text-(--text-xs) px-1.5 py-0.5 rounded-full ${
+                <span className={`text-(--text-xs) px-1.5 py-0.5 rounded-full ${
                   log.status === "disputed" ? "bg-[#460A23]/10 text-[#460A23]" : "bg-[#FA008C]/10 text-[#FA008C]"
                 }`}>{log.status}</span>
               </div>
@@ -421,7 +421,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
               {featuresFor(st).map((feature, i) => (
                 <FadeIn key={feature.label} delay={i * 100}>
                   <div className="feature-card bg-white shadow-(--shadow-panel) overflow-hidden rounded-(--radius-xl)">
-                    <div className={` flex flex-col ${i % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"} gap-0 `}>
+                    <div className={`flex flex-col ${i % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"} gap-0`}>
                       <div className="flex-1 p-8 md:p-12 lg:p-16 flex flex-col justify-center">
                         <p className="text-(--text-sm) text-(--color-ink-3) mb-3">{feature.label}</p>
                         <h3 className="">

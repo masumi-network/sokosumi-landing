@@ -122,14 +122,14 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
     <div ref={containerRef}>
       <div className="flex items-end justify-between mb-3">
         <div>
-          <h3 className={`  ${dark ? "text-white" : "text-black"}`}>{st("TIDE1")}</h3>
-          <p className={` text-(--text-xs) mt-0.5 ${dark ? "text-white/40" : "text-[#999]"}`}>{st("TIDE2")}</p>
+          <h3 className={` ${dark ? "text-white" : "text-black"}`}>{st("TIDE1")}</h3>
+          <p className={`text-(--text-xs) mt-0.5 ${dark ? "text-white/40" : "text-[#999]"}`}>{st("TIDE2")}</p>
         </div>
         <div className="text-right">
-          <span className={` text-(--text-heading) font-normal tracking-[-1px] leading-none ${dark ? "text-white" : "text-black"}`}>
+          <span className={`text-(--text-heading) font-normal tracking-[-1px] leading-none ${dark ? "text-white" : "text-black"}`}>
             {formatUsdm(total)}
           </span>
-          <span className={` text-(--text-sm) ml-1.5 ${dark ? "text-white/40" : "text-[#999]"}`}>USD</span>
+          <span className={`text-(--text-sm) ml-1.5 ${dark ? "text-white/40" : "text-[#999]"}`}>USD</span>
         </div>
       </div>
 

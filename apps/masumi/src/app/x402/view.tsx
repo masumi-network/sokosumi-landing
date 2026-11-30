@@ -247,7 +247,7 @@ export function X402View({ locale }: { locale: Locale }) {
               {COMPARISON_ROWS.map((row) => (
                 <div
                   key={row.key}
-                  className={` grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center border-t border-(--color-rule) ${
+                  className={`grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center border-t border-(--color-rule) ${
                     row.highlight ? "bg-[#FA008C]/[0.03]" : ""
                   }`}
                 >
@@ -284,7 +284,7 @@ export function X402View({ locale }: { locale: Locale }) {
               {INTEROP_ROWS.map((row, i) => (
                 <div
                   key={row.key}
-                  className={` grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center bg-[#FA008C]/[0.03] ${
+                  className={`grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center bg-[#FA008C]/[0.03] ${
                     i > 0 ? "border-t border-black/[0.04]" : ""
                   }`}
                 >

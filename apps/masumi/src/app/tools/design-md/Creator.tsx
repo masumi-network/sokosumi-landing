@@ -503,7 +503,7 @@ function ModeSelect({
           <UploadIcon className="w-3.5 h-3.5" />
           {st("CRE3")}
           <span
-            className={` text-(--text-xs) transition-transform ${showUpload ? "rotate-180" : ""}`}
+            className={`text-(--text-xs) transition-transform ${showUpload ? "rotate-180" : ""}`}
             aria-hidden
           >
             ▾
@@ -863,7 +863,7 @@ function LeadModal({
 function Spinner({ className }: { className?: string }) {
   return (
     <span
-      className={` inline-block border-2 border-white/30 border-t-white rounded-full animate-spin ${className ?? ""}`}
+      className={`inline-block border-2 border-white/30 border-t-white rounded-full animate-spin ${className ?? ""}`}
     />
   );
 }
@@ -879,7 +879,7 @@ function FileDrop({
   const [dragging, setDragging] = useState(false);
   return (
     <label
-      className={` flex flex-col items-center justify-center gap-2 px-6 py-10 border-2 border-dashed rounded-[8px] cursor-pointer transition-colors ${
+      className={`flex flex-col items-center justify-center gap-2 px-6 py-10 border-2 border-dashed rounded-[8px] cursor-pointer transition-colors ${
         dragging
           ? "border-black bg-black/[0.02]"
           : "border-black/[0.12] hover:border-black/30 hover:bg-black/[0.01]"
@@ -953,7 +953,7 @@ function Loading({ targetUrl }: { targetUrl?: string | null }) {
         {steps.map((s, i) => (
           <li
             key={s}
-            className={` flex items-center gap-3 text-(--text-sm) transition-all duration-300 ${
+            className={`flex items-center gap-3 text-(--text-sm) transition-all duration-300 ${
               i < active
                 ? "text-[#999]"
                 : i === active
@@ -1128,7 +1128,7 @@ function RenderView({
           {extractMeta?.savedId !== undefined && (
             <button
               onClick={copyShareLink}
-              className={` inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
+              className={`inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
                 shared
                   ? "bg-[#FA008C]/[0.08] border-[#FA008C]/40 text-[#FA008C]"
                   : "bg-white border-black/10 text-[#666] hover:text-black hover:bg-black/[0.03]"
@@ -1150,7 +1150,7 @@ function RenderView({
           )}
           <button
             onClick={copyMarkdown}
-            className={` inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
+            className={`inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
               copied
                 ? "bg-[#FA008C]/[0.08] border-[#FA008C]/40 text-[#FA008C]"
                 : "bg-white border-black/10 text-black hover:bg-black/[0.03]"
@@ -1247,7 +1247,7 @@ function ViewTab({
   return (
     <button
       onClick={onClick}
-      className={` text-(--text-sm) px-4 py-2 rounded-full transition-colors ${
+      className={`text-(--text-sm) px-4 py-2 rounded-full transition-colors ${
         active
           ? "bg-black text-white"
           : "text-[#666] hover:text-black hover:bg-black/[0.03]"
@@ -1274,7 +1274,7 @@ function MarkdownView({
     <div className="relative">
       <button
         onClick={onCopy}
-        className={` absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 text-(--text-xs) px-3 py-1.5 rounded-full border transition-colors ${
+        className={`absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 text-(--text-xs) px-3 py-1.5 rounded-full border transition-colors ${
           copied
             ? "bg-[#FA008C]/[0.08] border-[#FA008C]/40 text-[#FA008C]"
             : "bg-white border-black/10 text-[#666] hover:text-black"

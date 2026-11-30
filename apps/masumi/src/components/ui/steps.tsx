@@ -44,7 +44,7 @@ export function Steps({
           return (
             <li
               key={step.title}
-              className={` flex items-center ${index < steps.length - 1 ? "flex-1" : ""}`}
+              className={`flex items-center ${index < steps.length - 1 ? "flex-1" : ""}`}
             >
               <div className="flex items-center">
                 <div
@@ -71,7 +71,7 @@ export function Steps({
               {index < steps.length - 1 ? (
                 <div className="mx-4 h-0.5 flex-1 overflow-hidden rounded-full bg-masumi-border">
                   <div
-                    className={` h-full rounded-full bg-masumi-ink transition-all duration-500 ease-out ${
+                    className={`h-full rounded-full bg-masumi-ink transition-all duration-500 ease-out ${
                       isCompleted ? "w-full" : "w-0"
                     }`}
                   />

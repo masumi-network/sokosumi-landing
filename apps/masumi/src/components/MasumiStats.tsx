@@ -105,7 +105,7 @@ function Chevron({ open }: { open: boolean }) {
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className={` transition-transform duration-300 ${open ? "rotate-180" : ""}`}
+      className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`}
     >
       <path d="M2.5 3.75L5 6.25L7.5 3.75" />
     </svg>

@@ -594,7 +594,7 @@ function ColorTile({
   const heightClass = size === "hero" ? "min-h-[200px]" : "min-h-[140px]";
   return (
     <div
-      className={` flex flex-col justify-between p-6 rounded-[8px] ${heightClass}`}
+      className={`flex flex-col justify-between p-6 rounded-[8px] ${heightClass}`}
       style={{ background: hex, color: onColor }}
     >
       <p
@@ -641,7 +641,7 @@ function TypographySection({
           return (
             <div
               key={name}
-              className={` grid grid-cols-1 md:grid-cols-[200px_1fr] gap-4 md:gap-12 py-8 ${i > 0 ? "border-t border-black/[0.06]" : ""}`}
+              className={`grid grid-cols-1 md:grid-cols-[200px_1fr] gap-4 md:gap-12 py-8 ${i > 0 ? "border-t border-black/[0.06]" : ""}`}
             >
               <div>
                 <p className="text-(--text-xs) font-medium text-(--color-ink)">{name}</p>

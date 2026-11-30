@@ -37,7 +37,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
             <li key={i} className="flex items-center gap-1.5 min-w-0">
               {last || !crumb.href ? (
                 <span
-                  className={` truncate ${last ? "text-[#666]" : ""}`}
+                  className={`truncate ${last ? "text-[#666]" : ""}`}
                   aria-current={last ? "page" : undefined}
                 >
                   {crumb.label}

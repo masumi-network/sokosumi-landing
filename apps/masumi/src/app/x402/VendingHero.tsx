@@ -482,7 +482,7 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
           <div className="px-6 py-9 md:px-10 md:py-12">
             {/* intro — collapses once the first request runs */}
             <div
-              className={` overflow-hidden text-center transition-all duration-[550ms] ease-[cubic-bezier(.6,0,.3,1)] ${
+              className={`overflow-hidden text-center transition-all duration-[550ms] ease-[cubic-bezier(.6,0,.3,1)] ${
                 started ? "max-h-0 opacity-0" : "max-h-[160px] opacity-100 mb-6"
               }`}
             >
@@ -920,7 +920,7 @@ function RunButton({ onClick, busy, label }: { onClick: () => void; busy: boolea
 
 function Toggle({ open, onClick, label }: { open: boolean; onClick: () => void; label: string }) {
   return (
-    <button onClick={onClick} className={` tgl ${open ? "tgl-open" : ""}`}>
+    <button onClick={onClick} className={`tgl ${open ? "tgl-open" : ""}`}>
       <svg className="tgl-chev" width="9" height="9" viewBox="0 0 10 10" fill="none" aria-hidden>
         <path d="M3.5 1.5 L7 5 L3.5 8.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
@@ -1005,7 +1005,7 @@ function ConfirmCheck({
 // One transition arrow between two states, carrying the event that fires it.
 function Transition({ label, fired }: { label?: string; fired?: boolean }) {
   return (
-    <div className={` sd-trans ${fired ? "fired" : "pending"}`}>
+    <div className={`sd-trans ${fired ? "fired" : "pending"}`}>
       {label && <span className="sd-tlabel">{label}</span>}
     </div>
   );
@@ -1031,7 +1031,7 @@ function StateNode({
   const active = status === "active";
   const pending = status === "pending";
   return (
-    <div className={` sd-node sd- ${status}${final ? " sd-final" : ""}`}>
+    <div className={`sd-node sd-${status}${final ? " sd-final" : ""}`}>
       <div className="sd-head">
         <span className="sd-num">S{n}</span>
         <span className="sd-name">{name}</span>
@@ -1050,7 +1050,7 @@ function StateNode({
 
 function SignRow({ k, v, strong, last }: { k: string; v: string; strong?: boolean; last?: boolean }) {
   return (
-    <div className={` flex items-center justify-between ${last ? "" : "mb-1.5"}`}>
+    <div className={`flex items-center justify-between ${last ? "" : "mb-1.5"}`}>
       <span className="text-(--color-ink-3)">{k}</span>
       <span className={strong ? "text-[#0a0a0a] font-semibold" : "text-[#0a0a0a]"}>{v}</span>
     </div>

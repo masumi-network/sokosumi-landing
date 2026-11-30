@@ -111,7 +111,7 @@ export default function UserTypeToggle({
         {/* Content based on selection */}
         <div className="relative overflow-hidden transition-all duration-500 ease-in-out" style={{ minHeight: '100px' }}>
           <div
-            className={` absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
+            className={`absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
               userType === "human"
                 ? "opacity-100 translate-x-0 pointer-events-auto"
                 : "opacity-0 -translate-x-8 pointer-events-none"
@@ -131,7 +131,7 @@ export default function UserTypeToggle({
           </div>
 
           <div
-            className={` absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
+            className={`absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
               userType === "agent"
                 ? "opacity-100 translate-x-0 pointer-events-auto"
                 : "opacity-0 translate-x-8 pointer-events-none"

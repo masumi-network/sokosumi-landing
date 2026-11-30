@@ -211,7 +211,7 @@ function FaqBlock(b: Extract<PageBlock, { blockType: "faq" }>) {
   if (items.length === 0) return null;
   return (
     <section className="py-16">
-      <FadeIn className={`${container} max-w-[820px] `}>
+      <FadeIn className={`${container} max-w-[820px]`}>
         <h2 className="mb-8">
           {b.heading ?? "Frequently asked"}
         </h2>
@@ -247,7 +247,7 @@ function ComparisonCell({ value, pink }: { value: string; pink?: boolean }) {
       </span>
     );
   }
-  return <span className={` text-(--text-xs) md:text-(--text-sm) text-center leading-tight ${pink ? "text-[#FA008C] font-medium" : "text-[#666]"}`}>{value}</span>;
+  return <span className={`text-(--text-xs) md:text-(--text-sm) text-center leading-tight ${pink ? "text-[#FA008C] font-medium" : "text-[#666]"}`}>{value}</span>;
 }
 
 function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTable" }>) {
@@ -269,9 +269,9 @@ function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTabl
             {columns.map((col, i) => (
               <div
                 key={i}
-                className={` px-1.5 py-4 md:p-6 border-l border-(--color-rule) text-center ${col.highlight ? "bg-[#FA008C]/[0.05]" : ""}`}
+                className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) text-center ${col.highlight ? "bg-[#FA008C]/[0.05]" : ""}`}
               >
-                <span className={` text-(--text-xs) md:text-(--text-sm) font-medium ${col.highlight ? "text-[#FA008C]" : "text-black"}`}>
+                <span className={`text-(--text-xs) md:text-(--text-sm) font-medium ${col.highlight ? "text-[#FA008C]" : "text-black"}`}>
                   {col.label}
                 </span>
               </div>
@@ -288,7 +288,7 @@ function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTabl
               {columns.map((col, ci) => (
                 <div
                   key={ci}
-                  className={` px-1.5 py-4 md:p-6 border-l border-(--color-rule) flex items-center justify-center ${col.highlight ? "bg-[#FA008C]/[0.03]" : ""}`}
+                  className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) flex items-center justify-center ${col.highlight ? "bg-[#FA008C]/[0.03]" : ""}`}
                 >
                   <ComparisonCell value={row.cells?.[ci]?.value ?? ""} pink={col.highlight} />
                 </div>
@@ -358,7 +358,7 @@ function StepsBlock(b: Extract<PageBlock, { blockType: "steps" }>) {
       <FadeIn className={container}>
         {b.heading && (
           <h2
-            className={`  ${b.subheading ? "mb-3" : "mb-10"}`}
+            className={` ${b.subheading ? "mb-3" : "mb-10"}`}
           >
             {b.heading}
           </h2>
@@ -439,7 +439,7 @@ function MediaTextBlock(b: Extract<PageBlock, { blockType: "mediaText" }>) {
               alt={image.alt ?? ""}
               width={image.width}
               height={image.height}
-              className={` w-full h-auto object-cover ${b.mediaSide === "right" ? "md:order-2" : ""}`}
+              className={`w-full h-auto object-cover ${b.mediaSide === "right" ? "md:order-2" : ""}`}
             />
           )}
           <div>
@@ -464,7 +464,7 @@ function ChecklistBlock(b: Extract<PageBlock, { blockType: "checklist" }>) {
   if (items.length === 0) return null;
   return (
     <section className="py-16">
-      <FadeIn className={`${container} max-w-[820px] `}>
+      <FadeIn className={`${container} max-w-[820px]`}>
         {b.heading && (
           <h2 className="mb-4">
             {b.heading}
@@ -512,11 +512,11 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
             {b.subheading}
           </p>
         )}
-        <div className={` grid gap-4 mx-auto mt-12 ${pricingGrid[plans.length] ?? pricingGrid[3]}`}>
+        <div className={`grid gap-4 mx-auto mt-12 ${pricingGrid[plans.length] ?? pricingGrid[3]}`}>
           {plans.map((plan, i) => (
             <div
               key={i}
-              className={` bg-white p-6 flex flex-col ${
+              className={`bg-white p-6 flex flex-col ${
                 plan.highlight ? "border border-[#FA008C]/40 bg-[#FA008C]/[0.02]" : "border border-black/[0.04]"
               }`}
             >
@@ -536,7 +536,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
                   {(plan.features ?? []).map((f, fi) => (
                     <li key={fi} className="flex items-start gap-2.5">
                       <span
-                        className={` inline-flex items-center justify-center w-[16px] h-[16px] rounded-full text-white text-(--text-xs) shrink-0 mt-0.5 ${
+                        className={`inline-flex items-center justify-center w-[16px] h-[16px] rounded-full text-white text-(--text-xs) shrink-0 mt-0.5 ${
                           plan.highlight ? "bg-[#FA008C]" : "bg-black"
                         }`}
                         aria-hidden
@@ -551,7 +551,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
               {plan.ctaLabel && plan.ctaHref && (
                 <a
                   href={plan.ctaHref}
-                  className={` inline-flex items-center justify-center text-(--text-sm) font-medium px-6 py-3 rounded-full transition-colors mt-8 ${
+                  className={`inline-flex items-center justify-center text-(--text-sm) font-medium px-6 py-3 rounded-full transition-colors mt-8 ${
                     plan.highlight
                       ? "bg-[#FA008C] text-white hover:bg-[#FA008C]/85"
                       : "bg-black text-white hover:bg-black/85"
@@ -601,7 +601,7 @@ function VideoEmbedBlock(b: Extract<PageBlock, { blockType: "videoEmbed" }>) {
   const embed = videoEmbedUrl(b.url);
   return (
     <section className="py-16">
-      <FadeIn className={`${container} max-w-[980px] `}>
+      <FadeIn className={`${container} max-w-[980px]`}>
         {b.heading && (
           <h2 className="mb-8">
             {b.heading}

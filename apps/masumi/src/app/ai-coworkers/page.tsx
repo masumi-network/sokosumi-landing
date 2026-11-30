@@ -59,7 +59,7 @@ export default function CoworkersPage() {
           {vendors.map(({ vendor, agents }) => (
             <section key={vendor?.slug ?? "independent"} className="mb-16">
               <div className="flex items-center gap-3 mb-2">
-                {vendor?.logoUrl && <img src={vendor.logoUrl} alt="" className={` h-6 w-auto ${vendor.logoInvert ? "invert" : ""}`} loading="lazy" />}
+                {vendor?.logoUrl && <img src={vendor.logoUrl} alt="" className={`h-6 w-auto ${vendor.logoInvert ? "invert" : ""}`} loading="lazy" />}
                 <h2 className="">{vendor ? vendor.name : "Independent makers"}</h2>
               </div>
               {vendor?.description && <p className="text-(--text-sm) text-(--color-ink-3) mb-6 max-w-[640px]">{vendor.description}</p>}

@@ -69,7 +69,7 @@ export async function BlogIndexView({
             <div className="flex items-center justify-center gap-2 mb-12">
               <Link
                 href={localePath(locale, "/blogs")}
-                className={` text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
+                className={`text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
                   !activeCategory
                     ? "bg-black text-white"
                     : "bg-white border border-black/[0.08] text-[#666] hover:border-black/20"
@@ -81,7 +81,7 @@ export async function BlogIndexView({
                 <Link
                   key={cat.name}
                   href={`${localePath(locale, "/blogs")}?category=${cat.name}`}
-                  className={` text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
+                  className={`text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
                     activeCategory === cat.name
                       ? "text-white"
                       : "bg-white border border-black/[0.08] text-[#666] hover:border-black/20"
