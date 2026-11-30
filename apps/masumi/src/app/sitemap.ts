@@ -3,6 +3,8 @@ import { getAllPosts } from "@/lib/blog";
 import { getAllTerms } from "@/lib/glossary";
 import { cmsFetch } from "@/lib/cms";
 import { getAllPairs } from "@/lib/compare-pairs";
+import { getCoworkers, getOffers } from "@/lib/coworkers";
+import { LEGAL_ORDER } from "@/lib/legal";
 import {
   getAllUseCases,
   getAllGuides,
@@ -158,6 +160,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   ];
 
+  const catalogueRoutes: MetadataRoute.Sitemap = [
+    { url: `${baseUrl}/ai-coworkers`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.8 },
+    ...getCoworkers().map((c) => ({ url: `${baseUrl}/ai-coworkers/${c.slug}`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 })),
+    ...getOffers().map((o) => ({ url: `${baseUrl}/ai-coworkers/${o.agentSlug}/tasks/${o.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.5 })),
+    { url: `${baseUrl}/legal`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.2 },
+    ...LEGAL_ORDER.map((slug) => ({ url: `${baseUrl}/legal/${slug}`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.2 })),
+  ];
   const comparisonRoutes: MetadataRoute.Sitemap = [
     ...getAllPairs().map((p) => ({
       url: `${baseUrl}/compare/${p.slug}`,
@@ -186,5 +195,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...guideRoutes,
     ...releaseRoutes,
     ...comparisonRoutes,
+    ...catalogueRoutes,
   ];
 }

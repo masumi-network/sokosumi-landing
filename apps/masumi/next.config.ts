@@ -36,6 +36,11 @@ const nextConfig: NextConfig = {
     return [
       // The x402 page originally lived at /x402-cardano on the relaunch branch.
       { source: "/x402-cardano", destination: "/x402", permanent: true },
+      // The catalogue moved from /ai-agents and /agents to /ai-coworkers on the Sokosumi site.
+      { source: "/ai-agents", destination: "/ai-coworkers", permanent: true },
+      { source: "/ai-agents/:slug*", destination: "/ai-coworkers/:slug*", permanent: true },
+      { source: "/agents", destination: "/ai-coworkers", permanent: true },
+      { source: "/research-agents", destination: "/ai-coworkers", permanent: true },
       // Legal URLs the product app and emails link to.
       ...["terms-of-service", "privacy-policy", "cookie-policy", "dpa", "acceptable-use"].map((slug) => ({ source: `/${slug}`, destination: `/legal/${slug}`, permanent: true })),
       // The explorer briefly lived at /agent-explorer (Sept 2026).
