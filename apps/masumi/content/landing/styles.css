@@ -775,10 +775,10 @@ code {
   text-wrap: balance;
   color: var(--color-ink);
 }
-.block {
+.landing .block {
   margin-top: var(--space-4xl);
 }
-.block > h2,
+.landing .block > h2,
 .toolset > div {
   padding-top: var(--space-md);
   border-top: var(--rule);
