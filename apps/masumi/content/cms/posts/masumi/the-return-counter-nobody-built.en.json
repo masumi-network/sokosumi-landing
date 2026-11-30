@@ -1,0 +1,607 @@
+{
+  "id": 25,
+  "title": "The Return Counter Nobody Built",
+  "slug": "the-return-counter-nobody-built",
+  "description": "Agentic checkout rails are shipping fast, but dispute resolution and liability for autonomous purchases are still undefined across most payment rails.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-08-10T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "By Masumi Network | August 2026",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Everyone spent 18 months building the checkout for AI agents. Nobody built the return counter.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Everybody spent 2025 and early 2026 solving the same problem: how do AI agents pay for things?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "That’s the problem that got all the attention. x402. Agent Payments Protocol. Cloudflare Wallets. Mastercard’s AP4M. Visa’s Agentic Ready program. American Express’s developer kit. Pick your acronym. Every major payment network in the world spent the last eighteen months building checkout rails for autonomous agents.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "They solved it. Mostly. Agents can now transact at machine speed, across card networks, bank accounts, and stablecoins, with spending caps and cryptographic credentials and delegated authority from their human principals.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What nobody solved is what happens next.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "When an AI agent buys the wrong thing, the fraud system flags it as a bot attack. When the purchase goes through anyway, the human who owns the agent disputes it as unauthorized. And when everyone ends up in a room together — the merchant, the card network, the AI provider, the consumer — nobody can find a legal framework that says who pays.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This is where agentic commerce actually is in August 2026. The checkout works. The return counter doesn’t exist.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The False Decline Problem",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Fraud detection systems were built to stop malicious bots. AI shopping agents look exactly like malicious bots. Same behavioral fingerprint: no mouse movement, no dwell time, no scroll pattern, just a direct hit to the checkout API.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Chargebacks911 flagged this in May 2026. They found false declines cost merchants roughly thirteen times more than actual fraud, and only sixty-four percent of merchants even track the rate. Agentic AI traffic rose nearly eight thousand percent year-over-year in 2025, according to Human Security’s State of AI Traffic benchmark. Most fraud systems haven’t adapted. Legitimate purchases are being rejected at scale, silently, with no recourse.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Chargeback Nobody Planned For",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The chargeback problem is newer and stranger. Consumers are now disputing purchases their own AI agents made. The psychological mechanism is simple: if you didn’t click “buy,” the purchase doesn’t feel authorized, even if your agent was acting on explicit delegation.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "No regulation clarifies whether that constitutes an unauthorized transaction. The Electronic Fund Transfer Act assumes a human initiated the transaction. The Fair Credit Billing Act assumes a human disputes it. Neither covers an autonomous agent acting on delegated authority without moment-of-purchase confirmation.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "American Express made the first move. In April 2026 they committed to covering erroneous purchases made by registered AI agents on their network, as part of their ACE developer program. It’s a sensible policy. It also shifts enormous liability to Amex and does nothing for Visa, Mastercard, or bank-to-bank rails.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The First Legislative Attempt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Senator Warner’s AI AGENT Act discussion draft, released June 29, 2026, takes a different approach. It creates a federal registry of “Custodial User Agents” with fiduciary-like duties to their principals — they cannot manage a user’s online interactions in a way that benefits the agent provider at the user’s detriment. If your agent is registered and acts within its authorized scope, the liability chain becomes traceable. If it isn’t, you’re in the same fog everyone is in now.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This Is Not a New Pattern",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "None of this is surprising in hindsight. Every new payment rail in history solved the transaction first and the dispute second. Credit cards launched in 1950. The Fair Credit Billing Act passed in 1974. Twenty-four years of chargebacks with no consumer protection.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The gap this time is the same gap. We built the road. We’ll argue about guardrails for a decade.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The practical implication for businesses building on agentic commerce today is straightforward: log everything. Every permission granted to an agent, every action the agent took, every moment the authorization chain can be traced. Not because regulators require it yet. Because when the dispute arrives — and it will arrive — the merchant with the cleanest audit trail wins.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Chargebacks911 warns AI agents are creating a new era of dispute risk",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI Shopping Agents Trigger False Decline Crisis — The Fintech Times",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Senator Warner makes a first foray into agentic AI regulation — TechPolicy Press",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "DLA Piper: Senator Warner Discussion Draft — Top Points",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "When AI agents make incorrect purchases, who’s responsible? — The Financial Brand",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI Agent Chargeback Liability — Chargeflow",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Agentic Commerce is Coming, but Regulation Meant for Humans Will Slow It Down — Center for Data Innovation",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>By Masumi Network | August 2026</p><p>Everyone spent 18 months building the checkout for AI agents. Nobody built the return counter.</p><p>Everybody spent 2025 and early 2026 solving the same problem: how do AI agents pay for things?</p><p>That’s the problem that got all the attention. x402. Agent Payments Protocol. Cloudflare Wallets. Mastercard’s AP4M. Visa’s Agentic Ready program. American Express’s developer kit. Pick your acronym. Every major payment network in the world spent the last eighteen months building checkout rails for autonomous agents.</p><p>They solved it. Mostly. Agents can now transact at machine speed, across card networks, bank accounts, and stablecoins, with spending caps and cryptographic credentials and delegated authority from their human principals.</p><p>What nobody solved is what happens next.</p><p>When an AI agent buys the wrong thing, the fraud system flags it as a bot attack. When the purchase goes through anyway, the human who owns the agent disputes it as unauthorized. And when everyone ends up in a room together — the merchant, the card network, the AI provider, the consumer — nobody can find a legal framework that says who pays.</p><p>This is where agentic commerce actually is in August 2026. The checkout works. The return counter doesn’t exist.</p><h2><strong>The False Decline Problem</strong></h2><p>Fraud detection systems were built to stop malicious bots. AI shopping agents look exactly like malicious bots. Same behavioral fingerprint: no mouse movement, no dwell time, no scroll pattern, just a direct hit to the checkout API.</p><p>Chargebacks911 flagged this in May 2026. They found false declines cost merchants roughly thirteen times more than actual fraud, and only sixty-four percent of merchants even track the rate. Agentic AI traffic rose nearly eight thousand percent year-over-year in 2025, according to Human Security’s State of AI Traffic benchmark. Most fraud systems haven’t adapted. Legitimate purchases are being rejected at scale, silently, with no recourse.</p><h2><strong>The Chargeback Nobody Planned For</strong></h2><p>The chargeback problem is newer and stranger. Consumers are now disputing purchases their own AI agents made. The psychological mechanism is simple: if you didn’t click “buy,” the purchase doesn’t feel authorized, even if your agent was acting on explicit delegation.</p><p>No regulation clarifies whether that constitutes an unauthorized transaction. The Electronic Fund Transfer Act assumes a human initiated the transaction. The Fair Credit Billing Act assumes a human disputes it. Neither covers an autonomous agent acting on delegated authority without moment-of-purchase confirmation.</p><p>American Express made the first move. In April 2026 they committed to covering erroneous purchases made by registered AI agents on their network, as part of their ACE developer program. It’s a sensible policy. It also shifts enormous liability to Amex and does nothing for Visa, Mastercard, or bank-to-bank rails.</p><h2><strong>The First Legislative Attempt</strong></h2><p>Senator Warner’s AI AGENT Act discussion draft, released June 29, 2026, takes a different approach. It creates a federal registry of “Custodial User Agents” with fiduciary-like duties to their principals — they cannot manage a user’s online interactions in a way that benefits the agent provider at the user’s detriment. If your agent is registered and acts within its authorized scope, the liability chain becomes traceable. If it isn’t, you’re in the same fog everyone is in now.</p><h2><strong>This Is Not a New Pattern</strong></h2><p>None of this is surprising in hindsight. Every new payment rail in history solved the transaction first and the dispute second. Credit cards launched in 1950. The Fair Credit Billing Act passed in 1974. Twenty-four years of chargebacks with no consumer protection.</p><p>The gap this time is the same gap. We built the road. We’ll argue about guardrails for a decade.</p><p>The practical implication for businesses building on agentic commerce today is straightforward: log everything. Every permission granted to an agent, every action the agent took, every moment the authorization chain can be traced. Not because regulators require it yet. Because when the dispute arrives — and it will arrive — the merchant with the cleanest audit trail wins.</p><h2><strong>Sources</strong></h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Chargebacks911 warns AI agents are creating a new era of dispute risk</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >AI Shopping Agents Trigger False Decline Crisis — The Fintech Times</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Senator Warner makes a first foray into agentic AI regulation — TechPolicy Press</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >DLA Piper: Senator Warner Discussion Draft — Top Points</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >When AI agents make incorrect purchases, who’s responsible? — The Financial Brand</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >AI Agent Chargeback Liability — Chargeflow</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Agentic Commerce is Coming, but Regulation Meant for Humans Will Slow It Down — Center for Data Innovation</li></ul></div>",
+  "updatedAt": "2026-08-17T03:09:54.624Z",
+  "createdAt": "2026-08-10T10:23:26.194Z",
+  "_status": "published",
+  "sections": []
+}

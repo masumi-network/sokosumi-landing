@@ -1,0 +1,1044 @@
+{
+  "id": 7,
+  "title": "Claude für Kampagnenrecherche nutzen",
+  "slug": "how-to-use-claude-for-campaign-research",
+  "description": "Verbinden Sie freigegebenen internen Kontext und aktuelle Webrecherche in Claude zu einem entscheidungsreifen Kampagnendossier.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 105,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Claude kann im Web und in verbundenem Arbeitskontext recherchieren und umfangreiche Evidenz zusammenführen. Das sinnvolle Ergebnis ist kein allgemeiner Marktbericht, sondern ein Dossier für eine Kampagnenentscheidung mit sichtbaren Quellen, Unsicherheiten und Folgen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Legen Sie zuerst fest, ob die Aufgabe das öffentliche Web, verbundene Google-Workspace-Inhalte oder nur bereitgestellte Dateien nutzen darf. Ohne diese Grenze sind Aussagen schwer prüfbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein zitiertes Kategorie-, Zielgruppen- oder Wettbewerbsdossier für eine konkrete Entscheidung erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Aktuelle öffentliche Belege mit einem freigegebenen internen Briefing vergleichen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Widersprüche, alte Annahmen und Lücken für Interviews oder eigene Forschung finden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Viele Quellen in ein knappes Briefing für Kreativ- oder Mediateams überführen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Formulieren Sie zuerst die Entscheidung, etwa welche Zielgruppenspannung getestet werden soll. Ergänzen Sie Markt, Zeitraum und Ausschlüsse.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wählen Sie den erlaubten Quellenumfang. Nutzen Sie bei Workspace-Verbindungen nur freigegebene Dokumente und Konten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie Evidenzstandards: Primärquellen für Unternehmensangaben, Methodik für Studien, Datum und Konfidenz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie das aktuelle Briefing bereit und markieren Sie interne Überzeugungen ohne Beleg als Hypothesen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Claude vor der Recherche einen Plan und Quellenprioritäten vorschlagen. Entfernen Sie Zweige ohne Entscheidungsbezug.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie Research für aktuelle externe Belege und priorisieren Sie Originaldokumente, Berichte und Studien.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Fordern Sie ein Evidenzregister mit Aussage, Quelle, Datum, direkter Stütze, Einschränkung und Konfidenz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bilden Sie Muster erst nach der Registerprüfung. Verlangen Sie Gegenargumente und Belege, die Schlussfolgerungen ändern würden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Übersetzen Sie die Ergebnisse in Auswirkungen auf Zielgruppe, Versprechen, Beleg, Kanal und Test – noch nicht in finale Werbetexte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Exportieren Sie das Dossier mit Datum und Verantwortlichem in das verwaltete Teamsystem.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Recherchiere diese Entscheidung: [Entscheidung]. Markt: [Markt]. Zeitraum: [Daten]. Erlaubte interne Quellen: [Umfang].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Schlage zuerst einen kurzen Plan und eine Quellenhierarchie vor. Erstelle dann Evidenzregister, Erkenntnisse, Widersprüche, fehlende Belege und Kampagnenfolgen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zitiere jede externe Tatsachenbehauptung satznah. Trenne Fakten, Quelleninterpretationen und eigene Schlüsse. Bevorzuge Primärquellen und kennzeichne Sekundärbelege.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Schreibe keine finalen Kampagnentexte. Schließe mit drei sicheren Erkenntnissen, drei riskanten Annahmen und der nächsten Rechercheaktion je Lücke.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie jede wichtige Quelle und prüfen Sie Organisation, Datum, Geografie, Stichprobe und Aussage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Unterscheiden Sie unabhängige Evidenz, Anbieterwerbung und wiederholte Sekundärquellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchen Sie Gegenbelege zur bevorzugten Strategie und halten Sie wesentliche Uneinigkeit fest.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entfernen Sie interne Informationen, die nicht in einen teilbaren Export gehören.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Markt- oder Fachexperten die Schlüsse vor dem Kreativbriefing freigeben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langer Kontext und Zitate erleichtern die Prüfung, ersetzen sie aber nicht. Breite Verbindungen können Informationen außerhalb des Kampagnenumfangs finden.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie für vertrauliche Arbeit den engsten praktikablen Connector- und Dokumentumfang.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein echtes Zitat kann falsch interpretiert sein; lesen Sie den Kontext in der Originalquelle.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Machen Sie aus Korrelation, Anekdoten oder Anbieterbehauptungen keine Zielgruppenwahrheit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Funktionen und Limits ändern sich; prüfen Sie Oberfläche und Tarif vor der Standardisierung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.anthropic.com/news/research",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Research in Claude",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Workspace connectors in Claude",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.anthropic.com/news/integrations",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Claude integrations",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Claude für Kampagnenrecherche",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wann sollte ich Claude Research nutzen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn die Entscheidung aktuelle Webbelege aus mehreren Quellen braucht. Nutzen Sie nur bereitgestellte Dateien, wenn Webmaterial unnötig oder datenschutzkritisch wäre.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann Claude Google Workspace durchsuchen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Anthropic dokumentiert Integrationen und Research mit Google Workspace. Zugriff hängt von Konto, Tarif, Einrichtung und vorhandenen Berechtigungen ab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gehört in das Ergebnis?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Entscheidung, Methode, Evidenzregister, Erkenntnisse, Widersprüche, Einschränkungen, Kampagnenfolgen, Lücken, Datum und Verantwortlicher.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann das Dossier direkt in die Produktion?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Noch nicht. Strategieverantwortliche müssen die Folgen freigeben und daraus ein fokussiertes Briefing mit zulässigen Aussagen machen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Claude kann im Web und in verbundenem Arbeitskontext recherchieren und umfangreiche Evidenz zusammenführen. Das sinnvolle Ergebnis ist kein allgemeiner Marktbericht, sondern ein Dossier für eine Kampagnenentscheidung mit sichtbaren Quellen, Unsicherheiten und Folgen.</p><p>Legen Sie zuerst fest, ob die Aufgabe das öffentliche Web, verbundene Google-Workspace-Inhalte oder nur bereitgestellte Dateien nutzen darf. Ohne diese Grenze sind Aussagen schwer prüfbar.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Ein zitiertes Kategorie-, Zielgruppen- oder Wettbewerbsdossier für eine konkrete Entscheidung erstellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Aktuelle öffentliche Belege mit einem freigegebenen internen Briefing vergleichen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Widersprüche, alte Annahmen und Lücken für Interviews oder eigene Forschung finden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Viele Quellen in ein knappes Briefing für Kreativ- oder Mediateams überführen.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Formulieren Sie zuerst die Entscheidung, etwa welche Zielgruppenspannung getestet werden soll. Ergänzen Sie Markt, Zeitraum und Ausschlüsse.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Wählen Sie den erlaubten Quellenumfang. Nutzen Sie bei Workspace-Verbindungen nur freigegebene Dokumente und Konten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Definieren Sie Evidenzstandards: Primärquellen für Unternehmensangaben, Methodik für Studien, Datum und Konfidenz.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Stellen Sie das aktuelle Briefing bereit und markieren Sie interne Überzeugungen ohne Beleg als Hypothesen.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie Claude vor der Recherche einen Plan und Quellenprioritäten vorschlagen. Entfernen Sie Zweige ohne Entscheidungsbezug.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Nutzen Sie Research für aktuelle externe Belege und priorisieren Sie Originaldokumente, Berichte und Studien.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Fordern Sie ein Evidenzregister mit Aussage, Quelle, Datum, direkter Stütze, Einschränkung und Konfidenz.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Bilden Sie Muster erst nach der Registerprüfung. Verlangen Sie Gegenargumente und Belege, die Schlussfolgerungen ändern würden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Übersetzen Sie die Ergebnisse in Auswirkungen auf Zielgruppe, Versprechen, Beleg, Kanal und Test – noch nicht in finale Werbetexte.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Exportieren Sie das Dossier mit Datum und Verantwortlichem in das verwaltete Teamsystem.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Recherchiere diese Entscheidung: [Entscheidung]. Markt: [Markt]. Zeitraum: [Daten]. Erlaubte interne Quellen: [Umfang].<br />Schlage zuerst einen kurzen Plan und eine Quellenhierarchie vor. Erstelle dann Evidenzregister, Erkenntnisse, Widersprüche, fehlende Belege und Kampagnenfolgen.<br />Zitiere jede externe Tatsachenbehauptung satznah. Trenne Fakten, Quelleninterpretationen und eigene Schlüsse. Bevorzuge Primärquellen und kennzeichne Sekundärbelege.<br />Schreibe keine finalen Kampagnentexte. Schließe mit drei sicheren Erkenntnissen, drei riskanten Annahmen und der nächsten Rechercheaktion je Lücke.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Öffnen Sie jede wichtige Quelle und prüfen Sie Organisation, Datum, Geografie, Stichprobe und Aussage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Unterscheiden Sie unabhängige Evidenz, Anbieterwerbung und wiederholte Sekundärquellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Suchen Sie Gegenbelege zur bevorzugten Strategie und halten Sie wesentliche Uneinigkeit fest.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Entfernen Sie interne Informationen, die nicht in einen teilbaren Export gehören.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Lassen Sie Markt- oder Fachexperten die Schlüsse vor dem Kreativbriefing freigeben.</li></ul><h2>Grenzen und Leitplanken</h2><p>Langer Kontext und Zitate erleichtern die Prüfung, ersetzen sie aber nicht. Breite Verbindungen können Informationen außerhalb des Kampagnenumfangs finden.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Nutzen Sie für vertrauliche Arbeit den engsten praktikablen Connector- und Dokumentumfang.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Ein echtes Zitat kann falsch interpretiert sein; lesen Sie den Kontext in der Originalquelle.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Machen Sie aus Korrelation, Anekdoten oder Anbieterbehauptungen keine Zielgruppenwahrheit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Funktionen und Limits ändern sich; prüfen Sie Oberfläche und Tarif vor der Standardisierung.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.anthropic.com/news/research\" rel=\"noopener noreferrer\" target=\"_blank\">Research in Claude</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://support.claude.com/en/articles/10166901-use-google-workspace-connectors\" rel=\"noopener noreferrer\" target=\"_blank\">Google Workspace connectors in Claude</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.anthropic.com/news/integrations\" rel=\"noopener noreferrer\" target=\"_blank\">Claude integrations</a></li></ul><h2>Häufige Fragen zu Claude für Kampagnenrecherche</h2><h3>Wann sollte ich Claude Research nutzen?</h3><p>Wenn die Entscheidung aktuelle Webbelege aus mehreren Quellen braucht. Nutzen Sie nur bereitgestellte Dateien, wenn Webmaterial unnötig oder datenschutzkritisch wäre.</p><h3>Kann Claude Google Workspace durchsuchen?</h3><p>Anthropic dokumentiert Integrationen und Research mit Google Workspace. Zugriff hängt von Konto, Tarif, Einrichtung und vorhandenen Berechtigungen ab.</p><h3>Was gehört in das Ergebnis?</h3><p>Entscheidung, Methode, Evidenzregister, Erkenntnisse, Widersprüche, Einschränkungen, Kampagnenfolgen, Lücken, Datum und Verantwortlicher.</p><h3>Kann das Dossier direkt in die Produktion?</h3><p>Noch nicht. Strategieverantwortliche müssen die Folgen freigeben und daraus ein fokussiertes Briefing mit zulässigen Aussagen machen.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:30.818Z",
+  "createdAt": "2026-08-26T00:09:37.034Z",
+  "_status": "published",
+  "sections": []
+}

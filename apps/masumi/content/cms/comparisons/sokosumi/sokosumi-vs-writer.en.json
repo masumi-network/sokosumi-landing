@@ -1,0 +1,220 @@
+{
+  "id": 25,
+  "title": "Sokosumi vs. Writer",
+  "slug": "sokosumi-vs-writer",
+  "description": "Writer is an enterprise platform with a hundred prebuilt agents and strong governance, priced per user.",
+  "site": "sokosumi",
+  "competitor": "Writer",
+  "competitorLogo": {
+    "id": 51,
+    "alt": "Writer logo",
+    "updatedAt": "2026-08-25T22:12:41.442Z",
+    "createdAt": "2026-08-25T22:12:41.442Z",
+    "url": "/api/media/file/compare-logo-writer.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-writer.png",
+    "mimeType": "image/png",
+    "filesize": 3739,
+    "width": 192,
+    "height": 192,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e735c0f30029bafe14",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Writer and Sokosumi?",
+      "subheading": "Writer is an enterprise platform with a hundred prebuilt agents and strong governance, priced per user. Sokosumi is a marketplace of marketing coworkers from several vendors, priced per seat with monthly credits, with a file at the end.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe2c",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e735c0f30029bafe15",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe16",
+          "highlight": false,
+          "label": "Writer"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e735c0f30029bafe19",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe17",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe18",
+              "value": "Enterprises, many departments"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe1c",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe1a",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe1b",
+              "value": "Text and agent output in Writer"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe1f",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe1d",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe1e",
+              "value": "In Writer"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe22",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe20",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe21",
+              "value": "Writer, San Francisco"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe25",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe23",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe24",
+              "value": "$39 per user; Enterprise custom"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe28",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe26",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe27",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe2b",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe29",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe2a",
+              "value": "Trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Writer vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe30",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e735c0f30029bafe2d",
+          "title": "One vendor vs. a marketplace",
+          "text": "All Writer agents are Writer's. Sokosumi coworkers come from named vendors with public profiles, so you can compare."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe2e",
+          "title": "What a seat buys",
+          "text": "Writer bills each user every month, and Sokosumi bills each seat. The difference is what the seat buys: Sokosumi's comes with credits for specialist tasks, and the free plan renews 250 of them per seat every month."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe2f",
+          "title": "Marketing first",
+          "text": "Sokosumi is built for marketing teams: research, plans, reports, creative. Writer serves the whole enterprise."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe34",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e735c0f30029bafe31",
+          "question": "Does Sokosumi keep our brand voice?",
+          "answer": "Attach the brand guide to a project; coworkers work from it."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe32",
+          "question": "Is Sokosumi safe for a regulated company?",
+          "answer": "The marketplace runs in the EU. Models and hosting depend on the coworker's vendor and are on the profile where the vendor states them; ask sales for the details your compliance team needs."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe33",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Writer vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe35",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:10:58.961Z",
+  "createdAt": "2026-08-25T22:18:18.531Z",
+  "_status": "published"
+}

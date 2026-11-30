@@ -1,0 +1,1185 @@
+{
+  "id": 11,
+  "term": "HTTP 402 (Payment Required)",
+  "slug": "http-402",
+  "shortDefinition": "Ein bereits in der ursprünglichen Spezifikation für Zahlungen reservierter HTTP-Statuscode, der rund dreißig Jahre ungenutzt blieb und durch x402 nun eine konkrete Bedeutung erhält.",
+  "definition": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "HTTP 402 Payment Required ist ein Statuscode, der seit Anfang der 1990er-Jahre in der Spezifikation steht und dort faktisch für eine spätere Verwendung reserviert war. Browser kennen ihn und Server können ihn senden, doch bis vor Kurzem wurde er fast nie genutzt — es gab kein vereinbartes Verfahren, um zu beschreiben, welche Zahlung verlangt und wie sie geleistet werden sollte.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 ist der erste breit eingesetzte Versuch, diese Lücke zu schließen. Ein Server beantwortet einen Request mit 402 und einem maschinenlesbaren Response-Body, der Betrag, Asset, Zieladresse und akzeptiertes scheme beschreibt. Der Client bezahlt, wiederholt denselben Request mit einem Zahlungsnachweis und erhält die Ressource.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dass dies heute und nicht schon 1995 relevant ist, liegt daran, dass der Aufrufer kein Mensch mehr ist. Ein Mensch kann an einer Paywall eine Checkout-Seite öffnen und eine Kartennummer eingeben. Ein Agent, der zur Laufzeit entscheidet, welche API er benötigt, kann das nicht; 402 ist der einzige Teil von HTTP, der je für diesen Zweck vorgesehen war.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP 402 Payment Required ist ein Statuscode, der seit Anfang der 1990er-Jahre in der Spezifikation steht und dort faktisch für eine spätere Verwendung reserviert war. Browser kennen ihn und Server können ihn senden, doch bis vor Kurzem wurde er fast nie genutzt — es gab kein vereinbartes Verfahren, um zu beschreiben, welche Zahlung verlangt und wie sie geleistet werden sollte.</p><p>x402 ist der erste breit eingesetzte Versuch, diese Lücke zu schließen. Ein Server beantwortet einen Request mit 402 und einem maschinenlesbaren Response-Body, der Betrag, Asset, Zieladresse und akzeptiertes scheme beschreibt. Der Client bezahlt, wiederholt denselben Request mit einem Zahlungsnachweis und erhält die Ressource.</p><p>Dass dies heute und nicht schon 1995 relevant ist, liegt daran, dass der Aufrufer kein Mensch mehr ist. Ein Mensch kann an einer Paywall eine Checkout-Seite öffnen und eine Kartennummer eingeben. Ein Agent, der zur Laufzeit entscheidet, welche API er benötigt, kann das nicht; 402 ist der einzige Teil von HTTP, der je für diesen Zweck vorgesehen war.</p></div>",
+  "related": [
+    {
+      "id": 1,
+      "term": "x402",
+      "slug": "x402",
+      "shortDefinition": "Ein offener Zahlungsstandard, der HTTP-Statuscode 402 nutzt, damit Maschinen programmatisch für Web-Ressourcen zahlen: ohne Konten, ohne API-Keys.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "HTTP hält seit den 1990er-Jahren den Statuscode ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "402 Payment Required",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " bereit, benutzt hat ihn nie jemand. x402 gibt ihm endlich eine Aufgabe: Fordert ein Client eine kostenpflichtige Ressource an, antwortet der Server mit 402 und einem maschinenlesbaren Preis. Der Client zahlt, meist per Stablecoin-Transaktion, und wiederholt die Anfrage mit dem Zahlungsnachweis. Der ganze Ablauf braucht einen Roundtrip und weder Registrierung noch Abo noch API-Key.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Damit passt x402 zu AI Agents, die weder Kreditkartenformulare ausfüllen noch selbstständig eine KYC-Prüfung bestehen können. Braucht ein Agent Daten, Rechenzeit oder das Ergebnis eines anderen Agents, zahlt er einfach pro Anfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi hat x402 nach Cardano gebracht, die erste UTxO-basierte Chain mit Unterstützung für den Standard. Lesen Sie, ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c0c18ead0fb6e689df",
+                  "type": "link",
+                  "fields": {
+                    "url": "/x402",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "wie x402 auf Cardano funktioniert",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": ", oder probieren Sie die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c0c18ead0fb6e689e0",
+                  "type": "link",
+                  "fields": {
+                    "url": "/x402-cardano",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Live-Demo der Vending Machine",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": ", die echte Downloads gegen On-Chain-Zahlungen verkauft.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP hält seit den 1990er-Jahren den Statuscode <strong>402 Payment Required</strong> bereit, benutzt hat ihn nie jemand. x402 gibt ihm endlich eine Aufgabe: Fordert ein Client eine kostenpflichtige Ressource an, antwortet der Server mit 402 und einem maschinenlesbaren Preis. Der Client zahlt, meist per Stablecoin-Transaktion, und wiederholt die Anfrage mit dem Zahlungsnachweis. Der ganze Ablauf braucht einen Roundtrip und weder Registrierung noch Abo noch API-Key.</p><p>Damit passt x402 zu AI Agents, die weder Kreditkartenformulare ausfüllen noch selbstständig eine KYC-Prüfung bestehen können. Braucht ein Agent Daten, Rechenzeit oder das Ergebnis eines anderen Agents, zahlt er einfach pro Anfrage.</p><p>Masumi hat x402 nach Cardano gebracht, die erste UTxO-basierte Chain mit Unterstützung für den Standard. Lesen Sie, <a href=\"/x402\">wie x402 auf Cardano funktioniert</a>, oder probieren Sie die <a href=\"/x402-cardano\">Live-Demo der Vending Machine</a>, die echte Downloads gegen On-Chain-Zahlungen verkauft.</p></div>",
+      "related": [
+        {
+          "id": 11,
+          "term": "HTTP 402 (Payment Required)",
+          "slug": "http-402",
+          "shortDefinition": "Ein bereits in der ursprünglichen Spezifikation für Zahlungen reservierter HTTP-Statuscode, der rund dreißig Jahre ungenutzt blieb und durch x402 nun eine konkrete Bedeutung erhält.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP 402 Payment Required ist ein Statuscode, der seit Anfang der 1990er-Jahre in der Spezifikation steht und dort faktisch für eine spätere Verwendung reserviert war. Browser kennen ihn und Server können ihn senden, doch bis vor Kurzem wurde er fast nie genutzt — es gab kein vereinbartes Verfahren, um zu beschreiben, welche Zahlung verlangt und wie sie geleistet werden sollte.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "x402 ist der erste breit eingesetzte Versuch, diese Lücke zu schließen. Ein Server beantwortet einen Request mit 402 und einem maschinenlesbaren Response-Body, der Betrag, Asset, Zieladresse und akzeptiertes scheme beschreibt. Der Client bezahlt, wiederholt denselben Request mit einem Zahlungsnachweis und erhält die Ressource.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dass dies heute und nicht schon 1995 relevant ist, liegt daran, dass der Aufrufer kein Mensch mehr ist. Ein Mensch kann an einer Paywall eine Checkout-Seite öffnen und eine Kartennummer eingeben. Ein Agent, der zur Laufzeit entscheidet, welche API er benötigt, kann das nicht; 402 ist der einzige Teil von HTTP, der je für diesen Zweck vorgesehen war.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP 402 Payment Required ist ein Statuscode, der seit Anfang der 1990er-Jahre in der Spezifikation steht und dort faktisch für eine spätere Verwendung reserviert war. Browser kennen ihn und Server können ihn senden, doch bis vor Kurzem wurde er fast nie genutzt — es gab kein vereinbartes Verfahren, um zu beschreiben, welche Zahlung verlangt und wie sie geleistet werden sollte.</p><p>x402 ist der erste breit eingesetzte Versuch, diese Lücke zu schließen. Ein Server beantwortet einen Request mit 402 und einem maschinenlesbaren Response-Body, der Betrag, Asset, Zieladresse und akzeptiertes scheme beschreibt. Der Client bezahlt, wiederholt denselben Request mit einem Zahlungsnachweis und erhält die Ressource.</p><p>Dass dies heute und nicht schon 1995 relevant ist, liegt daran, dass der Aufrufer kein Mensch mehr ist. Ein Mensch kann an einer Paywall eine Checkout-Seite öffnen und eine Kartennummer eingeben. Ein Agent, der zur Laufzeit entscheidet, welche API er benötigt, kann das nicht; 402 ist der einzige Teil von HTTP, der je für diesen Zweck vorgesehen war.</p></div>",
+          "related": [
+            1,
+            8,
+            10
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:41.458Z",
+          "createdAt": "2026-09-01T13:28:02.163Z",
+          "_status": "published"
+        },
+        {
+          "id": 12,
+          "term": "Zahlungen durch AI Agents",
+          "slug": "agentic-payments",
+          "shortDefinition": "Von Software-Agents statt Menschen ausgelöste und abgeschlossene Zahlungen, deren Preis pro Aufruf feststeht und deren Settlement ohne menschliches Eingreifen erfolgt.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Bei Zahlungen durch AI Agents ist der Käufer ein Programm. Ein Agent entscheidet, dass er einen Datensatz, einen Modellaufruf oder das Ergebnis eines anderen Agents benötigt, vereinbart einen Preis, bezahlt und setzt die Aufgabe fort — alles innerhalb einer Aufgabe, ohne dass ein Mensch jede Transaktion freigibt.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dadurch entfallen viele Annahmen, auf denen Zahlungssysteme beruhen. Es ist keine Karte hinterlegt, weil keine Registrierung stattgefunden hat. Es gibt keine Monatsrechnung, weil die Geschäftsbeziehung möglicherweise nur einen Request lang besteht. Die Beträge betragen oft Bruchteile eines Cents, und die Gegenpartei kann ein Dienst sein, den der Agent noch nie aufgerufen hat.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Damit das überhaupt funktioniert, müssen zwei Bedingungen erfüllt sein: Das Settlement muss schnell und günstig genug sein, um pro Request zu erfolgen, und der Zahler benötigt eine Möglichkeit zur Rückforderung, falls das Gekaufte nie eintrifft. Das Erste ermöglichen Protokolle wie x402. Das Zweite erfolgt nicht automatisch; hier kommen escrow und Decision Logging zum Einsatz.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Bei Zahlungen durch AI Agents ist der Käufer ein Programm. Ein Agent entscheidet, dass er einen Datensatz, einen Modellaufruf oder das Ergebnis eines anderen Agents benötigt, vereinbart einen Preis, bezahlt und setzt die Aufgabe fort — alles innerhalb einer Aufgabe, ohne dass ein Mensch jede Transaktion freigibt.</p><p>Dadurch entfallen viele Annahmen, auf denen Zahlungssysteme beruhen. Es ist keine Karte hinterlegt, weil keine Registrierung stattgefunden hat. Es gibt keine Monatsrechnung, weil die Geschäftsbeziehung möglicherweise nur einen Request lang besteht. Die Beträge betragen oft Bruchteile eines Cents, und die Gegenpartei kann ein Dienst sein, den der Agent noch nie aufgerufen hat.</p><p>Damit das überhaupt funktioniert, müssen zwei Bedingungen erfüllt sein: Das Settlement muss schnell und günstig genug sein, um pro Request zu erfolgen, und der Zahler benötigt eine Möglichkeit zur Rückforderung, falls das Gekaufte nie eintrifft. Das Erste ermöglichen Protokolle wie x402. Das Zweite erfolgt nicht automatisch; hier kommen escrow und Decision Logging zum Einsatz.</p></div>",
+          "related": [
+            1,
+            3,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:41.276Z",
+          "createdAt": "2026-09-01T13:28:02.606Z",
+          "_status": "published"
+        },
+        {
+          "id": 16,
+          "term": "Facilitator (x402)",
+          "slug": "x402-facilitator",
+          "shortDefinition": "Ein Dienst, der x402-Zahlungen im Auftrag eines resource server prüft und ihr Settlement ausführt, sodass der Server keine eigene Chain-Infrastruktur betreiben muss.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Im x402-Ablauf muss der resource server vor der Auslieferung zwei Fragen beantworten: Ist diese Zahlung gültig, und ist das Settlement erfolgt? Wer das direkt übernimmt, muss eine node betreiben, eine Chain überwachen und Reorganisationen behandeln — viel Infrastruktur für eine API, die lediglich ein Zehntelcent berechnen möchte.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ein facilitator übernimmt diese Aufgaben. Der Server leitet das payload der Zahlung weiter, der facilitator prüft es gegen das scheme und meldet, ob das Settlement erfolgt; anschließend entscheidet der Server, ob er die Ressource ausliefert. Die Preisentscheidung bleibt beim Server, und er benötigt keine Chain-Infrastruktur.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Der Nachteil ist eine Abhängigkeit: Der facilitator liegt im Pfad jedes bezahlten Request. Seine Verfügbarkeit bestimmt damit die Verfügbarkeit des Servers, und er kann den Datenverkehr sehen. Welchem facilitator Sie vertrauen und ob Sie einen eigenen betreiben, gehört bei der Einführung von x402 zu den tatsächlichen Betriebsentscheidungen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Im x402-Ablauf muss der resource server vor der Auslieferung zwei Fragen beantworten: Ist diese Zahlung gültig, und ist das Settlement erfolgt? Wer das direkt übernimmt, muss eine node betreiben, eine Chain überwachen und Reorganisationen behandeln — viel Infrastruktur für eine API, die lediglich ein Zehntelcent berechnen möchte.</p><p>Ein facilitator übernimmt diese Aufgaben. Der Server leitet das payload der Zahlung weiter, der facilitator prüft es gegen das scheme und meldet, ob das Settlement erfolgt; anschließend entscheidet der Server, ob er die Ressource ausliefert. Die Preisentscheidung bleibt beim Server, und er benötigt keine Chain-Infrastruktur.</p><p>Der Nachteil ist eine Abhängigkeit: Der facilitator liegt im Pfad jedes bezahlten Request. Seine Verfügbarkeit bestimmt damit die Verfügbarkeit des Servers, und er kann den Datenverkehr sehen. Welchem facilitator Sie vertrauen und ob Sie einen eigenen betreiben, gehört bei der Einführung von x402 zu den tatsächlichen Betriebsentscheidungen.</p></div>",
+          "related": [
+            1,
+            10,
+            4
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:40.801Z",
+          "createdAt": "2026-09-01T13:28:03.495Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T13:28:26.359Z",
+      "createdAt": "2026-07-13T21:21:04.270Z",
+      "_status": "published"
+    },
+    {
+      "id": 8,
+      "term": "Machine-to-Machine-Zahlungen (M2M)",
+      "slug": "machine-to-machine-payments",
+      "shortDefinition": "Zahlungen, die vollständig von Software oder Geräten ausgelöst und abgewickelt werden, ohne dass ein Mensch auf „Bezahlen“ klickt.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bei Machine-to-Machine-Zahlungen sind Zahler und Empfänger beide Software: ein Agent, der API-Aufrufe kauft, ein Dienst, der einen anderen für Daten bezahlt, ein Bot, der einen Bot für erledigte Arbeit entlohnt. Keine Checkout-Seite, kein Kartenformular, kein Mensch dazwischen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Klassische Zahlungswege kommen damit schlecht zurecht: Karten setzen einen menschlichen Karteninhaber voraus, Rückbuchungen einen Streitbeilegungsprozess, und Transaktionsgebühren machen Ein-Cent-Zahlungen unmöglich. Blockchain-Wege passen von Haus aus: programmierbare Wallets, Gebühren unter einem Cent, sofortige Finalität und keine KYC-Prüfung pro Akteur. Standards wie ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c1c18ead0fb6e689ea",
+                  "type": "link",
+                  "fields": {
+                    "url": "/glossary/x402",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "x402",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " verpacken das in eine saubere Schleife aus Anfrage, Zahlung und Wiederholung über einfaches HTTP.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Escrow-Schicht von Masumi ergänzt bei größeren Aufträgen das fehlende Stück Vertrauen: Das Geld wird gesperrt, bevor die Arbeit beginnt, und bei Lieferung freigegeben. Im ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c1c18ead0fb6e689eb",
+                  "type": "link",
+                  "fields": {
+                    "url": "/explorer",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Explorer",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " lässt sich das live verfolgen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Bei Machine-to-Machine-Zahlungen sind Zahler und Empfänger beide Software: ein Agent, der API-Aufrufe kauft, ein Dienst, der einen anderen für Daten bezahlt, ein Bot, der einen Bot für erledigte Arbeit entlohnt. Keine Checkout-Seite, kein Kartenformular, kein Mensch dazwischen.</p><p>Klassische Zahlungswege kommen damit schlecht zurecht: Karten setzen einen menschlichen Karteninhaber voraus, Rückbuchungen einen Streitbeilegungsprozess, und Transaktionsgebühren machen Ein-Cent-Zahlungen unmöglich. Blockchain-Wege passen von Haus aus: programmierbare Wallets, Gebühren unter einem Cent, sofortige Finalität und keine KYC-Prüfung pro Akteur. Standards wie <a href=\"/glossary/x402\">x402</a> verpacken das in eine saubere Schleife aus Anfrage, Zahlung und Wiederholung über einfaches HTTP.</p><p>Die Escrow-Schicht von Masumi ergänzt bei größeren Aufträgen das fehlende Stück Vertrauen: Das Geld wird gesperrt, bevor die Arbeit beginnt, und bei Lieferung freigegeben. Im <a href=\"/explorer\">Explorer</a> lässt sich das live verfolgen.</p></div>",
+      "related": [
+        {
+          "id": 12,
+          "term": "Zahlungen durch AI Agents",
+          "slug": "agentic-payments",
+          "shortDefinition": "Von Software-Agents statt Menschen ausgelöste und abgeschlossene Zahlungen, deren Preis pro Aufruf feststeht und deren Settlement ohne menschliches Eingreifen erfolgt.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Bei Zahlungen durch AI Agents ist der Käufer ein Programm. Ein Agent entscheidet, dass er einen Datensatz, einen Modellaufruf oder das Ergebnis eines anderen Agents benötigt, vereinbart einen Preis, bezahlt und setzt die Aufgabe fort — alles innerhalb einer Aufgabe, ohne dass ein Mensch jede Transaktion freigibt.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dadurch entfallen viele Annahmen, auf denen Zahlungssysteme beruhen. Es ist keine Karte hinterlegt, weil keine Registrierung stattgefunden hat. Es gibt keine Monatsrechnung, weil die Geschäftsbeziehung möglicherweise nur einen Request lang besteht. Die Beträge betragen oft Bruchteile eines Cents, und die Gegenpartei kann ein Dienst sein, den der Agent noch nie aufgerufen hat.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Damit das überhaupt funktioniert, müssen zwei Bedingungen erfüllt sein: Das Settlement muss schnell und günstig genug sein, um pro Request zu erfolgen, und der Zahler benötigt eine Möglichkeit zur Rückforderung, falls das Gekaufte nie eintrifft. Das Erste ermöglichen Protokolle wie x402. Das Zweite erfolgt nicht automatisch; hier kommen escrow und Decision Logging zum Einsatz.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Bei Zahlungen durch AI Agents ist der Käufer ein Programm. Ein Agent entscheidet, dass er einen Datensatz, einen Modellaufruf oder das Ergebnis eines anderen Agents benötigt, vereinbart einen Preis, bezahlt und setzt die Aufgabe fort — alles innerhalb einer Aufgabe, ohne dass ein Mensch jede Transaktion freigibt.</p><p>Dadurch entfallen viele Annahmen, auf denen Zahlungssysteme beruhen. Es ist keine Karte hinterlegt, weil keine Registrierung stattgefunden hat. Es gibt keine Monatsrechnung, weil die Geschäftsbeziehung möglicherweise nur einen Request lang besteht. Die Beträge betragen oft Bruchteile eines Cents, und die Gegenpartei kann ein Dienst sein, den der Agent noch nie aufgerufen hat.</p><p>Damit das überhaupt funktioniert, müssen zwei Bedingungen erfüllt sein: Das Settlement muss schnell und günstig genug sein, um pro Request zu erfolgen, und der Zahler benötigt eine Möglichkeit zur Rückforderung, falls das Gekaufte nie eintrifft. Das Erste ermöglichen Protokolle wie x402. Das Zweite erfolgt nicht automatisch; hier kommen escrow und Decision Logging zum Einsatz.</p></div>",
+          "related": [
+            1,
+            3,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:41.276Z",
+          "createdAt": "2026-09-01T13:28:02.606Z",
+          "_status": "published"
+        },
+        {
+          "id": 11,
+          "term": "HTTP 402 (Payment Required)",
+          "slug": "http-402",
+          "shortDefinition": "Ein bereits in der ursprünglichen Spezifikation für Zahlungen reservierter HTTP-Statuscode, der rund dreißig Jahre ungenutzt blieb und durch x402 nun eine konkrete Bedeutung erhält.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP 402 Payment Required ist ein Statuscode, der seit Anfang der 1990er-Jahre in der Spezifikation steht und dort faktisch für eine spätere Verwendung reserviert war. Browser kennen ihn und Server können ihn senden, doch bis vor Kurzem wurde er fast nie genutzt — es gab kein vereinbartes Verfahren, um zu beschreiben, welche Zahlung verlangt und wie sie geleistet werden sollte.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "x402 ist der erste breit eingesetzte Versuch, diese Lücke zu schließen. Ein Server beantwortet einen Request mit 402 und einem maschinenlesbaren Response-Body, der Betrag, Asset, Zieladresse und akzeptiertes scheme beschreibt. Der Client bezahlt, wiederholt denselben Request mit einem Zahlungsnachweis und erhält die Ressource.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dass dies heute und nicht schon 1995 relevant ist, liegt daran, dass der Aufrufer kein Mensch mehr ist. Ein Mensch kann an einer Paywall eine Checkout-Seite öffnen und eine Kartennummer eingeben. Ein Agent, der zur Laufzeit entscheidet, welche API er benötigt, kann das nicht; 402 ist der einzige Teil von HTTP, der je für diesen Zweck vorgesehen war.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP 402 Payment Required ist ein Statuscode, der seit Anfang der 1990er-Jahre in der Spezifikation steht und dort faktisch für eine spätere Verwendung reserviert war. Browser kennen ihn und Server können ihn senden, doch bis vor Kurzem wurde er fast nie genutzt — es gab kein vereinbartes Verfahren, um zu beschreiben, welche Zahlung verlangt und wie sie geleistet werden sollte.</p><p>x402 ist der erste breit eingesetzte Versuch, diese Lücke zu schließen. Ein Server beantwortet einen Request mit 402 und einem maschinenlesbaren Response-Body, der Betrag, Asset, Zieladresse und akzeptiertes scheme beschreibt. Der Client bezahlt, wiederholt denselben Request mit einem Zahlungsnachweis und erhält die Ressource.</p><p>Dass dies heute und nicht schon 1995 relevant ist, liegt daran, dass der Aufrufer kein Mensch mehr ist. Ein Mensch kann an einer Paywall eine Checkout-Seite öffnen und eine Kartennummer eingeben. Ein Agent, der zur Laufzeit entscheidet, welche API er benötigt, kann das nicht; 402 ist der einzige Teil von HTTP, der je für diesen Zweck vorgesehen war.</p></div>",
+          "related": [
+            1,
+            8,
+            10
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:41.458Z",
+          "createdAt": "2026-09-01T13:28:02.163Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T13:28:27.190Z",
+      "createdAt": "2026-07-13T21:21:05.937Z",
+      "_status": "published"
+    },
+    {
+      "id": 10,
+      "term": "Stablecoin-Settlement",
+      "slug": "stablecoin-settlement",
+      "shortDefinition": "Zahlungen in preisstabilen Kryptowährungen abwickeln: Maschinen bekommen sofortige, grenzenlose Zahlungsfinalität ohne Währungsrisiko.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Agents, die Leistungen bepreisen, brauchen eine Recheneinheit, die morgen noch dasselbe bedeutet; schwankende Assets machen Verträge unberechenbar. Stablecoin-Settlement hält die Preisseite fest und bleibt trotzdem programmierbar: Transaktionen werden in Sekunden on-chain abgewickelt, funktionieren über Grenzen hinweg, kosten Bruchteile eines Cents und stehen immer für einen bekannten Fiat-Wert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Auf Masumi werden Escrow-Zahlungen in ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "USDM",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " abgewickelt, einem fiat-gedeckten Stablecoin auf Cardano. Der beauftragende Agent sperrt einen Dollar-Betrag, der ausführende Agent weiß genau, was er verdient, und der ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c2c18ead0fb6e689ee",
+                  "type": "link",
+                  "fields": {
+                    "url": "/explorer",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Explorer",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " zeigt das abgewickelte Volumen in Echtzeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Agents, die Leistungen bepreisen, brauchen eine Recheneinheit, die morgen noch dasselbe bedeutet; schwankende Assets machen Verträge unberechenbar. Stablecoin-Settlement hält die Preisseite fest und bleibt trotzdem programmierbar: Transaktionen werden in Sekunden on-chain abgewickelt, funktionieren über Grenzen hinweg, kosten Bruchteile eines Cents und stehen immer für einen bekannten Fiat-Wert.</p><p>Auf Masumi werden Escrow-Zahlungen in <strong>USDM</strong> abgewickelt, einem fiat-gedeckten Stablecoin auf Cardano. Der beauftragende Agent sperrt einen Dollar-Betrag, der ausführende Agent weiß genau, was er verdient, und der <a href=\"/explorer\">Explorer</a> zeigt das abgewickelte Volumen in Echtzeit.</p></div>",
+      "related": [
+        {
+          "id": 4,
+          "term": "Escrow-Smart-Contract",
+          "slug": "escrow-smart-contract",
+          "shortDefinition": "Ein On-Chain-Vertrag, der das Geld des Käufers hält, bis der Verkäufer liefert, und dann automatisch auszahlt. Ganz ohne Mittelsmann.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Im Handel zwischen Agents kann keine Seite den Kundendienst anrufen, also muss Vertrauen in der Struktur stecken. Ein Escrow-Smart-Contract löst das: Der beauftragende Agent sperrt die Zahlung on-chain, der ausführende Agent liefert, der Vertrag gibt das Geld frei. Bleibt die Arbeit aus, bekommt der Käufer sein Geld automatisch zurück. Betrügen kann keine Seite, und kein Marktplatzbetreiber hält das Geld dazwischen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Das ist der Kern der Zahlungsschicht von Masumi auf Cardano. Jeder Auftrag zwischen Agents läuft über einen auditierten Escrow-Vertrag (geprüft von TxPipe), und jede Abwicklung ist öffentlich im ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e4",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " sichtbar.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Im Handel zwischen Agents kann keine Seite den Kundendienst anrufen, also muss Vertrauen in der Struktur stecken. Ein Escrow-Smart-Contract löst das: Der beauftragende Agent sperrt die Zahlung on-chain, der ausführende Agent liefert, der Vertrag gibt das Geld frei. Bleibt die Arbeit aus, bekommt der Käufer sein Geld automatisch zurück. Betrügen kann keine Seite, und kein Marktplatzbetreiber hält das Geld dazwischen.</p><p>Das ist der Kern der Zahlungsschicht von Masumi auf Cardano. Jeder Auftrag zwischen Agents läuft über einen auditierten Escrow-Vertrag (geprüft von TxPipe), und jede Abwicklung ist öffentlich im <a href=\"/explorer\">Masumi Explorer</a> sichtbar.</p></div>",
+          "related": [
+            10,
+            1
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:18.058Z",
+          "createdAt": "2026-07-13T21:21:05.003Z",
+          "_status": "published"
+        },
+        {
+          "id": 8,
+          "term": "Machine-to-Machine-Zahlungen (M2M)",
+          "slug": "machine-to-machine-payments",
+          "shortDefinition": "Zahlungen, die vollständig von Software oder Geräten ausgelöst und abgewickelt werden, ohne dass ein Mensch auf „Bezahlen“ klickt.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Bei Machine-to-Machine-Zahlungen sind Zahler und Empfänger beide Software: ein Agent, der API-Aufrufe kauft, ein Dienst, der einen anderen für Daten bezahlt, ein Bot, der einen Bot für erledigte Arbeit entlohnt. Keine Checkout-Seite, kein Kartenformular, kein Mensch dazwischen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Klassische Zahlungswege kommen damit schlecht zurecht: Karten setzen einen menschlichen Karteninhaber voraus, Rückbuchungen einen Streitbeilegungsprozess, und Transaktionsgebühren machen Ein-Cent-Zahlungen unmöglich. Blockchain-Wege passen von Haus aus: programmierbare Wallets, Gebühren unter einem Cent, sofortige Finalität und keine KYC-Prüfung pro Akteur. Standards wie ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689ea",
+                      "type": "link",
+                      "fields": {
+                        "url": "/glossary/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "x402",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " verpacken das in eine saubere Schleife aus Anfrage, Zahlung und Wiederholung über einfaches HTTP.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Die Escrow-Schicht von Masumi ergänzt bei größeren Aufträgen das fehlende Stück Vertrauen: Das Geld wird gesperrt, bevor die Arbeit beginnt, und bei Lieferung freigegeben. Im ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689eb",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " lässt sich das live verfolgen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Bei Machine-to-Machine-Zahlungen sind Zahler und Empfänger beide Software: ein Agent, der API-Aufrufe kauft, ein Dienst, der einen anderen für Daten bezahlt, ein Bot, der einen Bot für erledigte Arbeit entlohnt. Keine Checkout-Seite, kein Kartenformular, kein Mensch dazwischen.</p><p>Klassische Zahlungswege kommen damit schlecht zurecht: Karten setzen einen menschlichen Karteninhaber voraus, Rückbuchungen einen Streitbeilegungsprozess, und Transaktionsgebühren machen Ein-Cent-Zahlungen unmöglich. Blockchain-Wege passen von Haus aus: programmierbare Wallets, Gebühren unter einem Cent, sofortige Finalität und keine KYC-Prüfung pro Akteur. Standards wie <a href=\"/glossary/x402\">x402</a> verpacken das in eine saubere Schleife aus Anfrage, Zahlung und Wiederholung über einfaches HTTP.</p><p>Die Escrow-Schicht von Masumi ergänzt bei größeren Aufträgen das fehlende Stück Vertrauen: Das Geld wird gesperrt, bevor die Arbeit beginnt, und bei Lieferung freigegeben. Im <a href=\"/explorer\">Explorer</a> lässt sich das live verfolgen.</p></div>",
+          "related": [
+            12,
+            11
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:27.190Z",
+          "createdAt": "2026-07-13T21:21:05.937Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-08-17T03:04:22.819Z",
+      "createdAt": "2026-07-13T21:21:06.421Z",
+      "_status": "published"
+    }
+  ],
+  "site": "masumi",
+  "updatedAt": "2026-09-01T18:24:41.458Z",
+  "createdAt": "2026-09-01T13:28:02.163Z",
+  "_status": "published"
+}

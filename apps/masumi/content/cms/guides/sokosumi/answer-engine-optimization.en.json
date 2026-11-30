@@ -1,0 +1,1559 @@
+{
+  "id": 21,
+  "title": "Answer engine optimization (AEO): Google's own guidance",
+  "slug": "answer-engine-optimization",
+  "description": "Google explains how its AI search features work and which site controls apply. What the documentation says, and what each crawler token does.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 202,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "\"Answer engine optimization\" and \"generative engine optimization\" are sold as new disciplines with new techniques. Google publishes documentation on this, and it is unusually blunt: there is no separate lever. That does not make the work pointless; it makes it ordinary, and ordinary work can be checked.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The confusion that costs teams real visibility is not about content style. It is about crawler tokens: which switch governs which surface. Several of them do the opposite of what their name suggests.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What the sources say",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quoted from Google's and the model providers' own documentation.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "There is no special optimization.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Google: \"There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eligibility is ordinary search eligibility.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " \"To be eligible to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "No AI-specific files or markup.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " \"You don't need to create new machine readable files, AI text files, or markup to appear in these features. There's also no special schema.org structured data that you need to add.\" Google's optimization guide says it ignores llms.txt entirely, so the file neither harms nor helps.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google names the tactics that do not work:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " breaking content into tiny pieces for AI, writing in a specific way just for generative AI search, and building inauthentic mentions across the web.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "`nosnippet` is the real off switch for answer inclusion.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " It stops the text snippet *and* \"will also prevent the content from being used as a direct input for AI Overviews and AI Mode.\" ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "max-snippet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " limits how much may be used; ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "data-nosnippet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " scopes it to specific elements.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google-Extended does not remove you from AI answers.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " It governs whether crawled content trains future Gemini models, and Google states it \"does not impact a site's inclusion in Google Search nor is it used as a ranking signal.\" It has no separate user-agent string and exists only as a robots.txt token.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "OpenAI's tokens are independent.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "OAI-SearchBot",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " surfaces sites in ChatGPT search; ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "GPTBot",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " feeds foundation models; ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "ChatGPT-User",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " is user-triggered. OpenAI states a site can allow OAI-SearchBot to appear in search while disallowing GPTBot.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Perplexity's user fetches ignore robots.txt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "PerplexityBot",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " respects robots.txt and is not used for foundation-model training, but ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Perplexity-User",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " is user-triggered and \"generally ignores robots.txt rules.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Structured data still earns nothing by itself.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " \"Google does not guarantee that your structured data will show up in search results, even if your page is marked up correctly.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to run it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What is left, once the invented techniques are removed, is a short and unglamorous list.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Confirm the page is indexed and snippet-eligible. That is the stated entry condition, and it is the one most often broken by an inherited ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "noindex",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " or an over-broad robots rule.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Audit your snippet directives before writing any content. A ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "nosnippet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " or a tight ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "max-snippet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " anywhere on a template silently excludes those pages from AI Overviews and AI Mode.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Decide the crawler policy per surface, in writing: search inclusion, model training, and user-triggered fetches are three separate decisions with three separate tokens.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Write the page for a reader who needs the answer, and keep the answer on the page rather than behind an interaction. Google's own priorities list unique, non-commodity content, page experience, and technical requirements.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Use structured data where it maps to a real rich result, and make sure it matches visible content. Do not add it expecting an AI-answer effect.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "For commerce and local, keep Merchant Center feeds and Google Business Profiles current. Google names these as inputs that surface products and services in AI responses.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Re-check after any migration or CMS change. Snippet directives and robots rules are exactly the settings that get restored to a default nobody chose.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to measure it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Measure the surfaces the platforms report on, and be honest that the click is often not there to count.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI-feature impressions from Search Console's generative AI performance report, by page.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Citations and Citation Share from Bing Webmaster Tools, which is the only query-level share metric published by a platform.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Indexed and snippet-eligible coverage as a hygiene metric: the entry condition, tracked as a number.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Visit quality rather than raw clicks. Google's own guidance on succeeding in AI search names this shift explicitly.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Branded search and direct traffic, where exposure without a click tends to land.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where teams get this wrong",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Buying an llms.txt implementation for Google visibility. Google says it ignores the file.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Blocking Google-Extended believing it removes you from AI Overviews. It governs Gemini training and explicitly does not affect Search inclusion.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Shipping a ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "nosnippet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " for brand-safety reasons without realising it also removes the page from AI Overviews and AI Mode.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Chopping pages into fragments \"so AI can parse them\", a tactic Google names as ineffective.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Assuming a robots.txt block stops Perplexity entirely; user-triggered fetches generally ignore it.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Buying mentions to look authoritative. Google names inauthentic mentions as a tactic that does not work.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.google.com/search/docs/appearance/ai-features",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI features and your website — Google Search Central",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Optimizing your website for generative AI features on Google Search",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Robots meta tag, data-nosnippet, and X-Robots-Tag specifications — Google",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "List of Google's common crawlers",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.openai.com/api/docs/bots",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Overview of OpenAI crawlers",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Perplexity crawlers",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Read next",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI brand monitoring: what Google and Bing report",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-media-relations",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI in media relations: what newsrooms forbid",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-crisis-communications",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI in crisis communications: the rules that bind",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Answer engine optimization: common questions",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Is AEO different from SEO?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Per Google's documentation, not in terms of levers: eligibility for AI Overviews and AI Mode is ordinary indexing plus snippet eligibility, with no additional requirements and no special markup. What changes is measurement, because a cited answer often produces no click.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Should we publish an llms.txt file?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google states it ignores llms.txt and that the file neither harms nor helps visibility or rankings in Google Search. Other engines may differ, but do not expect a Google effect.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How do we stop our content appearing in AI answers?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "On Google, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "nosnippet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " prevents content being used as a direct input for AI Overviews and AI Mode, and there is a separate Search generative AI control. Blocking Google-Extended is not the switch; it governs Gemini training only.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Does structured data help us get cited?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google states there is no special schema.org markup for generative AI features and that structured data is not required for them. It remains worth adding where it maps to a rich result and matches visible content.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>&quot;Answer engine optimization&quot; and &quot;generative engine optimization&quot; are sold as new disciplines with new techniques. Google publishes documentation on this, and it is unusually blunt: there is no separate lever. That does not make the work pointless; it makes it ordinary, and ordinary work can be checked.</p><p>The confusion that costs teams real visibility is not about content style. It is about crawler tokens: which switch governs which surface. Several of them do the opposite of what their name suggests.</p><h2>What the sources say</h2><p>Quoted from Google&#39;s and the model providers&#39; own documentation.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>There is no special optimization.</strong> Google: &quot;There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Eligibility is ordinary search eligibility.</strong> &quot;To be eligible to be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>No AI-specific files or markup.</strong> &quot;You don&#39;t need to create new machine readable files, AI text files, or markup to appear in these features. There&#39;s also no special schema.org structured data that you need to add.&quot; Google&#39;s optimization guide says it ignores llms.txt entirely, so the file neither harms nor helps.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Google names the tactics that do not work:</strong> breaking content into tiny pieces for AI, writing in a specific way just for generative AI search, and building inauthentic mentions across the web.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>`nosnippet` is the real off switch for answer inclusion.</strong> It stops the text snippet *and* &quot;will also prevent the content from being used as a direct input for AI Overviews and AI Mode.&quot; <code>max-snippet</code> limits how much may be used; <code>data-nosnippet</code> scopes it to specific elements.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Google-Extended does not remove you from AI answers.</strong> It governs whether crawled content trains future Gemini models, and Google states it &quot;does not impact a site&#39;s inclusion in Google Search nor is it used as a ranking signal.&quot; It has no separate user-agent string and exists only as a robots.txt token.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>OpenAI&#39;s tokens are independent.</strong> <code>OAI-SearchBot</code> surfaces sites in ChatGPT search; <code>GPTBot</code> feeds foundation models; <code>ChatGPT-User</code> is user-triggered. OpenAI states a site can allow OAI-SearchBot to appear in search while disallowing GPTBot.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>Perplexity&#39;s user fetches ignore robots.txt.</strong> <code>PerplexityBot</code> respects robots.txt and is not used for foundation-model training, but <code>Perplexity-User</code> is user-triggered and &quot;generally ignores robots.txt rules.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>Structured data still earns nothing by itself.</strong> &quot;Google does not guarantee that your structured data will show up in search results, even if your page is marked up correctly.&quot;</li></ul><h2>How to run it</h2><p>What is left, once the invented techniques are removed, is a short and unglamorous list.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Confirm the page is indexed and snippet-eligible. That is the stated entry condition, and it is the one most often broken by an inherited <code>noindex</code> or an over-broad robots rule.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Audit your snippet directives before writing any content. A <code>nosnippet</code> or a tight <code>max-snippet</code> anywhere on a template silently excludes those pages from AI Overviews and AI Mode.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Decide the crawler policy per surface, in writing: search inclusion, model training, and user-triggered fetches are three separate decisions with three separate tokens.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Write the page for a reader who needs the answer, and keep the answer on the page rather than behind an interaction. Google&#39;s own priorities list unique, non-commodity content, page experience, and technical requirements.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Use structured data where it maps to a real rich result, and make sure it matches visible content. Do not add it expecting an AI-answer effect.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >For commerce and local, keep Merchant Center feeds and Google Business Profiles current. Google names these as inputs that surface products and services in AI responses.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >Re-check after any migration or CMS change. Snippet directives and robots rules are exactly the settings that get restored to a default nobody chose.</li></ol><h2>How to measure it</h2><p>Measure the surfaces the platforms report on, and be honest that the click is often not there to count.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >AI-feature impressions from Search Console&#39;s generative AI performance report, by page.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Citations and Citation Share from Bing Webmaster Tools, which is the only query-level share metric published by a platform.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Indexed and snippet-eligible coverage as a hygiene metric: the entry condition, tracked as a number.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Visit quality rather than raw clicks. Google&#39;s own guidance on succeeding in AI search names this shift explicitly.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Branded search and direct traffic, where exposure without a click tends to land.</li></ul><h2>Where teams get this wrong</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Buying an llms.txt implementation for Google visibility. Google says it ignores the file.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Blocking Google-Extended believing it removes you from AI Overviews. It governs Gemini training and explicitly does not affect Search inclusion.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Shipping a <code>nosnippet</code> for brand-safety reasons without realising it also removes the page from AI Overviews and AI Mode.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Chopping pages into fragments &quot;so AI can parse them&quot;, a tactic Google names as ineffective.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Assuming a robots.txt block stops Perplexity entirely; user-triggered fetches generally ignore it.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Buying mentions to look authoritative. Google names inauthentic mentions as a tactic that does not work.</li></ul><h2>Sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener noreferrer\" target=\"_blank\">AI features and your website — Google Search Central</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\" rel=\"noopener noreferrer\" target=\"_blank\">Optimizing your website for generative AI features on Google Search</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag\" rel=\"noopener noreferrer\" target=\"_blank\">Robots meta tag, data-nosnippet, and X-Robots-Tag specifications — Google</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers\" rel=\"noopener noreferrer\" target=\"_blank\">List of Google&#39;s common crawlers</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://developers.openai.com/api/docs/bots\" rel=\"noopener noreferrer\" target=\"_blank\">Overview of OpenAI crawlers</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://docs.perplexity.ai/docs/resources/perplexity-crawlers\" rel=\"noopener noreferrer\" target=\"_blank\">Perplexity crawlers</a></li></ul><h2>Read next</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/guides/ai-brand-monitoring\">AI brand monitoring: what Google and Bing report</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/guides/ai-media-relations\">AI in media relations: what newsrooms forbid</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/guides/ai-crisis-communications\">AI in crisis communications: the rules that bind</a></li></ul><h2>Answer engine optimization: common questions</h2><h3>Is AEO different from SEO?</h3><p>Per Google&#39;s documentation, not in terms of levers: eligibility for AI Overviews and AI Mode is ordinary indexing plus snippet eligibility, with no additional requirements and no special markup. What changes is measurement, because a cited answer often produces no click.</p><h3>Should we publish an llms.txt file?</h3><p>Google states it ignores llms.txt and that the file neither harms nor helps visibility or rankings in Google Search. Other engines may differ, but do not expect a Google effect.</p><h3>How do we stop our content appearing in AI answers?</h3><p>On Google, <code>nosnippet</code> prevents content being used as a direct input for AI Overviews and AI Mode, and there is a separate Search generative AI control. Blocking Google-Extended is not the switch; it governs Gemini training only.</p><h3>Does structured data help us get cited?</h3><p>Google states there is no special schema.org markup for generative AI features and that structured data is not required for them. It remains worth adding where it maps to a rich result and matches visible content.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:04.570Z",
+  "createdAt": "2026-08-26T19:00:19.172Z",
+  "_status": "published",
+  "sections": []
+}

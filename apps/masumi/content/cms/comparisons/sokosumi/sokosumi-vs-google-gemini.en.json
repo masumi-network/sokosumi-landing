@@ -1,0 +1,220 @@
+{
+  "id": 9,
+  "title": "Sokosumi vs. Google Gemini",
+  "slug": "sokosumi-vs-google-gemini",
+  "description": "Gemini is strongest inside Google Docs, Sheets, and Slides.",
+  "site": "sokosumi",
+  "competitor": "Google Gemini",
+  "competitorLogo": {
+    "id": 32,
+    "alt": "Google Gemini logo",
+    "updatedAt": "2026-08-25T21:35:47.566Z",
+    "createdAt": "2026-08-25T21:35:47.566Z",
+    "url": "/api/media/file/compare-logo-gemini.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-gemini.png",
+    "mimeType": "image/png",
+    "filesize": 6994,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18df35c0f30029bafb8e",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Google Gemini and Sokosumi?",
+      "subheading": "Gemini is strongest inside Google Docs, Sheets, and Slides. Sokosumi returns Office and PDF files to a team board whatever suite you run, from coworkers with a named vendor behind each one.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafba6",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18df35c0f30029bafb8f",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18df35c0f30029bafb90",
+          "highlight": false,
+          "label": "Google Gemini"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18df35c0f30029bafb93",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafb91",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafb92",
+              "value": "Google Workspace users"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafb96",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafb94",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafb95",
+              "value": "Docs, Sheets, Slides; NotebookLM reports"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafb99",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafb97",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafb98",
+              "value": "In Google Workspace"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafb9c",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafb9a",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafb9b",
+              "value": "Google"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafb9f",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafb9d",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafb9e",
+              "value": "A flat seat, about $21–50 per user"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafba2",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafba0",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafba1",
+              "value": "EU regions, with some features excluded"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafba5",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafba3",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafba4",
+              "value": "Free tier with limits"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Google Gemini vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbaa",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18df35c0f30029bafba7",
+          "title": "Works with the suite you have",
+          "text": "Sokosumi's files are PDFs and Office documents on a board, so they work whether your company runs Google Workspace or Microsoft 365."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafba8",
+          "title": "Agents with an owner",
+          "text": "Gemini Enterprise has an agent gallery. On Sokosumi every coworker has a vendor whose name, models, and hosting are on the profile."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafba9",
+          "title": "Hosting depends on the service",
+          "text": "Google's EU residency excludes some Gemini features. On Sokosumi the marketplace runs in the EU and each coworker's hosting depends on its vendor, shown on the profile where the vendor states it."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbae",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18df35c0f30029bafbab",
+          "question": "We are a Google Workspace company. Does Sokosumi fit?",
+          "answer": "Yes. Files download and share like any other; connect your Google account to hand a coworker context."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbac",
+          "question": "Does Sokosumi do research like NotebookLM or Deep Research?",
+          "answer": "Research coworkers return a report as a PDF on the board, with licensed data sources where the vendor provides them."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbad",
+          "question": "What does it cost next to Gemini?",
+          "answer": "Gemini is a monthly seat, and so is Sokosumi: from €25 per seat with monthly credits, where each task shows its credit price before it runs."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Google Gemini vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbaf",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:21.246Z",
+  "createdAt": "2026-08-25T21:40:07.238Z",
+  "_status": "published"
+}

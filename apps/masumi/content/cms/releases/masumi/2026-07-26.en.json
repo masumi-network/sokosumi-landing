@@ -1,0 +1,706 @@
+{
+  "id": 3,
+  "title": "Masumi Network Weekly Release — July 20–26, 2026",
+  "slug": "2026-07-26",
+  "description": "261 commits across 8 active repos: Hindsight memory for Hermes, Masumi Learn launch, x402 pricing models, MCP deadlock fix, Sokosumi web performance improvements.",
+  "site": "masumi",
+  "version": "2026-W30",
+  "date": "2026-07-26T00:00:00.000Z",
+  "highlights": [
+    {
+      "id": "6a66a2256de1b2003157d272",
+      "tag": "new",
+      "text": "Hindsight long-term memory for Hermes agents — semantic search across all sessions"
+    },
+    {
+      "id": "6a66a2256de1b2003157d273",
+      "tag": "new",
+      "text": "Masumi Learn platform launched with SSO, admin dashboard, and Dev Hub"
+    },
+    {
+      "id": "6a66a2256de1b2003157d274",
+      "tag": "improved",
+      "text": "Sokosumi web performance with streaming app shell and smoother onboarding"
+    },
+    {
+      "id": "6a66a2256de1b2003157d275",
+      "tag": "improved",
+      "text": "x402 source-owned V2 pricing across payment and registry services"
+    },
+    {
+      "id": "6a66a2256de1b2003157d276",
+      "tag": "fixed",
+      "text": "MCP tools/list 91-second deadlock fixed in Citadel"
+    },
+    {
+      "id": "6a66a2256de1b2003157d277",
+      "tag": "fixed",
+      "text": "Nori completion allowance raised and assistant history fix"
+    }
+  ],
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "tag": "h1",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi Network Weekly Release — July 20–26, 2026",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "261 commits across 8 active repositories this week. Here’s what changed and why it matters.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What’s New",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hindsight: Long-Term Memory for Hermes",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Hermes agent framework (hermes-as-service) now ships with a native long-term memory provider called Hindsight. Instead of the previous MCP-based approach, agents get semantic search across all past sessions — meaning they can recall project context, user preferences, and past decisions without being told again. This is a foundational upgrade for Sokosumi’s AI agents.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi Learn",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Masumi Learn platform went live on sokosumi-landing with SSO integration, an admin dashboard, and connection to the Dev Hub. Developers can now access structured learning content alongside the API documentation. 17 commits from @enjojoy and the devin-ai bot to get this shipped.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What’s Improved",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sokosumi Web Performance",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Sokosumi web app now uses a streaming app shell architecture for significantly faster Largest Contentful Paint (LCP). The onboarding flow was also realigned with the orchestrator step contract, making the first-run experience smoother. 63 commits across the sokosumi repo this week.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 Pricing Models",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The payment service and registry service both received x402 pricing upgrades. Pricing is now source-owned per V2 model, meaning different payment sources can have different pricing structures. This is a breaking change for anyone integrating with the pricing API.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Citadel Agent Platform",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "83 commits this week — the most active repo. Key additions: auto-install Cursor agent policy rules, approved capture roots store, sectioned search output with trust metadata, and seat-less token warnings. Citadel is becoming the go-to platform for deploying and managing AI coding agents.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cardano Dev Skills",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "New Masumi skill added for agent payments, with hash/CTA wording alignment. 9 commits from @Sarthib7 expanding the developer toolkit for the Cardano ecosystem.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What’s Fixed",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "MCP Deadlock in Citadel",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A 91-second deadlock in MCP tools/list calls was traced to a self-deadlocking self-call. This was blocking agent tool discovery and causing timeouts. Fixed and verified.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nori Completion Allowance",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Nori completion allowance was raised, and an assistant history issue was fixed. Nori deploys are now gated behind the fix. 2 commits from @enjojoy.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Other Changes",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cardano Node Client",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "10 commits addressing bracket mismatches in byron genesis config, missing hydra-ci keys, and proposal ID decoding with golden tests.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Documentation",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "2 commits on masumi-documentation — DEVREL docs update and removing the stale character from the topbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Commit Breakdown",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "41",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " new features",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "57",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " maintenance and documentation improvements",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "47",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " bug fixes",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "116",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " other changes (refactoring, tests, CI)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><h1><strong>Masumi Network Weekly Release — July 20–26, 2026</strong></h1><p>261 commits across 8 active repositories this week. Here’s what changed and why it matters.</p><h2><strong>What’s New</strong></h2><h3><strong>Hindsight: Long-Term Memory for Hermes</strong></h3><p>The Hermes agent framework (hermes-as-service) now ships with a native long-term memory provider called Hindsight. Instead of the previous MCP-based approach, agents get semantic search across all past sessions — meaning they can recall project context, user preferences, and past decisions without being told again. This is a foundational upgrade for Sokosumi’s AI agents.</p><h3><strong>Masumi Learn</strong></h3><p>The Masumi Learn platform went live on sokosumi-landing with SSO integration, an admin dashboard, and connection to the Dev Hub. Developers can now access structured learning content alongside the API documentation. 17 commits from @enjojoy and the devin-ai bot to get this shipped.</p><h2><strong>What’s Improved</strong></h2><h3><strong>Sokosumi Web Performance</strong></h3><p>The Sokosumi web app now uses a streaming app shell architecture for significantly faster Largest Contentful Paint (LCP). The onboarding flow was also realigned with the orchestrator step contract, making the first-run experience smoother. 63 commits across the sokosumi repo this week.</p><h3><strong>x402 Pricing Models</strong></h3><p>The payment service and registry service both received x402 pricing upgrades. Pricing is now source-owned per V2 model, meaning different payment sources can have different pricing structures. This is a breaking change for anyone integrating with the pricing API.</p><h3><strong>Citadel Agent Platform</strong></h3><p>83 commits this week — the most active repo. Key additions: auto-install Cursor agent policy rules, approved capture roots store, sectioned search output with trust metadata, and seat-less token warnings. Citadel is becoming the go-to platform for deploying and managing AI coding agents.</p><h3><strong>Cardano Dev Skills</strong></h3><p>New Masumi skill added for agent payments, with hash/CTA wording alignment. 9 commits from @Sarthib7 expanding the developer toolkit for the Cardano ecosystem.</p><h2><strong>What’s Fixed</strong></h2><h3><strong>MCP Deadlock in Citadel</strong></h3><p>A 91-second deadlock in MCP tools/list calls was traced to a self-deadlocking self-call. This was blocking agent tool discovery and causing timeouts. Fixed and verified.</p><h3><strong>Nori Completion Allowance</strong></h3><p>The Nori completion allowance was raised, and an assistant history issue was fixed. Nori deploys are now gated behind the fix. 2 commits from @enjojoy.</p><h2><strong>Other Changes</strong></h2><h3><strong>Cardano Node Client</strong></h3><p>10 commits addressing bracket mismatches in byron genesis config, missing hydra-ci keys, and proposal ID decoding with golden tests.</p><h3><strong>Documentation</strong></h3><p>2 commits on masumi-documentation — DEVREL docs update and removing the stale character from the topbar.</p><h2><strong>Commit Breakdown</strong></h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>41</strong> new features</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>57</strong> maintenance and documentation improvements</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>47</strong> bug fixes</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>116</strong> other changes (refactoring, tests, CI)</li></ul></div>",
+  "coverImage": null,
+  "updatedAt": "2026-08-17T03:06:13.470Z",
+  "createdAt": "2026-07-26T16:41:06.375Z",
+  "_status": "published",
+  "sections": []
+}

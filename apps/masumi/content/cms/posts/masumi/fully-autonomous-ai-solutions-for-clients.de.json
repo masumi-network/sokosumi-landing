@@ -1,0 +1,290 @@
+{
+  "id": 14,
+  "title": "Vollständig autonome AI-Lösungen für Kunden",
+  "slug": "fully-autonomous-ai-solutions-for-clients",
+  "description": "Die Serviceplan Group startet über die Plan.Net Group Agentic Services und bringt autonome AI Agents ins Marketing.",
+  "category": "press-releases",
+  "author": "Masumi Team",
+  "date": "2025-10-09T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Serviceplan Group, Europas größtes unabhängiges Agenturnetzwerk, hat über die Plan.Net Group Agentic Services gestartet. Diese autonomen AI Agents übernehmen Marketing-Aufgaben wie Research, Content-Erstellung, Insights und Design, also Arbeit, die bisher Menschen gemacht haben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Agentic Workflows",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Service nutzt Agentic Workflows, die komplexe Aufgaben in Teilaufgaben zerlegen. So arbeiten spezialisierte AI Agents zusammen und verbessern sich Schritt für Schritt selbst. Das ist deutlich wirksamer als einstufige AI-Systeme.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Human-in-the-Loop",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Verbindung aus AI-getriebener Effizienz und menschlicher Kreativität ist die Zukunft des Agenturmodells: Sie sichert Qualität und zugleich Tempo und Skalierbarkeit.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was heute schon möglich ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wettbewerbs-Research und -Analyse",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entwicklung von Content-Strategien",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellung von Design Tokens",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Analyse von Website-Daten für Nutzer-Insights",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Automatisierung der Content Supply Chain",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Position im Markt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Serviceplan Group ist die erste Agenturgruppe, die autonome AI Agents in dieser Größenordnung in ihr Leistungsportfolio holt. Der Service soll Marketing-Prozesse beschleunigen und dabei die Kosten gegenüber herkömmlichen Verfahren senken.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Die Serviceplan Group, Europas größtes unabhängiges Agenturnetzwerk, hat über die Plan.Net Group Agentic Services gestartet. Diese autonomen AI Agents übernehmen Marketing-Aufgaben wie Research, Content-Erstellung, Insights und Design, also Arbeit, die bisher Menschen gemacht haben.</p><h2>Agentic Workflows</h2><p>Der Service nutzt Agentic Workflows, die komplexe Aufgaben in Teilaufgaben zerlegen. So arbeiten spezialisierte AI Agents zusammen und verbessern sich Schritt für Schritt selbst. Das ist deutlich wirksamer als einstufige AI-Systeme.</p><h2>Human-in-the-Loop</h2><p>Die Verbindung aus AI-getriebener Effizienz und menschlicher Kreativität ist die Zukunft des Agenturmodells: Sie sichert Qualität und zugleich Tempo und Skalierbarkeit.</p><h2>Was heute schon möglich ist</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Wettbewerbs-Research und -Analyse</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Entwicklung von Content-Strategien</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Erstellung von Design Tokens</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Analyse von Website-Daten für Nutzer-Insights</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Automatisierung der Content Supply Chain</li></ul><h2>Position im Markt</h2><p>Die Serviceplan Group ist die erste Agenturgruppe, die autonome AI Agents in dieser Größenordnung in ihr Leistungsportfolio holt. Der Service soll Marketing-Prozesse beschleunigen und dabei die Kosten gegenüber herkömmlichen Verfahren senken.</p></div>",
+  "updatedAt": "2026-08-17T03:05:19.621Z",
+  "createdAt": "2026-07-13T19:06:49.275Z",
+  "_status": "published",
+  "sections": []
+}

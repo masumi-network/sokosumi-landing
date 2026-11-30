@@ -1,0 +1,739 @@
+{
+  "id": 24,
+  "title": "Serviceplan GEO cases: AI search visibility",
+  "slug": "serviceplan-ai/ai-search-geo",
+  "description": "How AI search visibility and generative engine optimization differ from SEO, what Mediaplus Search.AI measures, and how brands can build sourceable authority.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group and AI",
+    "slug": "serviceplan-ai",
+    "description": "A sourced map of Serviceplan Group's House of AI, agency units, platforms, partnerships and AI marketing products, including Sokosumi and Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group and AI",
+        "heading": "How Serviceplan is building AI into marketing",
+        "subheading": "A sourced guide to the House of AI, the work inside Serviceplan, Mediaplus and Plan.Net, and the products that make it usable.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "One system, several kinds of work",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Serviceplan Group describes the ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " as the digital twin of its House of Communication: a connected operating system for insight, creative work, media activation and specialised agents. It is not one chatbot and it is not one agency. The public structure spans the group's three main brands (Serviceplan, Mediaplus and Plan.Net) plus a data foundation, partner technologies and products such as Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "This guide separates those layers. It is published by Sokosumi, which is operated by Plan.Net Germany and belongs to the Serviceplan AI ecosystem. Claims are linked to Serviceplan Group, partner and product sources so readers can distinguish the group's statements from independent facts. Start with the ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "official House of AI overview",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " and the ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "latest group results",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>One system, several kinds of work</h2><p>Serviceplan Group describes the <strong>House of AI</strong> as the digital twin of its House of Communication: a connected operating system for insight, creative work, media activation and specialised agents. It is not one chatbot and it is not one agency. The public structure spans the group&#39;s three main brands (Serviceplan, Mediaplus and Plan.Net) plus a data foundation, partner technologies and products such as Sokosumi.</p><p>This guide separates those layers. It is published by Sokosumi, which is operated by Plan.Net Germany and belongs to the Serviceplan AI ecosystem. Claims are linked to Serviceplan Group, partner and product sources so readers can distinguish the group&#39;s statements from independent facts. Start with the <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">official House of AI overview</a> and the <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">latest group results</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "people in the group"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "locations worldwide"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "countries"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Serviceplan Group in 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Data foundation",
+            "text": "A Global Data Platform is presented as the common, compliant foundation for intelligence and activation across markets."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Audience, behaviour and journey data become research, personas and decision support."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Human teams use generative systems and production workflows to develop and adapt content at scale."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI and Agentic.AI",
+            "text": "Media is optimised continuously while specialised agents take on bounded work and orchestrate execution."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "The House of AI in one pass",
+        "subheading": "The public model follows the marketing value chain rather than a list of disconnected tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Why Sokosumi is part of this story",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "The agency offer and the self-service product are related but not identical. Serviceplan and its units build consulting, campaigns and custom systems for larger organisations. Sokosumi gives teams direct access to named AI coworkers and specialist agents. Serviceplan's March 2026 announcement calls Sokosumi the first small-business offer from the House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Read the announcement",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " or ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "meet the coworkers",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Why Sokosumi is part of this story</h2><p>The agency offer and the self-service product are related but not identical. Serviceplan and its units build consulting, campaigns and custom systems for larger organisations. Sokosumi gives teams direct access to named AI coworkers and specialist agents. Serviceplan&#39;s March 2026 announcement calls Sokosumi the first small-business offer from the House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Read the announcement</a> or <a href=\"/ai-coworkers\">meet the coworkers</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "What is Serviceplan's House of AI?",
+            "answer": "It is Serviceplan Group's operating model for AI across data, insight, creative work, media activation and specialised agents. The public structure names Insight.AI, Creative.AI, Activate.AI and Agentic.AI on a Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Which Serviceplan agencies work on AI?",
+            "answer": "Publicly documented work sits mainly in Serviceplan and Serviceplan Make, Mediaplus, Plan.Net and Plan.Net Studios, with specialist initiatives including Behave.AI, HealthContent.AI and Wien Nord Serviceplan's ACT unit."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Is Sokosumi owned by Serviceplan?",
+            "answer": "Sokosumi is operated by Plan.Net Germany GmbH & Co. KG. Serviceplan Group presents it as its self-service platform for standardised AI agents and as part of the House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan AI: quick answers"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88935c0f30029bb076b",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "AI search visibility and GEO",
+      "heading": "Measure model observations, build durable authority",
+      "subheading": "A practical guide to brand visibility in ChatGPT, Claude, Gemini and Perplexity without pretending AI answers have a fixed rank.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88935c0f30029bb076c",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI visibility is not a stable search position",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Traditional SEO measures crawlability, indexing, rankings and clicks against a defined query, location, device and date. AI assistants synthesize answers from changing models, retrieval systems, prompts and sources. A brand can be mentioned, cited, retrieved without citation or omitted across repeated runs. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Generative engine optimization (GEO)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " therefore needs repeatable observation and source-quality work, not a promise of position one.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mediaplus' ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/search-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Search.AI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " uses GWI behavioural data to build statistically plausible audience twins and simulate journeys across ChatGPT, Claude, Gemini and Perplexity. Public outputs include mention rate, tonality, competitive positioning and content recommendations. Those measurements describe a controlled sample of model responses; they are not a universal market share or permanent rank.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>AI visibility is not a stable search position</h2><p>Traditional SEO measures crawlability, indexing, rankings and clicks against a defined query, location, device and date. AI assistants synthesize answers from changing models, retrieval systems, prompts and sources. A brand can be mentioned, cited, retrieved without citation or omitted across repeated runs. <strong>Generative engine optimization (GEO)</strong> therefore needs repeatable observation and source-quality work, not a promise of position one.</p><p>Mediaplus&#39; <a href=\"https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/search-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">Search.AI</a> uses GWI behavioural data to build statistically plausible audience twins and simulate journeys across ChatGPT, Claude, Gemini and Perplexity. Public outputs include mention rate, tonality, competitive positioning and content recommendations. Those measurements describe a controlled sample of model responses; they are not a universal market share or permanent rank.</p></div>"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0771",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb076d",
+          "title": "Presence",
+          "text": "How often the brand, product or entity appears for a defined prompt set, audience and market."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb076e",
+          "title": "Citation",
+          "text": "Which pages and domains are cited, retrieved or relied on, separated from unlinked brand mentions."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb076f",
+          "title": "Framing",
+          "text": "How the answer describes fit, category, strengths, limits and competitors; record unsupported statements separately."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0770",
+          "title": "Consistency",
+          "text": "Variance across model, prompt wording, account state, geography and time. One screenshot is not a benchmark."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "What to measure"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0777",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0772",
+          "title": "Clarify entities",
+          "text": "Use consistent names, relationships, dates, roles and product boundaries across core pages and structured data."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0773",
+          "title": "Publish sourceable facts",
+          "text": "Create concise definitions, original comparisons, methods, dates and evidence notes that another system can quote accurately."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0774",
+          "title": "Build topic depth",
+          "text": "Connect useful hub, explainer, case and how-to pages with descriptive internal links instead of producing isolated keyword pages."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0775",
+          "title": "Earn corroboration",
+          "text": "Seek accurate mentions from primary partners, clients, research sources and reputable industry publications."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0776",
+          "title": "Measure repeatedly",
+          "text": "Keep a versioned prompt set, run it across models and markets, record citations and compare distributions over time."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "An AI-search authority programme",
+      "subheading": "The strongest GEO work also improves conventional search and buyer comprehension."
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0778",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "What Mediaplus says about topical authority",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A Mediaplus ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/sv/en/newsroom/blog/2026/04/mediaplus-stephan-kopp-ai-search.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI-search article",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " argues that semantic coherence, information gain and trust signals matter as search moves from link lists toward generated answers. That is directionally consistent with good information architecture: one clear entity page, supporting evidence pages, original facts and explicit sourcing are easier for people and retrieval systems to interpret than repeated generic prose.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "This does not replace technical SEO. Pages still need stable URLs, crawlable HTML, canonical and language signals, descriptive titles, internal links and strong performance. AI-search monitoring should sit beside Search Console and analytics, not substitute for them.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>What Mediaplus says about topical authority</h2><p>A Mediaplus <a href=\"https://www.house-of-communication.com/sv/en/newsroom/blog/2026/04/mediaplus-stephan-kopp-ai-search.html\" rel=\"noopener noreferrer\" target=\"_blank\">AI-search article</a> argues that semantic coherence, information gain and trust signals matter as search moves from link lists toward generated answers. That is directionally consistent with good information architecture: one clear entity page, supporting evidence pages, original facts and explicit sourcing are easier for people and retrieval systems to interpret than repeated generic prose.</p><p>This does not replace technical SEO. Pages still need stable URLs, crawlable HTML, canonical and language signals, descriptive titles, internal links and strong performance. AI-search monitoring should sit beside Search Console and analytics, not substitute for them.</p></div>"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb077f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0779",
+          "text": "Freeze prompt set, language, market, persona and intent category"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077a",
+          "text": "Record model, product tier, date, account state and whether web retrieval was active"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077b",
+          "text": "Separate mentions, direct citations, background retrieval and factual errors"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077c",
+          "text": "Repeat prompts enough times to show variance rather than one preferred answer"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077d",
+          "text": "Track conventional impressions, clicks, conversions and assisted demand in parallel"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077e",
+          "text": "Treat tool recommendations as hypotheses to validate, not automatic publishing instructions"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "A defensible GEO measurement design",
+      "intro": "Write the protocol before reading the results."
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0784",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0780",
+          "question": "What is AI search visibility?",
+          "answer": "It is the observed presence and framing of a brand or source in generated answers for a defined set of prompts, models, markets and dates."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0781",
+          "question": "What is generative engine optimization?",
+          "answer": "GEO is the work of making entities, facts and useful content easier for answer systems to retrieve, understand and cite, while measuring how outputs vary."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0782",
+          "question": "Does GEO replace SEO?",
+          "answer": "No. Crawlability, indexing, links, page quality and search demand remain essential. GEO adds model-response observation, sourceability and entity clarity."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0783",
+          "question": "Can a company guarantee a ChatGPT ranking?",
+          "answer": "No stable universal rank exists. Models, retrieval, prompts and time change the answer. A credible provider reports probability, sample design, variance and citations."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "AI search and GEO questions"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:47:01.518Z",
+  "createdAt": "2026-08-26T00:31:40.986Z",
+  "_status": "published"
+}

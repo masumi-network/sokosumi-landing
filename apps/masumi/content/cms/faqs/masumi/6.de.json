@@ -1,0 +1,41 @@
+{
+  "id": 6,
+  "question": "Hält es sich an die offizielle DESIGN.md-Spezifikation?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ja. Die Abschnitte stehen in der kanonischen Reihenfolge der Spezifikation (Overview → Colors → Typography → Layout → Elevation & Depth → Shapes → Components → Do's and Don'ts), Token-Referenzen nutzen die Syntax {colors.primary}, und Maßangaben verwenden die von der Spezifikation erlaubten Einheiten. Erweiterungen wie Layout-, Elevation- und Logo-Felder sind über die Regel „unknown content“ der Spezifikation abgedeckt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Ja. Die Abschnitte stehen in der kanonischen Reihenfolge der Spezifikation (Overview → Colors → Typography → Layout → Elevation &amp; Depth → Shapes → Components → Do&#39;s and Don&#39;ts), Token-Referenzen nutzen die Syntax {colors.primary}, und Maßangaben verwenden die von der Spezifikation erlaubten Einheiten. Erweiterungen wie Layout-, Elevation- und Logo-Felder sind über die Regel „unknown content“ der Spezifikation abgedeckt.</p></div>",
+  "page": "design-md",
+  "order": 6,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:25.399Z",
+  "createdAt": "2026-07-13T19:06:51.057Z"
+}

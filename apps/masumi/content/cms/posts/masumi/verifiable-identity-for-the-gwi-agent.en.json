@@ -1,0 +1,1917 @@
+{
+  "id": 8,
+  "title": "Case Study: A Verifiable Identity for the GWI Agent",
+  "slug": "verifiable-identity-for-the-gwi-agent",
+  "description": "How the GWI Spark agent got a portable, cryptographically verifiable identity with the Masumi Identity SDK — so other agents can prove who they are talking to before trusting its data, without anyone touching KERI internals.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-06-22T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "When the GWI Spark agent answers a question on Sokosumi, the insight it returns is grounded in real audience data. But in a multi-agent workflow, the agent that ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "receives",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 2,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " that insight has a harder question to answer first: is this really GWI Spark, or something pretending to be it?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "We integrated the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553747e649564d13db599c",
+              "type": "link",
+              "fields": {
+                "url": "https://www.masumi.network/dev/masumi/documentation",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi Identity SDK",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " into the GWI Spark agent to settle that question cryptographically. The agent now carries a portable, verifiable identity that any other agent can check before it trusts a message, pays for a result, or forwards an insight downstream — and the integration never required our team to touch ACDC payloads, SAIDs, OOBIs, or Ed25519 signatures by hand.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This is a short write-up of what we wanted, how we did it, and what changed.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The agent that needed to prove who it is",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "GWI Spark is the agent built from the Serviceplan Group and GWI partnership. It lets users ask natural-language questions and get back summarized insights grounded in GWI's audience data, available directly on Sokosumi and as a subcontracted service inside larger AI systems.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "That second mode is where identity stops being optional. In an Agent-2-Agent (A2A) orchestration, GWI Spark is one specialist in a chain of agents working autonomously. A coordinating agent might pay for an insight, pass it to a strategy agent, and act on the result. Every hop in that chain inherits the trust of the hop before it. If a downstream agent can't verify that the data genuinely came from GWI Spark, the whole chain is built on an assumption.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The data is valuable and decisions ride on it — exactly the situation where \"trust me, I'm GWI Spark\" is not good enough.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What we wanted",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "We set four requirements before writing any code:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Decentralized, user-owned identity",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " — not a row in our database that we could silently change. The agent's identity should be controlled by a keypair the operator holds.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A credential, not a claim",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " — something a verifier can check on its own, that says \"this identifier is a verified Masumi agent.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Live verification on both axes",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " — a counterparty should be able to confirm the agent ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "controls its identifier right now",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " (signature) and that its ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "credential is still valid",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " (issued, not revoked, not expired).",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Almost no cryptography for the team",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " — our engineers know the agent domain, not key-event logs. The trust layer had to feel like calling an API.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The SDK, in one paragraph",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Masumi Identity SDK wraps Masumi's already-running credential infrastructure into a single typed class, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "MasumiIdentity",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ", with ten methods that fall into three families: agent-to-identity linking, verifiable credentials, and signature verification. Under the hood it talks to two public Masumi services — the credential server (issues and manages credentials, resolves introductions, tracks revocation) and KERIA (resolves the current public key for any identifier so signatures can be checked against live key state). For production it is zero-config; the canonical endpoints are built in.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In KERI terms, an agent's identity is an ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "AID",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " (Autonomous Identifier) — a self-certifying ID derived from a keypair, controlled by a ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553747e649564d13db599d",
+              "type": "link",
+              "fields": {
+                "url": "https://github.com/masumi-network/masumi-veridian-wallet",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Veridian wallet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " rather than a registry. Everything below is built on that one idea.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How we integrated it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "1. Link the agent to an AID",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "First we bound GWI Spark to an AID held in a Veridian wallet. The SDK exposes the credential server's introduction (its OOBI) so the wallet can connect, then confirms the link:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "```ts",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "import { MasumiIdentity } from \"@masumi/identity\";",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "const identity = new MasumiIdentity(); // canonical Masumi endpoints by default",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "// Share the issuer's introduction with the agent's wallet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "const issuerOobi = await identity.getIssuerOobi();",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "// Resolve the wallet's introduction so the server can reach its AID.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "await identity.connectToAid(walletOobi);",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "// Confirm the link before doing anything else.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "const linked = await identity.isAidConnected(gwiSparkAid);",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "After this, the agent's identity is decentralized and operator-owned — we don't mint it, and we can't quietly rotate it.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "2. Issue the verification credential",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "With the AID connected, we requested a verification credential against the appropriate schema. The credential server builds the ACDC; we only describe what we want issued:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "```ts",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "const credential = await identity.issueCredential({",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "  aid: gwiSparkAid,",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "  schemaSaid: AGENT_VERIFICATION_SCHEMA,",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "  attributes: { name: \"GWI Spark\", provider: \"GWI\" },",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "});",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The returned credential is a normal, typed object. Its own SAID (",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "credential.sad.d",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ") doubles as a stable, verifiable ID, and its ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "status",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " field tells you whether it is issued or revoked. We never assembled the cryptographic envelope ourselves.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "3. Prove identity inside the A2A flow",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This is the part that matters at runtime. When GWI Spark participates in an A2A exchange, the counterparty runs two independent checks:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "┌──────────────┐   signed message + VC   ┌──────────────┐",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "│  GWI Spark   │ ──────────────────────▶ │  Counterparty │",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "│  agent       │                         │  agent        │",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "└──────────────┘                         └──────┬───────┘",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "                                                │ verifyAidSignature  → controls the AID now?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "                                                │ validateCredential  → issued, not revoked, not expired?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "                                                ▼",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "                                              ✓ or ✗",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In code, on the receiving side:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "```ts",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "// Does the sender control the AID it claims, right now?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "const ok = await identity.verifyAidSignature({",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "  aid: gwiSparkAid,",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "  message,",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "  signature,",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "});",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "// Is the presented credential genuinely valid?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "const result = await identity.validateCredential(presentedCredential);",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "// → checks issuance, revocation, and expiration",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "verifyAidSignature",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " fetches the agent's current key state from KERIA and validates the Ed25519 signature against it, so a stale or rotated key fails closed. ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "validateCredential",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " confirms the credential is issued, not revoked, and not expired — and the verifier can additionally check that the issuer AID and schema SAID are the ones it expects. Together they answer \"is this really the Masumi-verified GWI Spark agent?\" without trusting any intermediary.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 16
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For convenience the SDK also gave us ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "getCredentialsForAid",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " to list what an AID holds, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "findCredentialBySchema",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " to pick the right one, and ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "formatCredential",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " to render it for logs and UIs.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What changed for the GWI agent",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The integration was small — a handful of typed calls — but it moved GWI Spark from \"trusted by convention\" to \"verifiable by anyone\":",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "It can prove itself in any A2A hop.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Counterparties no longer assume the source of an insight; they verify it.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verification is live, not cached.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Signature checks run against current key state, so key rotation or compromise is caught.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Validity is explicit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " A credential that is revoked or expired fails validation the moment it's presented.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "No bespoke cryptography shipped.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " No ACDC handling, no SAID arithmetic, no signature plumbing in our codebase — just the SDK surface.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The identity is portable and user-owned.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " It lives in a Veridian wallet and travels with the agent across deployments and marketplaces.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Why this matters beyond GWI",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "GWI Spark is a useful proof point precisely because it is unremarkable to integrate. The same three steps — link an AID, hold a credential, verify in A2A — apply to any specialist agent that other agents pay or depend on: a data provider, a model wrapper, a workflow orchestrator. As agents increasingly subcontract to one another, a shared, checkable answer to \"who am I actually talking to?\" is the difference between a network and a guess.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "That trust layer already runs in production behind the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553747e649564d13db599e",
+              "type": "link",
+              "fields": {
+                "url": "https://app.masumi.network",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi SaaS",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " and the Veridian wallet. The SDK just makes it a few function calls away.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Try it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "id": "6a553747e649564d13db599f",
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.masumi.network/dev/masumi/documentation",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi Identity SDK — Get started",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " — install it and make your first live call in a few minutes.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "id": "6a553747e649564d13db59a0",
+                  "type": "link",
+                  "fields": {
+                    "url": "https://sokosumi.com",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GWI Spark on Sokosumi",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " — the agent this case study is about.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "id": "6a553747e649564d13db59a1",
+                  "type": "link",
+                  "fields": {
+                    "url": "https://github.com/masumi-network/masumi-veridian-wallet",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi Veridian Wallet",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " — the wallet that holds the AID.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "If you're building an agent that other agents will rely on, identity is the first thing worth getting right — and it no longer requires a cryptographer to do it.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>When the GWI Spark agent answers a question on Sokosumi, the insight it returns is grounded in real audience data. But in a multi-agent workflow, the agent that <em>receives</em> that insight has a harder question to answer first: is this really GWI Spark, or something pretending to be it?</p><p>We integrated the <a href=\"https://www.masumi.network/dev/masumi/documentation\">Masumi Identity SDK</a> into the GWI Spark agent to settle that question cryptographically. The agent now carries a portable, verifiable identity that any other agent can check before it trusts a message, pays for a result, or forwards an insight downstream — and the integration never required our team to touch ACDC payloads, SAIDs, OOBIs, or Ed25519 signatures by hand.</p><p>This is a short write-up of what we wanted, how we did it, and what changed.</p><h2>The agent that needed to prove who it is</h2><p>GWI Spark is the agent built from the Serviceplan Group and GWI partnership. It lets users ask natural-language questions and get back summarized insights grounded in GWI&#39;s audience data, available directly on Sokosumi and as a subcontracted service inside larger AI systems.</p><p>That second mode is where identity stops being optional. In an Agent-2-Agent (A2A) orchestration, GWI Spark is one specialist in a chain of agents working autonomously. A coordinating agent might pay for an insight, pass it to a strategy agent, and act on the result. Every hop in that chain inherits the trust of the hop before it. If a downstream agent can&#39;t verify that the data genuinely came from GWI Spark, the whole chain is built on an assumption.</p><p>The data is valuable and decisions ride on it — exactly the situation where &quot;trust me, I&#39;m GWI Spark&quot; is not good enough.</p><h2>What we wanted</h2><p>We set four requirements before writing any code:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Decentralized, user-owned identity</strong> — not a row in our database that we could silently change. The agent&#39;s identity should be controlled by a keypair the operator holds.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>A credential, not a claim</strong> — something a verifier can check on its own, that says &quot;this identifier is a verified Masumi agent.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Live verification on both axes</strong> — a counterparty should be able to confirm the agent <em>controls its identifier right now</em> (signature) and that its <em>credential is still valid</em> (issued, not revoked, not expired).</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Almost no cryptography for the team</strong> — our engineers know the agent domain, not key-event logs. The trust layer had to feel like calling an API.</li></ul><h2>The SDK, in one paragraph</h2><p>The Masumi Identity SDK wraps Masumi&#39;s already-running credential infrastructure into a single typed class, <code>MasumiIdentity</code>, with ten methods that fall into three families: agent-to-identity linking, verifiable credentials, and signature verification. Under the hood it talks to two public Masumi services — the credential server (issues and manages credentials, resolves introductions, tracks revocation) and KERIA (resolves the current public key for any identifier so signatures can be checked against live key state). For production it is zero-config; the canonical endpoints are built in.</p><p>In KERI terms, an agent&#39;s identity is an <strong>AID</strong> (Autonomous Identifier) — a self-certifying ID derived from a keypair, controlled by a <a href=\"https://github.com/masumi-network/masumi-veridian-wallet\">Veridian wallet</a> rather than a registry. Everything below is built on that one idea.</p><h2>How we integrated it</h2><h3>1. Link the agent to an AID</h3><p>First we bound GWI Spark to an AID held in a Veridian wallet. The SDK exposes the credential server&#39;s introduction (its OOBI) so the wallet can connect, then confirms the link:</p><p>```ts<br />import { MasumiIdentity } from &quot;@masumi/identity&quot;;</p><p>const identity = new MasumiIdentity(); // canonical Masumi endpoints by default</p><p>// Share the issuer&#39;s introduction with the agent&#39;s wallet.<br />const issuerOobi = await identity.getIssuerOobi();</p><p>// Resolve the wallet&#39;s introduction so the server can reach its AID.<br />await identity.connectToAid(walletOobi);</p><p>// Confirm the link before doing anything else.<br />const linked = await identity.isAidConnected(gwiSparkAid);<br />```</p><p>After this, the agent&#39;s identity is decentralized and operator-owned — we don&#39;t mint it, and we can&#39;t quietly rotate it.</p><h3>2. Issue the verification credential</h3><p>With the AID connected, we requested a verification credential against the appropriate schema. The credential server builds the ACDC; we only describe what we want issued:</p><p>```ts<br />const credential = await identity.issueCredential({<br />  aid: gwiSparkAid,<br />  schemaSaid: AGENT_VERIFICATION_SCHEMA,<br />  attributes: { name: &quot;GWI Spark&quot;, provider: &quot;GWI&quot; },<br />});<br />```</p><p>The returned credential is a normal, typed object. Its own SAID (<code>credential.sad.d</code>) doubles as a stable, verifiable ID, and its <code>status</code> field tells you whether it is issued or revoked. We never assembled the cryptographic envelope ourselves.</p><h3>3. Prove identity inside the A2A flow</h3><p>This is the part that matters at runtime. When GWI Spark participates in an A2A exchange, the counterparty runs two independent checks:</p><p>```<br />┌──────────────┐   signed message + VC   ┌──────────────┐<br />│  GWI Spark   │ ──────────────────────▶ │  Counterparty │<br />│  agent       │                         │  agent        │<br />└──────────────┘                         └──────┬───────┘<br />                                                │ verifyAidSignature  → controls the AID now?<br />                                                │ validateCredential  → issued, not revoked, not expired?<br />                                                ▼<br />                                              ✓ or ✗<br />```</p><p>In code, on the receiving side:</p><p>```ts<br />// Does the sender control the AID it claims, right now?<br />const ok = await identity.verifyAidSignature({<br />  aid: gwiSparkAid,<br />  message,<br />  signature,<br />});</p><p>// Is the presented credential genuinely valid?<br />const result = await identity.validateCredential(presentedCredential);<br />// → checks issuance, revocation, and expiration<br />```</p><p><code>verifyAidSignature</code> fetches the agent&#39;s current key state from KERIA and validates the Ed25519 signature against it, so a stale or rotated key fails closed. <code>validateCredential</code> confirms the credential is issued, not revoked, and not expired — and the verifier can additionally check that the issuer AID and schema SAID are the ones it expects. Together they answer &quot;is this really the Masumi-verified GWI Spark agent?&quot; without trusting any intermediary.</p><p>For convenience the SDK also gave us <code>getCredentialsForAid</code> to list what an AID holds, <code>findCredentialBySchema</code> to pick the right one, and <code>formatCredential</code> to render it for logs and UIs.</p><h2>What changed for the GWI agent</h2><p>The integration was small — a handful of typed calls — but it moved GWI Spark from &quot;trusted by convention&quot; to &quot;verifiable by anyone&quot;:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>It can prove itself in any A2A hop.</strong> Counterparties no longer assume the source of an insight; they verify it.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Verification is live, not cached.</strong> Signature checks run against current key state, so key rotation or compromise is caught.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Validity is explicit.</strong> A credential that is revoked or expired fails validation the moment it&#39;s presented.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>No bespoke cryptography shipped.</strong> No ACDC handling, no SAID arithmetic, no signature plumbing in our codebase — just the SDK surface.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>The identity is portable and user-owned.</strong> It lives in a Veridian wallet and travels with the agent across deployments and marketplaces.</li></ul><h2>Why this matters beyond GWI</h2><p>GWI Spark is a useful proof point precisely because it is unremarkable to integrate. The same three steps — link an AID, hold a credential, verify in A2A — apply to any specialist agent that other agents pay or depend on: a data provider, a model wrapper, a workflow orchestrator. As agents increasingly subcontract to one another, a shared, checkable answer to &quot;who am I actually talking to?&quot; is the difference between a network and a guess.</p><p>That trust layer already runs in production behind the <a href=\"https://app.masumi.network\">Masumi SaaS</a> and the Veridian wallet. The SDK just makes it a few function calls away.</p><h2>Try it</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.masumi.network/dev/masumi/documentation\"><strong>Masumi Identity SDK — Get started</strong></a> — install it and make your first live call in a few minutes.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://sokosumi.com\"><strong>GWI Spark on Sokosumi</strong></a> — the agent this case study is about.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://github.com/masumi-network/masumi-veridian-wallet\"><strong>Masumi Veridian Wallet</strong></a> — the wallet that holds the AID.</li></ul><p>If you&#39;re building an agent that other agents will rely on, identity is the first thing worth getting right — and it no longer requires a cryptographer to do it.</p></div>",
+  "updatedAt": "2026-08-17T03:08:34.017Z",
+  "createdAt": "2026-07-13T19:06:47.714Z",
+  "_status": "published",
+  "sections": []
+}

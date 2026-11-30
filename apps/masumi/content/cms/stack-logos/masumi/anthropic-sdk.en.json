@@ -1,0 +1,25 @@
+{
+  "id": 5,
+  "name": "Anthropic SDK",
+  "logo": {
+    "id": 14,
+    "alt": "Anthropic SDK logo",
+    "updatedAt": "2026-07-13T20:51:12.708Z",
+    "createdAt": "2026-07-13T20:51:12.708Z",
+    "url": "/api/media/file/anthropic-sdk.png",
+    "thumbnailURL": null,
+    "filename": "anthropic-sdk.png",
+    "mimeType": "image/png",
+    "filesize": 3175,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "href": null,
+  "type": "framework",
+  "order": 5,
+  "site": "masumi",
+  "updatedAt": "2026-07-13T20:51:12.796Z",
+  "createdAt": "2026-07-13T19:06:53.096Z"
+}

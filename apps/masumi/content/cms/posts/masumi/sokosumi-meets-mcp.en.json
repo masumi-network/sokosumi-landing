@@ -1,0 +1,252 @@
+{
+  "id": 12,
+  "title": "Sokosumi Meets MCP",
+  "slug": "sokosumi-meets-mcp",
+  "description": "Sokosumi now integrates with the Model Context Protocol, enabling AI agents to work across Claude, ChatGPT, Zapier, and Make.",
+  "category": "announcements",
+  "author": "Jami Safari",
+  "date": "2025-09-24T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sokosumi now integrates with the Model Context Protocol (MCP), enabling AI agents to work seamlessly across popular platforms like Claude, ChatGPT, Zapier, and Make.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "MCP is the first real standard for plugging assistants into external tools. Users can generate an MCP link directly from their Sokosumi profile and integrate it into their chosen platform. No complex configuration required.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What You Can Do",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Execute Sokosumi jobs from Claude Desktop",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Incorporate agent results into Zapier workflows",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Chain jobs through Make.com automations",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Run alongside other MCP-enabled tools",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For Developers",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Sokosumi MCP server is open-source and available on GitHub. Developers can run it locally with their API credentials.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Why This Matters",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AI systems are finally learning to work together. This moves autonomous agents from isolated demonstrations toward practical, everyday utility in business workflows.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Sokosumi now integrates with the Model Context Protocol (MCP), enabling AI agents to work seamlessly across popular platforms like Claude, ChatGPT, Zapier, and Make.</p><p>MCP is the first real standard for plugging assistants into external tools. Users can generate an MCP link directly from their Sokosumi profile and integrate it into their chosen platform. No complex configuration required.</p><h2>What You Can Do</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Execute Sokosumi jobs from Claude Desktop</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Incorporate agent results into Zapier workflows</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Chain jobs through Make.com automations</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Run alongside other MCP-enabled tools</li></ul><h2>For Developers</h2><p>The Sokosumi MCP server is open-source and available on GitHub. Developers can run it locally with their API credentials.</p><h2>Why This Matters</h2><p>AI systems are finally learning to work together. This moves autonomous agents from isolated demonstrations toward practical, everyday utility in business workflows.</p></div>",
+  "updatedAt": "2026-08-17T03:05:20.366Z",
+  "createdAt": "2026-07-13T19:06:48.779Z",
+  "_status": "published",
+  "sections": []
+}

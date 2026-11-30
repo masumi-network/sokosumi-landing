@@ -1,0 +1,25 @@
+{
+  "id": 4,
+  "name": "Agno",
+  "logo": {
+    "id": 13,
+    "alt": "Agno logo",
+    "updatedAt": "2026-07-13T20:51:12.414Z",
+    "createdAt": "2026-07-13T20:51:12.414Z",
+    "url": "/api/media/file/agno.png",
+    "thumbnailURL": null,
+    "filename": "agno.png",
+    "mimeType": "image/png",
+    "filesize": 3392,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "href": null,
+  "type": "framework",
+  "order": 4,
+  "site": "masumi",
+  "updatedAt": "2026-07-13T20:51:12.498Z",
+  "createdAt": "2026-07-13T19:06:52.916Z"
+}

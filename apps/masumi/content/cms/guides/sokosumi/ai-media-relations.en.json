@@ -1,0 +1,1399 @@
+{
+  "id": 20,
+  "title": "AI in media relations: what newsroom policies forbid",
+  "slug": "ai-media-relations",
+  "description": "Newsrooms have published AI policies, and they constrain what you can send them. What AP, the BBC and the Guardian permit, what PRSA requires you to disclose, and what journalists say about AI-written pitches.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 203,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Most advice about AI in PR is written from the sender's side. The binding constraints are on the receiving side: newsrooms have published editorial policies about AI, and those policies govern whether your material is usable at all. A pitch that trips one of them is not weak; it is unusable.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The rules below are quoted from published policies. They are shorter and more specific than the discourse suggests.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What the sources say",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "From published newsroom policies, the PR profession's own ethics guidance, and one dated survey.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AP treats AI output as unvetted source material.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Staff \"may experiment with ChatGPT with caution, [but] they do not use it to create publishable content,\" and any output \"should be treated as unvetted source material.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AP screens inbound material too.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Journalists should \"exercise due caution and diligence to ensure material coming into AP from other sources is also free of AI-generated content,\" and \"if journalists have any doubt at all about the authenticity of the material, they should not use it.\" That doubt standard applies to your assets.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Image manipulation is a hard line.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AP does not allow generative AI \"to add or subtract any elements\" from photos, video or audio. The BBC states news images \"must not be manipulated beyond a sympathetic crop and minor adjustments to brightness and contrast.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The BBC requires a named accountable editor.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Any editorial use requires \"a senior editorial figure who is responsible and accountable,\" must be referred to them first, and \"must be transparent and clear to the audience.\" Synthetic voices not of a real person \"must be clearly disclosed.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The BBC extends this to suppliers.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Independent producers must handle AI per the guidance, and proposed AI use with material impact \"should be discussed as part of the commissioning process.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Guardian requires explicit senior permission",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " for significant AI-generated elements, with \"clear evidence of a specific benefit, human oversight,\" and it states there is \"no room for unreliability in our journalism, nor our marketing, creative and engineering work.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Paris Charter sets the provenance default.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Content not meeting its authenticity standards \"should be regarded as potentially misleading and should undergo thorough verification,\" and outlets should refrain from AI content mimicking real recordings or impersonating actual individuals.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "PRSA permits AI-drafted releases, with conditions.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " \"Is it ethical to use AI to draft a press release or social post? Yes — if the content is accurate, reviewed by a human, and aligned with PRSA's Code of Ethics.\" But: \"If a press release includes AI-generated quotes or messaging, or if a client or journalist expects fully human authorship, transparency is essential.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Blanket disclosure is not enough.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " PRSA: \"A blanket disclosure on the website (e.g., 'this company uses AI in its creative') is not sufficient for individual pieces of content.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Journalists are majority-opposed to AI-written pitches.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Cision's 2026 State of the Media Report, a survey of 1,899 journalists across 19 markets conducted in January–February 2026, found 53% oppose AI-generated pitches on accuracy and personalisation grounds.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Confidential material must stay out of public tools.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AP urges staff not to put confidential or sensitive information into AI tools; Nature's policy states manuscripts and sensitive data \"must not be shared with unsecured or public AI systems.\" The same logic applies to anything under embargo.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to run it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A workable division of labour: AI on the preparation, humans on everything a journalist receives.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Use AI for the desk work: clustering coverage, summarising a technical document for yourself, drafting internal briefing notes, checking a release against a message house.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Write the pitch itself. Given that a majority of surveyed journalists oppose AI-generated pitches, an AI-written pitch is a deliverability risk before it is an ethics question.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Never paste embargoed or client-confidential material into a public tool. Use a closed system, as PRSA advises for sensitive client work.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Keep provenance on every asset: who shot it, when, what was changed. Newsrooms are applying a doubt standard, and unprovenanced media is the fastest way to be discarded.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Do not generate or retouch imagery for editorial distribution. AP and the BBC both prohibit the manipulation; sending it wastes the placement.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Disclose per item, not per company, when AI materially shaped a specific piece. AI-generated quotes always need disclosure.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Get named human sign-off before anything goes out. Both the BBC's and the Guardian's rules turn on a named accountable person; mirror that on your side.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to measure it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Measure the things a policy breach would damage first.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Pitch-to-response rate, tracked separately for pitches with and without AI assistance, so you have your own evidence rather than a vendor's.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Asset rejection or query rate. How often a newsroom asks about provenance tells you directly whether your material clears the doubt standard.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Disclosure compliance: proportion of published items that carry per-item disclosure where AI materially contributed.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Correction and retraction count, which is the failure mode PRSA names for leaving inaccurate AI-amplified information uncorrected.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Time saved on preparation, kept distinct from anything sent externally.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where teams get this wrong",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sending AI-generated or AI-retouched images for editorial use. AP and the BBC both forbid the manipulation outright.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Relying on a site-wide AI disclaimer. PRSA states explicitly that this is not sufficient for individual pieces.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Putting an embargoed release into a public chatbot to \"tighten it.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI-generated quotes attributed to a real executive without disclosure and documented permission.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Assuming AI-written pitches are neutral to journalists, when the majority of those surveyed say otherwise.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Treating a newsroom's silence as acceptance. Under the Paris Charter and AP's guidance, doubt resolves toward not using the material at all.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://blog.ap.org/standards-around-generative-ai",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP — Standards around generative AI (15 Aug 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/use-of-artificial-intelligence/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "BBC Editorial Guidelines — Guidance: The use of Artificial Intelligence",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Guardian's approach to generative AI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://rsf.org/en/paris-charter-ai-and-journalism",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "RSF — Paris Charter on AI and Journalism (10 Nov 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.prnewswire.com/news-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Cision — 2026 State of the Media Report announcement (n=1,899)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Read next",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer engine optimization (AEO): Google's own guidance",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI brand monitoring: what Google and Bing report",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-crisis-communications",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI in crisis communications: the rules that bind",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AI in media relations: common questions",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Can we use AI to write a press release?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "PRSA says yes if the content is accurate, human-reviewed and aligned with its Code of Ethics. Transparency is essential where the release contains AI-generated quotes or messaging, or where a client or journalist expects fully human authorship.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Do journalists mind AI-written pitches?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In Cision's 2026 survey of 1,899 journalists, 53% opposed AI-generated pitches, citing accuracy and personalisation. That is a majority, so treat an AI-written pitch as a deliverability risk.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Is it safe to put an embargoed release into ChatGPT?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Treat it as not safe. AP urges staff not to put confidential or sensitive information into AI tools, and Nature bars sharing manuscripts and sensitive data with unsecured or public AI systems. Use a closed system.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Do we have to label AI use?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Yes, on each item that AI materially shaped. PRSA states a blanket website disclosure is not sufficient for individual pieces of content.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Most advice about AI in PR is written from the sender&#39;s side. The binding constraints are on the receiving side: newsrooms have published editorial policies about AI, and those policies govern whether your material is usable at all. A pitch that trips one of them is not weak; it is unusable.</p><p>The rules below are quoted from published policies. They are shorter and more specific than the discourse suggests.</p><h2>What the sources say</h2><p>From published newsroom policies, the PR profession&#39;s own ethics guidance, and one dated survey.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>AP treats AI output as unvetted source material.</strong> Staff &quot;may experiment with ChatGPT with caution, [but] they do not use it to create publishable content,&quot; and any output &quot;should be treated as unvetted source material.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>AP screens inbound material too.</strong> Journalists should &quot;exercise due caution and diligence to ensure material coming into AP from other sources is also free of AI-generated content,&quot; and &quot;if journalists have any doubt at all about the authenticity of the material, they should not use it.&quot; That doubt standard applies to your assets.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Image manipulation is a hard line.</strong> AP does not allow generative AI &quot;to add or subtract any elements&quot; from photos, video or audio. The BBC states news images &quot;must not be manipulated beyond a sympathetic crop and minor adjustments to brightness and contrast.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>The BBC requires a named accountable editor.</strong> Any editorial use requires &quot;a senior editorial figure who is responsible and accountable,&quot; must be referred to them first, and &quot;must be transparent and clear to the audience.&quot; Synthetic voices not of a real person &quot;must be clearly disclosed.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>The BBC extends this to suppliers.</strong> Independent producers must handle AI per the guidance, and proposed AI use with material impact &quot;should be discussed as part of the commissioning process.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>The Guardian requires explicit senior permission</strong> for significant AI-generated elements, with &quot;clear evidence of a specific benefit, human oversight,&quot; and it states there is &quot;no room for unreliability in our journalism, nor our marketing, creative and engineering work.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>The Paris Charter sets the provenance default.</strong> Content not meeting its authenticity standards &quot;should be regarded as potentially misleading and should undergo thorough verification,&quot; and outlets should refrain from AI content mimicking real recordings or impersonating actual individuals.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>PRSA permits AI-drafted releases, with conditions.</strong> &quot;Is it ethical to use AI to draft a press release or social post? Yes — if the content is accurate, reviewed by a human, and aligned with PRSA&#39;s Code of Ethics.&quot; But: &quot;If a press release includes AI-generated quotes or messaging, or if a client or journalist expects fully human authorship, transparency is essential.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>Blanket disclosure is not enough.</strong> PRSA: &quot;A blanket disclosure on the website (e.g., &#39;this company uses AI in its creative&#39;) is not sufficient for individual pieces of content.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><strong>Journalists are majority-opposed to AI-written pitches.</strong> Cision&#39;s 2026 State of the Media Report, a survey of 1,899 journalists across 19 markets conducted in January–February 2026, found 53% oppose AI-generated pitches on accuracy and personalisation grounds.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><strong>Confidential material must stay out of public tools.</strong> AP urges staff not to put confidential or sensitive information into AI tools; Nature&#39;s policy states manuscripts and sensitive data &quot;must not be shared with unsecured or public AI systems.&quot; The same logic applies to anything under embargo.</li></ul><h2>How to run it</h2><p>A workable division of labour: AI on the preparation, humans on everything a journalist receives.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Use AI for the desk work: clustering coverage, summarising a technical document for yourself, drafting internal briefing notes, checking a release against a message house.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Write the pitch itself. Given that a majority of surveyed journalists oppose AI-generated pitches, an AI-written pitch is a deliverability risk before it is an ethics question.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Never paste embargoed or client-confidential material into a public tool. Use a closed system, as PRSA advises for sensitive client work.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Keep provenance on every asset: who shot it, when, what was changed. Newsrooms are applying a doubt standard, and unprovenanced media is the fastest way to be discarded.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Do not generate or retouch imagery for editorial distribution. AP and the BBC both prohibit the manipulation; sending it wastes the placement.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Disclose per item, not per company, when AI materially shaped a specific piece. AI-generated quotes always need disclosure.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >Get named human sign-off before anything goes out. Both the BBC&#39;s and the Guardian&#39;s rules turn on a named accountable person; mirror that on your side.</li></ol><h2>How to measure it</h2><p>Measure the things a policy breach would damage first.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Pitch-to-response rate, tracked separately for pitches with and without AI assistance, so you have your own evidence rather than a vendor&#39;s.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Asset rejection or query rate. How often a newsroom asks about provenance tells you directly whether your material clears the doubt standard.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Disclosure compliance: proportion of published items that carry per-item disclosure where AI materially contributed.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Correction and retraction count, which is the failure mode PRSA names for leaving inaccurate AI-amplified information uncorrected.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Time saved on preparation, kept distinct from anything sent externally.</li></ul><h2>Where teams get this wrong</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Sending AI-generated or AI-retouched images for editorial use. AP and the BBC both forbid the manipulation outright.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Relying on a site-wide AI disclaimer. PRSA states explicitly that this is not sufficient for individual pieces.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Putting an embargoed release into a public chatbot to &quot;tighten it.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >AI-generated quotes attributed to a real executive without disclosure and documented permission.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Assuming AI-written pitches are neutral to journalists, when the majority of those surveyed say otherwise.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Treating a newsroom&#39;s silence as acceptance. Under the Paris Charter and AP&#39;s guidance, doubt resolves toward not using the material at all.</li></ul><h2>Sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://blog.ap.org/standards-around-generative-ai\" rel=\"noopener noreferrer\" target=\"_blank\">AP — Standards around generative AI (15 Aug 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.bbc.co.uk/editorialguidelines/guidance/use-of-artificial-intelligence/\" rel=\"noopener noreferrer\" target=\"_blank\">BBC Editorial Guidelines — Guidance: The use of Artificial Intelligence</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian&#39;s approach to generative AI</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://rsf.org/en/paris-charter-ai-and-journalism\" rel=\"noopener noreferrer\" target=\"_blank\">RSF — Paris Charter on AI and Journalism (10 Nov 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.prnewswire.com/news-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cision — 2026 State of the Media Report announcement (n=1,899)</a></li></ul><h2>Read next</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/guides/answer-engine-optimization\">Answer engine optimization (AEO): Google&#39;s own guidance</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/guides/ai-brand-monitoring\">AI brand monitoring: what Google and Bing report</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/guides/ai-crisis-communications\">AI in crisis communications: the rules that bind</a></li></ul><h2>AI in media relations: common questions</h2><h3>Can we use AI to write a press release?</h3><p>PRSA says yes if the content is accurate, human-reviewed and aligned with its Code of Ethics. Transparency is essential where the release contains AI-generated quotes or messaging, or where a client or journalist expects fully human authorship.</p><h3>Do journalists mind AI-written pitches?</h3><p>In Cision&#39;s 2026 survey of 1,899 journalists, 53% opposed AI-generated pitches, citing accuracy and personalisation. That is a majority, so treat an AI-written pitch as a deliverability risk.</p><h3>Is it safe to put an embargoed release into ChatGPT?</h3><p>Treat it as not safe. AP urges staff not to put confidential or sensitive information into AI tools, and Nature bars sharing manuscripts and sensitive data with unsecured or public AI systems. Use a closed system.</p><h3>Do we have to label AI use?</h3><p>Yes, on each item that AI materially shaped. PRSA states a blanket website disclosure is not sufficient for individual pieces of content.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:04.339Z",
+  "createdAt": "2026-08-26T19:00:18.967Z",
+  "_status": "published",
+  "sections": []
+}

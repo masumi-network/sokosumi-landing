@@ -1,0 +1,1044 @@
+{
+  "id": 9,
+  "title": "Gemini für Marketing in Google Workspace nutzen",
+  "slug": "how-to-use-gemini-for-marketing",
+  "description": "Organisieren Sie mit Gemini in Sheets und Workspace Kampagnen, analysieren Sie freigegebene Daten und verankern Sie Pläne in den Teamdateien.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 107,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Gemini ist für ein Workspace-Marketingteam besonders nützlich, wenn es Kopierarbeit zwischen Briefing, Tabelle und Arbeitsdokumenten reduziert. Die Dateien bleiben Quelle der Wahrheit; Gemini hilft bei Struktur, Formeln, Zusammenfassungen und Fragen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieser Ablauf erstellt aus freigegebenem Briefing und Daten eine Kampagnensteuerung. Budgets, Benchmarks oder Ergebnisse werden nicht erfunden.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine Kampagnentabelle mit Verantwortlichen, Daten, Budgetfeldern, Status und Abhängigkeiten erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Formeln erzeugen oder erklären und Muster in einer sauber strukturierten Tabelle finden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Relevanten Drive- oder Gmail-Kontext zusammenfassen, wenn Verbindung und Berechtigungen freigegeben sind.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mit Deep Research einen aktuellen zitierten Bericht erstellen und nach Docs exportieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bereinigen Sie die Quelltabelle: eine Kopfzeile, feste Spaltennamen, einheitliche Daten und Währungen, keine verbundenen Zellen im Datenbereich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie die Quelle jedes Fakts. Budget-Istwerte bleiben in der freigegebenen Finanzdatei, Aussagen im kontrollierten Briefing.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Begrenzen Sie Freigaben, bevor sensible Inhalte ins Spiel kommen. Dateirechte bestimmen weiterhin, wer die Arbeit sehen kann.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Schreiben Sie Kampagnenziel, Markt, Zeitraum und Prüfverantwortung an den Anfang.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Gemini in Sheets die Kampagnentabelle mit expliziten Spalten vorschlagen oder verfeinern. Prüfen Sie den Vorschlag vor dem Einfügen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ergänzen Sie deterministische Formeln für Pacing, Abweichung und Überfälligkeit. Prüfen Sie sie an zwei manuellen Beispielen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Fordern Sie Beobachtungen zu vorhandenen Leistungsdaten und die Zellbereiche hinter jeder Beobachtung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie Docs oder Gmail für Entwürfe aus dem freigegebenen Briefing und überarbeiten Sie Ton und Aussagen selbst.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie für externe Fragen Deep Research mit geprüftem Plan und ausgewählten Quellen und exportieren Sie das Ergebnis nach Docs.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Tragen Sie Entscheidungen in die Steuertabelle ein, statt das Endergebnis nur im Chat zu lassen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hilf mir, in diesem Sheet eine Kampagnensteuertabelle für [Kampagne] zu erstellen. Nutze nur Briefing und vorhandene Tabellendaten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Spalten: Ergebnis, Zielgruppe, Kanal, verantwortlich, start_date, due_date, budget_planned, budget_actual, status, dependency, approval_owner und source_link.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Schlage Formeln für Budgetabweichung, Resttage und Überfälligkeit vor. Erkläre jede Formel und nenne Spalten. Erfinde keine Werte oder Verantwortlichen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zeige vor dem Einfügen die vorgeschlagene Tabelle und liste Unklarheiten für menschliche Entscheidungen auf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie jede Formel mit bekannten Werten, besonders Datums-, Währungs- und Prozentlogik.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Führen Sie Zusammenfassungen auf konkrete Zellen, E-Mail-Threads oder Drive-Dateien zurück.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie sicher, dass generierte Tabellen keine geschützten Bereiche oder Formeln überschreiben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie externe Aussagen und Zitate im exportierten Recherchebericht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Halten Sie Verantwortung und Freigabe explizit fest; ein generierter Status ist keine Projektentscheidung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Funktionen, Sprachen und Limits hängen vom berechtigten Workspace- oder Google-AI-Tarif ab. Die Kontooberfläche ist maßgeblich.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie möglichst native Google Sheets; laut Google arbeitet Gemini dort besser als direkt in Excel-Dateien.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Übernehmen Sie Formeln oder Diagramme nie, ohne Datenbereich und Nenner zu prüfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verbundene Mails und Dateien können sensible Inhalte enthalten; nutzen Sie minimale Freigaben und genehmigte Datenregeln.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rechercheberichte brauchen Quellenprüfung, bevor Erkenntnisse zu Kampagnenaussagen werden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/docs/answer/14356410",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Gemini in Google Sheets",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/a/users/answer/14196644",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Gemini for marketing",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/gemini/answer/15719111",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Deep Research in Gemini Apps",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Gemini für Workspace-Marketing",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was kann Gemini in Google Sheets?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google dokumentiert Tabellen, Formeln, Analyse, Diagramme und mehrere Tabellenaktionen. Verfügbarkeit hängt von Tarif und Sprache ab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann es Gmail- und Drive-Kontext nutzen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google dokumentiert Workspace-Verbindungen für passende Funktionen. Zugriff hängt von Einrichtung, Tarif und bestehenden Nutzerrechten ab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Soll Gemini das Kampagnenbudget festlegen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Es kann freigegebene Zahlen strukturieren und analysieren. Eine verantwortliche Person setzt und genehmigt das Budget.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann ich Deep Research exportieren?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google dokumentiert Teilen, Kopieren und Export nach Docs. Prüfen Sie danach Zitate und Schlüsse.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Gemini ist für ein Workspace-Marketingteam besonders nützlich, wenn es Kopierarbeit zwischen Briefing, Tabelle und Arbeitsdokumenten reduziert. Die Dateien bleiben Quelle der Wahrheit; Gemini hilft bei Struktur, Formeln, Zusammenfassungen und Fragen.</p><p>Dieser Ablauf erstellt aus freigegebenem Briefing und Daten eine Kampagnensteuerung. Budgets, Benchmarks oder Ergebnisse werden nicht erfunden.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Eine Kampagnentabelle mit Verantwortlichen, Daten, Budgetfeldern, Status und Abhängigkeiten erstellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Formeln erzeugen oder erklären und Muster in einer sauber strukturierten Tabelle finden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Relevanten Drive- oder Gmail-Kontext zusammenfassen, wenn Verbindung und Berechtigungen freigegeben sind.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Mit Deep Research einen aktuellen zitierten Bericht erstellen und nach Docs exportieren.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Bereinigen Sie die Quelltabelle: eine Kopfzeile, feste Spaltennamen, einheitliche Daten und Währungen, keine verbundenen Zellen im Datenbereich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Definieren Sie die Quelle jedes Fakts. Budget-Istwerte bleiben in der freigegebenen Finanzdatei, Aussagen im kontrollierten Briefing.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Begrenzen Sie Freigaben, bevor sensible Inhalte ins Spiel kommen. Dateirechte bestimmen weiterhin, wer die Arbeit sehen kann.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Schreiben Sie Kampagnenziel, Markt, Zeitraum und Prüfverantwortung an den Anfang.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie Gemini in Sheets die Kampagnentabelle mit expliziten Spalten vorschlagen oder verfeinern. Prüfen Sie den Vorschlag vor dem Einfügen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Ergänzen Sie deterministische Formeln für Pacing, Abweichung und Überfälligkeit. Prüfen Sie sie an zwei manuellen Beispielen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Fordern Sie Beobachtungen zu vorhandenen Leistungsdaten und die Zellbereiche hinter jeder Beobachtung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Nutzen Sie Docs oder Gmail für Entwürfe aus dem freigegebenen Briefing und überarbeiten Sie Ton und Aussagen selbst.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Nutzen Sie für externe Fragen Deep Research mit geprüftem Plan und ausgewählten Quellen und exportieren Sie das Ergebnis nach Docs.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Tragen Sie Entscheidungen in die Steuertabelle ein, statt das Endergebnis nur im Chat zu lassen.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Hilf mir, in diesem Sheet eine Kampagnensteuertabelle für [Kampagne] zu erstellen. Nutze nur Briefing und vorhandene Tabellendaten.<br />Spalten: Ergebnis, Zielgruppe, Kanal, verantwortlich, start_date, due_date, budget_planned, budget_actual, status, dependency, approval_owner und source_link.<br />Schlage Formeln für Budgetabweichung, Resttage und Überfälligkeit vor. Erkläre jede Formel und nenne Spalten. Erfinde keine Werte oder Verantwortlichen.<br />Zeige vor dem Einfügen die vorgeschlagene Tabelle und liste Unklarheiten für menschliche Entscheidungen auf.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Prüfen Sie jede Formel mit bekannten Werten, besonders Datums-, Währungs- und Prozentlogik.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Führen Sie Zusammenfassungen auf konkrete Zellen, E-Mail-Threads oder Drive-Dateien zurück.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Stellen Sie sicher, dass generierte Tabellen keine geschützten Bereiche oder Formeln überschreiben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Prüfen Sie externe Aussagen und Zitate im exportierten Recherchebericht.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Halten Sie Verantwortung und Freigabe explizit fest; ein generierter Status ist keine Projektentscheidung.</li></ul><h2>Grenzen und Leitplanken</h2><p>Funktionen, Sprachen und Limits hängen vom berechtigten Workspace- oder Google-AI-Tarif ab. Die Kontooberfläche ist maßgeblich.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Nutzen Sie möglichst native Google Sheets; laut Google arbeitet Gemini dort besser als direkt in Excel-Dateien.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Übernehmen Sie Formeln oder Diagramme nie, ohne Datenbereich und Nenner zu prüfen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Verbundene Mails und Dateien können sensible Inhalte enthalten; nutzen Sie minimale Freigaben und genehmigte Datenregeln.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Rechercheberichte brauchen Quellenprüfung, bevor Erkenntnisse zu Kampagnenaussagen werden.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://support.google.com/docs/answer/14356410\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini in Google Sheets</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://support.google.com/a/users/answer/14196644\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini for marketing</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://support.google.com/gemini/answer/15719111\" rel=\"noopener noreferrer\" target=\"_blank\">Deep Research in Gemini Apps</a></li></ul><h2>Häufige Fragen zu Gemini für Workspace-Marketing</h2><h3>Was kann Gemini in Google Sheets?</h3><p>Google dokumentiert Tabellen, Formeln, Analyse, Diagramme und mehrere Tabellenaktionen. Verfügbarkeit hängt von Tarif und Sprache ab.</p><h3>Kann es Gmail- und Drive-Kontext nutzen?</h3><p>Google dokumentiert Workspace-Verbindungen für passende Funktionen. Zugriff hängt von Einrichtung, Tarif und bestehenden Nutzerrechten ab.</p><h3>Soll Gemini das Kampagnenbudget festlegen?</h3><p>Nein. Es kann freigegebene Zahlen strukturieren und analysieren. Eine verantwortliche Person setzt und genehmigt das Budget.</p><h3>Kann ich Deep Research exportieren?</h3><p>Google dokumentiert Teilen, Kopieren und Export nach Docs. Prüfen Sie danach Zitate und Schlüsse.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:31.290Z",
+  "createdAt": "2026-08-26T00:09:37.545Z",
+  "_status": "published",
+  "sections": []
+}

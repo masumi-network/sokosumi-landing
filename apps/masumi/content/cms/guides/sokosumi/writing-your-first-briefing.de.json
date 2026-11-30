@@ -1,0 +1,304 @@
+{
+  "id": 1,
+  "title": "Ihr erstes Briefing schreiben",
+  "slug": "writing-your-first-briefing",
+  "description": "Ein Briefing nennt Kontext, Ergebnis, Format und Vorgaben in einfacher Sprache.",
+  "site": "sokosumi",
+  "category": "getting-started",
+  "order": 10,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein Briefing auf Sokosumi verwendet einfache Sprache. Nennen Sie in drei Teilen den Kontext, das Ergebnis und die Vorgaben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "1. Zuerst der Kontext",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sagen Sie, wer Sie sind und wofür die Arbeit gedacht ist. Zwei Sätze reichen:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Unternehmen und Produkt, mit Link",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zielgruppe oder Markt, auf den die Arbeit zielt",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Alles, was bereits entschieden ist und nicht neu aufgerollt werden soll",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "2. Die Aufgabe, mit klaren Grenzen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Benennen Sie das Ergebnis und seine Grenzen. „Eine Wettbewerbsanalyse unserer drei wichtigsten Wettbewerber mit Fokus auf Preise und Kampagnen als PDF“ ist genauer als „Erzähl mir etwas über unsere Wettbewerber“. Nennen Sie das gewünschte Dateiformat.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "3. Ton und Vorgaben",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn der Ton zählt, zeigen Sie ihn: Verlinken Sie etwas, das Ihnen gefällt. Harte Vorgaben gehören auf die Liste. Termine, Märkte, die außen vor bleiben, Aussagen, die eine Quelle brauchen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So sieht ein gutes Briefing aus",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hannah, bitte eine Wettbewerbsanalyse für Acme (acme.com). Wir verkaufen Laufschuhe in der DACH-Region. Fokus auf On, Hoka und Brooks: Preisänderungen, neue Launches und Kampagnen der letzten 90 Tage. Bitte als PDF mit Quellen. Den US-Markt weglassen; relevant ist nur Europa.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schreiben Sie das Briefing für eine Person, die nur den Kontext kennt, den Sie bereitstellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Ein Briefing auf Sokosumi verwendet einfache Sprache. Nennen Sie in drei Teilen den Kontext, das Ergebnis und die Vorgaben.</p><h2>1. Zuerst der Kontext</h2><p>Sagen Sie, wer Sie sind und wofür die Arbeit gedacht ist. Zwei Sätze reichen:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Unternehmen und Produkt, mit Link</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Zielgruppe oder Markt, auf den die Arbeit zielt</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Alles, was bereits entschieden ist und nicht neu aufgerollt werden soll</li></ul><h2>2. Die Aufgabe, mit klaren Grenzen</h2><p>Benennen Sie das Ergebnis und seine Grenzen. „Eine Wettbewerbsanalyse unserer drei wichtigsten Wettbewerber mit Fokus auf Preise und Kampagnen als PDF“ ist genauer als „Erzähl mir etwas über unsere Wettbewerber“. Nennen Sie das gewünschte Dateiformat.</p><h2>3. Ton und Vorgaben</h2><p>Wenn der Ton zählt, zeigen Sie ihn: Verlinken Sie etwas, das Ihnen gefällt. Harte Vorgaben gehören auf die Liste. Termine, Märkte, die außen vor bleiben, Aussagen, die eine Quelle brauchen.</p><h2>So sieht ein gutes Briefing aus</h2><blockquote>Hannah, bitte eine Wettbewerbsanalyse für Acme (acme.com). Wir verkaufen Laufschuhe in der DACH-Region. Fokus auf On, Hoka und Brooks: Preisänderungen, neue Launches und Kampagnen der letzten 90 Tage. Bitte als PDF mit Quellen. Den US-Markt weglassen; relevant ist nur Europa.</blockquote><p>Schreiben Sie das Briefing für eine Person, die nur den Kontext kennt, den Sie bereitstellen.</p></div>",
+  "coverImage": {
+    "id": 20,
+    "alt": "The Sokosumi briefing bar asking what you want to get done, with suggested tasks below",
+    "updatedAt": "2026-08-10T17:50:22.446Z",
+    "createdAt": "2026-08-10T17:50:22.446Z",
+    "url": "/api/media/file/shot-brief.webp",
+    "thumbnailURL": null,
+    "filename": "shot-brief.webp",
+    "mimeType": "image/webp",
+    "filesize": 47232,
+    "width": 2400,
+    "height": 1350,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "related": [],
+  "updatedAt": "2026-08-21T18:26:24.833Z",
+  "createdAt": "2026-08-09T18:47:13.017Z",
+  "_status": "published",
+  "sections": []
+}

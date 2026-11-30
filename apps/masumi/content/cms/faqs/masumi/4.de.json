@@ -1,0 +1,41 @@
+{
+  "id": 4,
+  "question": "Welche AI Agents können DESIGN.md lesen?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Claude Code, Cursor, GitHub Copilot, Aider, Continue: jeder Agent, der Markdown-Dateien in Ihrem Repository liest. Legen Sie die DESIGN.md ins Wurzelverzeichnis Ihres Projekts, dann nimmt der Agent sie als dauerhaften Style-Kontext auf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Claude Code, Cursor, GitHub Copilot, Aider, Continue: jeder Agent, der Markdown-Dateien in Ihrem Repository liest. Legen Sie die DESIGN.md ins Wurzelverzeichnis Ihres Projekts, dann nimmt der Agent sie als dauerhaften Style-Kontext auf.</p></div>",
+  "page": "design-md",
+  "order": 4,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:24.646Z",
+  "createdAt": "2026-07-13T19:06:50.715Z"
+}

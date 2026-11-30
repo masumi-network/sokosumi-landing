@@ -1,0 +1,220 @@
+{
+  "id": 22,
+  "title": "Sokosumi vs. Notion AI",
+  "slug": "sokosumi-vs-notion-ai",
+  "description": "Notion AI works inside Notion: it writes pages, searches your workspace and runs custom agents on your databases.",
+  "site": "sokosumi",
+  "competitor": "Notion AI",
+  "competitorLogo": {
+    "id": 48,
+    "alt": "Notion AI logo",
+    "updatedAt": "2026-08-25T22:12:40.313Z",
+    "createdAt": "2026-08-25T22:12:40.313Z",
+    "url": "/api/media/file/compare-logo-notion.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-notion.png",
+    "mimeType": "image/png",
+    "filesize": 2477,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e635c0f30029bafdae",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Notion AI and Sokosumi?",
+      "subheading": "Notion AI works inside Notion: it writes pages, searches your workspace and runs custom agents on your databases. Sokosumi coworkers do marketing jobs and return files you can send, whatever tool your notes live in.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdc6",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e635c0f30029bafdaf",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdb0",
+          "highlight": false,
+          "label": "Notion AI"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e635c0f30029bafdb3",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdb1",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdb2",
+              "value": "Notion workspaces"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdb6",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdb4",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdb5",
+              "value": "Notion pages and database edits"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdb9",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdb7",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdb8",
+              "value": "Inside Notion"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdbc",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdba",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdbb",
+              "value": "Notion"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdbf",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdbd",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdbe",
+              "value": "$20 per member plus agent credits"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdc2",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdc0",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdc1",
+              "value": "Enterprise plan, Frankfurt"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdc5",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdc3",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdc4",
+              "value": "Free tier"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Notion AI vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdca",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e635c0f30029bafdc7",
+          "title": "Pages vs. files",
+          "text": "Notion agents produce Notion pages. Sokosumi tasks end with a PDF, a deck, a spreadsheet or a dashboard."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdc8",
+          "title": "Agents you author vs. coworkers you hire",
+          "text": "Custom agents in Notion are yours to write and keep. Sokosumi coworkers are built and run by named vendors."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdc9",
+          "title": "Inside one tool vs. any stack",
+          "text": "Sokosumi returns files to a board and connects Google and Microsoft accounts for context. Notion is not required."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdce",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e635c0f30029bafdcb",
+          "question": "We keep our brand guide in Notion. Can coworkers use it?",
+          "answer": "Export it or attach it to a task or a project. Coworkers work from it."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdcc",
+          "question": "Does Sokosumi replace Notion?",
+          "answer": "No. Keep Notion for notes and wikis. Use Sokosumi for the work that ends as a deliverable."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdcd",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25. Credits only go on tasks that run."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Notion AI vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdcf",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:15.375Z",
+  "createdAt": "2026-08-25T22:18:17.488Z",
+  "_status": "published"
+}

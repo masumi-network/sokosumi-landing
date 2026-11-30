@@ -1,0 +1,1063 @@
+{
+  "id": 4,
+  "title": "ChatGPT for marketing: a workflow for strategy work",
+  "slug": "how-to-use-chatgpt-for-marketing",
+  "description": "Build a sourced marketing brief in ChatGPT, turn it into a campaign plan, and review every claim before your team ships the work.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 101,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "ChatGPT is useful for marketing when you give it a bounded decision to support, the evidence it may use, and the format your team needs. Treat it as a working session for research, synthesis and drafting—not as the owner of the strategy.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The workflow below starts with a campaign brief and ends with a reviewable plan. It works best inside a dedicated Project so the brief, source files, instructions and follow-up chats stay together.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What this tool is good at",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Use ChatGPT where iteration is more valuable than one perfect first answer.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Turning customer notes, product material and positioning into a structured campaign brief.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Using deep research for a cited market or category scan when current web evidence matters.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Generating several message territories, objections and channel adaptations from one approved proposition.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Analyzing a clean table of campaign results and proposing questions for a human analyst to test.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Set up the work before you prompt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Create one Project for the campaign. Add the current brief, approved claims, audience research, brand voice and channel constraints rather than mixing unrelated work in one chat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Write Project instructions that define the market, audience, spelling convention, forbidden claims, approval owner and the exact output format.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Separate facts from hypotheses. Label internal evidence with a date and owner; ask ChatGPT to mark unsupported statements instead of filling gaps.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "For current market questions, use deep research, review its proposed research plan and limit or add sources before the run.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A practical workflow",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ask for a one-page evidence map: audience problem, trigger, current alternative, proof, objections and unknowns. Resolve important unknowns before ideation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Request three genuinely different strategic routes. Require a named audience, single promise, reason to believe, tension and channel implication for each route.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Choose one route yourself. Ask ChatGPT to challenge it against the brief and list what could make it fail.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Expand the chosen route into a campaign plan with deliverables, owners, dependencies, review gates and success measures.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Draft channel copy only after the plan is approved. Keep each asset linked to the approved promise and proof.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Save the final brief outside the chat in the system your team actually governs. Record which claims still require legal, product or brand approval.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt to adapt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Act as a rigorous campaign strategist. Use only the attached brief and the sources I explicitly approve.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Audience: [specific buyer]. Business goal: [goal]. Market: [country]. Decision we need: [decision].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "First produce an evidence map with Facts, Assumptions and Missing Evidence. Then propose three distinct campaign routes. For each include the human tension, one promise, proof, objections, channel role and the main risk.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Do not invent statistics, customer quotes or product capabilities. Cite every external factual claim. End with five questions the team must answer before production.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Check the result before you use it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Open every cited source and confirm that it supports the exact nearby claim.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Compare all product statements with the current approved product page or sales material.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Remove routes that differ only in wording rather than strategy.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Have the channel owner, brand owner and any required legal reviewer approve the final brief.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Define a measurable test and a stopping rule; do not call predicted performance a result.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Limits and guardrails",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A fluent plan can still be strategically weak. The model sees the context you provide, not the conversations and constraints you forgot to include.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Do not upload confidential customer or company data unless your organization has approved the product, plan and data controls.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Deep research citations improve traceability, but citation presence is not proof of source quality or correct interpretation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Keep pricing, legal, health, financial and comparative claims under human review.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Plan availability and usage limits vary; check the current product interface before promising a workflow to a team.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Official sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "ChatGPT Projects",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10500283-deep-research",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Deep research in ChatGPT",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://openai.com/academy/marketing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OpenAI Academy for marketing",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "ChatGPT for marketing: common questions",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Should ChatGPT write the entire campaign?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "No. Use it to organize evidence, explore routes and draft assets. A marketer should choose the strategy, verify claims and approve what ships.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Should I use a Project or a normal chat?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Use a Project for an ongoing campaign because it keeps relevant chats, files and instructions together. Use a normal chat for an isolated, low-context task.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "When should I use deep research?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Use it for current market, competitor or category questions that need web evidence and citations. Skip it when the answer should come only from approved internal material.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Can ChatGPT predict campaign performance?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "It can help form hypotheses, but its estimate is not evidence. Define a test, measurement window and stopping rule in your actual analytics stack.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>ChatGPT is useful for marketing when you give it a bounded decision to support, the evidence it may use, and the format your team needs. Treat it as a working session for research, synthesis and drafting—not as the owner of the strategy.</p><p>The workflow below starts with a campaign brief and ends with a reviewable plan. It works best inside a dedicated Project so the brief, source files, instructions and follow-up chats stay together.</p><h2>What this tool is good at</h2><p>Use ChatGPT where iteration is more valuable than one perfect first answer.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Turning customer notes, product material and positioning into a structured campaign brief.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Using deep research for a cited market or category scan when current web evidence matters.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Generating several message territories, objections and channel adaptations from one approved proposition.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Analyzing a clean table of campaign results and proposing questions for a human analyst to test.</li></ul><h2>Set up the work before you prompt</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Create one Project for the campaign. Add the current brief, approved claims, audience research, brand voice and channel constraints rather than mixing unrelated work in one chat.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Write Project instructions that define the market, audience, spelling convention, forbidden claims, approval owner and the exact output format.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Separate facts from hypotheses. Label internal evidence with a date and owner; ask ChatGPT to mark unsupported statements instead of filling gaps.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >For current market questions, use deep research, review its proposed research plan and limit or add sources before the run.</li></ol><h2>A practical workflow</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Ask for a one-page evidence map: audience problem, trigger, current alternative, proof, objections and unknowns. Resolve important unknowns before ideation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Request three genuinely different strategic routes. Require a named audience, single promise, reason to believe, tension and channel implication for each route.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Choose one route yourself. Ask ChatGPT to challenge it against the brief and list what could make it fail.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Expand the chosen route into a campaign plan with deliverables, owners, dependencies, review gates and success measures.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Draft channel copy only after the plan is approved. Keep each asset linked to the approved promise and proof.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Save the final brief outside the chat in the system your team actually governs. Record which claims still require legal, product or brand approval.</li></ol><h2>Prompt to adapt</h2><blockquote>Act as a rigorous campaign strategist. Use only the attached brief and the sources I explicitly approve.<br />Audience: [specific buyer]. Business goal: [goal]. Market: [country]. Decision we need: [decision].<br />First produce an evidence map with Facts, Assumptions and Missing Evidence. Then propose three distinct campaign routes. For each include the human tension, one promise, proof, objections, channel role and the main risk.<br />Do not invent statistics, customer quotes or product capabilities. Cite every external factual claim. End with five questions the team must answer before production.</blockquote><h2>Check the result before you use it</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Open every cited source and confirm that it supports the exact nearby claim.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Compare all product statements with the current approved product page or sales material.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Remove routes that differ only in wording rather than strategy.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Have the channel owner, brand owner and any required legal reviewer approve the final brief.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Define a measurable test and a stopping rule; do not call predicted performance a result.</li></ul><h2>Limits and guardrails</h2><p>A fluent plan can still be strategically weak. The model sees the context you provide, not the conversations and constraints you forgot to include.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Do not upload confidential customer or company data unless your organization has approved the product, plan and data controls.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Deep research citations improve traceability, but citation presence is not proof of source quality or correct interpretation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Keep pricing, legal, health, financial and comparative claims under human review.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Plan availability and usage limits vary; check the current product interface before promising a workflow to a team.</li></ul><h2>Official sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Projects</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://help.openai.com/en/articles/10500283-deep-research\" rel=\"noopener noreferrer\" target=\"_blank\">Deep research in ChatGPT</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://openai.com/academy/marketing/\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI Academy for marketing</a></li></ul><h2>ChatGPT for marketing: common questions</h2><h3>Should ChatGPT write the entire campaign?</h3><p>No. Use it to organize evidence, explore routes and draft assets. A marketer should choose the strategy, verify claims and approve what ships.</p><h3>Should I use a Project or a normal chat?</h3><p>Use a Project for an ongoing campaign because it keeps relevant chats, files and instructions together. Use a normal chat for an isolated, low-context task.</p><h3>When should I use deep research?</h3><p>Use it for current market, competitor or category questions that need web evidence and citations. Skip it when the answer should come only from approved internal material.</p><h3>Can ChatGPT predict campaign performance?</h3><p>It can help form hypotheses, but its estimate is not evidence. Define a test, measurement window and stopping rule in your actual analytics stack.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:30.130Z",
+  "createdAt": "2026-08-26T00:09:36.301Z",
+  "_status": "published",
+  "sections": []
+}

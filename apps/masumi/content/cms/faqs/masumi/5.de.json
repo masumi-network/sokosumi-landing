@@ -1,0 +1,41 @@
+{
+  "id": 5,
+  "question": "Kann ich die Datei vor dem Download bearbeiten?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ja. Im Editor passen Sie Farben, Schriften und Tokens visuell an, mit Live-Vorschau. Wenn es passt, laden Sie die .md herunter oder kopieren das Markdown in die Zwischenablage.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Ja. Im Editor passen Sie Farben, Schriften und Tokens visuell an, mit Live-Vorschau. Wenn es passt, laden Sie die .md herunter oder kopieren das Markdown in die Zwischenablage.</p></div>",
+  "page": "design-md",
+  "order": 5,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:25.021Z",
+  "createdAt": "2026-07-13T19:06:50.870Z"
+}

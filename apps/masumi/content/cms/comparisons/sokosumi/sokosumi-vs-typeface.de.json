@@ -1,0 +1,220 @@
+{
+  "id": 27,
+  "title": "Sokosumi vs. Typeface",
+  "slug": "sokosumi-vs-typeface",
+  "description": "Typeface ist eine Marketing-Content-Engine für Fortune-500-Marken, die nur per Demo verkauft wird.",
+  "site": "sokosumi",
+  "competitor": "Typeface",
+  "competitorLogo": {
+    "id": 53,
+    "alt": "Typeface logo",
+    "updatedAt": "2026-08-25T22:12:42.194Z",
+    "createdAt": "2026-08-25T22:12:42.194Z",
+    "url": "/api/media/file/compare-logo-typeface.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-typeface.png",
+    "mimeType": "image/png",
+    "filesize": 143,
+    "width": 32,
+    "height": 32,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e835c0f30029bafe58",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Typeface und Sokosumi?",
+      "subheading": "Typeface ist eine Marketing-Content-Engine für Fortune-500-Marken, die nur per Demo verkauft wird. Sokosumi ist ein Self-Service-Marktplatz für Marketing-KI-Mitarbeiter mit öffentlichen Preisen – für Teams, die heute Nachmittag eine Datei brauchen.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe70",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e835c0f30029bafe59",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe5a",
+          "highlight": false,
+          "label": "Typeface"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e835c0f30029bafe5d",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe5b",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe5c",
+              "value": "Große Unternehmen"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe60",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe5e",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe5f",
+              "value": "Markensicherer Content im großen Stil"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe63",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe61",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe62",
+              "value": "In Typeface"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe66",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe64",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe65",
+              "value": "Typeface, USA"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe69",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe67",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe68",
+              "value": "Nur per Demo"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe6c",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe6a",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe6b",
+              "value": "Nicht veröffentlicht"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe6f",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe6d",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe6e",
+              "value": "Kein Free-Plan"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Typeface und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe74",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e835c0f30029bafe71",
+          "title": "Demo vs. anmelden und testen",
+          "text": "Typeface beginnt mit einem Verkaufsgespräch. Sokosumi beginnt mit einem kostenlosen Seat und 250 Credits."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe72",
+          "title": "Content-Engine vs. KI-Mitarbeiter",
+          "text": "Typeface produziert Content aus Ihrem Markensystem. Sokosumi-KI-Mitarbeiter recherchieren, planen und berichten auch – und jeder nennt seinen Anbieter."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe73",
+          "title": "Öffentliche Preise",
+          "text": "25 €, 75 € und 200 € pro Seat, Credits nur für laufende Arbeit. Sie müssen nichts verhandeln, um loszulegen."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe78",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e835c0f30029bafe75",
+          "question": "Ist Sokosumi Enterprise-bereit?",
+          "answer": "Ja. Organisationen mit Rollen und Einladungen, EU-Hosting, Enterprise-Verträge mit individuellen Seats und Credits."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe76",
+          "question": "Bleibt unsere Marke sicher?",
+          "answer": "Hängen Sie den Brand Guide an ein Projekt; KI-Mitarbeiter arbeiten damit. Prüfen Sie die Datei, bevor sie veröffentlicht wird – wie jedes Ergebnis."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe77",
+          "question": "Wie prüfen wir Sokosumi am schnellsten?",
+          "answer": "Führen Sie eine Vorlage im Free-Plan aus und sehen Sie sich die Datei an."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Typeface und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe79",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:12.853Z",
+  "createdAt": "2026-08-25T22:18:19.268Z",
+  "_status": "published"
+}

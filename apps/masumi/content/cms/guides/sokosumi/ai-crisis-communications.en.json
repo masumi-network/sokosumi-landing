@@ -1,0 +1,1427 @@
+{
+  "id": 19,
+  "title": "AI in crisis communications: the rules that apply",
+  "slug": "ai-crisis-communications",
+  "description": "When an AI-drafted public statement needs a label under the EU AI Act, from which date the rule applies, and what PR codes add.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 204,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A crisis compresses everything: the statement, the legal review, the sign-off. Teams reach for a model under exactly that pressure, which is also when regulation is least forgiving. The good news is that the binding rules are narrow and quotable, and one of them contains an exemption that most comms teams already satisfy without knowing it.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Two clocks matter more than any of it. If you are drafting past them, the drafting method was never the problem.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What the sources say",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "From the regulations and the profession's published ethics guidance.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The EU AI Act has a press-statement clause.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Article 50(4): deployers of a system generating or manipulating text \"which is published with the purpose of informing the public on matters of public interest shall disclose that the text has been artificially generated or manipulated.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Human review is the exemption.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " That same clause does not apply \"where the AI-generated content has undergone a process of human review or editorial control and where a natural or legal person holds editorial responsibility for the publication of the content.\" A reviewed statement with a named accountable publisher needs no AI label; an unreviewed one does.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Deepfakes must always be disclosed.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Article 50(4) first paragraph requires deployers of AI generating deep-fake image, audio or video content to disclose it, regardless of review.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Disclosure has a deadline within the interaction.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Article 50(5) requires it \"in a clear and distinguishable manner at the latest at the time of the first interaction or exposure.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The date is 2 August 2026.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Article 50 sits in Chapter IV, which applies from that date under Article 113.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Commission's Code of Practice is voluntary; the obligation is not.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " \"Even though adherence to the code is voluntary, the transparency requirements under article 50 of the AI Act are legal obligations.\" Non-signatories must demonstrate their measures are adequate.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The disclosure clocks are shorter than a drafting cycle.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " A material cybersecurity incident goes on SEC Form 8-K Item 1.05 \"generally due four business days after a registrant determines that a cybersecurity incident is material.\" GDPR Article 33 requires notifying the supervisory authority \"without undue delay and, where feasible, not later than 72 hours after having become aware of it.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "High-risk breaches must reach the people affected.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " GDPR Article 34 requires communication to data subjects without undue delay and \"in clear and plain language,\" unless the data was rendered unintelligible, for instance by encryption.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The profession puts crisis outside the automation boundary.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " PRSA: \"Use AI for drafting, summarizing, trend spotting, and brainstorming — but let human judgment lead strategy, ethics, crisis response, and reputation management.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Some uses are named as unethical outright.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " PRSA lists creating \"fake accounts, chatbots, or impostors that pose as authentic voices,\" and leaving inaccurate AI-amplified information uncorrected on a website or in a media kit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Fabricated endorsements now carry civil penalties in the US.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " The FTC's Fake Reviews Rule makes it a deceptive practice to create or disseminate a review or testimonial misrepresenting \"that the reviewer or testimonialist exists,\" and the FTC names AI-generated fake reviews explicitly.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 12,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sensitive material stays in closed systems.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " PRSA advises closed AI systems for sensitive client work, and public tools only where the tool does not store or reuse inputs and no confidential data is entered.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to run it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Decide this before the incident, because none of it can be decided during one.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Write down now who holds editorial responsibility for public statements. That named person is what moves an AI-assisted statement into the Article 50(4) exemption.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Make human review a recorded step, not an assumption. The exemption turns on a review process existing, so log who reviewed and when.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Map your clocks first: 72 hours for a GDPR notification, four business days after a materiality determination for an SEC 8-K. Build the drafting process to fit inside them.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Pre-approve a closed AI environment for incident work, and ban public tools for anything containing personal data, unreleased facts or legal analysis.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Never synthesise a spokesperson. Deepfake disclosure is mandatory regardless of review, and PRSA treats impostor voices as unethical outright.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prepare a verification routine for inbound synthetic material (trace the original source, run a reverse image search, check for corroborating reports from trusted outlets), because a crisis is when fabricated assets arrive.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Keep a correction path open. Leaving inaccurate AI-amplified information uncorrected is itself named as improper conduct.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to measure it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In a crisis the useful measures are about time and traceability, not sentiment.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Time from materiality determination to filed disclosure, against the four-business-day and 72-hour clocks.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Proportion of public statements with a logged human review and a named responsible person. This is your Article 50(4) evidence.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Number of statements published with an AI-generation label where no review was recorded, which should be zero.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Time to correct any inaccurate published information, tracked to closure.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verification turnaround on inbound suspect media, from receipt to a provenance verdict.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where teams get this wrong",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Assuming an AI label is always required. With recorded human review and a named responsible publisher, Article 50(4) does not require one for text.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Assuming a label is never required. Deep-fake image, audio and video disclosure applies regardless of review.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Pasting incident detail such as personal data, unreleased facts or legal analysis into a public chatbot.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Letting an AI-drafted holding statement go out without a recorded reviewer, which forfeits the exemption and the accountability at once.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Publishing synthetic audio or video of a real spokesperson.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Treating the Commission's Code of Practice as optional in substance. Signing is voluntary; the Article 50 obligations are law from 2 August 2026.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EU AI Act, Regulation (EU) 2024/1689, Article 50 — official consolidated text",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "European Commission — Code of Practice on Transparency of AI-generated Content",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sec.gov/newsroom/press-releases/2023-139",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEC — Cybersecurity Risk Management and Incident Disclosure rules (26 Jul 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GDPR Articles 33–34, breach notification and communication",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "FTC — Final Rule Banning Fake Reviews and Testimonials (14 Aug 2024)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Read next",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer engine optimization (AEO): Google's own guidance",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI brand monitoring: what Google and Bing report",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-media-relations",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI in media relations: what newsrooms forbid",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AI in crisis communications: common questions",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Do we have to label an AI-drafted press statement?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Under EU AI Act Article 50(4), not if it went through human review or editorial control and a named person or organisation holds editorial responsibility for publication. Without that review, a public-interest statement must disclose that the text was artificially generated.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "When does this apply?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Article 50 sits in Chapter IV of Regulation (EU) 2024/1689, which applies from 2 August 2026 under Article 113.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Can we use AI to draft the holding statement?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "PRSA's position is that human judgment should lead crisis response, with AI used for drafting, summarising and brainstorming. Combined with Article 50(4), the workable pattern is AI-assisted drafting plus recorded human review and a named accountable publisher.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What about a deepfake of our CEO circulating?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Your own response must not answer it with synthetic media: deepfake disclosure is mandatory regardless of review, and PRSA treats impostor voices as improper. Verify the inbound material through source tracing and reverse image search before responding.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>A crisis compresses everything: the statement, the legal review, the sign-off. Teams reach for a model under exactly that pressure, which is also when regulation is least forgiving. The good news is that the binding rules are narrow and quotable, and one of them contains an exemption that most comms teams already satisfy without knowing it.</p><p>Two clocks matter more than any of it. If you are drafting past them, the drafting method was never the problem.</p><h2>What the sources say</h2><p>From the regulations and the profession&#39;s published ethics guidance.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>The EU AI Act has a press-statement clause.</strong> Article 50(4): deployers of a system generating or manipulating text &quot;which is published with the purpose of informing the public on matters of public interest shall disclose that the text has been artificially generated or manipulated.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Human review is the exemption.</strong> That same clause does not apply &quot;where the AI-generated content has undergone a process of human review or editorial control and where a natural or legal person holds editorial responsibility for the publication of the content.&quot; A reviewed statement with a named accountable publisher needs no AI label; an unreviewed one does.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Deepfakes must always be disclosed.</strong> Article 50(4) first paragraph requires deployers of AI generating deep-fake image, audio or video content to disclose it, regardless of review.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Disclosure has a deadline within the interaction.</strong> Article 50(5) requires it &quot;in a clear and distinguishable manner at the latest at the time of the first interaction or exposure.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>The date is 2 August 2026.</strong> Article 50 sits in Chapter IV, which applies from that date under Article 113.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>The Commission&#39;s Code of Practice is voluntary; the obligation is not.</strong> &quot;Even though adherence to the code is voluntary, the transparency requirements under article 50 of the AI Act are legal obligations.&quot; Non-signatories must demonstrate their measures are adequate.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>The disclosure clocks are shorter than a drafting cycle.</strong> A material cybersecurity incident goes on SEC Form 8-K Item 1.05 &quot;generally due four business days after a registrant determines that a cybersecurity incident is material.&quot; GDPR Article 33 requires notifying the supervisory authority &quot;without undue delay and, where feasible, not later than 72 hours after having become aware of it.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>High-risk breaches must reach the people affected.</strong> GDPR Article 34 requires communication to data subjects without undue delay and &quot;in clear and plain language,&quot; unless the data was rendered unintelligible, for instance by encryption.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>The profession puts crisis outside the automation boundary.</strong> PRSA: &quot;Use AI for drafting, summarizing, trend spotting, and brainstorming — but let human judgment lead strategy, ethics, crisis response, and reputation management.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><strong>Some uses are named as unethical outright.</strong> PRSA lists creating &quot;fake accounts, chatbots, or impostors that pose as authentic voices,&quot; and leaving inaccurate AI-amplified information uncorrected on a website or in a media kit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><strong>Fabricated endorsements now carry civil penalties in the US.</strong> The FTC&#39;s Fake Reviews Rule makes it a deceptive practice to create or disseminate a review or testimonial misrepresenting &quot;that the reviewer or testimonialist exists,&quot; and the FTC names AI-generated fake reviews explicitly.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"12\"\n        ><strong>Sensitive material stays in closed systems.</strong> PRSA advises closed AI systems for sensitive client work, and public tools only where the tool does not store or reuse inputs and no confidential data is entered.</li></ul><h2>How to run it</h2><p>Decide this before the incident, because none of it can be decided during one.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Write down now who holds editorial responsibility for public statements. That named person is what moves an AI-assisted statement into the Article 50(4) exemption.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Make human review a recorded step, not an assumption. The exemption turns on a review process existing, so log who reviewed and when.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Map your clocks first: 72 hours for a GDPR notification, four business days after a materiality determination for an SEC 8-K. Build the drafting process to fit inside them.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Pre-approve a closed AI environment for incident work, and ban public tools for anything containing personal data, unreleased facts or legal analysis.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Never synthesise a spokesperson. Deepfake disclosure is mandatory regardless of review, and PRSA treats impostor voices as unethical outright.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Prepare a verification routine for inbound synthetic material (trace the original source, run a reverse image search, check for corroborating reports from trusted outlets), because a crisis is when fabricated assets arrive.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >Keep a correction path open. Leaving inaccurate AI-amplified information uncorrected is itself named as improper conduct.</li></ol><h2>How to measure it</h2><p>In a crisis the useful measures are about time and traceability, not sentiment.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Time from materiality determination to filed disclosure, against the four-business-day and 72-hour clocks.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Proportion of public statements with a logged human review and a named responsible person. This is your Article 50(4) evidence.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Number of statements published with an AI-generation label where no review was recorded, which should be zero.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Time to correct any inaccurate published information, tracked to closure.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Verification turnaround on inbound suspect media, from receipt to a provenance verdict.</li></ul><h2>Where teams get this wrong</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Assuming an AI label is always required. With recorded human review and a named responsible publisher, Article 50(4) does not require one for text.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Assuming a label is never required. Deep-fake image, audio and video disclosure applies regardless of review.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Pasting incident detail such as personal data, unreleased facts or legal analysis into a public chatbot.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Letting an AI-drafted holding statement go out without a recorded reviewer, which forfeits the exemption and the accountability at once.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Publishing synthetic audio or video of a real spokesperson.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Treating the Commission&#39;s Code of Practice as optional in substance. Signing is voluntary; the Article 50 obligations are law from 2 August 2026.</li></ul><h2>Sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng\" rel=\"noopener noreferrer\" target=\"_blank\">EU AI Act, Regulation (EU) 2024/1689, Article 50 — official consolidated text</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content\" rel=\"noopener noreferrer\" target=\"_blank\">European Commission — Code of Practice on Transparency of AI-generated Content</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.sec.gov/newsroom/press-releases/2023-139\" rel=\"noopener noreferrer\" target=\"_blank\">SEC — Cybersecurity Risk Management and Incident Disclosure rules (26 Jul 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679\" rel=\"noopener noreferrer\" target=\"_blank\">GDPR Articles 33–34, breach notification and communication</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials\" rel=\"noopener noreferrer\" target=\"_blank\">FTC — Final Rule Banning Fake Reviews and Testimonials (14 Aug 2024)</a></li></ul><h2>Read next</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/guides/answer-engine-optimization\">Answer engine optimization (AEO): Google&#39;s own guidance</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/guides/ai-brand-monitoring\">AI brand monitoring: what Google and Bing report</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/guides/ai-media-relations\">AI in media relations: what newsrooms forbid</a></li></ul><h2>AI in crisis communications: common questions</h2><h3>Do we have to label an AI-drafted press statement?</h3><p>Under EU AI Act Article 50(4), not if it went through human review or editorial control and a named person or organisation holds editorial responsibility for publication. Without that review, a public-interest statement must disclose that the text was artificially generated.</p><h3>When does this apply?</h3><p>Article 50 sits in Chapter IV of Regulation (EU) 2024/1689, which applies from 2 August 2026 under Article 113.</p><h3>Can we use AI to draft the holding statement?</h3><p>PRSA&#39;s position is that human judgment should lead crisis response, with AI used for drafting, summarising and brainstorming. Combined with Article 50(4), the workable pattern is AI-assisted drafting plus recorded human review and a named accountable publisher.</p><h3>What about a deepfake of our CEO circulating?</h3><p>Your own response must not answer it with synthetic media: deepfake disclosure is mandatory regardless of review, and PRSA treats impostor voices as improper. Verify the inbound material through source tracing and reverse image search before responding.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:03.853Z",
+  "createdAt": "2026-08-26T19:00:18.679Z",
+  "_status": "published",
+  "sections": []
+}

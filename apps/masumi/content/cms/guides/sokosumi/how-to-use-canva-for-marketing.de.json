@@ -1,0 +1,1044 @@
+{
+  "id": 3,
+  "title": "Canva für die Produktion von Kampagnen-Assets nutzen",
+  "slug": "how-to-use-canva-for-marketing",
+  "description": "Richten Sie Markenkontrollen ein, bauen Sie ein freigegebenes Kampagnensystem und skalieren Sie Varianten in Canva, ohne Fehler zu vervielfachen.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 110,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Canva kann aus einem freigegebenen Kampagnensystem viele kanalfertige Assets erstellen. Der Hebel liegt in Brand Kit, kontrollierten Vorlagen und strukturierten Variantendaten – nicht in beliebig vielen unterschiedlichen Designs.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Geben Sie Leitbotschaft und visuelle Richtung vor der Massenproduktion frei. Automation vervielfacht auch Fehler in der Vorlage.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Freigegebene Logos, Farben, Schriften, Bilder und kontextuelle Markenrichtlinien zentralisieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Gesperrte Vorlagen bauen, die Nichtdesigner anpassen können, ohne Kernelemente zu verschieben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Datenbasierte Varianten mit Canva Sheets und Bulk Create produzieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein freigegebenes Konzept für Kanäle skalieren, lokalisieren und exportieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Konfigurieren Sie das richtige Brand Kit und entfernen Sie alte Logos, Farben und Vorlagen. Ergänzen Sie Hinweise bei möglichen Missverständnissen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Listen Sie Kanäle, Maße, Safe Zones, Textlimits, Sprachen, Formate und Benennungsregeln auf.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie eine Mastervorlage mit gesperrten Marken- und Rechtselementen sowie editierbaren Feldern.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bereiten Sie ein Quell-Sheet mit einer Zeile je freigegebener Variante und festen Spalten für Text, CTA, Bild und Locale vor.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Gestalten und genehmigen Sie zuerst ein repräsentatives Master-Asset im schwierigsten Format.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verbinden Sie die Variantentabelle und erzeugen Sie eine kleine Bulk-Create-Stichprobe. Prüfen Sie Mapping und Überläufe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Passen Sie Formate an und prüfen Sie jedes Layout; andere Maße verändern Hierarchie und Bildausschnitt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lokalisieren Sie mit freigegebenen Übersetzungen und prüfen Sie Umbrüche sowie Rechtstext erneut.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie je Format und Sprache eine Stichprobe auf Marke, Barrierefreiheit, Plattformregeln und Aussagen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Exportieren Sie mit konsistenter Benennung und bewahren Sie Vorlage und Datenquelle für Revisionen auf.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erstelle einen ersten Kampagnenlayout-Entwurf für [Kanal und Größe] ausschließlich mit diesem Brand Kit und freigegebenem Text.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Priorität: [eine Botschaft]. Pflicht: [Logo, Produkt, CTA, Recht]. Halte alles in [Safe Zone]. Formuliere Aussagen nicht um.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zeige zwei Kompositionsvarianten mit gleicher Hierarchie und gleichem Markensystem. Keine dekorativen Texte, unbelegten Bilder oder zusätzlichen Badges.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Dies ist ein Prüfentwurf. Erzeuge keine Varianten, bevor Richtung und Vorlagenfelder freigegeben sind.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Brand Kit, Logoversion, Farbkontrast und Schriftlizenz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kontrollieren Sie Bildausschnitt, Safe Zone, Leserichtung und Textgröße in jedem Maß.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vergleichen Sie jede generierte Zeile mit dem Quell-Sheet und suchen Sie verschobene Spalten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Übersetzungen, Preise, Daten, Rechtstext und CTA je Locale.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie Exporte außerhalb von Canva und kontrollieren Sie Maße, Format, Kompression und Namen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Marken- und Skalierungsfunktionen hängen vom Tarif ab. KI-Texte und -Bilder benötigen weiterhin Rechte-, Fakten- und Markenprüfung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein skaliertes Layout ist nicht automatisch für jede Platzierung fertig.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bulk-Produktion beginnt erst mit freigegebenen strukturierten Daten und getesteter Vorlage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Lizenz und Exklusivität, bevor Stock- oder KI-Elemente in geschützten Kennzeichen landen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bewahren Sie die freigegebene Textquelle außerhalb der Designdatei für nachvollziehbare Änderungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.canva.com/pro/brand-kit/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Canva Brand Kit",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.canva.com/pro/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Canva Pro and Magic Studio at Scale",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.canva.com/newsroom/news/canva-create-2025/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Canva Visual Suite 2.0",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Canva für Kampagnenproduktion",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gehört ins Brand Kit?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Aktuelle Logos, Farben, Schriften, freigegebene Bilder, Vorlagen und Hinweise. Entfernen Sie alte Assets.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wann ist Bulk Create sinnvoll?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn Vorlage und kleine Datenstichprobe freigegeben sind. Skalieren Sie aus sauberen Feldern und prüfen Sie jedes Format und jede Sprache.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ersetzt Resize die Designprüfung?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Jedes Seitenverhältnis kann Ausschnitt, Hierarchie, Umbrüche und Safe Zones verändern.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann Canva den Kampagnentext schreiben?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Es kann Entwürfe unterstützen. Freigegebene Aussagen, Rechtstexte und Übersetzungen bleiben unter menschlicher Kontrolle.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Canva kann aus einem freigegebenen Kampagnensystem viele kanalfertige Assets erstellen. Der Hebel liegt in Brand Kit, kontrollierten Vorlagen und strukturierten Variantendaten – nicht in beliebig vielen unterschiedlichen Designs.</p><p>Geben Sie Leitbotschaft und visuelle Richtung vor der Massenproduktion frei. Automation vervielfacht auch Fehler in der Vorlage.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Freigegebene Logos, Farben, Schriften, Bilder und kontextuelle Markenrichtlinien zentralisieren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Gesperrte Vorlagen bauen, die Nichtdesigner anpassen können, ohne Kernelemente zu verschieben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Datenbasierte Varianten mit Canva Sheets und Bulk Create produzieren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Ein freigegebenes Konzept für Kanäle skalieren, lokalisieren und exportieren.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Konfigurieren Sie das richtige Brand Kit und entfernen Sie alte Logos, Farben und Vorlagen. Ergänzen Sie Hinweise bei möglichen Missverständnissen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Listen Sie Kanäle, Maße, Safe Zones, Textlimits, Sprachen, Formate und Benennungsregeln auf.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Erstellen Sie eine Mastervorlage mit gesperrten Marken- und Rechtselementen sowie editierbaren Feldern.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Bereiten Sie ein Quell-Sheet mit einer Zeile je freigegebener Variante und festen Spalten für Text, CTA, Bild und Locale vor.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Gestalten und genehmigen Sie zuerst ein repräsentatives Master-Asset im schwierigsten Format.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Verbinden Sie die Variantentabelle und erzeugen Sie eine kleine Bulk-Create-Stichprobe. Prüfen Sie Mapping und Überläufe.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Passen Sie Formate an und prüfen Sie jedes Layout; andere Maße verändern Hierarchie und Bildausschnitt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Lokalisieren Sie mit freigegebenen Übersetzungen und prüfen Sie Umbrüche sowie Rechtstext erneut.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Prüfen Sie je Format und Sprache eine Stichprobe auf Marke, Barrierefreiheit, Plattformregeln und Aussagen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Exportieren Sie mit konsistenter Benennung und bewahren Sie Vorlage und Datenquelle für Revisionen auf.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Erstelle einen ersten Kampagnenlayout-Entwurf für [Kanal und Größe] ausschließlich mit diesem Brand Kit und freigegebenem Text.<br />Priorität: [eine Botschaft]. Pflicht: [Logo, Produkt, CTA, Recht]. Halte alles in [Safe Zone]. Formuliere Aussagen nicht um.<br />Zeige zwei Kompositionsvarianten mit gleicher Hierarchie und gleichem Markensystem. Keine dekorativen Texte, unbelegten Bilder oder zusätzlichen Badges.<br />Dies ist ein Prüfentwurf. Erzeuge keine Varianten, bevor Richtung und Vorlagenfelder freigegeben sind.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Prüfen Sie Brand Kit, Logoversion, Farbkontrast und Schriftlizenz.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Kontrollieren Sie Bildausschnitt, Safe Zone, Leserichtung und Textgröße in jedem Maß.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Vergleichen Sie jede generierte Zeile mit dem Quell-Sheet und suchen Sie verschobene Spalten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Prüfen Sie Übersetzungen, Preise, Daten, Rechtstext und CTA je Locale.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Öffnen Sie Exporte außerhalb von Canva und kontrollieren Sie Maße, Format, Kompression und Namen.</li></ul><h2>Grenzen und Leitplanken</h2><p>Marken- und Skalierungsfunktionen hängen vom Tarif ab. KI-Texte und -Bilder benötigen weiterhin Rechte-, Fakten- und Markenprüfung.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Ein skaliertes Layout ist nicht automatisch für jede Platzierung fertig.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Bulk-Produktion beginnt erst mit freigegebenen strukturierten Daten und getesteter Vorlage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Prüfen Sie Lizenz und Exklusivität, bevor Stock- oder KI-Elemente in geschützten Kennzeichen landen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Bewahren Sie die freigegebene Textquelle außerhalb der Designdatei für nachvollziehbare Änderungen.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.canva.com/pro/brand-kit/\" rel=\"noopener noreferrer\" target=\"_blank\">Canva Brand Kit</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.canva.com/pro/\" rel=\"noopener noreferrer\" target=\"_blank\">Canva Pro and Magic Studio at Scale</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.canva.com/newsroom/news/canva-create-2025/\" rel=\"noopener noreferrer\" target=\"_blank\">Canva Visual Suite 2.0</a></li></ul><h2>Häufige Fragen zu Canva für Kampagnenproduktion</h2><h3>Was gehört ins Brand Kit?</h3><p>Aktuelle Logos, Farben, Schriften, freigegebene Bilder, Vorlagen und Hinweise. Entfernen Sie alte Assets.</p><h3>Wann ist Bulk Create sinnvoll?</h3><p>Wenn Vorlage und kleine Datenstichprobe freigegeben sind. Skalieren Sie aus sauberen Feldern und prüfen Sie jedes Format und jede Sprache.</p><h3>Ersetzt Resize die Designprüfung?</h3><p>Nein. Jedes Seitenverhältnis kann Ausschnitt, Hierarchie, Umbrüche und Safe Zones verändern.</p><h3>Kann Canva den Kampagnentext schreiben?</h3><p>Es kann Entwürfe unterstützen. Freigegebene Aussagen, Rechtstexte und Übersetzungen bleiben unter menschlicher Kontrolle.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:29.889Z",
+  "createdAt": "2026-08-26T00:09:35.922Z",
+  "_status": "published",
+  "sections": []
+}

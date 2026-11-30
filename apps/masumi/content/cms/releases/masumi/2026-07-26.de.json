@@ -1,0 +1,706 @@
+{
+  "id": 3,
+  "title": "Masumi Network Weekly Release – 20.–26. Juli 2026",
+  "slug": "2026-07-26",
+  "description": "261 Commits in 8 aktiven Repos: Hindsight-Memory für Hermes, Start von Masumi Learn, x402-Preismodelle, MCP-Deadlock behoben, schnelleres Sokosumi-Web.",
+  "site": "masumi",
+  "version": "2026-W30",
+  "date": "2026-07-26T00:00:00.000Z",
+  "highlights": [
+    {
+      "id": "6a66a2256de1b2003157d272",
+      "tag": "new",
+      "text": "Hindsight: Langzeitgedächtnis für Hermes-Agents mit semantischer Suche über alle Sessions"
+    },
+    {
+      "id": "6a66a2256de1b2003157d273",
+      "tag": "new",
+      "text": "Masumi Learn gestartet, mit SSO, Admin-Dashboard und Dev Hub"
+    },
+    {
+      "id": "6a66a2256de1b2003157d274",
+      "tag": "improved",
+      "text": "Schnelleres Sokosumi-Web durch Streaming App Shell und glatteres Onboarding"
+    },
+    {
+      "id": "6a66a2256de1b2003157d275",
+      "tag": "improved",
+      "text": "x402-V2-Preise gehören jetzt der Quelle, in Payment und Registry Service"
+    },
+    {
+      "id": "6a66a2256de1b2003157d276",
+      "tag": "fixed",
+      "text": "91-Sekunden-Deadlock bei MCP tools/list in Citadel behoben"
+    },
+    {
+      "id": "6a66a2256de1b2003157d277",
+      "tag": "fixed",
+      "text": "Nori Completion Allowance angehoben, Assistant-History repariert"
+    }
+  ],
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "tag": "h1",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi Network Weekly Release – 20.–26. Juli 2026",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "261 Commits in 8 aktiven Repositories in dieser Woche. Was sich geändert hat und warum es zählt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Neu",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hindsight: Langzeitgedächtnis für Hermes",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Hermes-Agent-Framework (hermes-as-service) bringt jetzt einen eigenen Anbieter für Langzeitgedächtnis mit: Hindsight. Statt des bisherigen MCP-Wegs bekommen Agents eine semantische Suche über alle vergangenen Sessions. Sie können sich also an Projektkontext, Nutzerpräferenzen und frühere Entscheidungen erinnern, ohne sie erneut gesagt zu bekommen. Für die AI Agents von Sokosumi ist das ein grundlegendes Upgrade.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi Learn",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Plattform Masumi Learn ist auf sokosumi-landing live gegangen, mit SSO-Integration, Admin-Dashboard und Anbindung an den Dev Hub. Entwickler kommen damit neben der API-Dokumentation auch an strukturierte Lerninhalte. 17 Commits von @enjojoy und dem devin-ai-Bot bis zum Release.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Verbessert",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Performance der Sokosumi-Web-App",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Sokosumi-Web-App nutzt jetzt eine Streaming-App-Shell-Architektur und erreicht damit einen deutlich schnelleren Largest Contentful Paint (LCP). Außerdem wurde das Onboarding am Step-Contract des Orchestrators ausgerichtet, was den ersten Durchlauf glatter macht. 63 Commits im sokosumi-Repo in dieser Woche.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402-Preismodelle",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Payment Service und Registry Service haben beide x402-Preis-Upgrades bekommen. Nach dem V2-Modell gehört die Preisgestaltung jetzt der jeweiligen Quelle, verschiedene Payment Sources können also unterschiedliche Preisstrukturen haben. Wer die Pricing-API integriert, muss mit einem Breaking Change rechnen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Citadel Agent Platform",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "83 Commits in dieser Woche, das aktivste Repo. Wichtigste Ergänzungen: automatisch installierte Policy-Regeln für Cursor-Agents, ein Store für freigegebene Capture Roots, nach Abschnitten gegliederte Suchergebnisse mit Trust-Metadaten und Warnungen bei Tokens ohne Seat. Citadel wird zur ersten Adresse, um AI-Coding-Agents auszurollen und zu verwalten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cardano Dev Skills",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Neu dazugekommen ist ein Masumi-Skill für Agent-Zahlungen, samt abgeglichener Hash- und CTA-Formulierungen. 9 Commits von @Sarthib7 erweitern das Entwickler-Toolkit für das Cardano-Ökosystem.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Behoben",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "MCP-Deadlock in Citadel",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein 91-Sekunden-Deadlock bei MCP-Aufrufen von tools/list ließ sich auf einen Selbstaufruf zurückführen, der sich selbst blockierte. Das verhinderte die Tool-Discovery der Agents und führte zu Timeouts. Behoben und verifiziert.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nori Completion Allowance",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Completion Allowance von Nori wurde angehoben, und ein Problem mit der Assistant-History ist behoben. Nori-Deploys hängen jetzt an diesem Fix. 2 Commits von @enjojoy.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Weitere Änderungen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cardano Node Client",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "10 Commits zu nicht passenden Klammern in der Byron-Genesis-Config, fehlenden hydra-ci-Keys und dem Dekodieren von Proposal-IDs mit Golden Tests.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dokumentation",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "2 Commits an masumi-documentation: Aktualisierung der DEVREL-Doku und Entfernen des alten Zeichens aus der Topbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Commits im Detail",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "41",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " neue Features",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "57",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Wartungs- und Doku-Verbesserungen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "47",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Bugfixes",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "116",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " sonstige Änderungen (Refactoring, Tests, CI)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><h1><strong>Masumi Network Weekly Release – 20.–26. Juli 2026</strong></h1><p>261 Commits in 8 aktiven Repositories in dieser Woche. Was sich geändert hat und warum es zählt.</p><h2><strong>Neu</strong></h2><h3><strong>Hindsight: Langzeitgedächtnis für Hermes</strong></h3><p>Das Hermes-Agent-Framework (hermes-as-service) bringt jetzt einen eigenen Anbieter für Langzeitgedächtnis mit: Hindsight. Statt des bisherigen MCP-Wegs bekommen Agents eine semantische Suche über alle vergangenen Sessions. Sie können sich also an Projektkontext, Nutzerpräferenzen und frühere Entscheidungen erinnern, ohne sie erneut gesagt zu bekommen. Für die AI Agents von Sokosumi ist das ein grundlegendes Upgrade.</p><h3><strong>Masumi Learn</strong></h3><p>Die Plattform Masumi Learn ist auf sokosumi-landing live gegangen, mit SSO-Integration, Admin-Dashboard und Anbindung an den Dev Hub. Entwickler kommen damit neben der API-Dokumentation auch an strukturierte Lerninhalte. 17 Commits von @enjojoy und dem devin-ai-Bot bis zum Release.</p><h2><strong>Verbessert</strong></h2><h3><strong>Performance der Sokosumi-Web-App</strong></h3><p>Die Sokosumi-Web-App nutzt jetzt eine Streaming-App-Shell-Architektur und erreicht damit einen deutlich schnelleren Largest Contentful Paint (LCP). Außerdem wurde das Onboarding am Step-Contract des Orchestrators ausgerichtet, was den ersten Durchlauf glatter macht. 63 Commits im sokosumi-Repo in dieser Woche.</p><h3><strong>x402-Preismodelle</strong></h3><p>Payment Service und Registry Service haben beide x402-Preis-Upgrades bekommen. Nach dem V2-Modell gehört die Preisgestaltung jetzt der jeweiligen Quelle, verschiedene Payment Sources können also unterschiedliche Preisstrukturen haben. Wer die Pricing-API integriert, muss mit einem Breaking Change rechnen.</p><h3><strong>Citadel Agent Platform</strong></h3><p>83 Commits in dieser Woche, das aktivste Repo. Wichtigste Ergänzungen: automatisch installierte Policy-Regeln für Cursor-Agents, ein Store für freigegebene Capture Roots, nach Abschnitten gegliederte Suchergebnisse mit Trust-Metadaten und Warnungen bei Tokens ohne Seat. Citadel wird zur ersten Adresse, um AI-Coding-Agents auszurollen und zu verwalten.</p><h3><strong>Cardano Dev Skills</strong></h3><p>Neu dazugekommen ist ein Masumi-Skill für Agent-Zahlungen, samt abgeglichener Hash- und CTA-Formulierungen. 9 Commits von @Sarthib7 erweitern das Entwickler-Toolkit für das Cardano-Ökosystem.</p><h2><strong>Behoben</strong></h2><h3><strong>MCP-Deadlock in Citadel</strong></h3><p>Ein 91-Sekunden-Deadlock bei MCP-Aufrufen von tools/list ließ sich auf einen Selbstaufruf zurückführen, der sich selbst blockierte. Das verhinderte die Tool-Discovery der Agents und führte zu Timeouts. Behoben und verifiziert.</p><h3><strong>Nori Completion Allowance</strong></h3><p>Die Completion Allowance von Nori wurde angehoben, und ein Problem mit der Assistant-History ist behoben. Nori-Deploys hängen jetzt an diesem Fix. 2 Commits von @enjojoy.</p><h2><strong>Weitere Änderungen</strong></h2><h3><strong>Cardano Node Client</strong></h3><p>10 Commits zu nicht passenden Klammern in der Byron-Genesis-Config, fehlenden hydra-ci-Keys und dem Dekodieren von Proposal-IDs mit Golden Tests.</p><h3><strong>Dokumentation</strong></h3><p>2 Commits an masumi-documentation: Aktualisierung der DEVREL-Doku und Entfernen des alten Zeichens aus der Topbar.</p><h2><strong>Commits im Detail</strong></h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>41</strong> neue Features</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>57</strong> Wartungs- und Doku-Verbesserungen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>47</strong> Bugfixes</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>116</strong> sonstige Änderungen (Refactoring, Tests, CI)</li></ul></div>",
+  "coverImage": null,
+  "updatedAt": "2026-08-17T03:06:13.470Z",
+  "createdAt": "2026-07-26T16:41:06.375Z",
+  "_status": "published",
+  "sections": []
+}

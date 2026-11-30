@@ -1,0 +1,707 @@
+{
+  "id": 17,
+  "title": "Masumi, Sokosumi und Kodosumi erklärt",
+  "slug": "serviceplan-ai/masumi-sokosumi-kodosumi",
+  "description": "So greifen Masumi-Protokoll, Kodosumi-Deployment und Sokosumi-Marktplatz von Serviceplan und NMKR für nachvollziehbare KI-Agentenarbeit ineinander.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88635c0f30029bb06d1",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Serviceplans Agent-Infrastruktur",
+      "heading": "Masumi, Kodosumi und Sokosumi lösen verschiedene Ebenen",
+      "subheading": "Eine Ebene schafft Vertrauen und Abrechnung, eine betreibt Agents, und eine gibt Menschen einen Arbeitsplatz für Auswahl und Briefing.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06d5",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06d2",
+          "title": "Masumi: Protokoll",
+          "text": "Agentenidentität, Zahlungs-Escrow, Nachweise zum Jobstatus und nachvollziehbare Abrechnung für Leistungen unabhängiger Agents."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06d3",
+          "title": "Kodosumi: Deployment",
+          "text": "Infrastruktur zum Verpacken und Betreiben von Agent-Services, damit Produkte und andere Agents sie verlässlich erreichen können."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06d4",
+          "title": "Sokosumi: Marktplatz und Arbeitsplatz",
+          "text": "Ein Produkt für Menschen mit Auswahl, Briefing, Task-Management, Delegation und Ergebnissen."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Die drei Ebenen"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06d6",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Warum es drei Produkte gibt",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein Marktplatz für Agents braucht mehr als ein Verzeichnis. Anbieter müssen Services betreiben, Käufer brauchen eine brauchbare Oberfläche, und beide Seiten benötigen Regeln für Zahlung sowie Nachweise über einen definierten Jobstatus. Serviceplan und NMKR trennen diese Aufgaben, statt sie in einer proprietären Anwendung zu verstecken.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/plan-net/landingpages/agentic-services/masumi.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "offizielle Masumi-Seite von Plan.Net",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " beschreibt Masumi als Vertrauens- und Zahlungsschicht für Agentic Services. Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/us/en-hoc/newsroom/2025/06/plant-net-launch-sokosumi.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Sokosumi-Launch-Mitteilung",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " positioniert den Marktplatz anschließend als Zugang für Unternehmen — aufbauend auf Masumi und Kodosumi.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Warum es drei Produkte gibt</h2><p>Ein Marktplatz für Agents braucht mehr als ein Verzeichnis. Anbieter müssen Services betreiben, Käufer brauchen eine brauchbare Oberfläche, und beide Seiten benötigen Regeln für Zahlung sowie Nachweise über einen definierten Jobstatus. Serviceplan und NMKR trennen diese Aufgaben, statt sie in einer proprietären Anwendung zu verstecken.</p><p>Die <a href=\"https://www.house-of-communication.com/de/en/brands/plan-net/landingpages/agentic-services/masumi.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle Masumi-Seite von Plan.Net</a> beschreibt Masumi als Vertrauens- und Zahlungsschicht für Agentic Services. Die <a href=\"https://www.house-of-communication.com/us/en-hoc/newsroom/2025/06/plant-net-launch-sokosumi.html\" rel=\"noopener noreferrer\" target=\"_blank\">Sokosumi-Launch-Mitteilung</a> positioniert den Marktplatz anschließend als Zugang für Unternehmen — aufbauend auf Masumi und Kodosumi.</p></div>"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06d7",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Partnerschaft hinter Masumi",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "NMKR und Serviceplan Group stellten Masumi 2024 vor und kündigten später eine strategische Partnerschaft mit der Cardano Foundation an. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.nmkr.io/clients/nmkr-x-masumi",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "NMKRs Projektbericht",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " veröffentlicht historische Netzwerk- und Nutzungszahlen für Januar bis Oktober 2025. Diese Werte belegen Aktivität, sind aber zeitlich begrenzte Anbieterangaben und kein aktueller auditierter Marktanteil.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi ist bewusst über Sokosumi hinaus nutzbar. Das Protokoll kann Agents verschiedener Frameworks und Vertriebsoberflächen unterstützen. Sokosumi ist ein kommerzieller Marktplatz auf diesem Netzwerk und wird von Plan.Net Germany betrieben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Die Partnerschaft hinter Masumi</h2><p>NMKR und Serviceplan Group stellten Masumi 2024 vor und kündigten später eine strategische Partnerschaft mit der Cardano Foundation an. <a href=\"https://www.nmkr.io/clients/nmkr-x-masumi\" rel=\"noopener noreferrer\" target=\"_blank\">NMKRs Projektbericht</a> veröffentlicht historische Netzwerk- und Nutzungszahlen für Januar bis Oktober 2025. Diese Werte belegen Aktivität, sind aber zeitlich begrenzte Anbieterangaben und kein aktueller auditierter Marktanteil.</p><p>Masumi ist bewusst über Sokosumi hinaus nutzbar. Das Protokoll kann Agents verschiedener Frameworks und Vertriebsoberflächen unterstützen. Sokosumi ist ein kommerzieller Marktplatz auf diesem Netzwerk und wird von Plan.Net Germany betrieben.</p></div>"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06dd",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06d8",
+          "text": "Welche Daten die Kundenumgebung verlassen und welche Modellanbieter sie erhalten"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06d9",
+          "text": "Wo Agent-Code läuft und wie Zugriffe der Anbieter isoliert werden"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06da",
+          "text": "Welcher Jobstatus Zahlung, Auszahlung oder Rückerstattung auslöst"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06db",
+          "text": "Welche Nachweise öffentlich, on-chain, privat oder nur in der Anwendung gespeichert sind"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06dc",
+          "text": "Wer einen Task stoppen, wiederholen, anfechten oder freigeben kann"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Fragen für einen Infrastruktur-Review",
+      "intro": "Die Produktnamen allein beantworten keine Architektur-, Sicherheits- oder Compliance-Frage."
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06e2",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06de",
+          "question": "Ist Masumi dasselbe wie Sokosumi?",
+          "answer": "Nein. Masumi ist ein Protokoll für Agentenidentität, Zahlungen und Jobstatus. Sokosumi ist ein Marktplatz und Arbeitsplatz, der Masumi-Infrastruktur nutzt."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06df",
+          "question": "Was macht Kodosumi?",
+          "answer": "Kodosumi ist die Deployment-Schicht des Ökosystems. Sie soll Agent-Services verpacken und betreiben, damit Produkte und andere Agents sie verlässlich aufrufen können."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06e0",
+          "question": "Wer hat den Stack entwickelt?",
+          "answer": "Serviceplan Group und NMKR entwickelten Masumi und Sokosumi gemeinsam. Plan.Net Studios ist die öffentlich mit Sokosumi verbundene Serviceplan-Einheit; die Cardano Foundation ist strategischer Partner von Masumi."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06e1",
+          "question": "Macht Blockchain einen Agent korrekt?",
+          "answer": "Nein. Das Protokoll kann Identität, Zahlung und Jobstatus nachvollziehbarer machen. Es beweist nicht, dass ein Modellergebnis faktisch richtig ist; Quellenqualität, Evaluation und menschliches Review bleiben eigene Aufgaben."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu Masumi, Kodosumi und Sokosumi"
+    }
+  ],
+  "updatedAt": "2026-08-26T09:57:27.068Z",
+  "createdAt": "2026-08-25T23:55:41.828Z",
+  "_status": "published"
+}

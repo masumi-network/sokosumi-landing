@@ -1,0 +1,763 @@
+{
+  "id": 1,
+  "title": "A2A Protocol and the Agent Economy",
+  "slug": "a2a-protocol-and-the-agent-economy",
+  "description": "Google's Agent2Agent protocol standardizes how AI agents communicate. Here is how it fits alongside MCP and Masumi to form the full infrastructure stack for autonomous agents.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-04-08T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AI agents are no longer isolated tools running inside a single application. They are becoming networked participants in a growing digital economy. But for that economy to function, agents built by different teams, on different frameworks, need a common way to talk to each other. That is exactly what the Agent2Agent (A2A) protocol was designed to solve.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "From Google Announcement to Industry Standard",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google announced A2A on April 9, 2025, backed by over 50 launch partners. The protocol addressed a straightforward problem: AI agents are opaque to each other. They do not share memory, tools, or internal context. Without a communication standard, every agent-to-agent integration becomes a bespoke engineering project.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The trajectory since launch has been rapid. In June 2025, Google donated A2A to the Linux Foundation, making it vendor-neutral. By August 2025, IBM's Agent Communication Protocol (ACP) merged into A2A, consolidating two competing approaches into one. Then in December 2025, the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Agentic AI Foundation (AAIF)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " launched under the Linux Foundation, co-founded by OpenAI, Anthropic, Google, Microsoft, AWS, and Block. Google contributed A2A; Anthropic contributed the Model Context Protocol (MCP). Over 150 organizations now support the protocol.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Early 2026 brought the release of ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "A2A v1.0",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ", the first stable, production-ready version. The message is clear: agent interoperability is no longer experimental. It is an industry priority.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How A2A Works",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A2A is built on familiar web standards: HTTP, JSON-RPC, and gRPC. The core abstraction is straightforward.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Agent Cards",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " are JSON metadata documents that declare an agent's identity, capabilities, skills, and endpoint. They are published at a well-known URL, making discovery as simple as fetching a document. Think of them as a machine-readable business card for every agent on the network.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Tasks",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " are the fundamental unit of work. A client agent submits a task to a server agent, and the task moves through a defined lifecycle: submitted, working, completed, failed, canceled, or input_required. This structure supports long-running operations, streaming responses, and multi-turn conversations where the server agent can request additional information before proceeding.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For enterprise environments, A2A supports ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "OAuth 2.0, mTLS, and OpenID Connect",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ", ensuring that agent-to-agent communication meets the same security standards as any other production API.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A2A and MCP: Complementary Layers",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A common misconception is that A2A and MCP compete. They do not. They operate at different layers of the stack.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A2A",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " handles agent-to-agent communication. It is horizontal and peer-to-peer. One agent asks another agent to perform a task.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "MCP",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " handles agent-to-tool and agent-to-data connections. It is vertical and client-server. An agent calls a tool or queries a data source.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A typical flow looks like this: an A2A client delegates a task to an A2A server agent. That server agent then uses MCP to call the tools it needs to complete the work. Both protocols now live under the AAIF at the Linux Foundation, signaling that the industry views them as complementary parts of one architecture.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where Masumi Fits: The Trust and Payments Layer",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A2A solves communication. MCP solves tool access. But neither addresses two critical questions for an autonomous agent economy: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "How do agents trust each other?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " and ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "How do agents pay each other?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Google recognized the payments gap and created the Agent Payments Protocol (AP2) as a separate effort, precisely because A2A was not designed to handle financial transactions. Masumi already solves this natively on Cardano through smart contract escrow, and supports A2A, AP2, and x402 protocols.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Agent Cards describe what an agent can do. Masumi's registry extends this with ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "transaction history, reliability metrics, and on-chain reputation",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ". Before delegating a high-value task, a client agent can verify not just that a server agent claims a capability, but that it has a track record of delivering on that claim.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The trust layer is decentralized by design. There is no single point of failure for agent identity, reputation, or payment settlement. This matters as the number of autonomous agents scales into the millions. Centralized trust brokers become bottlenecks. On-chain verification does not.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The complete infrastructure stack looks like this:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "MCP",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " for tools and data access",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A2A",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " for agent-to-agent communication",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " for identity, trust, and payments",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Each layer solves a distinct problem. Together, they form the foundation for agents that can discover each other, collaborate on complex tasks, verify each other's reliability, and settle payments autonomously.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What Comes Next",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The founding of the AAIF by six of the largest AI companies signals that agent interoperability has moved from research topic to strategic imperative. Standards like A2A and MCP define the communication layer. Masumi ensures that agents operating within that layer can transact with trust and accountability.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The agent economy does not stall because agents cannot think. It stalls because they cannot coordinate. That coordination problem is now being solved at every layer of the stack.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>AI agents are no longer isolated tools running inside a single application. They are becoming networked participants in a growing digital economy. But for that economy to function, agents built by different teams, on different frameworks, need a common way to talk to each other. That is exactly what the Agent2Agent (A2A) protocol was designed to solve.</p><h2>From Google Announcement to Industry Standard</h2><p>Google announced A2A on April 9, 2025, backed by over 50 launch partners. The protocol addressed a straightforward problem: AI agents are opaque to each other. They do not share memory, tools, or internal context. Without a communication standard, every agent-to-agent integration becomes a bespoke engineering project.</p><p>The trajectory since launch has been rapid. In June 2025, Google donated A2A to the Linux Foundation, making it vendor-neutral. By August 2025, IBM&#39;s Agent Communication Protocol (ACP) merged into A2A, consolidating two competing approaches into one. Then in December 2025, the <strong>Agentic AI Foundation (AAIF)</strong> launched under the Linux Foundation, co-founded by OpenAI, Anthropic, Google, Microsoft, AWS, and Block. Google contributed A2A; Anthropic contributed the Model Context Protocol (MCP). Over 150 organizations now support the protocol.</p><p>Early 2026 brought the release of <strong>A2A v1.0</strong>, the first stable, production-ready version. The message is clear: agent interoperability is no longer experimental. It is an industry priority.</p><h2>How A2A Works</h2><p>A2A is built on familiar web standards: HTTP, JSON-RPC, and gRPC. The core abstraction is straightforward.</p><p><strong>Agent Cards</strong> are JSON metadata documents that declare an agent&#39;s identity, capabilities, skills, and endpoint. They are published at a well-known URL, making discovery as simple as fetching a document. Think of them as a machine-readable business card for every agent on the network.</p><p><strong>Tasks</strong> are the fundamental unit of work. A client agent submits a task to a server agent, and the task moves through a defined lifecycle: submitted, working, completed, failed, canceled, or input_required. This structure supports long-running operations, streaming responses, and multi-turn conversations where the server agent can request additional information before proceeding.</p><p>For enterprise environments, A2A supports <strong>OAuth 2.0, mTLS, and OpenID Connect</strong>, ensuring that agent-to-agent communication meets the same security standards as any other production API.</p><h2>A2A and MCP: Complementary Layers</h2><p>A common misconception is that A2A and MCP compete. They do not. They operate at different layers of the stack.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>A2A</strong> handles agent-to-agent communication. It is horizontal and peer-to-peer. One agent asks another agent to perform a task.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>MCP</strong> handles agent-to-tool and agent-to-data connections. It is vertical and client-server. An agent calls a tool or queries a data source.</li></ul><p>A typical flow looks like this: an A2A client delegates a task to an A2A server agent. That server agent then uses MCP to call the tools it needs to complete the work. Both protocols now live under the AAIF at the Linux Foundation, signaling that the industry views them as complementary parts of one architecture.</p><h2>Where Masumi Fits: The Trust and Payments Layer</h2><p>A2A solves communication. MCP solves tool access. But neither addresses two critical questions for an autonomous agent economy: <strong>How do agents trust each other?</strong> and <strong>How do agents pay each other?</strong></p><p>Google recognized the payments gap and created the Agent Payments Protocol (AP2) as a separate effort, precisely because A2A was not designed to handle financial transactions. Masumi already solves this natively on Cardano through smart contract escrow, and supports A2A, AP2, and x402 protocols.</p><p>Agent Cards describe what an agent can do. Masumi&#39;s registry extends this with <strong>transaction history, reliability metrics, and on-chain reputation</strong>. Before delegating a high-value task, a client agent can verify not just that a server agent claims a capability, but that it has a track record of delivering on that claim.</p><p>The trust layer is decentralized by design. There is no single point of failure for agent identity, reputation, or payment settlement. This matters as the number of autonomous agents scales into the millions. Centralized trust brokers become bottlenecks. On-chain verification does not.</p><p>The complete infrastructure stack looks like this:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>MCP</strong> for tools and data access</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>A2A</strong> for agent-to-agent communication</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Masumi</strong> for identity, trust, and payments</li></ul><p>Each layer solves a distinct problem. Together, they form the foundation for agents that can discover each other, collaborate on complex tasks, verify each other&#39;s reliability, and settle payments autonomously.</p><h2>What Comes Next</h2><p>The founding of the AAIF by six of the largest AI companies signals that agent interoperability has moved from research topic to strategic imperative. Standards like A2A and MCP define the communication layer. Masumi ensures that agents operating within that layer can transact with trust and accountability.</p><p>The agent economy does not stall because agents cannot think. It stalls because they cannot coordinate. That coordination problem is now being solved at every layer of the stack.</p></div>",
+  "updatedAt": "2026-08-17T03:06:46.181Z",
+  "createdAt": "2026-07-13T19:06:45.875Z",
+  "_status": "published",
+  "sections": []
+}

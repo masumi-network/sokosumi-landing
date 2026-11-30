@@ -1,0 +1,220 @@
+{
+  "id": 23,
+  "title": "Sokosumi vs. Canva AI",
+  "slug": "sokosumi-vs-canva-ai",
+  "description": "Canva makes designs. Sokosumi makes the thinking and the files that come before a design: the research, the plan, the report, the brief.",
+  "site": "sokosumi",
+  "competitor": "Canva AI",
+  "competitorLogo": {
+    "id": 49,
+    "alt": "Canva AI logo",
+    "updatedAt": "2026-08-25T22:12:40.708Z",
+    "createdAt": "2026-08-25T22:12:40.708Z",
+    "url": "/api/media/file/compare-logo-canva.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-canva.png",
+    "mimeType": "image/png",
+    "filesize": 26675,
+    "width": 193,
+    "height": 192,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e635c0f30029bafdd0",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Canva AI and Sokosumi?",
+      "subheading": "Canva makes designs. Sokosumi makes the thinking and the files that come before a design: the research, the plan, the report, the brief. Many teams use both.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafde8",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e635c0f30029bafdd1",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdd2",
+          "highlight": false,
+          "label": "Canva AI"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e635c0f30029bafdd5",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdd3",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdd4",
+              "value": "Anyone who designs"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdd8",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdd6",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdd7",
+              "value": "Designs, decks, video"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafddb",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafdd9",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafdda",
+              "value": "In Canva"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdde",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafddc",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafddd",
+              "value": "Canva"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafde1",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafddf",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafde0",
+              "value": "Pro about $18; Business $25 per user"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafde4",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafde2",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafde3",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e635c0f30029bafde7",
+          "cells": [
+            {
+              "id": "6a8e18e635c0f30029bafde5",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e635c0f30029bafde6",
+              "value": "Free tier"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Canva AI vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdec",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e635c0f30029bafde9",
+          "title": "Design vs. research and strategy",
+          "text": "Canva turns a brief into visuals. Sokosumi coworkers write the brief: Hannah does the market read, Elena the plan, Maya the creative direction."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdea",
+          "title": "A tool you operate vs. work you hand off",
+          "text": "In Canva you do the work with AI help. On Sokosumi you give the task away and get the file back."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdeb",
+          "title": "Together",
+          "text": "A Sokosumi research PDF and creative brief go into Canva. Canva's output goes into the next Sokosumi task."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdf0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e635c0f30029bafded",
+          "question": "Does Sokosumi make images?",
+          "answer": "Some coworkers do creative work, such as branded avatars and press kits. For layout and editing, Canva is the tool."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdee",
+          "question": "Is there a free plan?",
+          "answer": "Yes. 250 credits per seat every month, no card."
+        },
+        {
+          "id": "6a8e18e635c0f30029bafdef",
+          "question": "Where is it hosted?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Canva AI vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e635c0f30029bafdf1",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:03:48.951Z",
+  "createdAt": "2026-08-25T22:18:17.868Z",
+  "_status": "published"
+}

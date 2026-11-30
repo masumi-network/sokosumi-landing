@@ -1,0 +1,2695 @@
+{
+  "id": 25,
+  "title": "Konkurrenzanalyse: Methode, Vorlage und Beispiel",
+  "slug": "competitor-analysis",
+  "description": "Konkurrenzanalyse in sieben Schritten: welche Quellen zählen, wann Porter und SWOT helfen, eine Vorlage zum Download, ein Beispiel und wie sie aktuell bleibt.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 205,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Konkurrenzanalyse hält fest, was Ihre Wettbewerber anbieten, zu welchem Preis, mit welcher Botschaft und über welche Kanäle, und was daraus für Ihr eigenes Marketing folgt. „Wettbewerbsanalyse“ meint im Marketing-Alltag dasselbe. Eine Markt- und Wettbewerbsanalyse nimmt zusätzlich den Markt selbst dazu: Größe, Trends, Kundengruppen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Jede Analyse ist eine Momentaufnahme. Die ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Wettbewerbsbeobachtung",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ist der laufende Teil davon: dieselben Wettbewerber und dieselben Fragen, jede Woche oder jeden Monat neu geprüft. Preise, Anzeigen und Claims ändern sich ohne Ankündigung, und eine Analyse vom letzten Jahr beschreibt deshalb den Markt vom letzten Jahr.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieser Leitfaden behandelt beides. Sie finden die Methode in sieben Schritten, eine Vorlage zum Herunterladen und ein durchgespieltes Beispiel.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gesichert ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Angaben zu Quellen und Modellen stammen aus der Dokumentation von Meta und Google und aus Porters eigenen Artikeln. Alle Links stehen unten unter „Quellen“.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffentliche Quellen reichen für den Großteil der Arbeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Website, Preisseite, Stellenanzeigen, Bewertungen und Social-Kanäle kosten nichts, und jeder im Team kann sie nachprüfen. Was hinter einem Login oder in Vertriebsgesprächen passiert, sehen Sie nicht; eine gute Analyse sagt das offen, statt die Lücke mit Vermutungen zu füllen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Meta Ad Library zeigt Anzeigen, die in der EU laufen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Seit August 2023 archiviert Meta alle Anzeigen, die sich an Menschen in der EU richten, mit Laufzeit, Targeting-Parametern wie Alter, Geschlecht und Ort und Angaben dazu, wer die Anzeige gesehen hat. Laut Meta bleiben sie ein Jahr in der öffentlichen Bibliothek.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das Google Ads Transparency Center zeigt Google-Anzeigen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Google beschreibt es als durchsuchbares Verzeichnis der Werbetreibenden und ihrer Anzeigen auf Search, Display, Gmail und YouTube, filterbar nach Zeitraum und Region. Für Anzeigen im EWR stellt Google außerdem Targeting-Informationen und die Zahl der Empfänger je Anzeige bereit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rankings lassen sich beobachten, Traffic nur schätzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Halten Sie bei beobachteten Rankings Suchbegriff, Land, Gerät und Datum fest. Kennzeichnen Sie Traffic-Schätzungen gesondert. Search-Console-Daten sehen Sie nur für Properties, auf die Sie Zugriff haben; das sind Ihre eigenen oder solche, für die ein Inhaber Ihnen Zugriff gegeben hat, in der Regel also keine Wettbewerber-Websites.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Porters Five Forces beschreiben eine Branche, keinen einzelnen Wettbewerber.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Porter hat das Modell 1979 in der Harvard Business Review vorgestellt und 2008 überarbeitet. Die fünf Kräfte sind Kunden, Lieferanten, potenzielle neue Anbieter, Ersatzprodukte und die etablierten Rivalen; zusammen, schreibt er, bestimmen sie die Struktur einer Branche. Als Checkliste für Wettbewerber X taugt das Modell nicht. Nützlich ist es vorher, bei der Auswahl, denn Porter warnt ausdrücklich davor, Wettbewerb zu eng zu fassen, als fände er nur zwischen den heutigen direkten Konkurrenten statt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sprachmodelle raten, wenn sie etwas nicht wissen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Ein Paper von Kalai und Kollegen (2025) beschreibt, dass Sprachmodelle bei Unsicherheit plausible, aber falsche Aussagen erzeugen, statt die Unsicherheit zuzugeben. Für eine Konkurrenzanalyse heißt das: Jede Preisangabe und jede Kennzahl aus einem KI-Tool braucht eine Quelle, die ein Mensch geöffnet hat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So läuft die Arbeit",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Methode funktioniert für fünf Wettbewerber genauso wie für fünfzehn; der Aufwand wächst mit jedem Namen auf der Liste. Beginnen Sie mit der Vorlage, damit von Anfang an jede Angabe am richtigen Platz landet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Konkurrenzanalyse-Vorlage zum Kopieren",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Zeile pro Wettbewerber, eine Spalte pro Frage. Die letzten beiden Spalten sind die wichtigsten: Ohne Quelle lässt sich keine Angabe prüfen, und ohne Datum weiß in drei Monaten niemand mehr, ob der Preis noch stimmt. Die leere Vorlage mit fünf Zeilen gibt es als ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/assets/downloads/konkurrenzanalyse-vorlage.csv",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "CSV-Datei zum Herunterladen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": "; sie öffnet sich in Excel und Google Sheets. Alternativ fügen Sie diese Kopfzeile ein und teilen sie mit „Text in Spalten“ am Semikolon auf:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wettbewerber;Zielgruppe;Angebot;Preis;Positionierung/Botschaft;Kanäle;Stärken;Schwächen;Quelle;Datum",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was in die Spalten gehört:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wettbewerber:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Name und Website",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zielgruppe:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " wen die Website anspricht, möglichst in deren eigenen Worten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Angebot:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " die Produkte oder Leistungen, die Ihrem Angebot direkt Konkurrenz machen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Preis:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Listenpreis und Modell (Abo, Paket, „auf Anfrage“)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Positionierung/Botschaft:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " der Claim auf der Startseite, wörtlich",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Kanäle:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " wo die Firma wirbt und publiziert, inklusive laufender Anzeigen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Stärken:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " was Kunden in Bewertungen loben und was das Angebot besser kann als Ihres",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Schwächen:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " wiederkehrende Beschwerden und Lücken im Angebot",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Quelle:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " eine URL je Angabe",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Datum:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " der Tag, an dem Sie die Angabe geprüft haben",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Konkurrenzanalyse-Beispiel (angenommen)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Angenommen, Sie verantworten das Marketing einer Kaffeerösterei, die Bohnen im Abo verschickt. Einer von fünf Wettbewerbern ist die „Rösterei Nord“. Das Unternehmen ist erfunden, ebenso jede Angabe in dieser Zeile; sie zeigt nur, wie eine ausgefüllte Vorlage aussieht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wettbewerber:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Rösterei Nord, roesterei-nord.example",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zielgruppe:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Menschen im Homeoffice („für alle, die zu Hause arbeiten“)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Angebot:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Kaffee-Abo mit drei Sorten, Mühlen als Zubehör",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Preis:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " 500 g im Abo 16,90 €, ohne Abo 18,90 €",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Positionierung/Botschaft:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " „Frisch geröstet, in 48 Stunden bei Ihnen“",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Kanäle:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Instagram, Newsletter, acht aktive Anzeigen in der Meta Ad Library, alle zum Probierpaket",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Stärken:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Lieferzeit als klares Versprechen; viele Bewertungen loben den Versand",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Schwächen:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " mehrere Bewertungen nennen defekte Aromaventile; kein Angebot für Büros",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Quelle:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Startseite, Preisseite, Ad Library, Bewertungsprofil (je eine URL)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Datum:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " 1. September",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was folgt daraus? Rösterei Nord verkauft Geschwindigkeit an Menschen im Homeoffice und spricht Firmenkunden gar nicht an. Bestätigt Ihr Vertrieb, dass Büros nach Kaffee-Abos fragen, testen Sie diese Lücke mit einer eigenen Landingpage. Die Tabelle liefert die Hypothese; ob sie trägt, zeigt erst der Test.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schritt für Schritt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Frage festlegen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Schreiben Sie in einem Satz auf, welche Entscheidung die Analyse vorbereiten soll, etwa eine Preisänderung, einen Pitch oder eine Kampagne. Ohne diese Frage sammeln Sie alles und entscheiden nichts.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wettbewerber auswählen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Nehmen Sie die direkten Wettbewerber mit demselben Angebot für dieselbe Zielgruppe, dazu die indirekten, die dasselbe Problem anders lösen, und die Namen, die bei Ihren wichtigsten Suchbegriffen oben stehen. Beginnen Sie mit fünf bis acht Wettbewerbern, wenn die Zeit für die Recherche knapp ist.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Website und Preisseite lesen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Tragen Sie Zielgruppe, Angebot, Preis und den Claim der Startseite ein, den Claim wörtlich. Speichern Sie einen Screenshot oder ein PDF, denn die Seite kann morgen anders aussehen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Anzeigen prüfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Suchen Sie jeden Wettbewerber in der ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.facebook.com/ads/library/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta Ad Library",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " und im ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://adstransparency.google.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Ads Transparency Center",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Notieren Sie, welche Angebote beworben werden und welche Botschaft wiederkehrt. Halten Sie fest, wie lange eine Anzeige schon läuft; ob sie sich rechnet, zeigt die Bibliothek nicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellenanzeigen, Bewertungen und Social-Kanäle lesen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Stellenanzeigen zeigen, wo ein Unternehmen investiert: ein neuer Markt, ein neues Produkt, ein eigenes Performance-Team. Bewertungen liefern die Schwächen in den Worten der Kunden. Auf Social Media zählt die Frage, welche Themen Reaktionen bekommen, mehr als die Followerzahl.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchsichtbarkeit prüfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Sehen Sie nach, bei welchen Ihrer wichtigsten Begriffe ein Wettbewerber vor Ihnen steht. Halten Sie bei beobachteten Rankings Suchbegriff, Land, Gerät und Datum fest. Kennzeichnen Sie Traffic-Schätzungen gesondert. Der ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/ai-coworkers/seo-geo-researcher",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " nimmt zusätzlich die Sichtbarkeit in KI-Antworten dazu.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bewerten und entscheiden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Halten Sie zuerst die Fakten zu jedem Wettbewerber in der Vorlage fest. Machen Sie danach eine eigene SWOT für Ihr Unternehmen: Ihre Stärken und Schwächen, und die Chancen und Risiken, die sich aus dem ergeben, was Sie bei den Wettbewerbern gesehen haben. Legen Sie dann eine Merkmal-Preis-Matrix an, mit den Merkmalen, die Kunden beim Kauf vergleichen, als Zeilen und allen Anbietern als Spalten, Ihr eigenes Angebot eingeschlossen. Schließen Sie mit einer halben Seite: was Sie gesehen haben, was es bedeutet und was Sie jetzt tun.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie sich das messen lässt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Analyse veraltet an dem Tag, an dem ein Wettbewerber seine Preisseite ändert. Legen Sie deshalb gleich fest, wer sie wie oft aktualisiert. Wöchentlich lohnt sich in Märkten, in denen viel über Paid Social und Aktionen läuft; monatlich reicht, wenn sich Angebote und Preise langsam bewegen. Die vollständige Analyse mit SWOT und Matrix wiederholen Sie seltener, etwa vor der Jahresplanung, vor einem Launch oder wenn ein neuer Anbieter auftaucht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo KI hilft und wo nicht",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "KI nimmt Ihnen das Sammeln ab: Seiten lesen, Anzeigen zusammenfassen, Änderungen gegenüber dem letzten Stand finden. Das ist der Teil, der Stunden kostet und für den im Alltag selten jemand Zeit hat.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prüfen und entscheiden kann sie nicht für Sie. Findet ein Modell eine Preisangabe nicht, erfindet es unter Umständen eine plausible. Verlangen Sie deshalb zu jeder Aussage einen Link und öffnen Sie ihn bei allem, was in eine Entscheidung eingeht. Ob Sie auf einen Preisschritt des Wettbewerbers reagieren, entscheidet Ihr Team.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Den wiederkehrenden Teil an KI-Mitarbeiter abgeben",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Auf Sokosumi läuft ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/competitor-monitoring",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wettbewerbsbeobachtung",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " als wiederkehrendes Briefing. Sie nennen die Wettbewerber, die Bewegungen, die Sie interessieren (Preise, Launches, Paid Social, Stellenausschreibungen, Messaging), und den Rhythmus. Vier KI-Mitarbeiter sammeln aus öffentlichen Quellen: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/meta-ads-library",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Meta Ads Library",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " liest die Paid-Social-Creatives, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/website-traffic-analysis",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Website Traffic Analysis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " schätzt Traffic, Quellen, Engagement und Geografie für mehrere Domains in einem Lauf, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/news-research",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "News Research",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " liest aktuelle englischsprachige Berichterstattung mit Stimmung auf Schlagzeilenebene, und ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/hannah",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Hannah",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " übernimmt eine vollständige Analyse, wenn Sie einen Wettbewerber genauer untersuchen möchten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zurück kommt ein fertiges Dokument mit den Veränderungen seit dem letzten Lauf: Änderungen an Positionierung und Botschaften wörtlich zitiert, neue Kampagnen, Traffic- und Kanalverschiebungen, Preis- und Paketänderungen mit Link auf die Seite, von der sie stammen, und ein kurzes „Was heißt das?“ für Ihre Roadmap. Die eigene Domain können Sie auf die Liste setzen, dann steht Ihre Website in derselben Tabelle. Inhalte hinter einem Login und aus Vertriebsgesprächen deckt der Workflow nicht ab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Für ein einzelnes Unternehmen gibt es den ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/company-researcher",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Company Researcher",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ". Er recherchiert eine Firma pro Lauf aus öffentlichen Quellen und liefert einen Report zu Markt, Wettbewerb und Positionierung mit Quellenangaben; prüfen Sie die Belege für jede Aussage, die Sie übernehmen (30 Credits pro Lauf, Stand September 2026). Wer mehrere Firmen vergleichen will, startet ihn mehrmals und legt die Reports nebeneinander.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein Konto ist kostenlos. Jeder Lauf kostet Credits. Die Kosten hängen davon ab, welche KI-Mitarbeiter laufen und wie oft; prüfen Sie den angezeigten Credit-Preis, bevor Sie starten. Die Pläne und die enthaltenen Credits pro Seat stehen unter ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/pricing",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preise",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was Sie bei jeder Aktualisierung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis- und Paketänderungen auf den Preisseiten, mit altem und neuem Wert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Neue oder beendete Anzeigen in der Meta Ad Library und im Google Ads Transparency Center, samt der Botschaft, die sie tragen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geänderte Claims auf Startseite und Landingpages, wörtlich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Neue Stellenanzeigen, die auf einen neuen Markt oder ein neues Produkt hindeuten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rankings bei Ihren wichtigsten Suchbegriffen, mit Suchbegriff, Land, Gerät und Datum.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine Zeile dazu, was Sie tun und wer es tut. Fehlt diese Zeile, war die Aktualisierung Lektüre und keine Arbeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo Teams hier falsch abbiegen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nur die direkten Wettbewerber ansehen. Kunden vergleichen Sie auch mit Ersatzlösungen, etwa mit einem Freelancer, einer anderen Produktkategorie oder mit „das machen wir selbst“.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Angaben ohne Quelle und Datum eintragen. Nach drei Monaten kann niemand mehr sagen, ob ein Preis noch stimmt oder je gestimmt hat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Five Forces als Wettbewerber-Checkliste ausfüllen. Das Modell beantwortet, wie eine Branche funktioniert und wo der Gewinn hingeht, und sagt nichts darüber, was Wettbewerber X nächste Woche bewirbt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zahlen aus einem KI-Chat ungeprüft übernehmen, vor allem Umsätze, Marktanteile und Preise.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Traffic-Schätzungen aus Tools als gemessene Werte berichten, oder Rankings ohne Suchbegriff, Land, Gerät und Datum festhalten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Analyse einmal machen und danach nie wieder öffnen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.facebook.com/ads/library/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta-Werbebibliothek (Ad Library)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta: New Features and Additional Transparency Measures as the Digital Services Act Comes Into Effect (August 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://adstransparency.google.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Ads Transparency Center",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/adspolicy/answer/13733850?hl=de&co=GENIE.CountryCode%3DDE",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Transparenz bei Anzeigen (Deutschland): Google-Hilfe zu Werberichtlinien",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/webmasters/answer/7687615?hl=de",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Inhaber, Nutzer und Berechtigungen verwalten: Search Console-Hilfe",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Michael E. Porter: The Five Competitive Forces That Shape Strategy, Harvard Business Review, Januar 2008",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://hbr.org/1979/03/how-competitive-forces-shape-strategy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Michael E. Porter: How Competitive Forces Shape Strategy, Harvard Business Review, März 1979",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://arxiv.org/abs/2509.04664",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Kalai, Nachum, Vempala, Zhang: Why Language Models Hallucinate (arXiv, September 2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Weiterlesen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/competitor-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Wettbewerbsbeobachtung, jede Woche",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/market-intelligence-briefings",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Market Intelligence, die Ihr Team wirklich liest",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/how-to-use-perplexity-for-competitor-research",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Perplexity für Wettbewerbsrecherche nutzen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI-Markenmonitoring: was Google und Bing auswerten",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/industries/agencies",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI-Mitarbeiter für Agenturen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Konkurrenzanalyse: häufige Fragen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gehört in eine Konkurrenzanalyse?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Pro Wettbewerber: Zielgruppe, Angebot, Preis, Positionierung und Botschaft, Kanäle, Stärken und Schwächen, und zu jeder Angabe die Quelle und das Datum der Prüfung. Am Ende steht, was das für Ihr eigenes Angebot bedeutet und was Sie jetzt tun.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist der Unterschied zwischen Konkurrenzanalyse, Wettbewerbsanalyse und Wettbewerbsbeobachtung?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Konkurrenzanalyse und Wettbewerbsanalyse meinen im Marketing dasselbe: eine Bestandsaufnahme zu einem Zeitpunkt. Die Markt- und Wettbewerbsanalyse nimmt Marktgröße, Trends und Kundengruppen dazu. Wettbewerbsbeobachtung ist die laufende Aktualisierung, wöchentlich oder monatlich.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie oft sollte man eine Wettbewerbsanalyse machen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die vollständige Analyse mit SWOT und Merkmal-Preis-Matrix vor großen Entscheidungen: Jahresplanung, Launch, Preisänderung, ein neuer Anbieter im Markt. Die Beobachtung dazwischen wöchentlich, wenn viel über Paid Social und Aktionen läuft, sonst monatlich.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Tools gibt es für die Konkurrenzanalyse?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kostenlos und für jeden zugänglich sind die Meta Ad Library und das Google Ads Transparency Center, dazu die Websites, Stellenanzeigen und Bewertungsprofile der Wettbewerber. SEO-Tools zeigen beobachtete Rankings fremder Domains und schätzen deren Traffic; halten Sie Suchbegriff, Land, Gerät und Datum fest und kennzeichnen Sie Traffic-Schätzungen gesondert. Die Search Console hilft hier nicht, denn sie zeigt nur Properties, auf die Sie Zugriff haben. Auf Sokosumi übernehmen ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "KI-Mitarbeiter",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " das wiederkehrende Sammeln und liefern einen Report mit Quellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hilft die Five-Forces-Analyse nach Porter bei der Konkurrenzanalyse?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bei der Auswahl, ja. Porters fünf Kräfte (Kunden, Lieferanten, neue Anbieter, Ersatzprodukte, etablierte Rivalen) zeigen, wer außer den direkten Konkurrenten Druck auf Ihre Preise macht. Für den Vergleich einzelner Wettbewerber sind die Vorlage und eine Merkmal-Preis-Matrix das bessere Werkzeug; die SWOT machen Sie danach für Ihr eigenes Unternehmen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann KI eine Konkurrenzanalyse erstellen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Den Rechercheteil ja: Seiten lesen, Anzeigen zusammenfassen, Änderungen finden und alles mit Quellen aufschreiben. Prüfen müssen Sie selbst, denn Sprachmodelle erfinden Zahlen, wenn sie keine finden. Und was Ihr Team aus dem Ergebnis macht, entscheidet kein Report.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Eine Konkurrenzanalyse hält fest, was Ihre Wettbewerber anbieten, zu welchem Preis, mit welcher Botschaft und über welche Kanäle, und was daraus für Ihr eigenes Marketing folgt. „Wettbewerbsanalyse“ meint im Marketing-Alltag dasselbe. Eine Markt- und Wettbewerbsanalyse nimmt zusätzlich den Markt selbst dazu: Größe, Trends, Kundengruppen.</p><p>Jede Analyse ist eine Momentaufnahme. Die <strong>Wettbewerbsbeobachtung</strong> ist der laufende Teil davon: dieselben Wettbewerber und dieselben Fragen, jede Woche oder jeden Monat neu geprüft. Preise, Anzeigen und Claims ändern sich ohne Ankündigung, und eine Analyse vom letzten Jahr beschreibt deshalb den Markt vom letzten Jahr.</p><p>Dieser Leitfaden behandelt beides. Sie finden die Methode in sieben Schritten, eine Vorlage zum Herunterladen und ein durchgespieltes Beispiel.</p><h2>Was gesichert ist</h2><p>Die Angaben zu Quellen und Modellen stammen aus der Dokumentation von Meta und Google und aus Porters eigenen Artikeln. Alle Links stehen unten unter „Quellen“.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Öffentliche Quellen reichen für den Großteil der Arbeit.</strong> Website, Preisseite, Stellenanzeigen, Bewertungen und Social-Kanäle kosten nichts, und jeder im Team kann sie nachprüfen. Was hinter einem Login oder in Vertriebsgesprächen passiert, sehen Sie nicht; eine gute Analyse sagt das offen, statt die Lücke mit Vermutungen zu füllen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Die Meta Ad Library zeigt Anzeigen, die in der EU laufen.</strong> Seit August 2023 archiviert Meta alle Anzeigen, die sich an Menschen in der EU richten, mit Laufzeit, Targeting-Parametern wie Alter, Geschlecht und Ort und Angaben dazu, wer die Anzeige gesehen hat. Laut Meta bleiben sie ein Jahr in der öffentlichen Bibliothek.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Das Google Ads Transparency Center zeigt Google-Anzeigen.</strong> Google beschreibt es als durchsuchbares Verzeichnis der Werbetreibenden und ihrer Anzeigen auf Search, Display, Gmail und YouTube, filterbar nach Zeitraum und Region. Für Anzeigen im EWR stellt Google außerdem Targeting-Informationen und die Zahl der Empfänger je Anzeige bereit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Rankings lassen sich beobachten, Traffic nur schätzen.</strong> Halten Sie bei beobachteten Rankings Suchbegriff, Land, Gerät und Datum fest. Kennzeichnen Sie Traffic-Schätzungen gesondert. Search-Console-Daten sehen Sie nur für Properties, auf die Sie Zugriff haben; das sind Ihre eigenen oder solche, für die ein Inhaber Ihnen Zugriff gegeben hat, in der Regel also keine Wettbewerber-Websites.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Porters Five Forces beschreiben eine Branche, keinen einzelnen Wettbewerber.</strong> Porter hat das Modell 1979 in der Harvard Business Review vorgestellt und 2008 überarbeitet. Die fünf Kräfte sind Kunden, Lieferanten, potenzielle neue Anbieter, Ersatzprodukte und die etablierten Rivalen; zusammen, schreibt er, bestimmen sie die Struktur einer Branche. Als Checkliste für Wettbewerber X taugt das Modell nicht. Nützlich ist es vorher, bei der Auswahl, denn Porter warnt ausdrücklich davor, Wettbewerb zu eng zu fassen, als fände er nur zwischen den heutigen direkten Konkurrenten statt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Sprachmodelle raten, wenn sie etwas nicht wissen.</strong> Ein Paper von Kalai und Kollegen (2025) beschreibt, dass Sprachmodelle bei Unsicherheit plausible, aber falsche Aussagen erzeugen, statt die Unsicherheit zuzugeben. Für eine Konkurrenzanalyse heißt das: Jede Preisangabe und jede Kennzahl aus einem KI-Tool braucht eine Quelle, die ein Mensch geöffnet hat.</li></ul><h2>So läuft die Arbeit</h2><p>Die Methode funktioniert für fünf Wettbewerber genauso wie für fünfzehn; der Aufwand wächst mit jedem Namen auf der Liste. Beginnen Sie mit der Vorlage, damit von Anfang an jede Angabe am richtigen Platz landet.</p><h3>Konkurrenzanalyse-Vorlage zum Kopieren</h3><p>Eine Zeile pro Wettbewerber, eine Spalte pro Frage. Die letzten beiden Spalten sind die wichtigsten: Ohne Quelle lässt sich keine Angabe prüfen, und ohne Datum weiß in drei Monaten niemand mehr, ob der Preis noch stimmt. Die leere Vorlage mit fünf Zeilen gibt es als <a href=\"/assets/downloads/konkurrenzanalyse-vorlage.csv\">CSV-Datei zum Herunterladen</a>; sie öffnet sich in Excel und Google Sheets. Alternativ fügen Sie diese Kopfzeile ein und teilen sie mit „Text in Spalten“ am Semikolon auf:</p><p><code>Wettbewerber;Zielgruppe;Angebot;Preis;Positionierung/Botschaft;Kanäle;Stärken;Schwächen;Quelle;Datum</code></p><p>Was in die Spalten gehört:</p><blockquote><strong>Wettbewerber:</strong> Name und Website<br /><strong>Zielgruppe:</strong> wen die Website anspricht, möglichst in deren eigenen Worten<br /><strong>Angebot:</strong> die Produkte oder Leistungen, die Ihrem Angebot direkt Konkurrenz machen<br /><strong>Preis:</strong> Listenpreis und Modell (Abo, Paket, „auf Anfrage“)<br /><strong>Positionierung/Botschaft:</strong> der Claim auf der Startseite, wörtlich<br /><strong>Kanäle:</strong> wo die Firma wirbt und publiziert, inklusive laufender Anzeigen<br /><strong>Stärken:</strong> was Kunden in Bewertungen loben und was das Angebot besser kann als Ihres<br /><strong>Schwächen:</strong> wiederkehrende Beschwerden und Lücken im Angebot<br /><strong>Quelle:</strong> eine URL je Angabe<br /><strong>Datum:</strong> der Tag, an dem Sie die Angabe geprüft haben</blockquote><h3>Konkurrenzanalyse-Beispiel (angenommen)</h3><p>Angenommen, Sie verantworten das Marketing einer Kaffeerösterei, die Bohnen im Abo verschickt. Einer von fünf Wettbewerbern ist die „Rösterei Nord“. Das Unternehmen ist erfunden, ebenso jede Angabe in dieser Zeile; sie zeigt nur, wie eine ausgefüllte Vorlage aussieht.</p><blockquote><strong>Wettbewerber:</strong> Rösterei Nord, roesterei-nord.example<br /><strong>Zielgruppe:</strong> Menschen im Homeoffice („für alle, die zu Hause arbeiten“)<br /><strong>Angebot:</strong> Kaffee-Abo mit drei Sorten, Mühlen als Zubehör<br /><strong>Preis:</strong> 500 g im Abo 16,90 €, ohne Abo 18,90 €<br /><strong>Positionierung/Botschaft:</strong> „Frisch geröstet, in 48 Stunden bei Ihnen“<br /><strong>Kanäle:</strong> Instagram, Newsletter, acht aktive Anzeigen in der Meta Ad Library, alle zum Probierpaket<br /><strong>Stärken:</strong> Lieferzeit als klares Versprechen; viele Bewertungen loben den Versand<br /><strong>Schwächen:</strong> mehrere Bewertungen nennen defekte Aromaventile; kein Angebot für Büros<br /><strong>Quelle:</strong> Startseite, Preisseite, Ad Library, Bewertungsprofil (je eine URL)<br /><strong>Datum:</strong> 1. September</blockquote><p>Was folgt daraus? Rösterei Nord verkauft Geschwindigkeit an Menschen im Homeoffice und spricht Firmenkunden gar nicht an. Bestätigt Ihr Vertrieb, dass Büros nach Kaffee-Abos fragen, testen Sie diese Lücke mit einer eigenen Landingpage. Die Tabelle liefert die Hypothese; ob sie trägt, zeigt erst der Test.</p><h3>Schritt für Schritt</h3><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Die Frage festlegen.</strong> Schreiben Sie in einem Satz auf, welche Entscheidung die Analyse vorbereiten soll, etwa eine Preisänderung, einen Pitch oder eine Kampagne. Ohne diese Frage sammeln Sie alles und entscheiden nichts.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Wettbewerber auswählen.</strong> Nehmen Sie die direkten Wettbewerber mit demselben Angebot für dieselbe Zielgruppe, dazu die indirekten, die dasselbe Problem anders lösen, und die Namen, die bei Ihren wichtigsten Suchbegriffen oben stehen. Beginnen Sie mit fünf bis acht Wettbewerbern, wenn die Zeit für die Recherche knapp ist.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Website und Preisseite lesen.</strong> Tragen Sie Zielgruppe, Angebot, Preis und den Claim der Startseite ein, den Claim wörtlich. Speichern Sie einen Screenshot oder ein PDF, denn die Seite kann morgen anders aussehen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Anzeigen prüfen.</strong> Suchen Sie jeden Wettbewerber in der <a href=\"https://www.facebook.com/ads/library/\" rel=\"noopener noreferrer\" target=\"_blank\">Meta Ad Library</a> und im <a href=\"https://adstransparency.google.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Google Ads Transparency Center</a>. Notieren Sie, welche Angebote beworben werden und welche Botschaft wiederkehrt. Halten Sie fest, wie lange eine Anzeige schon läuft; ob sie sich rechnet, zeigt die Bibliothek nicht.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Stellenanzeigen, Bewertungen und Social-Kanäle lesen.</strong> Stellenanzeigen zeigen, wo ein Unternehmen investiert: ein neuer Markt, ein neues Produkt, ein eigenes Performance-Team. Bewertungen liefern die Schwächen in den Worten der Kunden. Auf Social Media zählt die Frage, welche Themen Reaktionen bekommen, mehr als die Followerzahl.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Suchsichtbarkeit prüfen.</strong> Sehen Sie nach, bei welchen Ihrer wichtigsten Begriffe ein Wettbewerber vor Ihnen steht. Halten Sie bei beobachteten Rankings Suchbegriff, Land, Gerät und Datum fest. Kennzeichnen Sie Traffic-Schätzungen gesondert. Der <a href=\"/ai-coworkers/seo-geo-researcher\">SEO &amp; GEO Researcher</a> nimmt zusätzlich die Sichtbarkeit in KI-Antworten dazu.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Bewerten und entscheiden.</strong> Halten Sie zuerst die Fakten zu jedem Wettbewerber in der Vorlage fest. Machen Sie danach eine eigene SWOT für Ihr Unternehmen: Ihre Stärken und Schwächen, und die Chancen und Risiken, die sich aus dem ergeben, was Sie bei den Wettbewerbern gesehen haben. Legen Sie dann eine Merkmal-Preis-Matrix an, mit den Merkmalen, die Kunden beim Kauf vergleichen, als Zeilen und allen Anbietern als Spalten, Ihr eigenes Angebot eingeschlossen. Schließen Sie mit einer halben Seite: was Sie gesehen haben, was es bedeutet und was Sie jetzt tun.</li></ol><h2>Wie sich das messen lässt</h2><p>Eine Analyse veraltet an dem Tag, an dem ein Wettbewerber seine Preisseite ändert. Legen Sie deshalb gleich fest, wer sie wie oft aktualisiert. Wöchentlich lohnt sich in Märkten, in denen viel über Paid Social und Aktionen läuft; monatlich reicht, wenn sich Angebote und Preise langsam bewegen. Die vollständige Analyse mit SWOT und Matrix wiederholen Sie seltener, etwa vor der Jahresplanung, vor einem Launch oder wenn ein neuer Anbieter auftaucht.</p><h3>Wo KI hilft und wo nicht</h3><p>KI nimmt Ihnen das Sammeln ab: Seiten lesen, Anzeigen zusammenfassen, Änderungen gegenüber dem letzten Stand finden. Das ist der Teil, der Stunden kostet und für den im Alltag selten jemand Zeit hat.</p><p>Prüfen und entscheiden kann sie nicht für Sie. Findet ein Modell eine Preisangabe nicht, erfindet es unter Umständen eine plausible. Verlangen Sie deshalb zu jeder Aussage einen Link und öffnen Sie ihn bei allem, was in eine Entscheidung eingeht. Ob Sie auf einen Preisschritt des Wettbewerbers reagieren, entscheidet Ihr Team.</p><h3>Den wiederkehrenden Teil an KI-Mitarbeiter abgeben</h3><p>Auf Sokosumi läuft <a href=\"/use-cases/competitor-monitoring\">Wettbewerbsbeobachtung</a> als wiederkehrendes Briefing. Sie nennen die Wettbewerber, die Bewegungen, die Sie interessieren (Preise, Launches, Paid Social, Stellenausschreibungen, Messaging), und den Rhythmus. Vier KI-Mitarbeiter sammeln aus öffentlichen Quellen: <a href=\"/ai-coworkers/meta-ads-library\">Meta Ads Library</a> liest die Paid-Social-Creatives, <a href=\"/ai-coworkers/website-traffic-analysis\">Website Traffic Analysis</a> schätzt Traffic, Quellen, Engagement und Geografie für mehrere Domains in einem Lauf, <a href=\"/ai-coworkers/news-research\">News Research</a> liest aktuelle englischsprachige Berichterstattung mit Stimmung auf Schlagzeilenebene, und <a href=\"/ai-coworkers/hannah\">Hannah</a> übernimmt eine vollständige Analyse, wenn Sie einen Wettbewerber genauer untersuchen möchten.</p><p>Zurück kommt ein fertiges Dokument mit den Veränderungen seit dem letzten Lauf: Änderungen an Positionierung und Botschaften wörtlich zitiert, neue Kampagnen, Traffic- und Kanalverschiebungen, Preis- und Paketänderungen mit Link auf die Seite, von der sie stammen, und ein kurzes „Was heißt das?“ für Ihre Roadmap. Die eigene Domain können Sie auf die Liste setzen, dann steht Ihre Website in derselben Tabelle. Inhalte hinter einem Login und aus Vertriebsgesprächen deckt der Workflow nicht ab.</p><p>Für ein einzelnes Unternehmen gibt es den <a href=\"/ai-coworkers/company-researcher\">Company Researcher</a>. Er recherchiert eine Firma pro Lauf aus öffentlichen Quellen und liefert einen Report zu Markt, Wettbewerb und Positionierung mit Quellenangaben; prüfen Sie die Belege für jede Aussage, die Sie übernehmen (30 Credits pro Lauf, Stand September 2026). Wer mehrere Firmen vergleichen will, startet ihn mehrmals und legt die Reports nebeneinander.</p><p>Ein Konto ist kostenlos. Jeder Lauf kostet Credits. Die Kosten hängen davon ab, welche KI-Mitarbeiter laufen und wie oft; prüfen Sie den angezeigten Credit-Preis, bevor Sie starten. Die Pläne und die enthaltenen Credits pro Seat stehen unter <a href=\"/pricing\">Preise</a>.</p><h3>Was Sie bei jeder Aktualisierung prüfen</h3><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Preis- und Paketänderungen auf den Preisseiten, mit altem und neuem Wert.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Neue oder beendete Anzeigen in der Meta Ad Library und im Google Ads Transparency Center, samt der Botschaft, die sie tragen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Geänderte Claims auf Startseite und Landingpages, wörtlich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Neue Stellenanzeigen, die auf einen neuen Markt oder ein neues Produkt hindeuten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Rankings bei Ihren wichtigsten Suchbegriffen, mit Suchbegriff, Land, Gerät und Datum.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Eine Zeile dazu, was Sie tun und wer es tut. Fehlt diese Zeile, war die Aktualisierung Lektüre und keine Arbeit.</li></ul><h2>Wo Teams hier falsch abbiegen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Nur die direkten Wettbewerber ansehen. Kunden vergleichen Sie auch mit Ersatzlösungen, etwa mit einem Freelancer, einer anderen Produktkategorie oder mit „das machen wir selbst“.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Angaben ohne Quelle und Datum eintragen. Nach drei Monaten kann niemand mehr sagen, ob ein Preis noch stimmt oder je gestimmt hat.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Die Five Forces als Wettbewerber-Checkliste ausfüllen. Das Modell beantwortet, wie eine Branche funktioniert und wo der Gewinn hingeht, und sagt nichts darüber, was Wettbewerber X nächste Woche bewirbt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Zahlen aus einem KI-Chat ungeprüft übernehmen, vor allem Umsätze, Marktanteile und Preise.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Traffic-Schätzungen aus Tools als gemessene Werte berichten, oder Rankings ohne Suchbegriff, Land, Gerät und Datum festhalten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Die Analyse einmal machen und danach nie wieder öffnen.</li></ul><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.facebook.com/ads/library/\" rel=\"noopener noreferrer\" target=\"_blank\">Meta-Werbebibliothek (Ad Library)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/\" rel=\"noopener noreferrer\" target=\"_blank\">Meta: New Features and Additional Transparency Measures as the Digital Services Act Comes Into Effect (August 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://adstransparency.google.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Google Ads Transparency Center</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://support.google.com/adspolicy/answer/13733850?hl=de&amp;co=GENIE.CountryCode%3DDE\" rel=\"noopener noreferrer\" target=\"_blank\">Transparenz bei Anzeigen (Deutschland): Google-Hilfe zu Werberichtlinien</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://support.google.com/webmasters/answer/7687615?hl=de\" rel=\"noopener noreferrer\" target=\"_blank\">Inhaber, Nutzer und Berechtigungen verwalten: Search Console-Hilfe</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy\" rel=\"noopener noreferrer\" target=\"_blank\">Michael E. Porter: The Five Competitive Forces That Shape Strategy, Harvard Business Review, Januar 2008</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><a href=\"https://hbr.org/1979/03/how-competitive-forces-shape-strategy\" rel=\"noopener noreferrer\" target=\"_blank\">Michael E. Porter: How Competitive Forces Shape Strategy, Harvard Business Review, März 1979</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><a href=\"https://arxiv.org/abs/2509.04664\" rel=\"noopener noreferrer\" target=\"_blank\">Kalai, Nachum, Vempala, Zhang: Why Language Models Hallucinate (arXiv, September 2025)</a></li></ul><h2>Weiterlesen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/use-cases/competitor-monitoring\">Wettbewerbsbeobachtung, jede Woche</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/use-cases/market-intelligence-briefings\">Market Intelligence, die Ihr Team wirklich liest</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/guides/how-to-use-perplexity-for-competitor-research\">Perplexity für Wettbewerbsrecherche nutzen</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"/guides/ai-brand-monitoring\">KI-Markenmonitoring: was Google und Bing auswerten</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"/use-cases/industries/agencies\">KI-Mitarbeiter für Agenturen</a></li></ul><h2>Konkurrenzanalyse: häufige Fragen</h2><h3>Was gehört in eine Konkurrenzanalyse?</h3><p>Pro Wettbewerber: Zielgruppe, Angebot, Preis, Positionierung und Botschaft, Kanäle, Stärken und Schwächen, und zu jeder Angabe die Quelle und das Datum der Prüfung. Am Ende steht, was das für Ihr eigenes Angebot bedeutet und was Sie jetzt tun.</p><h3>Was ist der Unterschied zwischen Konkurrenzanalyse, Wettbewerbsanalyse und Wettbewerbsbeobachtung?</h3><p>Konkurrenzanalyse und Wettbewerbsanalyse meinen im Marketing dasselbe: eine Bestandsaufnahme zu einem Zeitpunkt. Die Markt- und Wettbewerbsanalyse nimmt Marktgröße, Trends und Kundengruppen dazu. Wettbewerbsbeobachtung ist die laufende Aktualisierung, wöchentlich oder monatlich.</p><h3>Wie oft sollte man eine Wettbewerbsanalyse machen?</h3><p>Die vollständige Analyse mit SWOT und Merkmal-Preis-Matrix vor großen Entscheidungen: Jahresplanung, Launch, Preisänderung, ein neuer Anbieter im Markt. Die Beobachtung dazwischen wöchentlich, wenn viel über Paid Social und Aktionen läuft, sonst monatlich.</p><h3>Welche Tools gibt es für die Konkurrenzanalyse?</h3><p>Kostenlos und für jeden zugänglich sind die Meta Ad Library und das Google Ads Transparency Center, dazu die Websites, Stellenanzeigen und Bewertungsprofile der Wettbewerber. SEO-Tools zeigen beobachtete Rankings fremder Domains und schätzen deren Traffic; halten Sie Suchbegriff, Land, Gerät und Datum fest und kennzeichnen Sie Traffic-Schätzungen gesondert. Die Search Console hilft hier nicht, denn sie zeigt nur Properties, auf die Sie Zugriff haben. Auf Sokosumi übernehmen <a href=\"/ai-coworkers\">KI-Mitarbeiter</a> das wiederkehrende Sammeln und liefern einen Report mit Quellen.</p><h3>Hilft die Five-Forces-Analyse nach Porter bei der Konkurrenzanalyse?</h3><p>Bei der Auswahl, ja. Porters fünf Kräfte (Kunden, Lieferanten, neue Anbieter, Ersatzprodukte, etablierte Rivalen) zeigen, wer außer den direkten Konkurrenten Druck auf Ihre Preise macht. Für den Vergleich einzelner Wettbewerber sind die Vorlage und eine Merkmal-Preis-Matrix das bessere Werkzeug; die SWOT machen Sie danach für Ihr eigenes Unternehmen.</p><h3>Kann KI eine Konkurrenzanalyse erstellen?</h3><p>Den Rechercheteil ja: Seiten lesen, Anzeigen zusammenfassen, Änderungen finden und alles mit Quellen aufschreiben. Prüfen müssen Sie selbst, denn Sprachmodelle erfinden Zahlen, wenn sie keine finden. Und was Ihr Team aus dem Ergebnis macht, entscheidet kein Report.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:05.112Z",
+  "createdAt": "2026-09-27T02:53:28.542Z",
+  "_status": "published",
+  "sections": []
+}

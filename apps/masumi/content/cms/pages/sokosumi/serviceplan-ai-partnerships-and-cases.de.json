@@ -1,0 +1,789 @@
+{
+  "id": 18,
+  "title": "Serviceplan KI: Partnerschaften und Cases",
+  "slug": "serviceplan-ai/partnerships-and-cases",
+  "description": "Verifizierte Serviceplan-KI-Partnerschaften und öffentliche Cases: Luma AI, NMKR, Cardano Foundation, GWI, AMBOSS, Akkio, Animal Alerts und ihre Belege.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88735c0f30029bb06e3",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Belege für Serviceplans KI-Arbeit",
+      "heading": "Partnerschaften, Produkte und Cases, die öffentlich dokumentiert sind",
+      "subheading": "Eine strenge Evidenzkarte: Was die Partner beitragen, welche Ergebnisse belegt sind und welche verbreiteten Aussagen offenbleiben.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88735c0f30029bb06ea",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88735c0f30029bb06e4",
+          "title": "Luma AI",
+          "text": "Gruppenweiter Technologiepartner für Creative AI in Video, Motion, 3D und Produktionsworkflows, angekündigt im Februar 2026."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06e5",
+          "title": "NMKR und Cardano Foundation",
+          "text": "NMKR entwickelte Masumi und Sokosumi mit; die Cardano Foundation ging eine strategische Partnerschaft zum Masumi-Netzwerk ein."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06e6",
+          "title": "GWI und Research-Anbieter",
+          "text": "GWI machte Konsumentendaten über Sokosumi verfügbar; für KI-Mitarbeiter-Research nennt Serviceplan außerdem Statista, dpa und DataForSEO."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06e7",
+          "title": "AMBOSS",
+          "text": "HealthContent.AI verbindet Workflows von Serviceplan Content Health mit medizinischer Evidenz von AMBOSS."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06e8",
+          "title": "Akkio",
+          "text": "Technologiepartner hinter Mediaplus' Plus.AI-Betriebssystem für Mediaplanung."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06e9",
+          "title": "Microsoft Azure",
+          "text": "Serviceplan Agents nennt Hosting in Deutschland auf Azure. Das ist Hosting, kein Beleg für eine weitergehende Microsoft-KI-Partnerschaft."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Die verifizierten Partner"
+    },
+    {
+      "id": "6a8eb88735c0f30029bb06eb",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Was ein Logo belegt und was nicht",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Partnerlogos können strategische Beziehungen, Technologieanbieter, Datenabonnements und normale Integrationen vermischen. Diese Seite nimmt nur Beziehungen auf, für die eine öffentliche Quelle die Zusammenarbeit beschreibt. Die Agentic-Services-Seite zeigt außerdem Logos von Adobe, Google, Salesforce, OpenAI, SAP und Microsoft. Ein Logo allein belegt jedoch keine formelle KI-Partnerschaft.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die klarste gruppenweite Technologieankündigung betrifft ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/newsroom/2026/02/serviceplan-group-partnership-luma-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Luma AI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Die deutlichste Infrastrukturzusammenarbeit ist die Arbeit von NMKR und Serviceplan an Masumi und Sokosumi, ergänzt durch die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.masumi.network/blogs/serviceplan-group-partners-with-cardano-foundation-to-pioneer-blockchain-driven-ai-agent-economy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Partnerschaft mit der Cardano Foundation",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/sv/en/newsroom/2025/09/serviceplan-group-gwi.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GWI-Mitteilung",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " dokumentiert Konsumentendaten und Agent-to-Agent-Orchestrierung auf Sokosumi.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Was ein Logo belegt und was nicht</h2><p>Partnerlogos können strategische Beziehungen, Technologieanbieter, Datenabonnements und normale Integrationen vermischen. Diese Seite nimmt nur Beziehungen auf, für die eine öffentliche Quelle die Zusammenarbeit beschreibt. Die Agentic-Services-Seite zeigt außerdem Logos von Adobe, Google, Salesforce, OpenAI, SAP und Microsoft. Ein Logo allein belegt jedoch keine formelle KI-Partnerschaft.</p><p>Die klarste gruppenweite Technologieankündigung betrifft <a href=\"https://www.house-of-communication.com/de/en/newsroom/2026/02/serviceplan-group-partnership-luma-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">Luma AI</a>. Die deutlichste Infrastrukturzusammenarbeit ist die Arbeit von NMKR und Serviceplan an Masumi und Sokosumi, ergänzt durch die <a href=\"https://www.masumi.network/blogs/serviceplan-group-partners-with-cardano-foundation-to-pioneer-blockchain-driven-ai-agent-economy\" rel=\"noopener noreferrer\" target=\"_blank\">Partnerschaft mit der Cardano Foundation</a>. Die <a href=\"https://www.house-of-communication.com/sv/en/newsroom/2025/09/serviceplan-group-gwi.html\" rel=\"noopener noreferrer\" target=\"_blank\">GWI-Mitteilung</a> dokumentiert Konsumentendaten und Agent-to-Agent-Orchestrierung auf Sokosumi.</p></div>"
+    },
+    {
+      "id": "6a8eb88735c0f30029bb06ec",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffentliche Cases und Ergebnisse",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Animal Alerts",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ist im geprüften Serviceplan-Material der am klarsten dokumentierte KI-bezogene Award-Case. Das Projekt nutzte biometrische Daten von Haustieren und KI-basierte Erkennung, um mögliche Erdbebenwarnungen zu identifizieren. Serviceplan berichtet Cannes-Lions-Auszeichnungen 2024 und 2025. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/serviceplan/landingpages/cannes-2025.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Zur Cannes-Bilanz 2025",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das Netzwerk wurde 2025 Independent Network of the Year und meldete für 2025/26 insgesamt 501 Awards. Diese Zahlen belegen die Agenturleistung, nicht die kausale Wirkung des House of AI. Auch Honorarumsatz und Mitarbeiterzahl zeigen Größe, keinen KI-ROI. Produktangaben wie 'bis zu 25 Prozent' Kostensenkung durch SP Gen AI sollten dem Anbieter zugeschrieben bleiben, solange Kunde, Methode und Baseline nicht unabhängig veröffentlicht sind.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Öffentliche Cases und Ergebnisse</h2><p><strong>Animal Alerts</strong> ist im geprüften Serviceplan-Material der am klarsten dokumentierte KI-bezogene Award-Case. Das Projekt nutzte biometrische Daten von Haustieren und KI-basierte Erkennung, um mögliche Erdbebenwarnungen zu identifizieren. Serviceplan berichtet Cannes-Lions-Auszeichnungen 2024 und 2025. <a href=\"https://www.house-of-communication.com/de/en/brands/serviceplan/landingpages/cannes-2025.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Cannes-Bilanz 2025</a>.</p><p>Das Netzwerk wurde 2025 Independent Network of the Year und meldete für 2025/26 insgesamt 501 Awards. Diese Zahlen belegen die Agenturleistung, nicht die kausale Wirkung des House of AI. Auch Honorarumsatz und Mitarbeiterzahl zeigen Größe, keinen KI-ROI. Produktangaben wie &#39;bis zu 25 Prozent&#39; Kostensenkung durch SP Gen AI sollten dem Anbieter zugeschrieben bleiben, solange Kunde, Methode und Baseline nicht unabhängig veröffentlicht sind.</p></div>"
+    },
+    {
+      "id": "6a8eb88735c0f30029bb06f2",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88735c0f30029bb06ed",
+          "text": "Eine formelle KI-Partnerschaft mit OpenAI, Google, Adobe, NVIDIA, Meta oder Salesforce allein aufgrund eines angezeigten Logos"
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06ee",
+          "text": "Ein Group Chief AI Officer oder eine Person, die alle Serviceplan-KI-Initiativen verantwortet"
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06ef",
+          "text": "Ein veröffentlichter gruppenweiter KI-Ethikkodex oder eine Quote KI-geschulter Mitarbeitender"
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06f0",
+          "text": "Eine Gesellschaft namens Serviceplan Group Ventures oder eine bestätigte Summe direkter Investitionen in Masumi"
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06f1",
+          "text": "Ein universeller ROI-, Genauigkeits- oder Produktivitätswert für das House of AI"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Nicht übernommene Aussagen",
+      "intro": "Für diese Aussagen fand sich bis zum 26. August 2026 kein Primärbeleg."
+    },
+    {
+      "id": "6a8eb88735c0f30029bb06f7",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88735c0f30029bb06f3",
+          "title": "Primärmitteilung",
+          "text": "Bevorzugen Sie eine datierte Seite von Serviceplan, Partner oder Kunde, die Beziehung, Personen und Umfang nennt."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06f4",
+          "title": "Produktdokumentation",
+          "text": "Nutzen Sie aktuelle Produktseiten für Funktionen, Preise, Workflows und technische Grenzen und notieren Sie das Datum."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06f5",
+          "title": "Kunden- oder unabhängiges Ergebnis",
+          "text": "Ein Messergebnis ist stärker, wenn Kunde, Methode, Baseline und Zeitraum genannt sind."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06f6",
+          "title": "Anbieterangabe",
+          "text": "Maximale Einsparungen, Größen- und Compliance-Aussagen bleiben zugeschrieben, wenn keine unabhängige Evidenz öffentlich ist."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "Wie Serviceplan-KI-Belege einzuordnen sind",
+      "subheading": "Eine einfache Hierarchie verhindert, dass Claims ungeprüft weitergetragen werden."
+    },
+    {
+      "id": "6a8eb88735c0f30029bb06fc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88735c0f30029bb06f8",
+          "question": "Ist Luma AI Partner von Serviceplan?",
+          "answer": "Ja. Die Serviceplan Group kündigte Luma AI im Februar 2026 als gruppenweiten Technologiepartner für Creative AI an."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06f9",
+          "question": "Ist OpenAI ein formeller Serviceplan-Partner?",
+          "answer": "Die Agentic-Services-Seite zeigt ein OpenAI-Logo, aber in den geprüften Quellen fand sich keine separate formelle Partnerschaftsankündigung. Daher ist eine angezeigte Technologiebeziehung die präzisere Beschreibung."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06fa",
+          "question": "Welcher Serviceplan-Case ist als KI-Projekt dokumentiert?",
+          "answer": "Animal Alerts ist das klarste Beispiel im geprüften Award-Material. Das Projekt nutzte biometrische Daten von Haustieren und KI-basierte Analyse für ein Erdbebenwarnkonzept."
+        },
+        {
+          "id": "6a8eb88735c0f30029bb06fb",
+          "question": "Beweisen Serviceplans Awards die Wirksamkeit seiner KI-Systeme?",
+          "answer": "Nein. Netzwerk- und Kampagnenawards belegen allgemeine Agenturleistung. Nur ein Award für einen dokumentierten KI-Case sagt etwas über dieses Projekt aus und ist trotzdem kein allgemeiner ROI-Benchmark."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu Partnerschaften und Cases"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:43:42.643Z",
+  "createdAt": "2026-08-25T23:55:42.178Z",
+  "_status": "published"
+}

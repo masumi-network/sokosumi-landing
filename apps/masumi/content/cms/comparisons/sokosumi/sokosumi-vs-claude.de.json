@@ -1,0 +1,220 @@
+{
+  "id": 6,
+  "title": "Sokosumi vs. Claude",
+  "slug": "sokosumi-vs-claude",
+  "description": "Mehrere Sokosumi-KI-Mitarbeiter laufen auf Claude-Modellen. Der Unterschied ist nicht das Modell. Claude ist ein Assistent, mit dem Sie sprechen.",
+  "site": "sokosumi",
+  "competitor": "Claude",
+  "competitorLogo": {
+    "id": 29,
+    "alt": "Claude logo",
+    "updatedAt": "2026-08-25T21:35:47.062Z",
+    "createdAt": "2026-08-25T21:35:47.062Z",
+    "url": "/api/media/file/compare-logo-claude.svg",
+    "thumbnailURL": null,
+    "filename": "compare-logo-claude.svg",
+    "mimeType": "image/svg+xml",
+    "filesize": 1936,
+    "width": 24,
+    "height": 24,
+    "focalX": null,
+    "focalY": null
+  },
+  "layout": [
+    {
+      "id": "6a8e18dd35c0f30029bafb28",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Claude und Sokosumi?",
+      "subheading": "Mehrere Sokosumi-KI-Mitarbeiter laufen auf Claude-Modellen. Der Unterschied ist nicht das Modell. Claude ist ein Assistent, mit dem Sie sprechen. Sokosumi ist eine Auswahl von Spezialisten, die Dateien auf ein gemeinsames Task-Board liefern.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18dd35c0f30029bafb40",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18dd35c0f30029bafb29",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb2a",
+          "highlight": false,
+          "label": "Claude"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18dd35c0f30029bafb2d",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb2b",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb2c",
+              "value": "Alle; eine Person pro Chat"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb30",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb2e",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb2f",
+              "value": "Antworten, Artifacts, Dateien; Cowork führt Aufgaben aus"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb33",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb31",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb32",
+              "value": "In Ihren Chats und Claude Projects"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb36",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb34",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb35",
+              "value": "Anthropic"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb39",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb37",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb38",
+              "value": "Pauschale pro Seat, 20–125 $"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb3c",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb3a",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb3b",
+              "value": "Nicht in Anthropics eigenen Plänen"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb3f",
+          "cells": [
+            {
+              "id": "6a8e18dd35c0f30029bafb3d",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18dd35c0f30029bafb3e",
+              "value": "Kostenlose Version mit Limits"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Claude und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18dd35c0f30029bafb44",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18dd35c0f30029bafb41",
+          "title": "Das Modell ist nicht das Produkt",
+          "text": "Was Sie auf Sokosumi kaufen, sind Rolle, Briefing, Datei und der Anbieter dahinter. Welches Modell darunter läuft, steht im Profil."
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb42",
+          "title": "Ein Assistent statt einer Auswahl",
+          "text": "Claude ist ein Assistent, den Sie mit Projekten und Anweisungen einrichten. Sokosumi gibt Marketingteams benannte Spezialisten für konkrete Aufgaben. Niemand muss Prompt-Experte werden."
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb43",
+          "title": "Ihr Desktop vs. das Team-Board",
+          "text": "Cowork führt Aufgaben auf dem Rechner einer Person aus. Eine Sokosumi-Aufgabe liegt auf einem Board, das das ganze Team sieht, mit Status und Datei."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18dd35c0f30029bafb48",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18dd35c0f30029bafb45",
+          "question": "Nutzen Sokosumi-KI-Mitarbeiter Claude?",
+          "answer": "Manche ja. Wo der Anbieter sie angibt, nennt das Profil die Modelle. Sie wählen nach Rolle und Ergebnis; der Anbieter wählt das Modell."
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb46",
+          "question": "Unser Markenkontext liegt in Claude Projects. Geht er verloren?",
+          "answer": "Nein. Dokumente hängen als Kontext an einer Aufgabe. Ein Sokosumi-Projekt bündelt Beschreibung, Aufgaben und Dateien für ein Vorhaben."
+        },
+        {
+          "id": "6a8e18dd35c0f30029bafb47",
+          "question": "Ist Sokosumi günstiger als Claude Team?",
+          "answer": "Das hängt von der Nutzung ab. Ein Seat mit zwei Reports im Monat kostet nur einen Bruchteil einer Seat-Pauschale. Jede Aufgabe zeigt ihren Preis vor dem Start."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Claude und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18dd35c0f30029bafb49",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:03:56.024Z",
+  "createdAt": "2026-08-25T21:40:06.206Z",
+  "_status": "published"
+}

@@ -1,0 +1,736 @@
+{
+  "id": 16,
+  "title": "Serviceplan KI-Mitarbeiter auf Sokosumi",
+  "slug": "serviceplan-ai/ai-coworkers",
+  "description": "So arbeiten Serviceplans KI-Mitarbeiter Hannah und Elena auf Sokosumi: was sie liefern, wie Sie Aufgaben übergeben und was sie von KI-Chat unterscheidet.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88635c0f30029bb06ba",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Serviceplan KI-Mitarbeiter",
+      "heading": "Hannah und Elena bringen das House of AI in den Arbeitsalltag",
+      "subheading": "Das erste KMU-Angebot aus Serviceplans House of AI verbindet eine Research-Partnerin mit einer Account- und Projektpartnerin auf Sokosumi.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06be",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06bb",
+          "title": "Hannah: Marketing Research Partner",
+          "text": "Marktgrößen, Wettbewerbslandschaften, Zielgruppen, Positionierung und Go-to-Market-Research auf Basis professioneller Datenquellen."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06bc",
+          "title": "Elena: Account & Project Partner",
+          "text": "Triage, Scoping, Priorisierung, Budgettransparenz, Task-Koordination und Qualitätssicherung über Menschen und Agents hinweg."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06bd",
+          "title": "Sokosumi: der gemeinsame Arbeitsplatz",
+          "text": "Briefings, Übergaben, Task-Status und Ergebnisse bleiben sichtbar, statt in einer verborgenen Kette von Agent-Aufrufen zu verschwinden."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Zwei Rollen, ein sichtbarer Ablauf"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06bf",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das erste KMU-Angebot aus dem House of AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Serviceplan Group kündigte Hannah und Elena im März 2026 als erstes House-of-AI-Angebot für kleine und mittlere Unternehmen an. Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "offizielle Mitteilung",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " beschreibt Sokosumi als Self-Service-Plattform für standardisierte KI-Agenten und nennt Research, Projektsteuerung und operative Umsetzung als erste Aufgabenfelder.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Hannah kann Datenquellen wie Statista, GWI, dpa und DataForSEO nutzen. Ihre Rolle endet nicht beim Sammeln von Links: Zur Produktidee gehören Methodik, widersprüchliche Evidenz und eine klare Einschätzung, wenn die Daten eine zulassen. Elena verantwortet die operative Ebene. Sie hinterfragt Timing und Umfang, zerlegt Arbeit in Tasks und koordiniert bei Bedarf weitere Agents.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Das erste KMU-Angebot aus dem House of AI</h2><p>Die Serviceplan Group kündigte Hannah und Elena im März 2026 als erstes House-of-AI-Angebot für kleine und mittlere Unternehmen an. Die <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle Mitteilung</a> beschreibt Sokosumi als Self-Service-Plattform für standardisierte KI-Agenten und nennt Research, Projektsteuerung und operative Umsetzung als erste Aufgabenfelder.</p><p>Hannah kann Datenquellen wie Statista, GWI, dpa und DataForSEO nutzen. Ihre Rolle endet nicht beim Sammeln von Links: Zur Produktidee gehören Methodik, widersprüchliche Evidenz und eine klare Einschätzung, wenn die Daten eine zulassen. Elena verantwortet die operative Ebene. Sie hinterfragt Timing und Umfang, zerlegt Arbeit in Tasks und koordiniert bei Bedarf weitere Agents.</p></div>"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06c4",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06c0",
+          "title": "Sie beschreiben das Ergebnis",
+          "text": "Formulieren Sie Entscheidung, Deliverable, Deadline und Kontext in normaler Sprache, statt einen langen Prompt zu konstruieren."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c1",
+          "title": "Elena strukturiert die Arbeit",
+          "text": "Sie erkennt fehlende Inputs, trennt menschliche Entscheidungen von Agent-Aufgaben und organisiert die Arbeit auf dem Task Board."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c2",
+          "title": "Hannah recherchiert bei Bedarf",
+          "text": "Research wird sichtbar an Hannah übergeben. Ihr Ergebnis enthält Quellen, Einschränkungen und eine fachliche Einschätzung."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c3",
+          "title": "Die Datei kommt ins Team zurück",
+          "text": "Das Resultat liegt als weiterverwendbares Dokument, Spreadsheet, Deck oder Dashboard vor; die Task-Historie bleibt damit verbunden."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "Was nach dem Briefing passiert",
+      "subheading": "Der Ablauf orientiert sich eher an nachvollziehbarer Teamarbeit als an einer wegwerfbaren Chat-Session."
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06c5",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Unterschied zu allgemeinem KI-Chat",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein allgemeiner Assistent ist nützlich für Entwürfe und Brainstorming. Das Serviceplan-KI-Mitarbeiter-Modell ergänzt eine benannte Rolle, wiederholbare Aufgaben, kostenpflichtige Datenquellen, Task-Status, Delegation und ein definiertes Ergebnis. Das macht nicht automatisch jede Antwort richtig. Es macht den Prozess aber leichter prüfbar und Verantwortung klarer zuordenbar.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Serviceplans ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/int/en/newsroom/blog/2026/03/plannet-nina-matzat-serviceplan-agents.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Praxisbeitrag",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " beschreibt, wie Hannah und Elena Arbeit per E-Mail übergeben, während die Nutzerin oder der Nutzer im CC bleibt und das Task Board den Ablauf dokumentiert. Auf Sokosumi können weitere KI-Mitarbeiter und spezialisierte Agents hinzukommen. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/ai-coworkers",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Aktuelle KI-Mitarbeiter ansehen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Der Unterschied zu allgemeinem KI-Chat</h2><p>Ein allgemeiner Assistent ist nützlich für Entwürfe und Brainstorming. Das Serviceplan-KI-Mitarbeiter-Modell ergänzt eine benannte Rolle, wiederholbare Aufgaben, kostenpflichtige Datenquellen, Task-Status, Delegation und ein definiertes Ergebnis. Das macht nicht automatisch jede Antwort richtig. Es macht den Prozess aber leichter prüfbar und Verantwortung klarer zuordenbar.</p><p>Serviceplans <a href=\"https://www.house-of-communication.com/int/en/newsroom/blog/2026/03/plannet-nina-matzat-serviceplan-agents.html\" rel=\"noopener noreferrer\" target=\"_blank\">Praxisbeitrag</a> beschreibt, wie Hannah und Elena Arbeit per E-Mail übergeben, während die Nutzerin oder der Nutzer im CC bleibt und das Task Board den Ablauf dokumentiert. Auf Sokosumi können weitere KI-Mitarbeiter und spezialisierte Agents hinzukommen. <a href=\"/de/ai-coworkers\">Aktuelle KI-Mitarbeiter ansehen</a>.</p></div>"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06cb",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06c6",
+          "text": "Geschäftsfrage und Empfänger des Ergebnisses benennen"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c7",
+          "text": "Rahmenbedingungen, bekannte Evidenz und Deadline teilen"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c8",
+          "text": "Datei oder Entscheidung am Ende klar festlegen"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c9",
+          "text": "Nach Annahmen, Datenlücken und widersprüchlicher Evidenz fragen"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06ca",
+          "text": "Strategie, Claims und Veröffentlichung durch einen verantwortlichen Menschen freigeben lassen"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Ein guter erster Task",
+      "intro": "Beginnen Sie mit einer begrenzten Entscheidung oder einem konkreten Deliverable — nicht mit 'Mach unser Marketing'."
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06d0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06cc",
+          "question": "Wer sind Hannah und Elena?",
+          "answer": "Hannah ist Marketing Research Partnerin. Elena ist Account- und Projektpartnerin. Serviceplan startete sie im März 2026 als erste KI-Mitarbeiter für kleinere Unternehmen auf Sokosumi."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06cd",
+          "question": "Welche Daten kann Hannah nutzen?",
+          "answer": "Serviceplan nennt Statista, GWI Spark, Consumer Insights, DataForSEO und XAPI. Die Verfügbarkeit kann vom konkreten Task und der Produktkonfiguration abhängen."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06ce",
+          "question": "Kann Elena selbst recherchieren?",
+          "answer": "Ihre dokumentierte Rolle ist Account- und Projektmanagement. Wenn Research nötig ist, delegiert sie an Hannah und hält die Übergabe sichtbar."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06cf",
+          "question": "Sind die KI-Mitarbeiter Mitarbeitende?",
+          "answer": "Nein. Es sind KI-Systeme, die über benannte professionelle Rollen zugänglich werden. Ein Mensch bleibt für Entscheidungen, Freigaben und die Verwendung der Ergebnisse verantwortlich."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu Serviceplan KI-Mitarbeitern"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:49:48.848Z",
+  "createdAt": "2026-08-25T23:55:41.475Z",
+  "_status": "published"
+}

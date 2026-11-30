@@ -1,0 +1,340 @@
+{
+  "id": 3,
+  "title": "Content-Paket für den Launch erstellen",
+  "slug": "launch-content-engine",
+  "description": "Ein Launch-Briefing in Positionierung, Landingpage-Texte, Social-Varianten und passende Visuals umsetzen.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 2,
+      "name": "SaaS & Technologie",
+      "slug": "saas-technology",
+      "description": "Softwareteams setzen KI-Mitarbeiter für Wettbewerbsanalysen, Launch-Planung und technische Inhalte ein.",
+      "updatedAt": "2026-09-02T19:28:58.646Z",
+      "createdAt": "2026-08-09T18:47:10.922Z"
+    },
+    {
+      "id": 3,
+      "name": "Agenturen",
+      "slug": "agencies",
+      "description": "Agenturen setzen KI-Mitarbeiter für Research, Strategie und Produktion in Kundenprojekten ein.",
+      "updatedAt": "2026-09-02T19:28:57.556Z",
+      "createdAt": "2026-08-09T18:47:11.083Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d03ff3602d371372c6a0",
+      "agentSlug": "headline-finder"
+    },
+    {
+      "id": "6a79d03ff3602d371372c6a1",
+      "agentSlug": "page-copy-assessment"
+    },
+    {
+      "id": "6a79d03ff3602d371372c6a2",
+      "agentSlug": "ad-campaign-generator"
+    },
+    {
+      "id": "6a79d03ff3602d371372c6a3",
+      "agentSlug": "maya"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254ae68bfe953a89ed5c0",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "Content-Paket für den Launch erstellen",
+      "subheading": "Ein Launch-Briefing wird in mehrere Texte und Visuals umgesetzt.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a844315053fcc047ec8f902",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein Launch-Briefing enthält das Denken, nicht die zwanzig Texte und Creatives, die es tragen. Dieses Set erzeugt genau diese Teile als einzelne Tasks gegen ein Briefing.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Headline Finder: fünfzehn Headline-Kandidaten, geprüft gegen europäische Demografie-Personas",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Page Copy Assessment: bewertet eine Seite nach Ogilvys zehn Copywriting-Prinzipien",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ad-Campaign Generator: visuelle Ads für Ihre Kanäle",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Maya: Kampagnenideen und Markeninhalte, frei gebrieft",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Ein Launch-Briefing enthält das Denken, nicht die zwanzig Texte und Creatives, die es tragen. Dieses Set erzeugt genau diese Teile als einzelne Tasks gegen ein Briefing.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Headline Finder: fünfzehn Headline-Kandidaten, geprüft gegen europäische Demografie-Personas</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Page Copy Assessment: bewertet eine Seite nach Ogilvys zehn Copywriting-Prinzipien</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ad-Campaign Generator: visuelle Ads für Ihre Kanäle</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Maya: Kampagnenideen und Markeninhalte, frei gebrieft</li></ul></div>"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5c4",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5c1",
+          "title": "Den Launch übergeben",
+          "text": "Was ausgeliefert wird, für wen es ist und was sich dadurch für diese Menschen ändert."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c2",
+          "title": "Das Rückgrat bekommen",
+          "text": "Positionierung, Botschaftshierarchie und die Headline-Optionen zum Testen."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c3",
+          "title": "Das Set bekommen",
+          "text": "Landingpage-Text, Social-Varianten pro Kanal und Kampagnen-Visuals, jeweils gegen dasselbe Briefing erzeugt."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Von einem Briefing zum ganzen Set."
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5c8",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5c5",
+          "title": "Headlines mit einer Zielgruppe dahinter",
+          "text": "Headline Finder erzeugt fünfzehn Headline-Kandidaten aus Ihrem Text, gelesen gegen europäische demografische Personas statt gegen den Geschmack einer einzelnen Redakteurin."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c6",
+          "title": "Texte bewertet, bevor sie live gehen",
+          "text": "Page Copy Assessment bewertet die Landingpage anhand der zehn Copywriting-Prinzipien von David Ogilvy und benennt die Abschnitte, die schlecht abschneiden."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c7",
+          "title": "Eine Geschichte über alle Flächen",
+          "text": "Landingpage-Text, Social-Varianten und Ad-Creatives entstehen gegen dasselbe Briefing, der Launch sagt also überall dasselbe."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Product-Marketing-Teams"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5cc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5c9",
+          "title": "Menge ohne Fleißarbeit",
+          "text": "Die Varianten, die Formatanpassungen und die Adaptionen pro Kanal laufen als Tasks, die Zeit des Teams bleibt also bei der Idee, die die Kundin gekauft hat."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5ca",
+          "title": "Kreativführung inklusive",
+          "text": "Maya ist die Creative-KI-Mitarbeiterin von Plan.Net: Kampagnenkonzepte, Markenidentität und kundenseitige Markeninhalte von Pitch Decks bis Brand Books."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5cb",
+          "title": "Ein objektiver Score für die Runde",
+          "text": "Eine Copy-Bewertung nach Ogilvys Prinzipien gibt dem Kundengespräch einen Bezugspunkt, der nicht die Meinung einer einzelnen Person ist."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Agenturen"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5d1",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5cd",
+          "title": "Positionierung",
+          "text": "Die Aussage, der Beleg und die Einwandbehandlung, ausformuliert. Alles Weitere entsteht daraus, es lohnt sich also, diesen Teil zuerst zu lesen und zu korrigieren, bevor Sie etwas Nachgelagertes ausführen."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5ce",
+          "title": "Landingpage-Texte",
+          "text": "Abschnitt für Abschnitt, direkt einsetzbar, samt der Headline-Varianten zum Testen."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5cf",
+          "title": "Social-Set",
+          "text": "Kanaleigene Varianten statt eines Posts, der viermal umformatiert wird. Jeder Kanal bekommt Text, der zu der Art passt, wie dort gelesen wird, erzeugt aus derselben Positionierung wie alles andere."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d0",
+          "title": "Kampagnen-Visuals",
+          "text": "Ad-Creatives vom Ad-Campaign Generator, in den Formaten, die Sie einsetzen. Visuelle Ads für die Marketingkanäle im Plan, gebaut gegen das Launch-Briefing und nicht aus einer Standardvorlage."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Was zurückkommt"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5d6",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5d2",
+          "question": "Trifft das unseren Ton?",
+          "answer": "Geben Sie ihm im Briefing Ihre bestehenden Seiten oder einen Tonalitätsleitfaden mit, dann schreibt er danach."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d3",
+          "question": "Können wir nur einen Teil ausführen?",
+          "answer": "Ja. Jedes Stück ist ein eigener Task, Sie können also die Positionierung nehmen und den Rest selbst schreiben."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d4",
+          "question": "Wie viele Headline-Optionen bekommen wir?",
+          "answer": "Headline Finder liefert fünfzehn Kandidaten pro Ausführung, erzeugt aus dem Text selbst und geprüft an europäischen demografischen Personas."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d5",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a844315053fcc047ec8f903",
+          "question": "Was müssen wir liefern?",
+          "answer": "Das Launch-Briefing: was ausgeliefert wird, für wen es ist und was sich dadurch ändert. Bestehende Seiten oder einen Tone-Guide, wenn die Texte nach Ihnen klingen sollen."
+        },
+        {
+          "id": "6a844315053fcc047ec8f904",
+          "question": "Ist der Text so veröffentlichbar, wie er kommt?",
+          "answer": "Es ist ein Entwurf, den Sie überarbeiten, keine Datei, die Sie ungelesen veröffentlichen. Page Copy Assessment ist genau für diesen Schritt da: Seite bewerten, das Benannte beheben, erneut bewerten."
+        },
+        {
+          "id": "6a844315053fcc047ec8f905",
+          "question": "Kann es die Visuals genauso wie die Texte übernehmen?",
+          "answer": "Ad-Campaign Generator erstellt visuelle Ads für mehrere Marketingkanäle."
+        },
+        {
+          "id": "6a844315053fcc047ec8f906",
+          "question": "Weiß es über unseren Launch mehr als das Briefing?",
+          "answer": "Nein. Es arbeitet mit dem, was Sie ins Briefing schreiben, und bei den Text-Tasks mit den Seiten, auf die Sie es richten."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5d7",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Launch-Content briefen",
+      "subheading": "Erstellen Sie ein Konto und übergeben Sie den Launch, an dem Sie gerade arbeiten.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:55.644Z",
+  "createdAt": "2026-08-10T13:21:03.642Z",
+  "_status": "published"
+}

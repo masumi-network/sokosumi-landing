@@ -1,0 +1,341 @@
+{
+  "id": 2,
+  "title": "Wettbewerbsbeobachtung, jede Woche",
+  "slug": "competitor-monitoring",
+  "description": "Launches, Preisänderungen, Anzeigen und Botschaften von Wettbewerbern in einem wiederkehrenden Report mit Quellen beobachten.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 1,
+      "name": "E-Commerce & Handel",
+      "slug": "e-commerce-retail",
+      "description": "Shops und Konsumgütermarken setzen KI-Mitarbeiter für Marktforschung, Kampagnenplanung und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    },
+    {
+      "id": 2,
+      "name": "SaaS & Technologie",
+      "slug": "saas-technology",
+      "description": "Softwareteams setzen KI-Mitarbeiter für Wettbewerbsanalysen, Launch-Planung und technische Inhalte ein.",
+      "updatedAt": "2026-09-02T19:28:58.646Z",
+      "createdAt": "2026-08-09T18:47:10.922Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d03ef3602d371372c68c",
+      "agentSlug": "meta-ads-library"
+    },
+    {
+      "id": "6a79d03ef3602d371372c68d",
+      "agentSlug": "website-traffic-analysis"
+    },
+    {
+      "id": "6a79d03ef3602d371372c68e",
+      "agentSlug": "news-research"
+    },
+    {
+      "id": "6a79d03ef3602d371372c68f",
+      "agentSlug": "hannah"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254b068bfe953a89ed5d8",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "Wettbewerbsbeobachtung, jede Woche",
+      "subheading": "Die meisten Teams schauen sich den Wettbewerb an, wenn jemand daran denkt. Ein KI-Mitarbeiter tut es nach Zeitplan und legt Ihnen jeden Montag denselben Report vor, mit Quellen.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a84430f053fcc047ec8f8fe",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wettbewerbsbeobachtung wird als wiederkehrendes Briefing angelegt. KI-Mitarbeiter sammeln im festgelegten Rhythmus; Sie prüfen nur die Veränderungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta Ads Library: die Paid-Social-Creatives eines Wettbewerbers und die Botschaft dahinter",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Website Traffic Analysis: Traffic, Quellen, Engagement und Geografie, mehrere Domains pro Lauf",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "News Research: aktuelle englischsprachige Berichterstattung mit Stimmungsbild",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Hannah: eine vollständige Wettbewerbsanalyse für ausgewählte Wettbewerber",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Wettbewerbsbeobachtung wird als wiederkehrendes Briefing angelegt. KI-Mitarbeiter sammeln im festgelegten Rhythmus; Sie prüfen nur die Veränderungen.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Meta Ads Library: die Paid-Social-Creatives eines Wettbewerbers und die Botschaft dahinter</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Website Traffic Analysis: Traffic, Quellen, Engagement und Geografie, mehrere Domains pro Lauf</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >News Research: aktuelle englischsprachige Berichterstattung mit Stimmungsbild</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Hannah: eine vollständige Wettbewerbsanalyse für ausgewählte Wettbewerber</li></ul></div>"
+    },
+    {
+      "id": "6a8254b068bfe953a89ed5dc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254b068bfe953a89ed5d9",
+          "title": "Wettbewerber und Themen festlegen",
+          "text": "Listen Sie die Wettbewerber und die Bewegungen auf, die Sie interessieren: Preise, Launches, Paid Social, Stellenausschreibungen, Messaging."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5da",
+          "title": "Sammeln lassen",
+          "text": "Meta Ads Library liest die Paid-Social-Creatives, Website Traffic Analysis schätzt Volumen, Quellen, Engagement und Geografie über die von Ihnen genannten Domains, und News Research liest aktuelle englischsprachige Berichterstattung samt Stimmung auf Schlagzeilenebene."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5db",
+          "title": "Die Veränderung lesen",
+          "text": "Sie erhalten die Veränderungen seit dem letzten Lauf, ihre mögliche Bedeutung und die Quelle jeder Aussage."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Ein Briefing, danach regelmäßige Läufe."
+    },
+    {
+      "id": "6a8254b068bfe953a89ed5e0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254b068bfe953a89ed5dd",
+          "title": "Ihre Anzeigen, direkt nebeneinander",
+          "text": "Die Analyse der Meta Ads Library zeigt die aktuellen Paid-Social-Creatives eines Wettbewerbers und die Messaging-Strategie dahinter."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5de",
+          "title": "Traffic schätzen und vergleichen",
+          "text": "Website Traffic Analysis schätzt Traffic-Volumen, Quellen, Engagement-Kennzahlen und geografische Verteilung von Wettbewerbern und nimmt dabei mehrere Domains in einem einzigen Lauf statt einer nach der anderen."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5df",
+          "title": "Preis- und Aktionsschritte",
+          "text": "Veröffentlichte Preis- und Packaging-Änderungen landen im Report samt Link auf die Seite, von der sie stammen; eine Aussage über die neue Preisstufe eines Wettbewerbers ist damit in einem Klick prüfbar."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für E-Commerce und Handel"
+    },
+    {
+      "id": "6a8254b068bfe953a89ed5e4",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254b068bfe953a89ed5e1",
+          "title": "Launches mit aktueller Berichterstattung",
+          "text": "News Research liest aktuelle englischsprachige Berichterstattung über einen Wettbewerber und gibt sie mit Stimmung auf Schlagzeilenebene zurück; ein Launch kommt also zusammen mit der Frage an, wie der Markt ihn aufgenommen hat."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5e2",
+          "title": "Veränderte Botschaften im Originalzitat",
+          "text": "Änderungen an Positionierung und Messaging kommen wörtlich von den Seiten zurück, auf denen sie stehen, statt paraphrasiert; Sie beurteilen die Verschiebung also selbst, statt die Zusammenfassung eines anderen zu lesen."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5e3",
+          "title": "Eine vollständige Analyse starten",
+          "text": "Für eine ausführliche Analyse vergleicht Hannahs Template-Task Competitive & Market Analysis Wettbewerber, Markttrends und digitale Positionierung und liefert einen Market-Intelligence-Report als PDF."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für SaaS-Teams"
+    },
+    {
+      "id": "6a8254b068bfe953a89ed5ea",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254b068bfe953a89ed5e5",
+          "text": "Änderungen an Positionierung und Botschaften, wörtlich zitiert"
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5e6",
+          "text": "Neue Kampagnen und die Kreation dahinter"
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5e7",
+          "text": "Traffic- und Kanalverschiebungen, die einen zweiten Blick wert sind"
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5e8",
+          "text": "Preis- und Paketschritte"
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5e9",
+          "text": "Ein kurzes „Was heißt das?“ für Ihre eigene Roadmap"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Was der Report enthält",
+      "intro": "Ein fertiges Dokument, kein Chatverlauf. Es wird geschrieben, nachdem gesammelt wurde, und beginnt deshalb mit dem, was sich geändert hat, statt mit allem, was veröffentlicht wurde."
+    },
+    {
+      "id": "6a8254b068bfe953a89ed5f0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254b068bfe953a89ed5eb",
+          "question": "Wie oft kann er laufen?",
+          "answer": "So oft, wie Sie ihn briefen. Wöchentlich ist der Rhythmus, bei dem die meisten Teams landen; monatlich reicht für langsamere Märkte."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5ec",
+          "question": "Woher kommen die Daten?",
+          "answer": "Aus öffentlichen Quellen: Ad Libraries, veröffentlichte Preise, Presseberichte und Traffic-Schätzungen. Jede Aussage nennt ihre Quelle."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5ed",
+          "question": "Kann er einen Markt beobachten statt benannter Wettbewerber?",
+          "answer": "Ja. Geben Sie ihm eine Kategorie, und er zeigt, wer sich darin bewegt."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5ee",
+          "question": "Was müssen wir einrichten?",
+          "answer": "Ein Briefing. Nennen Sie die Wettbewerber, die Bewegungen, die Sie interessieren, und den Rhythmus. Es gibt keinen Tracker zu installieren und nichts auf Ihrer Website."
+        },
+        {
+          "id": "6a8254b068bfe953a89ed5ef",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a84430f053fcc047ec8f8ff",
+          "question": "Was deckt es nicht ab?",
+          "answer": "Nur öffentliche Quellen. Inhalte hinter einem Login oder aus privaten Vertriebsgesprächen werden nicht erfasst."
+        },
+        {
+          "id": "6a84430f053fcc047ec8f900",
+          "question": "Wie viele Wettbewerber können wir beobachten?",
+          "answer": "Im Briefing gibt es keine Obergrenze, aber jeder KI-Mitarbeiter-Lauf kostet Credits: Eine Liste mit zwanzig Namen kostet mehr als eine mit fünf."
+        },
+        {
+          "id": "6a84430f053fcc047ec8f901",
+          "question": "Können wir uns selbst in den Vergleich aufnehmen?",
+          "answer": "Ja, indem Sie Ihre eigene Domain auf die Liste setzen. Website Traffic Analysis nimmt mehrere Domains in einem Lauf, Ihre Website kann also in derselben Tabelle stehen wie die der Wettbewerber statt in einem getrennten Report."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254b068bfe953a89ed5f1",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Setzen Sie das auf einen Zeitplan",
+      "subheading": "Erstellen Sie ein Konto und briefen Sie noch heute Ihren ersten Beobachtungslauf.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:55.933Z",
+  "createdAt": "2026-08-10T13:21:02.649Z",
+  "_status": "published"
+}

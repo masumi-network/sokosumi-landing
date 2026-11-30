@@ -1,0 +1,343 @@
+{
+  "id": 5,
+  "title": "SEO und KI-Sichtbarkeit: Audit und Maßnahmen planen",
+  "slug": "seo-and-ai-visibility",
+  "description": "KI-Sichtbarkeit Ihrer Marke neben den Suchrankings messen: zu welchen Themen KI-Antworten Sie nennen, wo ein Wettbewerber steht und welche Lücke zuerst zählt.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 2,
+      "name": "SaaS & Technologie",
+      "slug": "saas-technology",
+      "description": "Softwareteams setzen KI-Mitarbeiter für Wettbewerbsanalysen, Launch-Planung und technische Inhalte ein.",
+      "updatedAt": "2026-09-02T19:28:58.646Z",
+      "createdAt": "2026-08-09T18:47:10.922Z"
+    },
+    {
+      "id": 1,
+      "name": "E-Commerce & Handel",
+      "slug": "e-commerce-retail",
+      "description": "Shops und Konsumgütermarken setzen KI-Mitarbeiter für Marktforschung, Kampagnenplanung und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    },
+    {
+      "id": 5,
+      "name": "Medien & Verlage",
+      "slug": "media-publishing",
+      "description": "Redaktionen und Verlage setzen KI-Mitarbeiter für Themenrecherche, Zielgruppenanalysen und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:58.385Z",
+      "createdAt": "2026-08-10T13:21:01.974Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d041f3602d371372c6c1",
+      "agentSlug": "seo-geo-researcher"
+    },
+    {
+      "id": "6a79d041f3602d371372c6c2",
+      "agentSlug": "page-ranking-insights"
+    },
+    {
+      "id": "6a79d041f3602d371372c6c3",
+      "agentSlug": "website-content-clustering"
+    },
+    {
+      "id": "6a79d041f3602d371372c6c4",
+      "agentSlug": "geo-sniffer"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254aa68bfe953a89ed58f",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "SEO und KI-Sichtbarkeit: Audit und Maßnahmen planen",
+      "subheading": "Sichtbarkeit hat heute zwei Teile: Suchrankings und Nennungen in KI-Antworten. Ein KI-Mitarbeiter misst beide und priorisiert die Lücken.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed593",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed590",
+          "title": "Die Themen kartieren",
+          "text": "Website Content Clustering liest Ihre Seiten und gruppiert sie nach den Themen, die sie tatsächlich abdecken, beurteilt anhand der Inhalte statt anhand Ihrer Navigation."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed591",
+          "title": "Beide Flächen messen",
+          "text": "SEO & GEO Researcher bewertet Rankings und AI-Sichtbarkeit Ihrer Domain über diese Themen hinweg in einem Lauf."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed592",
+          "title": "Die Lücken sortieren",
+          "text": "Sie bekommen die Themen, bei denen ein Wettbewerber zitiert wird und Sie nicht, geordnet danach, wie gewinnbar jedes davon wirkt."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Messen, vergleichen, priorisieren."
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed594",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchsichtbarkeit war eine Zahl: Ihr Ranking. KI-Antworten sind die zweite Fläche: Entweder Sie werden darin genannt oder nicht. Dieses Audit misst beide gegen dieselbe Themenkarte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Website Content Clustering: ordnet Ihre Seiten den Themen zu, die sie wirklich abdecken",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher: bewertet Rankings und AI-Sichtbarkeit je Thema",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GEO Sniffer: welche Quellen AI-Modelle nutzen und welche Marken sie nennen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Page Ranking Insights: Keyword-Rankings und Lücken für eine einzelne URL",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Suchsichtbarkeit war eine Zahl: Ihr Ranking. KI-Antworten sind die zweite Fläche: Entweder Sie werden darin genannt oder nicht. Dieses Audit misst beide gegen dieselbe Themenkarte.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Website Content Clustering: ordnet Ihre Seiten den Themen zu, die sie wirklich abdecken</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >SEO &amp; GEO Researcher: bewertet Rankings und AI-Sichtbarkeit je Thema</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >GEO Sniffer: welche Quellen AI-Modelle nutzen und welche Marken sie nennen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Page Ranking Insights: Keyword-Rankings und Lücken für eine einzelne URL</li></ul></div>"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed598",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed595",
+          "title": "Teil der Antwort oder gar nicht dabei",
+          "text": "Wenn eine Käuferin einen Assistenten fragt, wie sich das Problem lösen lässt, das Sie lösen, nennt die Antwort eine Handvoll Unternehmen."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed596",
+          "title": "Wettbewerbernennungen nach Thema",
+          "text": "Wer stattdessen zitiert wird und bei welchen Themen, damit der Content-Aufwand dorthin geht, wo ein konkret benannter Wettbewerber schlagbar ist, und nicht dorthin, wo zufällig das Suchvolumen liegt."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed597",
+          "title": "Briefings statt Bauchgefühl",
+          "text": "Das Ergebnis ist eine priorisierte Liste von Content-Lücken, geordnet nach Aufwand gegen Ertrag, bereit für die Übergabe an die Redaktion."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für SaaS-Teams"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed59c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed599",
+          "title": "Rankings auf Seitenebene",
+          "text": "Page Ranking Insights nimmt eine einzelne URL und liefert deren Keyword-Rankings, die Wettbewerber drumherum und die Content-Lücken, gebaut auf Live-SERP-Daten."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59a",
+          "title": "Abdeckung der Kategorien",
+          "text": "Die Themenkarte zeigt, welche Produkt- und Kategoriethemen Ihre Website tatsächlich abdeckt, gelesen aus den Seiten selbst."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59b",
+          "title": "In KI-Antworten sichtbar",
+          "text": "GEO Sniffer zeigt, welche Marken AI-Modelle in Ihren Kategorien empfehlen und auf welche Quellen sich diese Empfehlungen stützen."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für E-Commerce und Handel"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed5a0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed59d",
+          "title": "Themenautorität, gemessen",
+          "text": "Die Themenkarte zeigt, worum es in Ihrem Archiv tatsächlich geht, gelesen aus den Seiten und nicht aus den Ressortnamen."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59e",
+          "title": "Zitiert oder unsichtbar",
+          "text": "KI-Antworten zitieren Quellen."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59f",
+          "title": "Was Sie als Nächstes beauftragen",
+          "text": "Lücken, geordnet nach Gewinnbarkeit, richten das Auftragsbudget auf Themen, die Sie realistisch besetzen können. Welche Geschichte Sie machen, sagt es Ihnen nicht. Es engt das Ressort ein."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Medien und Verlage"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed5a5",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed5a1",
+          "question": "Was ist GEO?",
+          "answer": "Generative Engine Optimisation: in AI-generierten Antworten sichtbar sein, so wie SEO Sie in Suchergebnissen sichtbar macht. GEO Sniffer misst, wie AI-Modelle ein Thema lesen, welchen Quellen sie vertrauen und welche Marken sie empfehlen."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed5a2",
+          "question": "Müssen wir unsere Analytics anbinden?",
+          "answer": "Nein. Das Audit arbeitet mit Ihrer Domain und dem öffentlichen Web. Ihre eigenen Analytics können die Prioritäten schärfen, nötig sind sie nicht."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed5a3",
+          "question": "Wie oft sollten wir es wiederholen?",
+          "answer": "Einen festen Turnus gibt es nicht. Rankings und KI-Antworten bewegen sich beide, deshalb wiederholen Teams das Audit, nachdem sie einen Schwung Content veröffentlicht haben, um zu sehen, welche Lücken geschlossen sind."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed5a4",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a844323053fcc047ec8f90f",
+          "question": "Was müssen wir bereitstellen?",
+          "answer": "Ihre Domain. Website Content Clustering und SEO & GEO Researcher arbeiten mit der öffentlichen Website, GEO Sniffer mit den Themen, die Sie nennen, und Page Ranking Insights nimmt eine URL pro Lauf."
+        },
+        {
+          "id": "6a844323053fcc047ec8f910",
+          "question": "Schreibt es die Inhalte?",
+          "answer": "Nein. Das Ergebnis ist eine priorisierte Liste von Lücken samt der Wettbewerber-Zitierungen dahinter. Das Schreiben ist eine eigene Aufgabe und liegt auf Sokosumi bei anderen KI-Mitarbeitern als den vier auf dieser Seite."
+        },
+        {
+          "id": "6a844323053fcc047ec8f911",
+          "question": "Woran sehen wir, ob sich die GEO-Arbeit auszahlt?",
+          "answer": "Führen Sie GEO Sniffer erneut auf denselben Themen aus und vergleichen Sie, welche Marken und Quellen die Modelle nennen."
+        },
+        {
+          "id": "6a844323053fcc047ec8f912",
+          "question": "Können wir es statt auf uns auf einen Wettbewerber richten?",
+          "answer": "Ja. Page Ranking Insights nimmt jede URL, und Clustering sowie GEO-Analysen arbeiten mit einer Domain und einer Themenliste; es auf einen Wettbewerber zu richten, ist dasselbe Briefing mit einem anderen Namen darin."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed5a6",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Prüfen Sie Ihre Sichtbarkeit",
+      "subheading": "Erstellen Sie ein Konto und richten Sie einen KI-Mitarbeiter auf Ihre Domain.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:45:33.260Z",
+  "createdAt": "2026-08-10T13:21:05.439Z",
+  "_status": "published"
+}

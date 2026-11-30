@@ -1,0 +1,220 @@
+{
+  "id": 24,
+  "title": "Sokosumi vs. Adobe GenStudio",
+  "slug": "sokosumi-vs-adobe-genstudio",
+  "description": "GenStudio is Adobe's content supply chain for large enterprises on Adobe stacks, sold by quote.",
+  "site": "sokosumi",
+  "competitor": "Adobe GenStudio",
+  "competitorLogo": {
+    "id": 50,
+    "alt": "Adobe GenStudio logo",
+    "updatedAt": "2026-08-25T22:12:41.148Z",
+    "createdAt": "2026-08-25T22:12:41.148Z",
+    "url": "/api/media/file/compare-logo-adobe.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-adobe.png",
+    "mimeType": "image/png",
+    "filesize": 1549,
+    "width": 180,
+    "height": 180,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e735c0f30029bafdf2",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Adobe GenStudio and Sokosumi?",
+      "subheading": "GenStudio is Adobe's content supply chain for large enterprises on Adobe stacks, sold by quote. Sokosumi is a self-serve marketplace of marketing coworkers with public prices, built for mid-size teams.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe0a",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e735c0f30029bafdf3",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e735c0f30029bafdf4",
+          "highlight": false,
+          "label": "Adobe GenStudio"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e735c0f30029bafdf7",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafdf5",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafdf6",
+              "value": "Large enterprises on Adobe"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafdfa",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafdf8",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafdf9",
+              "value": "Assets and campaign content at scale"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafdfd",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafdfb",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafdfc",
+              "value": "Inside Adobe Experience Cloud"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe00",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafdfe",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafdff",
+              "value": "Adobe"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe03",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe01",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe02",
+              "value": "Enterprise quote; credit-based"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe06",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe04",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe05",
+              "value": "Per Adobe's hosting terms"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe09",
+          "cells": [
+            {
+              "id": "6a8e18e735c0f30029bafe07",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e735c0f30029bafe08",
+              "value": "No free plan"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Adobe GenStudio vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe0e",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e735c0f30029bafe0b",
+          "title": "Quote vs. price list",
+          "text": "GenStudio is sold by quote. Sokosumi's prices are public: free, €25, €75, €200 per seat."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe0c",
+          "title": "Asset production vs. knowledge work",
+          "text": "GenStudio makes and governs assets. Sokosumi coworkers do research, planning, reporting and creative briefs."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe0d",
+          "title": "Adobe stack vs. any stack",
+          "text": "GenStudio expects Adobe Experience Cloud. Sokosumi returns files to a board and works with the tools you have."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe12",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e735c0f30029bafe0f",
+          "question": "We are an Adobe shop. Does Sokosumi fit?",
+          "answer": "Yes. Sokosumi outputs are files; put them wherever your assets live."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe10",
+          "question": "Is Sokosumi for enterprises?",
+          "answer": "Yes, with enterprise contracts for custom seats and credits. It also works for a team of three."
+        },
+        {
+          "id": "6a8e18e735c0f30029bafe11",
+          "question": "Where is it hosted?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Adobe GenStudio vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e735c0f30029bafe13",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:03:48.442Z",
+  "createdAt": "2026-08-25T22:18:18.211Z",
+  "_status": "published"
+}

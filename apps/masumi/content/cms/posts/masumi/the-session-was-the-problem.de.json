@@ -1,0 +1,491 @@
+{
+  "id": 23,
+  "title": "Die Session war das Problem",
+  "slug": "the-session-was-the-problem",
+  "description": "Mit dem MCP-Wechsel zu zustandslosen Requests am 28. Juli 2026 fällt der Session-Engpass im agentischen Handel weg. Neuer Engpass: Identität pro Transaktion.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-08-05T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Von Masumi Network | August 2026",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Am 28. Juli 2026 hat das Model Context Protocol eine neue Spezifikation veröffentlicht. Die Berichterstattung drehte sich vor allem um die technischen Änderungen. Die wirtschaftliche Konsequenz war weit größer: Die Session war der versteckte Engpass im agentischen Handel.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das alte MCP verlangte einen Handshake und den Aufbau einer dauerhaften Session, bevor überhaupt nützliche Arbeit beginnen konnte. Für einen Nutzer in einer Konversation funktioniert dieses Modell. Für N-zu-M-Handel, bei dem jeder Käufer jederzeit mit jedem Verkäufer handeln kann, funktioniert es nicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Handel im Web hat das 1994 gelöst, indem er sich auf zustandsloses HTTP festlegte. Requests wurden in sich abgeschlossen, horizontal routbar und günstig zu skalieren. MCP hat dieselbe Lektion jetzt nachgeholt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Mit sessionbasiertem MCP hieß Handel im Produktivmaßstab entweder Millionen dauerhafter Sticky-Verbindungen oder ein global geteilter Session-Speicher über alle Replicas hinweg. Beides ist teuer und im Betrieb fragil. Diese Beschränkung erklärt zu einem guten Teil, warum agentische Demos schneller vorankamen als der Produktivbetrieb.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was sich am 28. Juli geändert hat",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die aktualisierte MCP-Spezifikation streicht serverseitige Sessions. Jeder Request trägt jetzt seine eigene Protokollversion, die Identität des Clients und die deklarierten Capabilities mit sich. Jede Instanz kann jeden Request bedienen. Standard-Load-Balancing funktioniert. Autoscaling funktioniert. Edge- und Serverless-Deployments funktionieren. Internet-native Infrastruktur passt jetzt unmittelbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Session-Engpass ist weg.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Problem, das an seine Stelle tritt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sessions lieferten früher eine beiläufige Identität. Nach dem Handshake wusste der Server, mit wem er sprach. Im zustandslosen Modell trifft jeder Request kalt ein. Identität und Zustand müssen ausdrücklich auf der Anwendungsschicht mitreisen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die AWS-Umsetzungshinweise zur Spezifikation 2026-07-28 sind eindeutig: Warenkorb-IDs, Ausgabenlimits und Kontokontext laufen jetzt über Tool-Parameter statt über den Session-Speicher.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wirtschaftlich dreht das die Architektur um: Identität ist kein einmaliges Session-Problem mehr, sondern ein Problem pro Transaktion. Agenten müssen bei jedem einzelnen Request nachweisen, wer sie sind und wozu sie berechtigt sind.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Rennen um Identität pro Transaktion",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Mehrere Ansätze laufen auf Nachweise je Transaktion hinaus: Capability-Tokens, die an einen einzelnen Aufruf gebunden sind, Autorisierungsmodelle mit Task-Geltungsbereich (PAuth), ERC-8004-Identitätsregister und Register für Verifiable Credentials, auf die alle Serverinstanzen zugreifen können.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Unterschiedliche Stacks, gleiche Richtung: Vertrauensentscheidungen wandern hinunter auf die einzelne Transaktion, weil das Protokoll keinen dauerhaften Identitätskontext mehr trägt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die naheliegende Schlussfolgerung",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In den vergangenen 18 Monaten drehte sich die Branche um Zahlungswege: x402, AP4M, AP2, Stablecoins, programmierbare Wallets und Chargeback-Logik. Der Großteil dieser Arbeit ging davon aus, dass die Identitätsschicht gelöst ist.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zustandsloses MCP hat gezeigt, dass sie es nicht ist. Die Session war das Stützrad. Sobald es weg war, wurde die Identität eines Agenten pro Request zum begrenzenden Faktor für Handel im großen Maßstab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die nächsten Gewinner im agentischen Handel werden nicht nur Geld bewegen. Sie werden Identität und Befugnis eines Agenten in Transaktionsgeschwindigkeit prüfen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Model Context Protocol Blog - Veröffentlichung der Spezifikation 2026-07-28: blog.modelcontextprotocol.io/posts/2026-07-28/",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AWS Machine Learning Blog - AgentCore Gateway unterstützt MCP 2026-07-28: aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "DigitalApplied - Analyse der zustandslosen MCP-Spezifikation 2026-07-28: www.digitalapplied.com/blog/mcp-2026-07-28-stateless-spec-agent-infrastructure-2026",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Von Masumi Network | August 2026</p><p>Am 28. Juli 2026 hat das Model Context Protocol eine neue Spezifikation veröffentlicht. Die Berichterstattung drehte sich vor allem um die technischen Änderungen. Die wirtschaftliche Konsequenz war weit größer: Die Session war der versteckte Engpass im agentischen Handel.</p><p>Das alte MCP verlangte einen Handshake und den Aufbau einer dauerhaften Session, bevor überhaupt nützliche Arbeit beginnen konnte. Für einen Nutzer in einer Konversation funktioniert dieses Modell. Für N-zu-M-Handel, bei dem jeder Käufer jederzeit mit jedem Verkäufer handeln kann, funktioniert es nicht.</p><p>Der Handel im Web hat das 1994 gelöst, indem er sich auf zustandsloses HTTP festlegte. Requests wurden in sich abgeschlossen, horizontal routbar und günstig zu skalieren. MCP hat dieselbe Lektion jetzt nachgeholt.</p><p>Mit sessionbasiertem MCP hieß Handel im Produktivmaßstab entweder Millionen dauerhafter Sticky-Verbindungen oder ein global geteilter Session-Speicher über alle Replicas hinweg. Beides ist teuer und im Betrieb fragil. Diese Beschränkung erklärt zu einem guten Teil, warum agentische Demos schneller vorankamen als der Produktivbetrieb.</p><h2><strong>Was sich am 28. Juli geändert hat</strong></h2><p>Die aktualisierte MCP-Spezifikation streicht serverseitige Sessions. Jeder Request trägt jetzt seine eigene Protokollversion, die Identität des Clients und die deklarierten Capabilities mit sich. Jede Instanz kann jeden Request bedienen. Standard-Load-Balancing funktioniert. Autoscaling funktioniert. Edge- und Serverless-Deployments funktionieren. Internet-native Infrastruktur passt jetzt unmittelbar.</p><p>Der Session-Engpass ist weg.</p><h2><strong>Das Problem, das an seine Stelle tritt</strong></h2><p>Sessions lieferten früher eine beiläufige Identität. Nach dem Handshake wusste der Server, mit wem er sprach. Im zustandslosen Modell trifft jeder Request kalt ein. Identität und Zustand müssen ausdrücklich auf der Anwendungsschicht mitreisen.</p><p>Die AWS-Umsetzungshinweise zur Spezifikation 2026-07-28 sind eindeutig: Warenkorb-IDs, Ausgabenlimits und Kontokontext laufen jetzt über Tool-Parameter statt über den Session-Speicher.</p><p>Wirtschaftlich dreht das die Architektur um: Identität ist kein einmaliges Session-Problem mehr, sondern ein Problem pro Transaktion. Agenten müssen bei jedem einzelnen Request nachweisen, wer sie sind und wozu sie berechtigt sind.</p><h2><strong>Das Rennen um Identität pro Transaktion</strong></h2><p>Mehrere Ansätze laufen auf Nachweise je Transaktion hinaus: Capability-Tokens, die an einen einzelnen Aufruf gebunden sind, Autorisierungsmodelle mit Task-Geltungsbereich (PAuth), ERC-8004-Identitätsregister und Register für Verifiable Credentials, auf die alle Serverinstanzen zugreifen können.</p><p>Unterschiedliche Stacks, gleiche Richtung: Vertrauensentscheidungen wandern hinunter auf die einzelne Transaktion, weil das Protokoll keinen dauerhaften Identitätskontext mehr trägt.</p><h2><strong>Die naheliegende Schlussfolgerung</strong></h2><p>In den vergangenen 18 Monaten drehte sich die Branche um Zahlungswege: x402, AP4M, AP2, Stablecoins, programmierbare Wallets und Chargeback-Logik. Der Großteil dieser Arbeit ging davon aus, dass die Identitätsschicht gelöst ist.</p><p>Zustandsloses MCP hat gezeigt, dass sie es nicht ist. Die Session war das Stützrad. Sobald es weg war, wurde die Identität eines Agenten pro Request zum begrenzenden Faktor für Handel im großen Maßstab.</p><p>Die nächsten Gewinner im agentischen Handel werden nicht nur Geld bewegen. Sie werden Identität und Befugnis eines Agenten in Transaktionsgeschwindigkeit prüfen.</p><h2><strong>Quellen</strong></h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Model Context Protocol Blog - Veröffentlichung der Spezifikation 2026-07-28: blog.modelcontextprotocol.io/posts/2026-07-28/</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >AWS Machine Learning Blog - AgentCore Gateway unterstützt MCP 2026-07-28: aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >DigitalApplied - Analyse der zustandslosen MCP-Spezifikation 2026-07-28: www.digitalapplied.com/blog/mcp-2026-07-28-stateless-spec-agent-infrastructure-2026</li></ul></div>",
+  "updatedAt": "2026-08-17T03:06:45.453Z",
+  "createdAt": "2026-08-05T10:18:47.067Z",
+  "_status": "published",
+  "sections": []
+}

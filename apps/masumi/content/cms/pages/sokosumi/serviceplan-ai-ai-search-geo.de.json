@@ -1,0 +1,739 @@
+{
+  "id": 24,
+  "title": "KI-Suche: Sichtbarkeit und GEO bei Serviceplan",
+  "slug": "serviceplan-ai/ai-search-geo",
+  "description": "Wie sich die Sichtbarkeit in der KI-Suche und GEO von SEO unterscheiden, was Mediaplus Search.AI misst und wie Marken belegbare Autorität aufbauen.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88935c0f30029bb076b",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Sichtbarkeit in der KI-Suche und GEO",
+      "heading": "Modellbeobachtungen messen, dauerhafte Autorität aufbauen",
+      "subheading": "Ein Praxisguide zur Markensichtbarkeit in ChatGPT, Claude, Gemini und Perplexity ohne das Versprechen eines festen Rankings.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88935c0f30029bb076c",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI-Sichtbarkeit ist keine stabile Suchposition",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Klassisches SEO misst Crawlability, Indexierung, Rankings und Klicks für definierte Query, Ort, Gerät und Datum. KI-Assistenten synthetisieren Antworten aus wechselnden Modellen, Retrieval-Systemen, Prompts und Quellen. Eine Marke kann erwähnt, zitiert, ohne Zitat abgerufen oder in wiederholten Runs ausgelassen werden. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Generative Engine Optimization (GEO)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " braucht deshalb wiederholbare Beobachtung und Quellenqualität statt eines Versprechens auf Position eins.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mediaplus ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/search-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Search.AI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " nutzt GWI-Verhaltensdaten für statistisch plausible Audience Twins und simuliert Journeys über ChatGPT, Claude, Gemini und Perplexity. Öffentliche Outputs umfassen Mention Rate, Tonalität, Wettbewerbsposition und Content-Empfehlungen. Diese Messungen beschreiben eine kontrollierte Stichprobe von Modellantworten, keinen universellen Marktanteil oder dauerhaften Rang.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>AI-Sichtbarkeit ist keine stabile Suchposition</h2><p>Klassisches SEO misst Crawlability, Indexierung, Rankings und Klicks für definierte Query, Ort, Gerät und Datum. KI-Assistenten synthetisieren Antworten aus wechselnden Modellen, Retrieval-Systemen, Prompts und Quellen. Eine Marke kann erwähnt, zitiert, ohne Zitat abgerufen oder in wiederholten Runs ausgelassen werden. <strong>Generative Engine Optimization (GEO)</strong> braucht deshalb wiederholbare Beobachtung und Quellenqualität statt eines Versprechens auf Position eins.</p><p>Mediaplus <a href=\"https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/search-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">Search.AI</a> nutzt GWI-Verhaltensdaten für statistisch plausible Audience Twins und simuliert Journeys über ChatGPT, Claude, Gemini und Perplexity. Öffentliche Outputs umfassen Mention Rate, Tonalität, Wettbewerbsposition und Content-Empfehlungen. Diese Messungen beschreiben eine kontrollierte Stichprobe von Modellantworten, keinen universellen Marktanteil oder dauerhaften Rang.</p></div>"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0771",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb076d",
+          "title": "Präsenz",
+          "text": "Wie oft Marke, Produkt oder Entity für ein definiertes Prompt-Set, eine Zielgruppe und einen Markt erscheint."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb076e",
+          "title": "Zitat",
+          "text": "Welche Seiten und Domains zitiert, abgerufen oder verwendet werden — getrennt von unverlinkten Markennennungen."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb076f",
+          "title": "Framing",
+          "text": "Wie die Antwort Passung, Kategorie, Stärken, Grenzen und Wettbewerber beschreibt; unbelegte Aussagen separat erfassen."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0770",
+          "title": "Konsistenz",
+          "text": "Varianz über Modell, Prompt-Formulierung, Account-Status, Region und Zeit. Ein Screenshot ist kein Benchmark."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Was gemessen werden sollte"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0777",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0772",
+          "title": "Entities klären",
+          "text": "Namen, Beziehungen, Daten, Rollen und Produktgrenzen über Kernseiten und strukturierte Daten konsistent halten."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0773",
+          "title": "Zitierbare Fakten veröffentlichen",
+          "text": "Klare Definitionen, eigene Vergleiche, Methoden, Daten und Evidenzhinweise schaffen, die korrekt zitiert werden können."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0774",
+          "title": "Thementiefe aufbauen",
+          "text": "Hub-, Explainer-, Case- und How-to-Seiten mit beschreibenden internen Links verbinden statt isolierte Keyword-Seiten zu erzeugen."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0775",
+          "title": "Bestätigung verdienen",
+          "text": "Korrekte Erwähnungen von Primärpartnern, Kunden, Research-Quellen und seriösen Branchenpublikationen anstreben."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0776",
+          "title": "Wiederholt messen",
+          "text": "Versioniertes Prompt-Set über Modelle und Märkte ausführen, Zitate erfassen und Verteilungen über Zeit vergleichen."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "Ein Programm für KI-Suche-Autorität",
+      "subheading": "Die stärkste GEO-Arbeit verbessert auch klassisches SEO und Buyer-Verständnis."
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0778",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Was Mediaplus über Topical Authority sagt",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein Mediaplus-",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/sv/en/newsroom/blog/2026/04/mediaplus-stephan-kopp-ai-search.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Beitrag zu AI Search",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " nennt semantische Kohärenz, Information Gain und Trust Signals als wichtig, wenn Suche sich von Linklisten zu generierten Antworten entwickelt. Das passt zu guter Informationsarchitektur: Eine klare Entity-Seite, unterstützende Evidenzseiten, eigene Fakten und explizite Quellen sind für Menschen und Retrieval-Systeme leichter einzuordnen als wiederholte generische Texte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Technisches SEO wird dadurch nicht ersetzt. Seiten brauchen weiterhin stabile URLs, crawlbares HTML, Canonical- und Sprachsignale, beschreibende Titel, interne Links und gute Performance. KI-Suche-Monitoring gehört neben Search Console und Analytics, nicht an deren Stelle.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Was Mediaplus über Topical Authority sagt</h2><p>Ein Mediaplus-<a href=\"https://www.house-of-communication.com/sv/en/newsroom/blog/2026/04/mediaplus-stephan-kopp-ai-search.html\" rel=\"noopener noreferrer\" target=\"_blank\">Beitrag zu AI Search</a> nennt semantische Kohärenz, Information Gain und Trust Signals als wichtig, wenn Suche sich von Linklisten zu generierten Antworten entwickelt. Das passt zu guter Informationsarchitektur: Eine klare Entity-Seite, unterstützende Evidenzseiten, eigene Fakten und explizite Quellen sind für Menschen und Retrieval-Systeme leichter einzuordnen als wiederholte generische Texte.</p><p>Technisches SEO wird dadurch nicht ersetzt. Seiten brauchen weiterhin stabile URLs, crawlbares HTML, Canonical- und Sprachsignale, beschreibende Titel, interne Links und gute Performance. KI-Suche-Monitoring gehört neben Search Console und Analytics, nicht an deren Stelle.</p></div>"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb077f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0779",
+          "text": "Prompt-Set, Sprache, Markt, Persona und Intent-Kategorie festlegen"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077a",
+          "text": "Modell, Produkttarif, Datum, Account-Status und Web-Retrieval dokumentieren"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077b",
+          "text": "Nennung, Direktzitat, Hintergrund-Retrieval und Faktenfehler trennen"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077c",
+          "text": "Prompts oft genug wiederholen, um Varianz statt einer Wunschantwort zu zeigen"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077d",
+          "text": "Klassische Impressions, Klicks, Conversions und Assisted Demand parallel verfolgen"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb077e",
+          "text": "Tool-Empfehlungen als zu testende Hypothesen behandeln, nicht als automatische Publishing-Befehle"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Ein belastbares GEO-Messdesign",
+      "intro": "Schreiben Sie das Protokoll vor dem ersten Ergebnis."
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0784",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0780",
+          "question": "Was ist Sichtbarkeit in der KI-Suche?",
+          "answer": "Die beobachtete Präsenz und Darstellung einer Marke oder Quelle in generierten Antworten für ein definiertes Set aus Prompts, Modellen, Märkten und Daten."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0781",
+          "question": "Was ist Generative Engine Optimization?",
+          "answer": "GEO macht Entities, Fakten und nützliche Inhalte für Antwortsysteme leichter auffindbar, verständlich und zitierbar und misst zugleich die Varianz der Outputs."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0782",
+          "question": "Ersetzt GEO das SEO?",
+          "answer": "Nein. Crawlability, Indexierung, Links, Seitenqualität und Suchnachfrage bleiben wesentlich. GEO ergänzt Modellbeobachtung, Zitierbarkeit und Entity-Klarheit."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0783",
+          "question": "Kann eine Agentur ein ChatGPT-Ranking garantieren?",
+          "answer": "Nein. Es gibt keinen stabilen universellen Rang. Ein seriöser Anbieter berichtet Wahrscheinlichkeit, Stichprobendesign, Varianz und Zitate."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu AI Search und GEO"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:47:01.518Z",
+  "createdAt": "2026-08-26T00:31:40.986Z",
+  "_status": "published"
+}

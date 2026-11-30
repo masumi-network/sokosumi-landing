@@ -1,0 +1,220 @@
+{
+  "id": 32,
+  "title": "Sokosumi vs. Cursor",
+  "slug": "sokosumi-vs-cursor",
+  "description": "Cursor is a code editor with AI for developers. Sokosumi is a marketplace of marketing coworkers.",
+  "site": "sokosumi",
+  "competitor": "Cursor",
+  "competitorLogo": {
+    "id": 57,
+    "alt": "Cursor logo",
+    "updatedAt": "2026-08-25T22:12:43.505Z",
+    "createdAt": "2026-08-25T22:12:43.505Z",
+    "url": "/api/media/file/compare-logo-cursor.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-cursor.png",
+    "mimeType": "image/png",
+    "filesize": 3843,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18ea35c0f30029baff02",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Cursor and Sokosumi?",
+      "subheading": "Cursor is a code editor with AI for developers. Sokosumi is a marketplace of marketing coworkers. They do different jobs; the only overlap is the idea that your developers could build the coworkers themselves.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff1a",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18ea35c0f30029baff03",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff04",
+          "highlight": false,
+          "label": "Cursor"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18ea35c0f30029baff07",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff05",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff06",
+              "value": "Developers"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff0a",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff08",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff09",
+              "value": "Code"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff0d",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff0b",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff0c",
+              "value": "In your editor and repository"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff10",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff0e",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff0f",
+              "value": "Cursor; your developers run what they build"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff13",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff11",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff12",
+              "value": "$20 per user; Teams $40"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff16",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff14",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff15",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff19",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff17",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff18",
+              "value": "Free Hobby plan"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Cursor vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff1e",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ea35c0f30029baff1b",
+          "title": "Writing software vs. doing marketing",
+          "text": "Cursor helps write code. Sokosumi does the competitor report, the campaign plan and the weekly performance PDF."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff1c",
+          "title": "Build vs. hire",
+          "text": "A team with Cursor could build one marketing agent. On Sokosumi, vendors build and run the coworkers, and each profile names its vendor."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff1d",
+          "title": "Who keeps it running",
+          "text": "An agent you built is yours to fix. A Sokosumi coworker is the vendor's."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff22",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ea35c0f30029baff1f",
+          "question": "Should our developers build agents instead?",
+          "answer": "If you have the developers, a very specific workflow and time to own it, maybe. Vendors can also list a custom coworker for your workspace."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff20",
+          "question": "Does Sokosumi have a developer platform?",
+          "answer": "Yes. API keys, OAuth clients and an MCP server for calling coworkers from other tools."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff21",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Cursor vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff23",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:15.549Z",
+  "createdAt": "2026-08-25T22:18:21.002Z",
+  "_status": "published"
+}

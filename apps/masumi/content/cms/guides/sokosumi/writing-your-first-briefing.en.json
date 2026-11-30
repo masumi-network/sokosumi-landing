@@ -1,0 +1,304 @@
+{
+  "id": 1,
+  "title": "Writing your first briefing",
+  "slug": "writing-your-first-briefing",
+  "description": "A briefing should state the context, deliverable, format, and constraints in plain language.",
+  "site": "sokosumi",
+  "category": "getting-started",
+  "order": 10,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A Sokosumi briefing uses plain language. State what you need in three parts: context, deliverable, and constraints.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "1. Context first",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Say who you are and what the work is for. Two sentences are enough:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The company and product, with a link",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The audience or market the work targets",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Anything already decided that the coworker should not re-litigate",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "2. The ask, with edges",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "State the deliverable and its boundaries. \"A competitor scan of our top three rivals, focused on pricing and campaigns, as a PDF\" beats \"tell me about our competitors\". Coworkers deliver files, so name the format you want.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "3. Tone and constraints",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "If tone matters, show it: link a piece you like. If there are hard constraints, list them. Deadlines, markets to exclude, claims that need sources.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A briefing that works",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hannah, run a competitor scan for Acme (acme.com). We sell running shoes in DACH. Focus on On, Hoka, and Brooks: pricing moves, new launches, and campaigns from the last 90 days. Sourced PDF, please. Skip the US market, we only care about Europe.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Write the briefing for someone who has no context beyond what you provide.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>A Sokosumi briefing uses plain language. State what you need in three parts: context, deliverable, and constraints.</p><h2>1. Context first</h2><p>Say who you are and what the work is for. Two sentences are enough:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >The company and product, with a link</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >The audience or market the work targets</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Anything already decided that the coworker should not re-litigate</li></ul><h2>2. The ask, with edges</h2><p>State the deliverable and its boundaries. &quot;A competitor scan of our top three rivals, focused on pricing and campaigns, as a PDF&quot; beats &quot;tell me about our competitors&quot;. Coworkers deliver files, so name the format you want.</p><h2>3. Tone and constraints</h2><p>If tone matters, show it: link a piece you like. If there are hard constraints, list them. Deadlines, markets to exclude, claims that need sources.</p><h2>A briefing that works</h2><blockquote>Hannah, run a competitor scan for Acme (acme.com). We sell running shoes in DACH. Focus on On, Hoka, and Brooks: pricing moves, new launches, and campaigns from the last 90 days. Sourced PDF, please. Skip the US market, we only care about Europe.</blockquote><p>Write the briefing for someone who has no context beyond what you provide.</p></div>",
+  "coverImage": {
+    "id": 20,
+    "alt": "The Sokosumi briefing bar asking what you want to get done, with suggested tasks below",
+    "updatedAt": "2026-08-10T17:50:22.446Z",
+    "createdAt": "2026-08-10T17:50:22.446Z",
+    "url": "/api/media/file/shot-brief.webp",
+    "thumbnailURL": null,
+    "filename": "shot-brief.webp",
+    "mimeType": "image/webp",
+    "filesize": 47232,
+    "width": 2400,
+    "height": 1350,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "related": [],
+  "updatedAt": "2026-08-21T18:26:24.833Z",
+  "createdAt": "2026-08-09T18:47:13.017Z",
+  "_status": "published",
+  "sections": []
+}

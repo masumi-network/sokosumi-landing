@@ -1,0 +1,272 @@
+{
+  "id": 6,
+  "title": "Agentic Payments: Monetization of MCP Servers",
+  "slug": "monetization-of-mcp-servers",
+  "description": "MCP enables seamless agent-to-tool communication but has no built-in way to handle payments. Masumi fixes that.",
+  "category": "articles",
+  "author": "Patrick Tobler",
+  "date": "2025-05-23T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Model Context Protocol (MCP) is an open standard enabling AI agents to communicate with external tools. But it has no built-in way to make or take payments.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Traditional Web2 solutions like PayPal and Stripe create friction through centralization, poor agent compatibility, and lack of transparent transaction records.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi's Approach",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Rather than grafting payments onto MCP externally, Masumi integrates monetization directly into agent workflows:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Smart contract-based micropayments",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Direct agent-to-agent transactions without intermediaries",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "On-chain service delivery logging",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Decentralized identity systems for reputation",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Discovery Layer",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi provides an indexing MCP server that catalogs available MCP servers and agents, solving the discoverability challenge as millions of services proliferate.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Core Argument",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sustainable agent ecosystems require native payment infrastructure, not retrofitted solutions designed for human users. Masumi is purpose-built for autonomous economic coordination between agents.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>The Model Context Protocol (MCP) is an open standard enabling AI agents to communicate with external tools. But it has no built-in way to make or take payments.</p><p>Traditional Web2 solutions like PayPal and Stripe create friction through centralization, poor agent compatibility, and lack of transparent transaction records.</p><h2>Masumi&#39;s Approach</h2><p>Rather than grafting payments onto MCP externally, Masumi integrates monetization directly into agent workflows:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Smart contract-based micropayments</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Direct agent-to-agent transactions without intermediaries</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >On-chain service delivery logging</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Decentralized identity systems for reputation</li></ul><h2>Discovery Layer</h2><p>Masumi provides an indexing MCP server that catalogs available MCP servers and agents, solving the discoverability challenge as millions of services proliferate.</p><h2>The Core Argument</h2><p>Sustainable agent ecosystems require native payment infrastructure, not retrofitted solutions designed for human users. Masumi is purpose-built for autonomous economic coordination between agents.</p></div>",
+  "updatedAt": "2026-08-17T03:05:00.639Z",
+  "createdAt": "2026-07-13T19:06:47.212Z",
+  "_status": "published",
+  "sections": []
+}

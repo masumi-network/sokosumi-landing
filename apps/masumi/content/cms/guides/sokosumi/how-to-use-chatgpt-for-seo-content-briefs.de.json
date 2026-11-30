@@ -1,0 +1,1044 @@
+{
+  "id": 6,
+  "title": "ChatGPT für SEO-Content-Briefings nutzen",
+  "slug": "how-to-use-chatgpt-for-seo-content-briefs",
+  "description": "Überführen Sie geprüfte Keyword- und SERP-Daten in ein nützliches Briefing, ohne Suchintention oder Fakten an ein Sprachmodell auszulagern.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 103,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "ChatGPT kann SEO-Evidenz zu einem klaren Schreibbriefing ordnen, ist aber weder Keyword-Datenbank noch Ersatz für die Prüfung aktueller Suchergebnisse. Bringen Sie Suchdaten, rankende Seiten und Geschäftsziele selbst ein.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis sollte ein Entscheidungsdokument sein: für wen die Seite gedacht ist, welche Aufgabe sie erfüllt, welche Belege nötig sind und wodurch sie sich von bestehenden Treffern unterscheidet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine bereitgestellte Liste eng verwandter Suchanfragen nach gemeinsamer Intention gruppieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Strukturen und Evidenztypen bereits geprüfter Ranking-Seiten vergleichen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Produktwissen und Quellenmaterial in Leserfragen übersetzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine schreibfertige Gliederung mit Beleganforderungen, internen Links und Prüfverantwortlichen erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Exportieren Sie aktuelle Suchanfragen, Volumen, Schwierigkeit, Rankings und Seiten aus freigegebenen SEO-Tools. Bewahren Sie Land, Sprache und Datum auf.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie die Suchergebnisse selbst. Notieren Sie Seitentyp, Zielgruppe, Hauptintention, wiederkehrende Unterthemen und Formate; kopieren Sie keine geschützten Artikel.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ergänzen Sie eigene Expertise: Produktbelege, Kundenfragen, Originaldaten, Beispiele und die legitime Conversion-Aktion.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Listen Sie überschneidende Bestandsseiten auf, damit das Briefing verbessert oder konsolidiert statt Kannibalisierung zu erzeugen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie ausschließlich die bereitgestellten Anfragen gruppieren und begründen, welche dieselbe Intention teilen. Prüfen Sie mehrdeutige Cluster manuell.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Formulieren Sie eine Intention aus Leser, Situation, gewünschtem Ergebnis und erwartetem Seitentyp.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vergleichen Sie die SERP-Notizen und finden Sie Pflichtinhalte, offene Fragen und Belegformate – keine Formulierungen zum Nachahmen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ordnen Sie die Gliederung entlang der Entscheidungsfolge. Jede Sektion erhält Zweck, Frage, Quelle und ungefähre Tiefe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ergänzen Sie Titel, Beschreibung, interne Links, mögliche strukturierte Daten und eine Prüfliste für Aussagen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vergleichen Sie nach der Veröffentlichung echte Suchanfragen und Nutzung mit dem Briefing und aktualisieren Sie es bei neuen Belegen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erstelle ein SEO-Content-Briefing ausschließlich aus Keyword-Export, SERP-Beobachtungen und eigenen Quellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Markt und Sprache: [Markt]. Geschäftsziel: [Ziel]. Überschneidende URLs: [URLs].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Liefere Intention, primäres und sekundäres Cluster, Leserfragen in Entscheidungsreihenfolge, Gliederung mit Zweck und Beleg je Abschnitt, Differenzierung, interne Links, Titel, Meta-Beschreibung und prüfpflichtige Aussagen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Erfinde keine Volumen, Schwierigkeiten, Rankings, Zitate oder Fakten. Markiere fehlende Evidenz. Übernimm keine Überschriften oder Formulierungen rankender Seiten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Keyword-Werte, Geografie und Aktualität im ursprünglichen SEO-Export.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchen Sie die Zielanfrage im vorgesehenen Markt und bestätigen Sie den passenden Seitentyp.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie sicher, dass die Gliederung eine Intention löst und nicht jedes Nachbarthema sammelt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ordnen Sie jeder wesentlichen Tatsachenbehauptung eine Quelle und jeder Expertenaussage einen Verantwortlichen zu.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie den eigenen Mehrwert und die eindeutige Rolle in der Seitenarchitektur.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein Sprachmodell kann plausible Keywords und SERP-Muster erfinden. Das sind Vorschläge, keine Messwerte.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geben Sie modellgenerierte Volumen, Schwierigkeiten, Rankings oder Traffic-Schätzungen nie als Tool-Daten aus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lesen Sie trotz Zusammenfassungen die Primärquellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Produzieren Sie keine fast identischen Seiten für minimale Suchvarianten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchergebnisse und Produktfakten ändern sich; dokumentieren Sie das Recherchedatum und einen Aktualisierungsanlass.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "ChatGPT Projects",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10500283-deep-research",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Deep research in ChatGPT",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Data analysis with ChatGPT",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu ChatGPT für SEO-Briefings",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann ChatGPT allein Keyword-Recherche machen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Es kann Begriffe vorschlagen, ersetzt aber keine aktuellen Daten aus Search Console oder SEO-Datenbanken. Liefern Sie Messwerte mit Markt und Datum.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Soll ich Wettbewerbertexte in ChatGPT einfügen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Dokumentieren Sie eigene Beobachtungen zu Intention, Struktur und Belegen. Nutzen Sie Primärquellen und eigene Expertise, statt geschützten Text zu kopieren.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie viele Keywords gehören in ein Briefing?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein zusammenhängendes Intent-Cluster. Entscheidend ist, ob dieselbe Seite die Anfragen für denselben Leser vollständig erfüllt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was macht das Briefing für Autoren nützlich?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine klare Leseraufgabe, Beleganforderungen, Abschnittszwecke, Beispiele, interne Links, Verantwortliche und eine Definition des zusätzlichen Nutzens.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>ChatGPT kann SEO-Evidenz zu einem klaren Schreibbriefing ordnen, ist aber weder Keyword-Datenbank noch Ersatz für die Prüfung aktueller Suchergebnisse. Bringen Sie Suchdaten, rankende Seiten und Geschäftsziele selbst ein.</p><p>Das Ergebnis sollte ein Entscheidungsdokument sein: für wen die Seite gedacht ist, welche Aufgabe sie erfüllt, welche Belege nötig sind und wodurch sie sich von bestehenden Treffern unterscheidet.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Eine bereitgestellte Liste eng verwandter Suchanfragen nach gemeinsamer Intention gruppieren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Strukturen und Evidenztypen bereits geprüfter Ranking-Seiten vergleichen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Produktwissen und Quellenmaterial in Leserfragen übersetzen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eine schreibfertige Gliederung mit Beleganforderungen, internen Links und Prüfverantwortlichen erstellen.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Exportieren Sie aktuelle Suchanfragen, Volumen, Schwierigkeit, Rankings und Seiten aus freigegebenen SEO-Tools. Bewahren Sie Land, Sprache und Datum auf.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Prüfen Sie die Suchergebnisse selbst. Notieren Sie Seitentyp, Zielgruppe, Hauptintention, wiederkehrende Unterthemen und Formate; kopieren Sie keine geschützten Artikel.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ergänzen Sie eigene Expertise: Produktbelege, Kundenfragen, Originaldaten, Beispiele und die legitime Conversion-Aktion.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Listen Sie überschneidende Bestandsseiten auf, damit das Briefing verbessert oder konsolidiert statt Kannibalisierung zu erzeugen.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie ausschließlich die bereitgestellten Anfragen gruppieren und begründen, welche dieselbe Intention teilen. Prüfen Sie mehrdeutige Cluster manuell.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Formulieren Sie eine Intention aus Leser, Situation, gewünschtem Ergebnis und erwartetem Seitentyp.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Vergleichen Sie die SERP-Notizen und finden Sie Pflichtinhalte, offene Fragen und Belegformate – keine Formulierungen zum Nachahmen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Ordnen Sie die Gliederung entlang der Entscheidungsfolge. Jede Sektion erhält Zweck, Frage, Quelle und ungefähre Tiefe.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Ergänzen Sie Titel, Beschreibung, interne Links, mögliche strukturierte Daten und eine Prüfliste für Aussagen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Vergleichen Sie nach der Veröffentlichung echte Suchanfragen und Nutzung mit dem Briefing und aktualisieren Sie es bei neuen Belegen.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Erstelle ein SEO-Content-Briefing ausschließlich aus Keyword-Export, SERP-Beobachtungen und eigenen Quellen.<br />Markt und Sprache: [Markt]. Geschäftsziel: [Ziel]. Überschneidende URLs: [URLs].<br />Liefere Intention, primäres und sekundäres Cluster, Leserfragen in Entscheidungsreihenfolge, Gliederung mit Zweck und Beleg je Abschnitt, Differenzierung, interne Links, Titel, Meta-Beschreibung und prüfpflichtige Aussagen.<br />Erfinde keine Volumen, Schwierigkeiten, Rankings, Zitate oder Fakten. Markiere fehlende Evidenz. Übernimm keine Überschriften oder Formulierungen rankender Seiten.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Prüfen Sie Keyword-Werte, Geografie und Aktualität im ursprünglichen SEO-Export.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Suchen Sie die Zielanfrage im vorgesehenen Markt und bestätigen Sie den passenden Seitentyp.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Stellen Sie sicher, dass die Gliederung eine Intention löst und nicht jedes Nachbarthema sammelt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Ordnen Sie jeder wesentlichen Tatsachenbehauptung eine Quelle und jeder Expertenaussage einen Verantwortlichen zu.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Prüfen Sie den eigenen Mehrwert und die eindeutige Rolle in der Seitenarchitektur.</li></ul><h2>Grenzen und Leitplanken</h2><p>Ein Sprachmodell kann plausible Keywords und SERP-Muster erfinden. Das sind Vorschläge, keine Messwerte.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Geben Sie modellgenerierte Volumen, Schwierigkeiten, Rankings oder Traffic-Schätzungen nie als Tool-Daten aus.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Lesen Sie trotz Zusammenfassungen die Primärquellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Produzieren Sie keine fast identischen Seiten für minimale Suchvarianten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Suchergebnisse und Produktfakten ändern sich; dokumentieren Sie das Recherchedatum und einen Aktualisierungsanlass.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Projects</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://help.openai.com/en/articles/10500283-deep-research\" rel=\"noopener noreferrer\" target=\"_blank\">Deep research in ChatGPT</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">Data analysis with ChatGPT</a></li></ul><h2>Häufige Fragen zu ChatGPT für SEO-Briefings</h2><h3>Kann ChatGPT allein Keyword-Recherche machen?</h3><p>Es kann Begriffe vorschlagen, ersetzt aber keine aktuellen Daten aus Search Console oder SEO-Datenbanken. Liefern Sie Messwerte mit Markt und Datum.</p><h3>Soll ich Wettbewerbertexte in ChatGPT einfügen?</h3><p>Nein. Dokumentieren Sie eigene Beobachtungen zu Intention, Struktur und Belegen. Nutzen Sie Primärquellen und eigene Expertise, statt geschützten Text zu kopieren.</p><h3>Wie viele Keywords gehören in ein Briefing?</h3><p>Ein zusammenhängendes Intent-Cluster. Entscheidend ist, ob dieselbe Seite die Anfragen für denselben Leser vollständig erfüllt.</p><h3>Was macht das Briefing für Autoren nützlich?</h3><p>Eine klare Leseraufgabe, Beleganforderungen, Abschnittszwecke, Beispiele, interne Links, Verantwortliche und eine Definition des zusätzlichen Nutzens.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:30.602Z",
+  "createdAt": "2026-08-26T00:09:36.816Z",
+  "_status": "published",
+  "sections": []
+}

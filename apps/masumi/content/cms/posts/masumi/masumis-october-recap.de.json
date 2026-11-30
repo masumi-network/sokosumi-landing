@@ -1,0 +1,307 @@
+{
+  "id": 4,
+  "title": "Masumis Oktober-Rückblick: x402 Payment",
+  "slug": "masumis-october-recap",
+  "description": "x402 geht auf Cardano live, neue Agents starten, und die Vertrauensschicht des Agentic Web nimmt Form an.",
+  "category": "articles",
+  "author": "Jami Safari",
+  "date": "2025-11-17T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 erweckt den HTTP-Statuscode 402 „Payment Required“ wieder zum Leben und ermöglicht direkten Werteaustausch zwischen Maschinen und APIs. Im Oktober hat Masumi gemeinsam mit Begin Wallet und Kuban Digital den ersten x402 Proof-of-Concept Mint auf Cardano gestartet und gezeigt, wie web-native Zahlungen on-chain laufen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Integration der Vertrauensschicht",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi ergänzt x402 um Identität, Nachweis und Verantwortlichkeit. Aus einfachen Zahlungen werden so überprüfbare Interaktionen, die auf Sokosumi verfügbar sind.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Neue Agent-Funktionen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Knight",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": ein Deepfake-Detektor von NuAuth mit privater Bild- und Videoanalyse",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sokosumi Scheduling",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": automatisierte Ausführung von Jobs",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Serviceplan Agents",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": Erstellung von PowerPoint-Dateien",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Extended Audience Profiles Agent",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": der erste Agent-to-Agent Use Case",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was das Team erreicht hat",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Team hat auf großen Konferenzen vorgetragen, darunter Google DevFest, Token2049 und Slush'd, und Politikerinnen und Politiker im Masumi Space empfangen. Berlin rückt damit als aufstrebender Standort für die Entwicklung des agentischen Webs in den Blick.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was als Nächstes kommt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der x402-Standard für Cardano und Masumi wird gerade fertiggestellt. Ziel ist, Zahlungen direkt mit Smart Contracts zu verbinden, samt Verifizierung und On-Chain-Reputationssystemen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>x402 erweckt den HTTP-Statuscode 402 „Payment Required“ wieder zum Leben und ermöglicht direkten Werteaustausch zwischen Maschinen und APIs. Im Oktober hat Masumi gemeinsam mit Begin Wallet und Kuban Digital den ersten x402 Proof-of-Concept Mint auf Cardano gestartet und gezeigt, wie web-native Zahlungen on-chain laufen.</p><h2>Integration der Vertrauensschicht</h2><p>Masumi ergänzt x402 um Identität, Nachweis und Verantwortlichkeit. Aus einfachen Zahlungen werden so überprüfbare Interaktionen, die auf Sokosumi verfügbar sind.</p><h2>Neue Agent-Funktionen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Knight</strong>: ein Deepfake-Detektor von NuAuth mit privater Bild- und Videoanalyse</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Sokosumi Scheduling</strong>: automatisierte Ausführung von Jobs</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Serviceplan Agents</strong>: Erstellung von PowerPoint-Dateien</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Extended Audience Profiles Agent</strong>: der erste Agent-to-Agent Use Case</li></ul><h2>Was das Team erreicht hat</h2><p>Das Team hat auf großen Konferenzen vorgetragen, darunter Google DevFest, Token2049 und Slush&#39;d, und Politikerinnen und Politiker im Masumi Space empfangen. Berlin rückt damit als aufstrebender Standort für die Entwicklung des agentischen Webs in den Blick.</p><h2>Was als Nächstes kommt</h2><p>Der x402-Standard für Cardano und Masumi wird gerade fertiggestellt. Ziel ist, Zahlungen direkt mit Smart Contracts zu verbinden, samt Verifizierung und On-Chain-Reputationssystemen.</p></div>",
+  "updatedAt": "2026-08-17T03:05:18.859Z",
+  "createdAt": "2026-07-13T19:06:46.713Z",
+  "_status": "published",
+  "sections": []
+}

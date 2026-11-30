@@ -1,0 +1,1044 @@
+{
+  "id": 11,
+  "title": "Microsoft 365 Copilot für B2B-Marketing nutzen",
+  "slug": "how-to-use-microsoft-copilot-for-marketing",
+  "description": "Führen Sie ein freigegebenes Kampagnenbriefing durch Word, Excel, PowerPoint, Outlook und Teams, ohne Belege und Freigaben zu verlieren.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 108,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Microsoft 365 Copilot ist besonders stark, wenn die Kampagne bereits in Microsoft 365 lebt. Es unterstützt Entwürfe in Word, Datenarbeit in Excel, Präsentationen und Zusammenfassungen in Outlook oder Teams im zugänglichen Arbeitskontext.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Graph-Kontext bedeutet Zugriff auf relevante Informationen, nicht automatische Freigabe jeder alten Datei. Beginnen Sie mit benannten, aktuellen Quellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein Kampagnenbriefing in Word aus freigegebenen Quelldateien entwerfen und überarbeiten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kampagnendaten in Excel mit Formeln, Diagrammen und Analysefragen untersuchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Aus einem freigegebenen Word-Dokument eine Stakeholder-Präsentation erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Meetings oder E-Mail-Threads zusammenfassen und Aufgaben mit Verantwortlichen ableiten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie aktuelles Briefing, Claim-Liste, Budget und Zeitplan mit klaren Namen und Verantwortlichen an einem verwalteten Ort ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Archivieren oder markieren Sie alte Versionen, damit sie nicht als aktuelle Evidenz gelten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Freigaben und Vertraulichkeit vor der Nutzung von Organisationskontext. Die Governance hängt von den zugrunde liegenden Rechten ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie für jede Ausgabe Zielgruppe, benötigte Entscheidung und Freigabestufe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie in Word aus benannten Dateien ein Briefing erstellen. Fordern Sie eine Quellenliste und Kennzeichnung von Widersprüchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Analysieren Sie die freigegebene Leistungstabelle in Excel. Prüfen Sie vorgeschlagene Formeln, Datenbereiche und Berechnungen manuell.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Aktualisieren Sie das Briefing mit echten Erkenntnissen und Entscheidungen; die Präsentation wird nicht zur eigenen Wahrheitsquelle.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie in PowerPoint einen Entwurf aus der freigegebenen Word-Datei und nutzen Sie das Unternehmenstemplate. Prüfen Sie Erzählung und Zahlen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entwerfen Sie in Outlook oder Teams die Prüfkommunikation und fassen Sie Entscheidungen zusammen. Bestätigen Sie Verantwortliche und Termine.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Speichern Sie die freigegebene Version und Entscheidungsprotokoll am verwalteten Kampagnenort.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erstelle ausschließlich aus [benanntem Word-Briefing], [benannter Excel-Datei] und [freigegebenem Claim-Dokument] eine B2B-Kampagnenprüfung für [Zielgruppe].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Benötigte Entscheidung: [Entscheidung]. Liefere Management-Zusammenfassung, Evidenztabelle, Leistungsbeobachtungen mit exakten Excel-Bereichen, Risiken, offene Entscheidungen und Aufgaben mit vorgeschlagenen Verantwortlichen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Markiere widersprüchliche oder alte Dateien. Erfinde keine Ziele, Budgets, Kundenzitate oder Funktionen. Kennzeichne jeden Schluss.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zeige vor Folienerstellung oder Versand die vorgeschlagene Erzählung und warte auf Freigabe.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie jede Quelldatei und bestätigen Sie Freigabestatus und Gültigkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rechnen Sie wesentliche Excel-Erkenntnisse nach und prüfen Sie Bereiche, Filter und ausgeblendete Zeilen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie sicher, dass PowerPoint beim Kürzen keine Einschränkungen verliert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Empfänger und Anhänge vor jeder Outlook-Aktion.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Dokumentieren Sie Entscheidungen gemeinsam statt nur in generierten Meeting-Zusammenfassungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Funktionen hängen von App, Lizenz und Konto ab. Berechtigungen verhindern manchen Fremdzugriff, aber zu breite Freigaben erzeugen zu breiten Kontext.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Betrachten Sie nicht jedes gefundene Organisationsdokument als aktuell oder verbindlich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Generierte Excel-Formeln und Erkenntnisse müssen unabhängig geprüft werden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine erzeugte Präsentation ist erst nach Prüfung von Daten, Aussagen und Gewichtung freigegeben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie aktuelle Lizenz und Verfügbarkeit für die vorgesehenen Nutzer.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-overview",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Microsoft 365 Copilot overview",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Copilot Chat in Microsoft 365 apps",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://adoption.microsoft.com/en-us/scenario-library/marketing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Microsoft 365 Copilot for marketing",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Microsoft 365 Copilot im Marketing",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Microsoft-365-Apps unterstützen den Ablauf?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Microsoft dokumentiert Funktionen unter anderem in Word, Excel, PowerPoint, Outlook und Teams. Zugriff hängt von Lizenz und Konto ab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Beachtet Copilot Dateiberechtigungen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Microsoft zufolge nutzt es Arbeitsdaten, auf die der Nutzer zugreifen darf. Teams sollten dennoch zu breite Rechte und alte Dateien bereinigen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann Copilot aus Word eine Präsentation erstellen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Microsoft dokumentiert PowerPoint-Entwürfe aus Prompts oder Word-Dateien. Prüfen Sie Quelle, Vorlage, Zahlen und Erzählung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Soll Copilot Kampagnenmails versenden?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nutzen Sie es für Entwürfe, aber prüfen Sie Empfänger, Aussagen, Anhänge, Ton und Freigabe vor dem Versand.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Microsoft 365 Copilot ist besonders stark, wenn die Kampagne bereits in Microsoft 365 lebt. Es unterstützt Entwürfe in Word, Datenarbeit in Excel, Präsentationen und Zusammenfassungen in Outlook oder Teams im zugänglichen Arbeitskontext.</p><p>Graph-Kontext bedeutet Zugriff auf relevante Informationen, nicht automatische Freigabe jeder alten Datei. Beginnen Sie mit benannten, aktuellen Quellen.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Ein Kampagnenbriefing in Word aus freigegebenen Quelldateien entwerfen und überarbeiten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Kampagnendaten in Excel mit Formeln, Diagrammen und Analysefragen untersuchen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Aus einem freigegebenen Word-Dokument eine Stakeholder-Präsentation erstellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Meetings oder E-Mail-Threads zusammenfassen und Aufgaben mit Verantwortlichen ableiten.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Legen Sie aktuelles Briefing, Claim-Liste, Budget und Zeitplan mit klaren Namen und Verantwortlichen an einem verwalteten Ort ab.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Archivieren oder markieren Sie alte Versionen, damit sie nicht als aktuelle Evidenz gelten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Prüfen Sie Freigaben und Vertraulichkeit vor der Nutzung von Organisationskontext. Die Governance hängt von den zugrunde liegenden Rechten ab.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Definieren Sie für jede Ausgabe Zielgruppe, benötigte Entscheidung und Freigabestufe.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie in Word aus benannten Dateien ein Briefing erstellen. Fordern Sie eine Quellenliste und Kennzeichnung von Widersprüchen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Analysieren Sie die freigegebene Leistungstabelle in Excel. Prüfen Sie vorgeschlagene Formeln, Datenbereiche und Berechnungen manuell.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Aktualisieren Sie das Briefing mit echten Erkenntnissen und Entscheidungen; die Präsentation wird nicht zur eigenen Wahrheitsquelle.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Erstellen Sie in PowerPoint einen Entwurf aus der freigegebenen Word-Datei und nutzen Sie das Unternehmenstemplate. Prüfen Sie Erzählung und Zahlen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Entwerfen Sie in Outlook oder Teams die Prüfkommunikation und fassen Sie Entscheidungen zusammen. Bestätigen Sie Verantwortliche und Termine.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Speichern Sie die freigegebene Version und Entscheidungsprotokoll am verwalteten Kampagnenort.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Erstelle ausschließlich aus [benanntem Word-Briefing], [benannter Excel-Datei] und [freigegebenem Claim-Dokument] eine B2B-Kampagnenprüfung für [Zielgruppe].<br />Benötigte Entscheidung: [Entscheidung]. Liefere Management-Zusammenfassung, Evidenztabelle, Leistungsbeobachtungen mit exakten Excel-Bereichen, Risiken, offene Entscheidungen und Aufgaben mit vorgeschlagenen Verantwortlichen.<br />Markiere widersprüchliche oder alte Dateien. Erfinde keine Ziele, Budgets, Kundenzitate oder Funktionen. Kennzeichne jeden Schluss.<br />Zeige vor Folienerstellung oder Versand die vorgeschlagene Erzählung und warte auf Freigabe.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Öffnen Sie jede Quelldatei und bestätigen Sie Freigabestatus und Gültigkeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Rechnen Sie wesentliche Excel-Erkenntnisse nach und prüfen Sie Bereiche, Filter und ausgeblendete Zeilen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Stellen Sie sicher, dass PowerPoint beim Kürzen keine Einschränkungen verliert.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Prüfen Sie Empfänger und Anhänge vor jeder Outlook-Aktion.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Dokumentieren Sie Entscheidungen gemeinsam statt nur in generierten Meeting-Zusammenfassungen.</li></ul><h2>Grenzen und Leitplanken</h2><p>Funktionen hängen von App, Lizenz und Konto ab. Berechtigungen verhindern manchen Fremdzugriff, aber zu breite Freigaben erzeugen zu breiten Kontext.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Betrachten Sie nicht jedes gefundene Organisationsdokument als aktuell oder verbindlich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Generierte Excel-Formeln und Erkenntnisse müssen unabhängig geprüft werden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Eine erzeugte Präsentation ist erst nach Prüfung von Daten, Aussagen und Gewichtung freigegeben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Prüfen Sie aktuelle Lizenz und Verfügbarkeit für die vorgesehenen Nutzer.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-overview\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft 365 Copilot overview</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps\" rel=\"noopener noreferrer\" target=\"_blank\">Copilot Chat in Microsoft 365 apps</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://adoption.microsoft.com/en-us/scenario-library/marketing/\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft 365 Copilot for marketing</a></li></ul><h2>Häufige Fragen zu Microsoft 365 Copilot im Marketing</h2><h3>Welche Microsoft-365-Apps unterstützen den Ablauf?</h3><p>Microsoft dokumentiert Funktionen unter anderem in Word, Excel, PowerPoint, Outlook und Teams. Zugriff hängt von Lizenz und Konto ab.</p><h3>Beachtet Copilot Dateiberechtigungen?</h3><p>Microsoft zufolge nutzt es Arbeitsdaten, auf die der Nutzer zugreifen darf. Teams sollten dennoch zu breite Rechte und alte Dateien bereinigen.</p><h3>Kann Copilot aus Word eine Präsentation erstellen?</h3><p>Microsoft dokumentiert PowerPoint-Entwürfe aus Prompts oder Word-Dateien. Prüfen Sie Quelle, Vorlage, Zahlen und Erzählung.</p><h3>Soll Copilot Kampagnenmails versenden?</h3><p>Nutzen Sie es für Entwürfe, aber prüfen Sie Empfänger, Aussagen, Anhänge, Ton und Freigabe vor dem Versand.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:31.719Z",
+  "createdAt": "2026-08-26T00:09:37.993Z",
+  "_status": "published",
+  "sections": []
+}

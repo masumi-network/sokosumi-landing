@@ -1,0 +1,1044 @@
+{
+  "id": 14,
+  "title": "OpenAI Codex für Marketing Operations nutzen",
+  "slug": "how-to-use-openai-codex-for-marketing",
+  "description": "Geben Sie Codex eine klar begrenzte Repository-Aufgabe für Kampagnendaten, sichere Content-Updates oder einen kleinen internen Marketingablauf.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 104,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Codex ist ein Coding-Agent. Sein Marketingnutzen entsteht bei Dateien, Daten, Skripten oder internen Tools. Er kann ein Repository untersuchen, Code ändern und Prüfungen ausführen; er sollte weder unbeaufsichtigt veröffentlichen noch Kampagnenfakten erfinden.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Beginnen Sie mit einer engen Aufgabe und überprüfbarem Endzustand. Eine saubere CSV-Transformation oder eine Content-Vorlage ist besser als der Auftrag, das gesamte Marketing zu verbessern.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wiederkehrende Kampagnenexporte mit einem geprüften Skript bereinigen und verbinden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Strukturierte Inhalte über lokalisierte Seiten aktualisieren, ohne das Seitenschema zu brechen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Einen kleinen internen Bericht, Rechner oder Freigabehelfer auf vorhandenen Daten bauen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Defekte Links, Metadatenlücken oder Tracking-Regressionen untersuchen und belegen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie ein versioniertes Repository und einen sauberen, wiederherstellbaren Branch. Dokumentieren Sie die Prüfkommandos für den Bereich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nennen Sie Geschäftsziel, Dateien im Scope, Akzeptanzkriterien und ausdrücklich verbotene Aktionen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verwenden Sie einen kleinen anonymisierten Testdatensatz statt eines produktiven Kundenexports. Halten Sie Zugangsdaten in freigegebenen Secret-Systemen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie den Freigabepunkt: benötigter Diff, Beispieloutput, Test und verantwortliche Person.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Codex zuerst relevante Dateien untersuchen und den bestehenden Datenfluss erklären.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Fordern Sie die kleinste Änderung samt Annahmen. Klären Sie jede Annahme, die Daten oder externe Systeme beeinflusst.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Codex gegen einen repräsentativen Testdatensatz implementieren, mit expliziten Typen, einfachen Funktionen und ohne Refactoring nebenbei.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Führen Sie fokussierte Tests, Formatierung und einen Beispielaufruf aus. Vergleichen Sie Zeilen, Pflichtfelder und Summen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie den Diff selbst, bei Content zusätzlich die gerenderte Seite, bei Daten eine manuelle Stichprobe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie den normalen Merge- und Deploymentprozess und halten Sie einen Rollback-Pfad bereit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erstelle in diesem Repository ein wiederholbares Skript, das [Eingabedatei] in [benötigte Ausgabe] überführt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Scope: [Dateien]. Pflichtfelder: [Felder]. Akzeptanzkriterien: [Tests und Beispielsummen]. Greife nicht auf Produktion zu, versende nichts, veröffentliche nichts und ändere keine fremden Dateien.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Untersuche zuerst Konventionen und bestehenden Ablauf. Implementiere dann die kleinste Änderung, führe relevante Prüfungen aus und nenne exakte Dateien, Kommandos und offene Risiken.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Gib Secrets niemals aus und committe sie nicht. Stoppe vor irreversiblen oder externen Aktionen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie den vollständigen Diff und lehnen Sie fremde Abhängigkeits-, Konfigurations- oder Formatierungsänderungen ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Führen Sie die Transformation zweimal aus und prüfen Sie bei erwarteter Deterministik identische Ergebnisse.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Gleichen Sie Zeilenzahl, fehlende Werte, Duplikate, Datums-, Währungs- und Locale-Formate ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie sicher, dass Logs, Testdaten und generierte Dateien keine Personendaten oder Secrets enthalten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Website-Änderungen vor dem Deployment auf der echten Route in Desktop und Mobile.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Repository-Zugriff ist mächtig. Berechtigungen, Prüfung und ein klarer Scope sind wichtiger als ein raffinierter Prompt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geben Sie einem Coding-Agent keine breiten Produktionsrechte, wenn lokale Testdaten genügen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Generierte Tests können dieselbe falsche Annahme wie der Code wiederholen; nutzen Sie unabhängige Sollwerte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein laufendes Skript beweist keine fachliche Marketingrichtigkeit. Fachverantwortliche prüfen Mappings, Aussagen und Nutzung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Externe Schreibaktionen, Deployments und Versand bleiben hinter expliziter Freigabe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.openai.com/codex/use-cases",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Codex use cases",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.openai.com/codex/cli/features",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Codex CLI features",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://cdn.openai.com/pdf/6a2631dc-783e-479b-b1a4-af0cfbd38630/how-openai-uses-codex.pdf",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "How OpenAI uses Codex",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Codex für Marketing Operations",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Müssen Marketingteams programmieren können?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sie müssen Eingaben, Ausgaben und Akzeptanzkriterien definieren. Produktionscode und sensible Daten brauchen weiterhin technische Prüfung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist eine gute erste Codex-Aufgabe?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine begrenzte, reversible Aufgabe wie UTM-Felder in einem Testexport prüfen oder eine strukturierte Content-Vorlage samt Tests aktualisieren.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann Codex Website-Änderungen veröffentlichen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Es kann in einem Deploymentprozess arbeiten, aber Veröffentlichungen folgen Repository-Rechten, Review und expliziter Freigabe.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie gehe ich mit Secrets um?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nutzen Sie freigegebene Secret Stores oder Umgebungsvariablen, begrenzen Sie den Zugriff und verhindern Sie Werte in Kommandos, Logs und Commits.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Codex ist ein Coding-Agent. Sein Marketingnutzen entsteht bei Dateien, Daten, Skripten oder internen Tools. Er kann ein Repository untersuchen, Code ändern und Prüfungen ausführen; er sollte weder unbeaufsichtigt veröffentlichen noch Kampagnenfakten erfinden.</p><p>Beginnen Sie mit einer engen Aufgabe und überprüfbarem Endzustand. Eine saubere CSV-Transformation oder eine Content-Vorlage ist besser als der Auftrag, das gesamte Marketing zu verbessern.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Wiederkehrende Kampagnenexporte mit einem geprüften Skript bereinigen und verbinden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Strukturierte Inhalte über lokalisierte Seiten aktualisieren, ohne das Seitenschema zu brechen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Einen kleinen internen Bericht, Rechner oder Freigabehelfer auf vorhandenen Daten bauen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Defekte Links, Metadatenlücken oder Tracking-Regressionen untersuchen und belegen.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Nutzen Sie ein versioniertes Repository und einen sauberen, wiederherstellbaren Branch. Dokumentieren Sie die Prüfkommandos für den Bereich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Nennen Sie Geschäftsziel, Dateien im Scope, Akzeptanzkriterien und ausdrücklich verbotene Aktionen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Verwenden Sie einen kleinen anonymisierten Testdatensatz statt eines produktiven Kundenexports. Halten Sie Zugangsdaten in freigegebenen Secret-Systemen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Definieren Sie den Freigabepunkt: benötigter Diff, Beispieloutput, Test und verantwortliche Person.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie Codex zuerst relevante Dateien untersuchen und den bestehenden Datenfluss erklären.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Fordern Sie die kleinste Änderung samt Annahmen. Klären Sie jede Annahme, die Daten oder externe Systeme beeinflusst.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Lassen Sie Codex gegen einen repräsentativen Testdatensatz implementieren, mit expliziten Typen, einfachen Funktionen und ohne Refactoring nebenbei.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Führen Sie fokussierte Tests, Formatierung und einen Beispielaufruf aus. Vergleichen Sie Zeilen, Pflichtfelder und Summen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Prüfen Sie den Diff selbst, bei Content zusätzlich die gerenderte Seite, bei Daten eine manuelle Stichprobe.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Nutzen Sie den normalen Merge- und Deploymentprozess und halten Sie einen Rollback-Pfad bereit.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Erstelle in diesem Repository ein wiederholbares Skript, das [Eingabedatei] in [benötigte Ausgabe] überführt.<br />Scope: [Dateien]. Pflichtfelder: [Felder]. Akzeptanzkriterien: [Tests und Beispielsummen]. Greife nicht auf Produktion zu, versende nichts, veröffentliche nichts und ändere keine fremden Dateien.<br />Untersuche zuerst Konventionen und bestehenden Ablauf. Implementiere dann die kleinste Änderung, führe relevante Prüfungen aus und nenne exakte Dateien, Kommandos und offene Risiken.<br />Gib Secrets niemals aus und committe sie nicht. Stoppe vor irreversiblen oder externen Aktionen.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Prüfen Sie den vollständigen Diff und lehnen Sie fremde Abhängigkeits-, Konfigurations- oder Formatierungsänderungen ab.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Führen Sie die Transformation zweimal aus und prüfen Sie bei erwarteter Deterministik identische Ergebnisse.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Gleichen Sie Zeilenzahl, fehlende Werte, Duplikate, Datums-, Währungs- und Locale-Formate ab.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Stellen Sie sicher, dass Logs, Testdaten und generierte Dateien keine Personendaten oder Secrets enthalten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Prüfen Sie Website-Änderungen vor dem Deployment auf der echten Route in Desktop und Mobile.</li></ul><h2>Grenzen und Leitplanken</h2><p>Repository-Zugriff ist mächtig. Berechtigungen, Prüfung und ein klarer Scope sind wichtiger als ein raffinierter Prompt.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Geben Sie einem Coding-Agent keine breiten Produktionsrechte, wenn lokale Testdaten genügen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Generierte Tests können dieselbe falsche Annahme wie der Code wiederholen; nutzen Sie unabhängige Sollwerte.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ein laufendes Skript beweist keine fachliche Marketingrichtigkeit. Fachverantwortliche prüfen Mappings, Aussagen und Nutzung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Externe Schreibaktionen, Deployments und Versand bleiben hinter expliziter Freigabe.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://developers.openai.com/codex/use-cases\" rel=\"noopener noreferrer\" target=\"_blank\">Codex use cases</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://developers.openai.com/codex/cli/features\" rel=\"noopener noreferrer\" target=\"_blank\">Codex CLI features</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://cdn.openai.com/pdf/6a2631dc-783e-479b-b1a4-af0cfbd38630/how-openai-uses-codex.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">How OpenAI uses Codex</a></li></ul><h2>Häufige Fragen zu Codex für Marketing Operations</h2><h3>Müssen Marketingteams programmieren können?</h3><p>Sie müssen Eingaben, Ausgaben und Akzeptanzkriterien definieren. Produktionscode und sensible Daten brauchen weiterhin technische Prüfung.</p><h3>Was ist eine gute erste Codex-Aufgabe?</h3><p>Eine begrenzte, reversible Aufgabe wie UTM-Felder in einem Testexport prüfen oder eine strukturierte Content-Vorlage samt Tests aktualisieren.</p><h3>Kann Codex Website-Änderungen veröffentlichen?</h3><p>Es kann in einem Deploymentprozess arbeiten, aber Veröffentlichungen folgen Repository-Rechten, Review und expliziter Freigabe.</p><h3>Wie gehe ich mit Secrets um?</h3><p>Nutzen Sie freigegebene Secret Stores oder Umgebungsvariablen, begrenzen Sie den Zugriff und verhindern Sie Werte in Kommandos, Logs und Commits.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:32.355Z",
+  "createdAt": "2026-08-26T00:09:38.626Z",
+  "_status": "published",
+  "sections": []
+}

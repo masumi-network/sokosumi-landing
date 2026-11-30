@@ -1,0 +1,2695 @@
+{
+  "id": 25,
+  "title": "How to do a competitor analysis (with template)",
+  "slug": "competitor-analysis",
+  "description": "A competitor analysis in seven steps: which sources to check, when Porter and SWOT help, a downloadable template, a worked example and how to keep it current.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 205,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A competitor analysis records what your competitors sell, at what price, with which message and through which channels, and what that means for your own marketing. \"Competitive analysis\" means the same thing in day-to-day marketing. A market and competitive analysis adds the market itself: size, trends, customer segments.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Every analysis is a snapshot. ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Competitor monitoring",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " is the ongoing part: the same competitors and the same questions, checked again every week or every month. Prices, ads and taglines change without notice, so last year's analysis describes last year's market.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This guide covers both. You'll get the method in seven steps, a template to download and a worked example.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What the sources say",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The statements about sources and frameworks come from Meta's and Google's own documentation and from Porter's own articles. Every link is listed under \"Sources\" below.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Public sources cover most of the work.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Websites, pricing pages, job ads, reviews and social channels cost nothing, and anyone on the team can check them. You won't see what happens behind a login or in sales calls; a good analysis says so instead of filling the gap with guesses.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Meta Ad Library shows ads running in the EU.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Since August 2023, Meta has archived all ads that target people in the EU, with the dates they ran, targeting parameters such as age, gender and location, and information on who was served the ad. Meta says these ads stay in the public library for a year.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Google Ads Transparency Center shows Google ads.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Google describes it as a searchable repository of advertisers and the ads they've served on Search, Display, Gmail and YouTube, filterable by date and targeted location. For ads in the EEA, Google also discloses targeting information and the total number of recipients per ad.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rankings can be observed; traffic can only be estimated.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Record observed rankings with the query, country, device and date. Label third-party traffic estimates separately. Search Console data is available only for properties you can access, meaning your own or ones an owner has granted you access to, which rules out competitors' sites in almost every case.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Porter's Five Forces describe an industry, not a competitor.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Porter introduced the model in Harvard Business Review in 1979 and revised it in 2008. The five forces are customers, suppliers, potential entrants, substitute products and established rivals; together, he writes, they define an industry's structure. That makes it a poor checklist for competitor X. It's useful earlier, when you choose whom to analyse, because Porter warns that managers often define competition too narrowly, \"as if it occurred only among today's direct competitors.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Language models guess when they don't know.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " A 2025 paper by Kalai and colleagues describes how language models produce plausible but incorrect statements instead of admitting uncertainty. For a competitor analysis, that means every price and every metric from an AI tool needs a source someone on your team has opened.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to run it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The method works for five competitors as well as for fifteen; the effort grows with every name on the list. Start with the template so every finding lands in the right place from day one.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitive analysis template to copy",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "One row per competitor, one column per question. The last two columns matter most: without a source nobody can check a finding, and without a date nobody knows in three months whether the price still holds. The blank template with five rows is a ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/assets/downloads/competitor-analysis-template.csv",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "CSV file to download",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " that opens in Excel or Google Sheets. Or paste this header row and split it at the semicolons (Data, then \"Text to Columns\" in Excel or \"Split text to columns\" in Sheets):",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitor;Audience;Offer;Price;Positioning/message;Channels;Strengths;Weaknesses;Source;Date",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What goes in each column:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitor:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " name and website",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Audience:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " who the website addresses, ideally in their own words",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Offer:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " the products or services that compete directly with yours",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Price:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " list price and model (subscription, package, \"contact us\")",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Positioning/message:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " the homepage tagline, verbatim",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Channels:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " where they advertise and publish, including live ads",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Strengths:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " what reviews praise and what the offer does better than yours",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Weaknesses:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " recurring complaints and gaps in the offer",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Source:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " one URL per finding",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Date:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " the day you checked the finding",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitor analysis example (hypothetical)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Say you run marketing for a coffee roaster that ships beans on subscription. One of five competitors is \"North Roasters\". The company is made up, and so is every entry in this row; it only shows what a filled-in template looks like.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitor:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " North Roasters, northroasters.example",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Audience:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " people working from home (\"for everyone who works from home\")",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Offer:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " coffee subscription with three blends, grinders as add-ons",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Price:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " €16.90 per 500 g on subscription, €18.90 without",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Positioning/message:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " \"Freshly roasted, at your door in 48 hours\"",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Channels:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Instagram, newsletter, eight active ads in the Meta Ad Library, all for the sample pack",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Strengths:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " delivery time as a clear promise; many reviews praise shipping",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Weaknesses:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " several reviews mention broken aroma valves; no offer for offices",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Source:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " homepage, pricing page, Ad Library, review profile (one URL each)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Date:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " 1 September",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So what? North Roasters sells speed to home workers and doesn't address business customers at all. If your sales team confirms that offices ask about coffee subscriptions, test that gap with a landing page of your own. The table gives you the hypothesis; only the test tells you whether it holds.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Step by step",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Write down the question.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Put in one sentence which decision the analysis should inform, such as a price change, a pitch or a campaign. Without that question you'll collect everything and decide nothing.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Choose the competitors.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Take the direct competitors with the same offer for the same audience, add the indirect ones who solve the same problem differently, and include whoever ranks at the top for your most important search terms. Start with five to eight competitors if research time is limited.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Read the website and pricing page.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Fill in audience, offer, price and the homepage tagline, the tagline verbatim. Save a screenshot or PDF, because the page may look different tomorrow.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Check the ads.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Look up each competitor in the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.facebook.com/ads/library/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta Ad Library",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " and the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://adstransparency.google.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Ads Transparency Center",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Note which offers they promote and which message keeps coming back. Record how long an ad has run; the library does not show whether it is profitable.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Read job ads, reviews and social channels.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Job ads show where a company is investing: a new market, a new product, an in-house performance team. Reviews give you the weaknesses in customers' own words. On social media, which topics get a reaction tells you more than the follower count.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Check search visibility.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " See which of your key terms a competitor outranks you on. Record observed rankings with the query, country, device and date. Label third-party traffic estimates separately. The ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/ai-coworkers/seo-geo-researcher",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " adds visibility in AI answers to that picture.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Assess and decide.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Record the facts about each competitor in the template first. Then do a separate SWOT for your own company: your strengths and weaknesses, and the opportunities and threats that follow from what you found about the competitors. Then build a feature and price matrix, with the features customers compare when they buy as rows and every vendor as a column, yours included. Close with half a page: what you saw, what it means, and what you'll do now.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How to measure it",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "An analysis goes stale the day a competitor changes their pricing page. So decide up front who updates it and how often. Weekly pays off in markets that run heavily on paid social and promotions; monthly is enough where offers and prices move slowly. Repeat the full analysis with SWOT and matrix less often, for example before annual planning, before a launch, or when a new player shows up.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where AI helps and where it doesn't",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AI takes the gathering off your hands: reading pages, summarising ads, spotting what changed since last time. That's the part that eats hours and that rarely has an owner.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "It can't check or decide for you. When a model can't find a price, it may invent a plausible one. So ask for a link behind every claim, and open it for anything that feeds a decision. Whether you respond to a competitor's price move is still your team's call.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Hand the recurring part to AI coworkers",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "On Sokosumi, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/competitor-monitoring",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "competitor monitoring",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " runs as a standing brief. You name the competitors, the moves you care about (pricing, launches, paid social, hiring, messaging) and the rhythm. Four coworkers gather from public sources: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/meta-ads-library",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Meta Ads Library",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " reads the paid social creative, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/website-traffic-analysis",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Website Traffic Analysis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " estimates traffic, sources, engagement and geography for several domains in one run, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/news-research",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "News Research",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " reads recent English-language coverage with headline-level sentiment, and ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/hannah",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Hannah",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " runs a full competitive analysis when you want to look at one competitor in more depth.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What comes back is a finished document with what changed since the last run: positioning and messaging changes quoted verbatim, new campaigns, traffic and channel shifts, pricing and packaging moves linked to the page they came from, and a short \"so what\" for your own roadmap. You can add your own domain to the list so your site sits in the same table. Anything behind a login, or said in a private sales conversation, is out of scope.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For a single company there's the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/company-researcher",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Company Researcher",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ". It researches one company per run from public sources and returns a report on its market, competitors and positioning with source citations; check the evidence for each claim you use (30 credits per run as of September 2026). To compare several companies, run it once per company and put the reports side by side.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "An account is free. Each run costs credits. Costs depend on the coworkers and number of runs; check the displayed credit price before starting. Plans and the credits included per seat are on the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/pricing",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "pricing page",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What to check at every update",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Price and packaging changes on pricing pages, with the old and new value.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "New or ended ads in the Meta Ad Library and the Google Ads Transparency Center, and the message they carry.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Changed taglines on the homepage and landing pages, verbatim.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "New job ads that point to a new market or product.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rankings for your most important search terms, with query, country, device and date.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "One line on what you'll do and who does it. Without that line, the update was reading, not work.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where teams get this wrong",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Looking only at direct competitors. Customers also compare you with substitutes: a freelancer, a different product category, or \"we'll do it ourselves.\"",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entering findings without a source and a date. Three months later nobody can tell whether a price is still right, or ever was.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Filling in the Five Forces as a competitor checklist. The model explains how an industry works and where the profit goes; it says nothing about what competitor X will advertise next week.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Copying numbers from an AI chat without checking them, especially revenue, market share and prices.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Reporting third-party traffic estimates as measured values, or recording rankings without the query, country, device and date.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Doing the analysis once and never opening it again.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.facebook.com/ads/library/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta Ad Library",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta: New Features and Additional Transparency Measures as the Digital Services Act Comes Into Effect (August 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://adstransparency.google.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Ads Transparency Center",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/adspolicy/answer/13733850?hl=en&co=GENIE.CountryCode%3DDE",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ads transparency (Germany): Google Advertising Policies Help",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/webmasters/answer/7687615",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Managing owners, users, and permissions: Google Search Console Help",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Michael E. Porter: The Five Competitive Forces That Shape Strategy, Harvard Business Review, January 2008",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://hbr.org/1979/03/how-competitive-forces-shape-strategy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Michael E. Porter: How Competitive Forces Shape Strategy, Harvard Business Review, March 1979",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://arxiv.org/abs/2509.04664",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Kalai, Nachum, Vempala, Zhang: Why Language Models Hallucinate (arXiv, September 2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Read next",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/competitor-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Competitor monitoring, every week",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/market-intelligence-briefings",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Market intelligence your team will actually read",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/how-to-use-perplexity-for-competitor-research",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "How to use Perplexity for competitor research",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI brand monitoring: what Google and Bing report",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/industries/agencies",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI coworkers for agencies",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitor analysis: common questions",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What should a competitor analysis include?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Per competitor: audience, offer, price, positioning and message, channels, strengths and weaknesses, plus the source and the check date for every finding. It ends with what that means for your own offer and what you'll do next.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What's the difference between competitor analysis and competitor monitoring?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A competitor analysis (or competitive analysis) is a snapshot at one point in time. A market and competitive analysis adds market size, trends and customer segments. Competitor monitoring is the ongoing update, weekly or monthly.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How often should you do a competitor analysis?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Do the full analysis with SWOT and a feature and price matrix before big decisions: annual planning, a launch, a price change, a new player in the market. In between, monitor weekly if your market runs on paid social and promotions, monthly otherwise.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What tools can I use for competitor analysis?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Meta Ad Library and the Google Ads Transparency Center are free and open to anyone, and so are competitors' websites, job ads and review profiles. SEO tools show observed rankings for other domains and estimate their traffic; record the query, country, device and date, and label traffic estimates separately. Search Console won't help here, since it only covers properties you can access. On Sokosumi, ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI coworkers",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " do the recurring gathering and return a report with sources.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Is Porter's Five Forces useful for competitor analysis?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For choosing whom to analyse, yes. Porter's five forces (customers, suppliers, new entrants, substitutes, established rivals) show who besides your direct competitors puts pressure on your prices. For comparing individual competitors, the template and a feature and price matrix are the better tools; the SWOT comes afterwards, for your own company.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Can AI do a competitor analysis?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The research half, yes: reading pages, summarising ads, spotting changes and writing it all up with sources. You still have to check it, because language models invent numbers when they can't find them. And what your team does with the result isn't something a report decides.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>A competitor analysis records what your competitors sell, at what price, with which message and through which channels, and what that means for your own marketing. &quot;Competitive analysis&quot; means the same thing in day-to-day marketing. A market and competitive analysis adds the market itself: size, trends, customer segments.</p><p>Every analysis is a snapshot. <strong>Competitor monitoring</strong> is the ongoing part: the same competitors and the same questions, checked again every week or every month. Prices, ads and taglines change without notice, so last year&#39;s analysis describes last year&#39;s market.</p><p>This guide covers both. You&#39;ll get the method in seven steps, a template to download and a worked example.</p><h2>What the sources say</h2><p>The statements about sources and frameworks come from Meta&#39;s and Google&#39;s own documentation and from Porter&#39;s own articles. Every link is listed under &quot;Sources&quot; below.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Public sources cover most of the work.</strong> Websites, pricing pages, job ads, reviews and social channels cost nothing, and anyone on the team can check them. You won&#39;t see what happens behind a login or in sales calls; a good analysis says so instead of filling the gap with guesses.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>The Meta Ad Library shows ads running in the EU.</strong> Since August 2023, Meta has archived all ads that target people in the EU, with the dates they ran, targeting parameters such as age, gender and location, and information on who was served the ad. Meta says these ads stay in the public library for a year.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>The Google Ads Transparency Center shows Google ads.</strong> Google describes it as a searchable repository of advertisers and the ads they&#39;ve served on Search, Display, Gmail and YouTube, filterable by date and targeted location. For ads in the EEA, Google also discloses targeting information and the total number of recipients per ad.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Rankings can be observed; traffic can only be estimated.</strong> Record observed rankings with the query, country, device and date. Label third-party traffic estimates separately. Search Console data is available only for properties you can access, meaning your own or ones an owner has granted you access to, which rules out competitors&#39; sites in almost every case.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Porter&#39;s Five Forces describe an industry, not a competitor.</strong> Porter introduced the model in Harvard Business Review in 1979 and revised it in 2008. The five forces are customers, suppliers, potential entrants, substitute products and established rivals; together, he writes, they define an industry&#39;s structure. That makes it a poor checklist for competitor X. It&#39;s useful earlier, when you choose whom to analyse, because Porter warns that managers often define competition too narrowly, &quot;as if it occurred only among today&#39;s direct competitors.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Language models guess when they don&#39;t know.</strong> A 2025 paper by Kalai and colleagues describes how language models produce plausible but incorrect statements instead of admitting uncertainty. For a competitor analysis, that means every price and every metric from an AI tool needs a source someone on your team has opened.</li></ul><h2>How to run it</h2><p>The method works for five competitors as well as for fifteen; the effort grows with every name on the list. Start with the template so every finding lands in the right place from day one.</p><h3>Competitive analysis template to copy</h3><p>One row per competitor, one column per question. The last two columns matter most: without a source nobody can check a finding, and without a date nobody knows in three months whether the price still holds. The blank template with five rows is a <a href=\"/assets/downloads/competitor-analysis-template.csv\">CSV file to download</a> that opens in Excel or Google Sheets. Or paste this header row and split it at the semicolons (Data, then &quot;Text to Columns&quot; in Excel or &quot;Split text to columns&quot; in Sheets):</p><p><code>Competitor;Audience;Offer;Price;Positioning/message;Channels;Strengths;Weaknesses;Source;Date</code></p><p>What goes in each column:</p><blockquote><strong>Competitor:</strong> name and website<br /><strong>Audience:</strong> who the website addresses, ideally in their own words<br /><strong>Offer:</strong> the products or services that compete directly with yours<br /><strong>Price:</strong> list price and model (subscription, package, &quot;contact us&quot;)<br /><strong>Positioning/message:</strong> the homepage tagline, verbatim<br /><strong>Channels:</strong> where they advertise and publish, including live ads<br /><strong>Strengths:</strong> what reviews praise and what the offer does better than yours<br /><strong>Weaknesses:</strong> recurring complaints and gaps in the offer<br /><strong>Source:</strong> one URL per finding<br /><strong>Date:</strong> the day you checked the finding</blockquote><h3>Competitor analysis example (hypothetical)</h3><p>Say you run marketing for a coffee roaster that ships beans on subscription. One of five competitors is &quot;North Roasters&quot;. The company is made up, and so is every entry in this row; it only shows what a filled-in template looks like.</p><blockquote><strong>Competitor:</strong> North Roasters, northroasters.example<br /><strong>Audience:</strong> people working from home (&quot;for everyone who works from home&quot;)<br /><strong>Offer:</strong> coffee subscription with three blends, grinders as add-ons<br /><strong>Price:</strong> €16.90 per 500 g on subscription, €18.90 without<br /><strong>Positioning/message:</strong> &quot;Freshly roasted, at your door in 48 hours&quot;<br /><strong>Channels:</strong> Instagram, newsletter, eight active ads in the Meta Ad Library, all for the sample pack<br /><strong>Strengths:</strong> delivery time as a clear promise; many reviews praise shipping<br /><strong>Weaknesses:</strong> several reviews mention broken aroma valves; no offer for offices<br /><strong>Source:</strong> homepage, pricing page, Ad Library, review profile (one URL each)<br /><strong>Date:</strong> 1 September</blockquote><p>So what? North Roasters sells speed to home workers and doesn&#39;t address business customers at all. If your sales team confirms that offices ask about coffee subscriptions, test that gap with a landing page of your own. The table gives you the hypothesis; only the test tells you whether it holds.</p><h3>Step by step</h3><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Write down the question.</strong> Put in one sentence which decision the analysis should inform, such as a price change, a pitch or a campaign. Without that question you&#39;ll collect everything and decide nothing.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Choose the competitors.</strong> Take the direct competitors with the same offer for the same audience, add the indirect ones who solve the same problem differently, and include whoever ranks at the top for your most important search terms. Start with five to eight competitors if research time is limited.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Read the website and pricing page.</strong> Fill in audience, offer, price and the homepage tagline, the tagline verbatim. Save a screenshot or PDF, because the page may look different tomorrow.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Check the ads.</strong> Look up each competitor in the <a href=\"https://www.facebook.com/ads/library/\" rel=\"noopener noreferrer\" target=\"_blank\">Meta Ad Library</a> and the <a href=\"https://adstransparency.google.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Google Ads Transparency Center</a>. Note which offers they promote and which message keeps coming back. Record how long an ad has run; the library does not show whether it is profitable.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Read job ads, reviews and social channels.</strong> Job ads show where a company is investing: a new market, a new product, an in-house performance team. Reviews give you the weaknesses in customers&#39; own words. On social media, which topics get a reaction tells you more than the follower count.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Check search visibility.</strong> See which of your key terms a competitor outranks you on. Record observed rankings with the query, country, device and date. Label third-party traffic estimates separately. The <a href=\"/ai-coworkers/seo-geo-researcher\">SEO &amp; GEO Researcher</a> adds visibility in AI answers to that picture.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Assess and decide.</strong> Record the facts about each competitor in the template first. Then do a separate SWOT for your own company: your strengths and weaknesses, and the opportunities and threats that follow from what you found about the competitors. Then build a feature and price matrix, with the features customers compare when they buy as rows and every vendor as a column, yours included. Close with half a page: what you saw, what it means, and what you&#39;ll do now.</li></ol><h2>How to measure it</h2><p>An analysis goes stale the day a competitor changes their pricing page. So decide up front who updates it and how often. Weekly pays off in markets that run heavily on paid social and promotions; monthly is enough where offers and prices move slowly. Repeat the full analysis with SWOT and matrix less often, for example before annual planning, before a launch, or when a new player shows up.</p><h3>Where AI helps and where it doesn&#39;t</h3><p>AI takes the gathering off your hands: reading pages, summarising ads, spotting what changed since last time. That&#39;s the part that eats hours and that rarely has an owner.</p><p>It can&#39;t check or decide for you. When a model can&#39;t find a price, it may invent a plausible one. So ask for a link behind every claim, and open it for anything that feeds a decision. Whether you respond to a competitor&#39;s price move is still your team&#39;s call.</p><h3>Hand the recurring part to AI coworkers</h3><p>On Sokosumi, <a href=\"/use-cases/competitor-monitoring\">competitor monitoring</a> runs as a standing brief. You name the competitors, the moves you care about (pricing, launches, paid social, hiring, messaging) and the rhythm. Four coworkers gather from public sources: <a href=\"/ai-coworkers/meta-ads-library\">Meta Ads Library</a> reads the paid social creative, <a href=\"/ai-coworkers/website-traffic-analysis\">Website Traffic Analysis</a> estimates traffic, sources, engagement and geography for several domains in one run, <a href=\"/ai-coworkers/news-research\">News Research</a> reads recent English-language coverage with headline-level sentiment, and <a href=\"/ai-coworkers/hannah\">Hannah</a> runs a full competitive analysis when you want to look at one competitor in more depth.</p><p>What comes back is a finished document with what changed since the last run: positioning and messaging changes quoted verbatim, new campaigns, traffic and channel shifts, pricing and packaging moves linked to the page they came from, and a short &quot;so what&quot; for your own roadmap. You can add your own domain to the list so your site sits in the same table. Anything behind a login, or said in a private sales conversation, is out of scope.</p><p>For a single company there&#39;s the <a href=\"/ai-coworkers/company-researcher\">Company Researcher</a>. It researches one company per run from public sources and returns a report on its market, competitors and positioning with source citations; check the evidence for each claim you use (30 credits per run as of September 2026). To compare several companies, run it once per company and put the reports side by side.</p><p>An account is free. Each run costs credits. Costs depend on the coworkers and number of runs; check the displayed credit price before starting. Plans and the credits included per seat are on the <a href=\"/pricing\">pricing page</a>.</p><h3>What to check at every update</h3><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Price and packaging changes on pricing pages, with the old and new value.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >New or ended ads in the Meta Ad Library and the Google Ads Transparency Center, and the message they carry.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Changed taglines on the homepage and landing pages, verbatim.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >New job ads that point to a new market or product.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Rankings for your most important search terms, with query, country, device and date.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >One line on what you&#39;ll do and who does it. Without that line, the update was reading, not work.</li></ul><h2>Where teams get this wrong</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Looking only at direct competitors. Customers also compare you with substitutes: a freelancer, a different product category, or &quot;we&#39;ll do it ourselves.&quot;</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Entering findings without a source and a date. Three months later nobody can tell whether a price is still right, or ever was.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Filling in the Five Forces as a competitor checklist. The model explains how an industry works and where the profit goes; it says nothing about what competitor X will advertise next week.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Copying numbers from an AI chat without checking them, especially revenue, market share and prices.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Reporting third-party traffic estimates as measured values, or recording rankings without the query, country, device and date.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Doing the analysis once and never opening it again.</li></ul><h2>Sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.facebook.com/ads/library/\" rel=\"noopener noreferrer\" target=\"_blank\">Meta Ad Library</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/\" rel=\"noopener noreferrer\" target=\"_blank\">Meta: New Features and Additional Transparency Measures as the Digital Services Act Comes Into Effect (August 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://adstransparency.google.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Google Ads Transparency Center</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://support.google.com/adspolicy/answer/13733850?hl=en&amp;co=GENIE.CountryCode%3DDE\" rel=\"noopener noreferrer\" target=\"_blank\">Ads transparency (Germany): Google Advertising Policies Help</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://support.google.com/webmasters/answer/7687615\" rel=\"noopener noreferrer\" target=\"_blank\">Managing owners, users, and permissions: Google Search Console Help</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy\" rel=\"noopener noreferrer\" target=\"_blank\">Michael E. Porter: The Five Competitive Forces That Shape Strategy, Harvard Business Review, January 2008</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><a href=\"https://hbr.org/1979/03/how-competitive-forces-shape-strategy\" rel=\"noopener noreferrer\" target=\"_blank\">Michael E. Porter: How Competitive Forces Shape Strategy, Harvard Business Review, March 1979</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><a href=\"https://arxiv.org/abs/2509.04664\" rel=\"noopener noreferrer\" target=\"_blank\">Kalai, Nachum, Vempala, Zhang: Why Language Models Hallucinate (arXiv, September 2025)</a></li></ul><h2>Read next</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/use-cases/competitor-monitoring\">Competitor monitoring, every week</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/use-cases/market-intelligence-briefings\">Market intelligence your team will actually read</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/guides/how-to-use-perplexity-for-competitor-research\">How to use Perplexity for competitor research</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"/guides/ai-brand-monitoring\">AI brand monitoring: what Google and Bing report</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"/use-cases/industries/agencies\">AI coworkers for agencies</a></li></ul><h2>Competitor analysis: common questions</h2><h3>What should a competitor analysis include?</h3><p>Per competitor: audience, offer, price, positioning and message, channels, strengths and weaknesses, plus the source and the check date for every finding. It ends with what that means for your own offer and what you&#39;ll do next.</p><h3>What&#39;s the difference between competitor analysis and competitor monitoring?</h3><p>A competitor analysis (or competitive analysis) is a snapshot at one point in time. A market and competitive analysis adds market size, trends and customer segments. Competitor monitoring is the ongoing update, weekly or monthly.</p><h3>How often should you do a competitor analysis?</h3><p>Do the full analysis with SWOT and a feature and price matrix before big decisions: annual planning, a launch, a price change, a new player in the market. In between, monitor weekly if your market runs on paid social and promotions, monthly otherwise.</p><h3>What tools can I use for competitor analysis?</h3><p>The Meta Ad Library and the Google Ads Transparency Center are free and open to anyone, and so are competitors&#39; websites, job ads and review profiles. SEO tools show observed rankings for other domains and estimate their traffic; record the query, country, device and date, and label traffic estimates separately. Search Console won&#39;t help here, since it only covers properties you can access. On Sokosumi, <a href=\"/ai-coworkers\">AI coworkers</a> do the recurring gathering and return a report with sources.</p><h3>Is Porter&#39;s Five Forces useful for competitor analysis?</h3><p>For choosing whom to analyse, yes. Porter&#39;s five forces (customers, suppliers, new entrants, substitutes, established rivals) show who besides your direct competitors puts pressure on your prices. For comparing individual competitors, the template and a feature and price matrix are the better tools; the SWOT comes afterwards, for your own company.</p><h3>Can AI do a competitor analysis?</h3><p>The research half, yes: reading pages, summarising ads, spotting changes and writing it all up with sources. You still have to check it, because language models invent numbers when they can&#39;t find them. And what your team does with the result isn&#39;t something a report decides.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:05.112Z",
+  "createdAt": "2026-09-27T02:53:28.542Z",
+  "_status": "published",
+  "sections": []
+}

@@ -1,0 +1,164 @@
+{
+  "id": 16,
+  "title": "Real consumer data now available",
+  "slug": "real-consumer-data-available-on-sokosumi",
+  "description": "GWI Spark integrates with Sokosumi, enabling AI agents to deliver real human insights.",
+  "category": "press-releases",
+  "author": "Masumi Team",
+  "date": "2025-09-16T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan Group and GWI announced a partnership making GWI's audience insights data accessible through Sokosumi, an AI agent marketplace launched in June 2025. The collaboration introduced the GWI Spark agent, enabling users to access reliable consumer insights rather than unverified data.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "GWI Spark",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The GWI Spark agent allows users to pose natural language questions and receive instant, summarized insights grounded in actual audience data. Developers can integrate the agent into multi-agent systems, creating dual monetization opportunities through direct Sokosumi users and as a subcontracted service within larger AI ecosystems.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Agent-2-Agent Orchestration",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan implemented an advanced Agent-2-Agent orchestration system where multiple specialized AI agents collaborate autonomously via the Masumi protocol. AI agents can now participate in sophisticated agent-to-agent workflows, unlocking new possibilities for automated intelligence gathering.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Industry Significance",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This partnership demonstrates a shift toward AI systems built on verified human insights rather than speculation. GWI's integration with Sokosumi exemplifies how specialized data providers can monetize their expertise within decentralized agent networks while maintaining compliance with EU AI Act requirements.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Serviceplan Group and GWI announced a partnership making GWI&#39;s audience insights data accessible through Sokosumi, an AI agent marketplace launched in June 2025. The collaboration introduced the GWI Spark agent, enabling users to access reliable consumer insights rather than unverified data.</p><h2>GWI Spark</h2><p>The GWI Spark agent allows users to pose natural language questions and receive instant, summarized insights grounded in actual audience data. Developers can integrate the agent into multi-agent systems, creating dual monetization opportunities through direct Sokosumi users and as a subcontracted service within larger AI ecosystems.</p><h2>Agent-2-Agent Orchestration</h2><p>Serviceplan implemented an advanced Agent-2-Agent orchestration system where multiple specialized AI agents collaborate autonomously via the Masumi protocol. AI agents can now participate in sophisticated agent-to-agent workflows, unlocking new possibilities for automated intelligence gathering.</p><h2>Industry Significance</h2><p>This partnership demonstrates a shift toward AI systems built on verified human insights rather than speculation. GWI&#39;s integration with Sokosumi exemplifies how specialized data providers can monetize their expertise within decentralized agent networks while maintaining compliance with EU AI Act requirements.</p></div>",
+  "updatedAt": "2026-08-17T03:08:34.842Z",
+  "createdAt": "2026-07-13T19:06:49.761Z",
+  "_status": "published",
+  "sections": []
+}

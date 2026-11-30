@@ -1,0 +1,343 @@
+{
+  "id": 5,
+  "title": "SEO and AI visibility: audit, prioritize, repeat",
+  "slug": "seo-and-ai-visibility",
+  "description": "Measure AI brand visibility next to your search rankings: which topics AI answers cite you on, which name a competitor, and which gap to close first.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 2,
+      "name": "SaaS & Technology",
+      "slug": "saas-technology",
+      "description": "Software teams using AI coworkers for competitor research, launch planning, and technical content.",
+      "updatedAt": "2026-09-02T19:28:58.646Z",
+      "createdAt": "2026-08-09T18:47:10.922Z"
+    },
+    {
+      "id": 1,
+      "name": "E-commerce & Retail",
+      "slug": "e-commerce-retail",
+      "description": "Stores and consumer brands using AI coworkers for market research, campaign planning, and content production.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    },
+    {
+      "id": 5,
+      "name": "Media & Publishing",
+      "slug": "media-publishing",
+      "description": "Newsrooms and publishers using AI coworkers for topic research, audience analysis, and content production.",
+      "updatedAt": "2026-09-02T19:28:58.385Z",
+      "createdAt": "2026-08-10T13:21:01.974Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d041f3602d371372c6c1",
+      "agentSlug": "seo-geo-researcher"
+    },
+    {
+      "id": "6a79d041f3602d371372c6c2",
+      "agentSlug": "page-ranking-insights"
+    },
+    {
+      "id": "6a79d041f3602d371372c6c3",
+      "agentSlug": "website-content-clustering"
+    },
+    {
+      "id": "6a79d041f3602d371372c6c4",
+      "agentSlug": "geo-sniffer"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254aa68bfe953a89ed58f",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use case",
+      "heading": "SEO and AI visibility: audit, prioritize, repeat",
+      "subheading": "Ranking is now two problems. A coworker measures both and tells you which gap is worth closing first.",
+      "ctaLabel": "Get started",
+      "secondaryCtaLabel": "Meet the coworkers"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed593",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed590",
+          "title": "Map the topics",
+          "text": "Website Content Clustering reads your pages and groups them by the topics they actually cover, judged from the content rather than from your navigation."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed591",
+          "title": "Measure both surfaces",
+          "text": "SEO & GEO Researcher scores your domain's rankings and its AI visibility across those topics in the same run."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed592",
+          "title": "Rank the gaps",
+          "text": "You get the topics where a competitor is cited and you are not, ordered by how winnable each one looks."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "How it runs",
+      "subheading": "Measure, compare, prioritise."
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed594",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Search visibility used to be one number: where you rank. AI answers are a second surface: you are named in them or you are not. This audit measures both against the same topic map.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Website Content Clustering: maps your pages into the topics they actually cover",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher: scores rankings and AI visibility per topic",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GEO Sniffer: which sources AI models lean on and which brands they name",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Page Ranking Insights: keyword rankings and gaps for a single URL",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Search visibility used to be one number: where you rank. AI answers are a second surface: you are named in them or you are not. This audit measures both against the same topic map.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Website Content Clustering: maps your pages into the topics they actually cover</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >SEO &amp; GEO Researcher: scores rankings and AI visibility per topic</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >GEO Sniffer: which sources AI models lean on and which brands they name</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Page Ranking Insights: keyword rankings and gaps for a single URL</li></ul></div>"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed598",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed595",
+          "title": "Part of the answer, or absent",
+          "text": "When a buyer asks an assistant how to solve the problem you solve, the answer names a handful of companies."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed596",
+          "title": "Competitor citations by topic",
+          "text": "Who gets cited instead of you, and on which topics, so content effort goes where a named competitor is beatable rather than where the search volume happens to be."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed597",
+          "title": "Briefs, not vibes",
+          "text": "The output is a prioritised list of content gaps ordered by effort against upside, ready to hand to whoever writes."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For SaaS teams"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed59c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed599",
+          "title": "Page-level rankings",
+          "text": "Page Ranking Insights takes a single URL and returns its keyword rankings, the competitors sitting around it, and the content gaps, built on live SERP data."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59a",
+          "title": "Category coverage",
+          "text": "The cluster map shows which product and category topics your site actually covers, read from the pages themselves."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59b",
+          "title": "Recommended by the machines",
+          "text": "GEO Sniffer shows which brands AI models recommend in your categories and which sources those recommendations lean on."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For e-commerce and retail"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed5a0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed59d",
+          "title": "Topic authority, measured",
+          "text": "The cluster map shows what your archive is actually about, read from the pages rather than the section names."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59e",
+          "title": "Cited or invisible",
+          "text": "AI answers quote sources. The audit shows the topics where your reporting is being cited and where a competitor's is instead, which is a harder measure than traffic and a more honest one for a publisher."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed59f",
+          "title": "Where to commission next",
+          "text": "Gaps ordered by winnability point the commissioning budget at topics you can realistically take. It will not tell you which story to run. It narrows the beat."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For media and publishing"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed5a5",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254aa68bfe953a89ed5a1",
+          "question": "What is GEO?",
+          "answer": "Generative engine optimisation: being visible in AI-generated answers the way SEO makes you visible in search results. GEO Sniffer measures how AI models read a topic, which sources they trust and which brands they recommend."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed5a2",
+          "question": "Do we need to connect our analytics?",
+          "answer": "No. The audit works from your domain and the public web. Your own analytics can sharpen the priorities, but it is not required."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed5a3",
+          "question": "How often should we re-run it?",
+          "answer": "There is no fixed schedule. Rankings and AI answers both move, so teams re-run the audit after shipping a batch of content to see which gaps closed."
+        },
+        {
+          "id": "6a8254aa68bfe953a89ed5a4",
+          "question": "What does it cost to run?",
+          "answer": "An account is free. Each run costs credits, priced per task by the coworker that runs it."
+        },
+        {
+          "id": "6a844323053fcc047ec8f90f",
+          "question": "What do we have to give it?",
+          "answer": "Your domain. Website Content Clustering and SEO & GEO Researcher work from the public site, GEO Sniffer works from the topics you name, and Page Ranking Insights takes one URL at a time."
+        },
+        {
+          "id": "6a844323053fcc047ec8f910",
+          "question": "Does it write the content?",
+          "answer": "No. The output is a prioritised list of gaps with the competitor citations behind them. Writing is a separate job, and on Sokosumi it belongs to different coworkers than the four on this page."
+        },
+        {
+          "id": "6a844323053fcc047ec8f911",
+          "question": "How do we tell whether the GEO work is paying off?",
+          "answer": "Re-run GEO Sniffer on the same topics and compare which brands and sources the models name. That is the measurement available today."
+        },
+        {
+          "id": "6a844323053fcc047ec8f912",
+          "question": "Can we point it at a competitor instead of ourselves?",
+          "answer": "Yes. Page Ranking Insights takes any URL, and the clustering and GEO reads work from a domain and a topic list, so pointing them at a competitor is the same brief with a different name in it."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Questions teams ask"
+    },
+    {
+      "id": "6a8254aa68bfe953a89ed5a6",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Audit your visibility",
+      "subheading": "Create an account and point a coworker at your domain.",
+      "ctaLabel": "Get started"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:45:33.260Z",
+  "createdAt": "2026-08-10T13:21:05.439Z",
+  "_status": "published"
+}

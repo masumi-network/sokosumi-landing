@@ -1,0 +1,749 @@
+{
+  "id": 14,
+  "title": "Mediaplus KI: Plus.AI und Behave.AI",
+  "slug": "serviceplan-ai/mediaplus-ai",
+  "description": "So nutzt Mediaplus Global Data Platform, Plus.AI und Behave.AI für Research, Mediaplanung, Behavioral Intelligence und Kampagnenaktivierung.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88535c0f30029bb068e",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Mediaplus KI",
+      "heading": "Von Mediendaten zu Entscheidungen und Aktivierung",
+      "subheading": "Mediaplus liefert mit Global Data Platform, Plus.AI und Behave.AI das Daten- und Media-Fundament des House of AI.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88535c0f30029bb0693",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88535c0f30029bb068f",
+          "value": "2.200",
+          "label": "Spezialistinnen und Spezialisten, circa"
+        },
+        {
+          "id": "6a8eb88535c0f30029bb0690",
+          "value": "25",
+          "label": "eigene Standorte"
+        },
+        {
+          "id": "6a8eb88535c0f30029bb0691",
+          "value": "7",
+          "label": "benannte Plus.AI-Module"
+        },
+        {
+          "id": "6a8eb88535c0f30029bb0692",
+          "value": "3",
+          "label": "Behave.AI-Produkte"
+        }
+      ],
+      "blockType": "stats",
+      "heading": "Mediaplus auf einen Blick"
+    },
+    {
+      "id": "6a8eb88535c0f30029bb0697",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88535c0f30029bb0694",
+          "title": "Global Data Platform",
+          "text": "Eine verteilte Data-Mesh-Architektur verbindet Markt- und Kundendaten, damit lokale Teams auf einer gemeinsamen Basis arbeiten."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb0695",
+          "title": "Plus.AI",
+          "text": "Ein markenspezifisches, dialogorientiertes Betriebssystem unterstützt Research, Prognosen, Personas, Touchpoint-Vergleiche und Pretests."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb0696",
+          "title": "Behave.AI",
+          "text": "Behavioral Science wird in Purchase.AI, Tribes.AI und Resonance.AI übersetzt, um Entscheidungen zu erklären und Strategie sowie Kreation relevanter zu machen."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Die drei Ebenen"
+    },
+    {
+      "id": "6a8eb88535c0f30029bb0698",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Plus.AI ist die Schnittstelle für Media",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mediaplus startete ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Plus.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " im Juni 2026 gemeinsam mit Technologiepartner Akkio. Öffentlich genannt werden sieben Module: Research.AI, Search.AI, Predict.AI, Touchpoint.AI, Persona.AI, Behave.AI und Pretest.AI. Die Oberfläche ist dialogorientiert; entscheidend ist jedoch der verbundene Daten- und Media-Workflow hinter dem Chat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das System wird pro Marke eingerichtet und basiert auf der internationalen Data-Mesh-Architektur von Mediaplus. Strategieteams sollen damit Research, Prognosen, Personas, Touchpoint-Vergleiche und Pretests in einer Umgebung nutzen. Die öffentliche Ankündigung enthält weder Model Cards noch eine gemeinsame ROI- oder Genauigkeitskennzahl. Diese Punkte bleiben deshalb Prüfaufgaben, nicht belegte Ergebnisse.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Plus.AI ist die Schnittstelle für Media</h2><p>Mediaplus startete <strong>Plus.AI</strong> im Juni 2026 gemeinsam mit Technologiepartner Akkio. Öffentlich genannt werden sieben Module: Research.AI, Search.AI, Predict.AI, Touchpoint.AI, Persona.AI, Behave.AI und Pretest.AI. Die Oberfläche ist dialogorientiert; entscheidend ist jedoch der verbundene Daten- und Media-Workflow hinter dem Chat.</p><p>Das System wird pro Marke eingerichtet und basiert auf der internationalen Data-Mesh-Architektur von Mediaplus. Strategieteams sollen damit Research, Prognosen, Personas, Touchpoint-Vergleiche und Pretests in einer Umgebung nutzen. Die öffentliche Ankündigung enthält weder Model Cards noch eine gemeinsame ROI- oder Genauigkeitskennzahl. Diese Punkte bleiben deshalb Prüfaufgaben, nicht belegte Ergebnisse.</p></div>"
+    },
+    {
+      "id": "6a8eb88535c0f30029bb0699",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Behave.AI ergänzt Verhaltenswissenschaft",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mediaplus weitete die in Großbritannien gegründete Behave-Einheit im Mai 2026 auf Deutschland und das internationale Netzwerk aus. Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/int/en/newsroom/2026/05/mediaplus-global-ai-unit-behave.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "offizielle Mitteilung",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " beschreibt drei Produkte: ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Purchase.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " für Kaufentscheidungen, ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Tribes.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " für kulturelle und soziale Gruppen sowie ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Resonance.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " für die emotionale Wirkung von Kommunikation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das ist ein anderer Anspruch als generische Sentimentanalyse. Behave verbindet verhaltenswissenschaftliche Modelle, Experimentaldesign und Beratung mit KI-gestützter Analyse. Mediaplus nennt Arbeiten für Marken wie E.ON, Zoetis, Hiscox, Lorenz NicNacs und BRITA, veröffentlicht aber keinen einheitlichen Performance-Uplift über diese Projekte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Behave.AI ergänzt Verhaltenswissenschaft</h2><p>Mediaplus weitete die in Großbritannien gegründete Behave-Einheit im Mai 2026 auf Deutschland und das internationale Netzwerk aus. Die <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/05/mediaplus-global-ai-unit-behave.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle Mitteilung</a> beschreibt drei Produkte: <strong>Purchase.AI</strong> für Kaufentscheidungen, <strong>Tribes.AI</strong> für kulturelle und soziale Gruppen sowie <strong>Resonance.AI</strong> für die emotionale Wirkung von Kommunikation.</p><p>Das ist ein anderer Anspruch als generische Sentimentanalyse. Behave verbindet verhaltenswissenschaftliche Modelle, Experimentaldesign und Beratung mit KI-gestützter Analyse. Mediaplus nennt Arbeiten für Marken wie E.ON, Zoetis, Hiscox, Lorenz NicNacs und BRITA, veröffentlicht aber keinen einheitlichen Performance-Uplift über diese Projekte.</p></div>"
+    },
+    {
+      "id": "6a8eb88535c0f30029bb069e",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88535c0f30029bb069a",
+          "title": "Fragen",
+          "text": "Ein Strategieteam definiert die Entscheidung: Zielgruppe, Budget, Kanalmix, Botschaft oder erwartete Verhaltenswirkung."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb069b",
+          "title": "Fundieren",
+          "text": "Plus.AI und Global Data Platform strukturieren verfügbare Marken-, Markt-, Media- und Verhaltensdaten."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb069c",
+          "title": "Entscheiden",
+          "text": "Menschen vergleichen Szenarien und wählen eine Empfehlung einschließlich Annahmen und Grenzen, die Automatisierung nicht verantworten kann."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb069d",
+          "title": "Aktivieren",
+          "text": "Kampagnen werden über Activate.AI ausgesteuert und optimiert; gemessene Ergebnisse fließen in die nächste Planungsrunde."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "Ein Kreislauf für Mediaentscheidungen",
+      "subheading": "Der Wert entsteht nur, wenn Evidenz, menschliches Urteil und Aktivierung verbunden bleiben."
+    },
+    {
+      "id": "6a8eb88535c0f30029bb06a3",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88535c0f30029bb069f",
+          "question": "Was ist Plus.AI?",
+          "answer": "Plus.AI ist Mediaplus' KI-Betriebssystem für datenbasierte Mediaplanung. Es verbindet eine dialogorientierte Oberfläche, sieben benannte Module und die Global Data Platform der Gruppe."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb06a0",
+          "question": "Wer hat Plus.AI entwickelt?",
+          "answer": "Mediaplus nennt Akkio als Technologiepartner. Das System wird pro Marke eingerichtet und an die internationale Data-Mesh-Architektur von Mediaplus angebunden."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb06a1",
+          "question": "Was ist Behave.AI?",
+          "answer": "Behave.AI übersetzt die Behavioral-Science-Kompetenz von Mediaplus in drei KI-gestützte Angebote: Purchase.AI, Tribes.AI und Resonance.AI."
+        },
+        {
+          "id": "6a8eb88535c0f30029bb06a2",
+          "question": "Veröffentlicht Mediaplus Ergebnisse von Plus.AI?",
+          "answer": "Die geprüften öffentlichen Quellen beschreiben Funktionen, Module und ausgewählte Kunden, aber keinen universellen Kunden-ROI, Genauigkeitswert oder unabhängig auditierten Benchmark."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu Mediaplus KI"
+    }
+  ],
+  "updatedAt": "2026-08-26T09:57:25.827Z",
+  "createdAt": "2026-08-25T23:55:40.806Z",
+  "_status": "published"
+}

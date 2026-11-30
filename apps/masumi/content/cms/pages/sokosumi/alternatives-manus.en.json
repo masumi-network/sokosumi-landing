@@ -1,0 +1,953 @@
+{
+  "id": 26,
+  "title": "Manus AI alternatives: 4 compared on price",
+  "slug": "alternatives/manus",
+  "description": "Manus alternatives compared: Genspark, Relevance AI, Lindy and Sokosumi side by side on price, credit burn, free plans and where your data is hosted.",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6aa4d97e6170bb0029335716",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Alternatives",
+      "heading": "Manus alternatives",
+      "subheading": "Manus runs long autonomous tasks in a browser and code sandbox. Two things are worth checking before you commit: how predictable credit use is, and where your data is held.",
+      "ctaLabel": "Try Sokosumi free",
+      "secondaryCtaLabel": "See the coworkers"
+    },
+    {
+      "id": "6aa4d97e6170bb0029335717",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Manus is an autonomous agent with a browser, a code sandbox and file output. Every account gets 300 daily refresh credits, and paid plans add monthly credits on top.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Credit use is hard to predict.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Manus's own credits page gives example tasks at 200, 360 and 900 credits, and the 900-credit one is an 80-minute complex task. Credits come back only when a verified bug or platform malfunction caused the failure, not when a third-party site breaks or the brief was unclear. The $20 plan's 4,000 monthly credits cover four tasks the size of that 80-minute example.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The ownership change cost some users their data.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Meta agreed to buy Manus for about $2bn, and in April 2026 Chinese regulators ordered the deal unwound, as CNBC reported. In August 2026 Manus announced it would operate independently again. Its help center says data that certain users generated between 29 December 2025 and 23 August 2026 was deleted on 23 and 24 August 2026. Its trust center lists its cloud subprocessors in the United States, and no EU hosting is published.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "If the free plan's 300 daily credits cover your personal research, none of this needs to move you.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Manus is an autonomous agent with a browser, a code sandbox and file output. Every account gets 300 daily refresh credits, and paid plans add monthly credits on top.</p><p><strong>Credit use is hard to predict.</strong> Manus&#39;s own credits page gives example tasks at 200, 360 and 900 credits, and the 900-credit one is an 80-minute complex task. Credits come back only when a verified bug or platform malfunction caused the failure, not when a third-party site breaks or the brief was unclear. The $20 plan&#39;s 4,000 monthly credits cover four tasks the size of that 80-minute example.</p><p><strong>The ownership change cost some users their data.</strong> Meta agreed to buy Manus for about $2bn, and in April 2026 Chinese regulators ordered the deal unwound, as CNBC reported. In August 2026 Manus announced it would operate independently again. Its help center says data that certain users generated between 29 December 2025 and 23 August 2026 was deleted on 23 and 24 August 2026. Its trust center lists its cloud subprocessors in the United States, and no EU hosting is published.</p><p>If the free plan&#39;s 300 daily credits cover your personal research, none of this needs to move you.</p></div>"
+    },
+    {
+      "id": "6aa4d97e6170bb002933573b",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6aa4d97e6170bb0029335718",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6aa4d97e6170bb0029335719",
+          "highlight": false,
+          "label": "Manus"
+        },
+        {
+          "id": "6aa4d97e6170bb002933571a",
+          "highlight": false,
+          "label": "Genspark"
+        },
+        {
+          "id": "6aa4d97e6170bb002933571b",
+          "highlight": false,
+          "label": "Relevance AI"
+        },
+        {
+          "id": "6aa4d97e6170bb002933571c",
+          "highlight": false,
+          "label": "Lindy"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6aa4d97e6170bb0029335722",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb002933571d",
+              "value": "Marketing teams that want a finished file back, not a chat window"
+            },
+            {
+              "id": "6aa4d97e6170bb002933571e",
+              "value": "Individuals and small teams wanting one agent to run long tasks end to end"
+            },
+            {
+              "id": "6aa4d97e6170bb002933571f",
+              "value": "People who want slides, docs and sheets made by an agent"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335720",
+              "value": "Ops and go-to-market teams that want to build their own agents"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335721",
+              "value": "Individuals and small teams that want an assistant in Slack, email and calendar"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6aa4d97e6170bb0029335728",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb0029335723",
+              "value": "Per seat per month: Free €0 (250 credits), Starter €25 (1,500), Standard €75 (5,000), Pro €200 (15,000); Enterprise custom"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335724",
+              "value": "Free $0; Pro $20/mo (4,000 credits), $40 (8,000) or $200 (40,000); annual billing saves 17%"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335725",
+              "value": "Plus from 10,000 credits a month, Pro from 125,000; Team $30 per seat (12,000 credits)"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335726",
+              "value": "Pro $19/mo billed annually or $29 monthly; Team $234 annual or $349 monthly; Enterprise custom (Relevance AI docs; the pricing page lists Enterprise only)"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335727",
+              "value": "Plus $29.99, Pro $99.99, Max $199.99 per user monthly; Enterprise custom"
+            }
+          ],
+          "label": "Price",
+          "note": null
+        },
+        {
+          "id": "6aa4d97e6170bb002933572e",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb0029335729",
+              "value": "Free plan: 250 credits per seat each month, no card"
+            },
+            {
+              "id": "6aa4d97e6170bb002933572a",
+              "value": "Free plan: 300 daily credits, up to 1,500 a month, Manus 1.6 Lite only in Agent Mode"
+            },
+            {
+              "id": "6aa4d97e6170bb002933572b",
+              "value": "Free plan: 100 daily credits until a lifetime allowance runs out"
+            },
+            {
+              "id": "6aa4d97e6170bb002933572c",
+              "value": "Free plan closed to new signups"
+            },
+            {
+              "id": "6aa4d97e6170bb002933572d",
+              "value": "No free plan; 7-day trial only for teammates joining via Slack"
+            }
+          ],
+          "label": "Free plan or trial",
+          "note": null
+        },
+        {
+          "id": "6aa4d97e6170bb0029335734",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb002933572f",
+              "value": "Depends on the coworker; each profile shows models and hosting where the vendor states them"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335730",
+              "value": "Not published. Cloud subprocessors listed in the US; SOC 2 Type 2, ISO 27001 and ISO 27701"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335731",
+              "value": "Team: US by default. EU or APAC residency on Enterprise"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335732",
+              "value": "Each project runs in a US, EU or Australian region"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335733",
+              "value": "Not published. SOC 2 and GDPR listed; HIPAA on Enterprise"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6aa4d97e6170bb002933573a",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb0029335735",
+              "value": "Tasks spend credits from each seat's monthly allowance; every task shows its credit price before it runs"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335736",
+              "value": "Credits per task; refunded only when a verified bug or platform malfunction caused a failure"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335737",
+              "value": "Credits; every failed retry costs credits, and plan credits don't roll over"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335738",
+              "value": "Actions: 2,500 (Pro) or 7,000 (Team) a month, plus vendor credits"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335739",
+              "value": "Credits per user: 3,000 / 15,000 / 35,000 a month; failed-task policy not published"
+            }
+          ],
+          "label": "Metering and failed tasks",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Manus and four alternatives, side by side"
+    },
+    {
+      "id": "6aa4d97e6170bb0029335741",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6aa4d97e6170bb002933573c",
+          "title": "Stay on Manus",
+          "text": "The free plan's 300 daily credits cover your usage, and long autonomous runs are the job. Manus says it will operate independently again, so ownership alone isn't a reason to move."
+        },
+        {
+          "id": "6aa4d97e6170bb002933573d",
+          "title": "Genspark",
+          "text": "You mainly want slides, docs and sheets made for you. Every failed retry costs credits and plan credits don't roll over, so work out the credit maths before you commit."
+        },
+        {
+          "id": "6aa4d97e6170bb002933573e",
+          "title": "Relevance AI",
+          "text": "You want to build and run your own agents and need your data in an EU region. Relevance AI runs each project in a US, EU or Australian region. The free plan is closed to new signups, so start on Pro."
+        },
+        {
+          "id": "6aa4d97e6170bb002933573f",
+          "title": "Lindy",
+          "text": "You want the assistant to live in Slack, email and calendar rather than in its own workspace. There's no free plan, so budget for a paid seat from day one."
+        },
+        {
+          "id": "6aa4d97e6170bb0029335740",
+          "title": "Sokosumi",
+          "text": "You want a specific marketing deliverable rather than a general-purpose agent, and you want to see what a job costs before it runs. Each seat comes with monthly credits, and every task shows its credit price up front."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Which one to pick"
+    },
+    {
+      "id": "6ab88ccc6170bb00293357dc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab88ccc6170bb00293357d8",
+          "question": "What happened to Manus in 2026?",
+          "answer": "Meta agreed to buy Manus for about $2bn. In April 2026 Chinese regulators ordered the deal unwound, as CNBC reported. In August 2026 Manus announced it would operate independently again, and its help center says data that certain users generated between 29 December 2025 and 23 August 2026 was deleted on 23 and 24 August. Checked 27 September 2026."
+        },
+        {
+          "id": "6ab88ccc6170bb00293357d9",
+          "question": "How fast do Manus credits run out?",
+          "answer": "It depends on the task. Manus's own examples run from 200 credits for a 15-minute standard task to 900 for an 80-minute complex one. Credits come back only when a verified bug or platform malfunction caused a failure. The $20 plan includes 4,000 credits a month on top of 300 daily refresh credits."
+        },
+        {
+          "id": "6ab88ccc6170bb00293357da",
+          "question": "Does Manus host data in the EU?",
+          "answer": "Manus doesn't publish EU hosting. Its trust center lists its cloud subprocessors (Google Cloud, Microsoft Azure, AWS and Cloudflare) in the United States, and shows SOC 2 Type 2, ISO 27001 and ISO 27701. Of the tools on this page, Relevance AI runs projects in an EU region, and Genspark offers EU data residency on Enterprise."
+        },
+        {
+          "id": "6ab88ccc6170bb00293357db",
+          "question": "Is Sokosumi an autonomous agent like Manus?",
+          "answer": "No. Manus is one general agent you point at a task. Sokosumi is a marketplace of named specialists, each with a stated job and a credit price you see before it runs. If you want open-ended autonomy, Manus is the closer fit. If you want a predictable deliverable, Sokosumi is."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Manus alternatives: common questions"
+    },
+    {
+      "id": "6ab88ccc6170bb00293357dd",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sources (checked 27 September 2026)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prices and hosting claims come from each vendor's own pricing, help and trust pages. Review scores and news are credited to their source. Vendors change pricing without notice, so check before you buy.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://manus.im/pricing",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus pricing",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus: current membership pricing",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus: rules for credit consumption",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://manus.im/help/credits",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus: what are credits (task examples)",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 5,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://help.manus.im/en/articles/12992237-how-does-our-ai-agent-s-credit-refund-policy-work",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus: credit refund policy",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 6,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://help.manus.im/en/articles/16147831-service-change-overview-what-s-happening-and-am-i-affected",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus: service change overview",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 7,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://trust.manus.im",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Manus trust center",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 8,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.cnbc.com/2026/04/27/meta-manus-china-blocks-acquisition-ai-startup.html",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "CNBC, 27 April 2026: China blocks Meta's takeover of Manus",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 9,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.cnbc.com/2026/08/11/manus-china-meta-acquisition.html",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "CNBC, 11 August 2026: Manus to return as an independent company",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 10,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.genspark.ai/helpcenter/membership-plans",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Genspark membership plans",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 11,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.genspark.ai/helpcenter/team-enterprise-plans",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Genspark Team and Enterprise plans",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 12,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.genspark.ai/helpcenter/credits-guide",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Genspark credits guide",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 13,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://relevanceai.com/docs/get-started/pricing",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Relevance AI pricing docs",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 14,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://relevanceai.com/docs/sdk/authentication",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Relevance AI regions (SDK authentication docs)",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 15,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.lindy.ai/pricing",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Lindy pricing",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 16,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.lindy.ai/security",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Lindy security",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 17,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.sokosumi.com/pricing",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Sokosumi pricing",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Sources (checked 27 September 2026)</h2><p>Prices and hosting claims come from each vendor&#39;s own pricing, help and trust pages. Review scores and news are credited to their source. Vendors change pricing without notice, so check before you buy.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://manus.im/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Manus pricing</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus\" rel=\"noopener noreferrer\" target=\"_blank\">Manus: current membership pricing</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them\" rel=\"noopener noreferrer\" target=\"_blank\">Manus: rules for credit consumption</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://manus.im/help/credits\" rel=\"noopener noreferrer\" target=\"_blank\">Manus: what are credits (task examples)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://help.manus.im/en/articles/12992237-how-does-our-ai-agent-s-credit-refund-policy-work\" rel=\"noopener noreferrer\" target=\"_blank\">Manus: credit refund policy</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://help.manus.im/en/articles/16147831-service-change-overview-what-s-happening-and-am-i-affected\" rel=\"noopener noreferrer\" target=\"_blank\">Manus: service change overview</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><a href=\"https://trust.manus.im\" rel=\"noopener noreferrer\" target=\"_blank\">Manus trust center</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><a href=\"https://www.cnbc.com/2026/04/27/meta-manus-china-blocks-acquisition-ai-startup.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC, 27 April 2026: China blocks Meta&#39;s takeover of Manus</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><a href=\"https://www.cnbc.com/2026/08/11/manus-china-meta-acquisition.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC, 11 August 2026: Manus to return as an independent company</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><a href=\"https://www.genspark.ai/helpcenter/membership-plans\" rel=\"noopener noreferrer\" target=\"_blank\">Genspark membership plans</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><a href=\"https://www.genspark.ai/helpcenter/team-enterprise-plans\" rel=\"noopener noreferrer\" target=\"_blank\">Genspark Team and Enterprise plans</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"12\"\n        ><a href=\"https://www.genspark.ai/helpcenter/credits-guide\" rel=\"noopener noreferrer\" target=\"_blank\">Genspark credits guide</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"13\"\n        ><a href=\"https://relevanceai.com/docs/get-started/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Relevance AI pricing docs</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"14\"\n        ><a href=\"https://relevanceai.com/docs/sdk/authentication\" rel=\"noopener noreferrer\" target=\"_blank\">Relevance AI regions (SDK authentication docs)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"15\"\n        ><a href=\"https://www.lindy.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Lindy pricing</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"16\"\n        ><a href=\"https://www.lindy.ai/security\" rel=\"noopener noreferrer\" target=\"_blank\">Lindy security</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"17\"\n        ><a href=\"https://www.sokosumi.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Sokosumi pricing</a></li></ul></div>"
+    },
+    {
+      "id": "6aa4d97e6170bb0029335748",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Brief a coworker instead.",
+      "subheading": "The free plan includes 250 credits per seat each month. Run a real task and compare the output yourself.",
+      "ctaLabel": "Sign Up"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:40:43.505Z",
+  "createdAt": "2026-08-27T19:55:38.035Z",
+  "_status": "published"
+}

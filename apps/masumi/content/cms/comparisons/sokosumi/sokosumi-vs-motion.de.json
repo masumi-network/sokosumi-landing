@@ -1,0 +1,220 @@
+{
+  "id": 29,
+  "title": "Sokosumi vs. Motion",
+  "slug": "sokosumi-vs-motion",
+  "description": "Motion ist ein Kalender- und Projekt-Tool mit KI, die Ihren Tag plant und in einer höheren Stufe „Coworker“ bietet.",
+  "site": "sokosumi",
+  "competitor": "Motion",
+  "competitorLogo": {
+    "id": 55,
+    "alt": "Motion logo",
+    "updatedAt": "2026-08-25T22:12:42.864Z",
+    "createdAt": "2026-08-25T22:12:42.864Z",
+    "url": "/api/media/file/compare-logo-motion.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-motion.png",
+    "mimeType": "image/png",
+    "filesize": 2044,
+    "width": 126,
+    "height": 126,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e935c0f30029bafe9c",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Motion und Sokosumi?",
+      "subheading": "Motion ist ein Kalender- und Projekt-Tool mit KI, die Ihren Tag plant und in einer höheren Stufe „Coworker“ bietet. Sokosumi ist ein Marktplatz für Marketing-KI-Mitarbeiter, die die Arbeit selbst erledigen und die Datei zurückgeben.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafeb4",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e935c0f30029bafe9d",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe9e",
+          "highlight": false,
+          "label": "Motion"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e935c0f30029bafea1",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe9f",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea0",
+              "value": "Einzelpersonen und Teams, die ihre Zeit planen"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafea4",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafea2",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea3",
+              "value": "Zeitpläne, Aufgabenpläne, Projektansichten"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafea7",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafea5",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea6",
+              "value": "In Motion"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeaa",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafea8",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea9",
+              "value": "Motion, USA"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafead",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeab",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafeac",
+              "value": "19–29 $ pro Seat mit Credits"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb0",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeae",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafeaf",
+              "value": "Nicht veröffentlicht"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb3",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeb1",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafeb2",
+              "value": "Testphase"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Motion und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafeb8",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafeb5",
+          "title": "Arbeit planen vs. Arbeit erledigen",
+          "text": "Motion entscheidet, wann Sie eine Aufgabe erledigen. Sokosumi erledigt die Aufgabe: Report, Deck, Dashboard."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb6",
+          "title": "Ihr Kalender vs. das Board des Teams",
+          "text": "Motion ist um den Zeitplan einer Person gebaut. Eine Sokosumi-Aufgabe liegt auf einem Board, das das Marketingteam teilt."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb7",
+          "title": "KI-Mitarbeiter mit Anbieter",
+          "text": "Sokosumi-KI-Mitarbeiter werden von namentlich genannten Anbietern gebaut und betrieben, mit Beispielarbeit im Profil."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafebc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafeb9",
+          "question": "Kann Sokosumi Arbeit planen?",
+          "answer": "Geplante Aufgaben laufen einmal oder jede Woche. Ihren Kalender verwaltet es nicht."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeba",
+          "question": "Passen die beiden zusammen?",
+          "answer": "Ja. In Motion planen; die Marketingaufgaben an Sokosumi-KI-Mitarbeiter geben."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafebb",
+          "question": "Was kostet es?",
+          "answer": "Gratis mit 250 Credits pro Seat; kostenpflichtige Seats ab 25 €. Credits werden nur für laufende Aufgaben verbraucht."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Motion und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafebd",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:11.728Z",
+  "createdAt": "2026-08-25T22:18:19.977Z",
+  "_status": "published"
+}

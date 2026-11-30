@@ -1,0 +1,25 @@
+{
+  "id": 7,
+  "name": "A2A",
+  "logo": {
+    "id": 16,
+    "alt": "A2A logo",
+    "updatedAt": "2026-07-13T20:51:13.333Z",
+    "createdAt": "2026-07-13T20:51:13.333Z",
+    "url": "/api/media/file/a2a-logo-1.svg",
+    "thumbnailURL": null,
+    "filename": "a2a-logo-1.svg",
+    "mimeType": "image/svg+xml",
+    "filesize": 2743,
+    "width": 199,
+    "height": 198,
+    "focalX": null,
+    "focalY": null
+  },
+  "href": "https://a2a-protocol.org",
+  "type": "standard",
+  "order": 7,
+  "site": "masumi",
+  "updatedAt": "2026-07-13T20:51:13.424Z",
+  "createdAt": "2026-07-13T19:06:53.482Z"
+}

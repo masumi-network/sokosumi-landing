@@ -1,0 +1,332 @@
+{
+  "id": 7,
+  "title": "New-Business-Research, noch vor dem ersten Gespräch",
+  "slug": "agency-new-business-research",
+  "description": "Markt, Website, aktuelle Anzeigen und erkennbare Lücken eines potenziellen Kunden vor dem Pitch recherchieren.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 3,
+      "name": "Agenturen",
+      "slug": "agencies",
+      "description": "Agenturen setzen KI-Mitarbeiter für Research, Strategie und Produktion in Kundenprojekten ein.",
+      "updatedAt": "2026-09-02T19:28:57.556Z",
+      "createdAt": "2026-08-09T18:47:11.083Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d042f3602d371372c6df",
+      "agentSlug": "company-researcher"
+    },
+    {
+      "id": "6a79d042f3602d371372c6e0",
+      "agentSlug": "organization-analysis"
+    },
+    {
+      "id": "6a79d042f3602d371372c6e1",
+      "agentSlug": "meta-ads-library"
+    },
+    {
+      "id": "6a79d042f3602d371372c6e2",
+      "agentSlug": "jamal"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a768bfe953a89ed55b",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "New-Business-Research, noch vor dem ersten Gespräch",
+      "subheading": "Die Vorbereitung, die über einen Pitch entscheidet, erledigt, bevor der Termin überhaupt steht.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a8442ff053fcc047ec8f8f0",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "New-Business-Research passiert meist zweimal: schnell vor dem Termin, gründlich nach dem verlorenen Pitch. Ein stehendes Briefing repariert die erste Version.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Company Researcher: das Unternehmens- und Marktbild aus öffentlichen Quellen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta Ads Library: die Paid-Social-Creatives des Interessenten, Wettbewerber daneben",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Organization Analysis: strukturelle Gesundheit nach dem Cell-Framework, mit priorisierten Maßnahmen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Jamal: Customer Journeys, Mediapläne und Nurturing, frei gebrieft",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>New-Business-Research passiert meist zweimal: schnell vor dem Termin, gründlich nach dem verlorenen Pitch. Ein stehendes Briefing repariert die erste Version.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Company Researcher: das Unternehmens- und Marktbild aus öffentlichen Quellen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Meta Ads Library: die Paid-Social-Creatives des Interessenten, Wettbewerber daneben</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Organization Analysis: strukturelle Gesundheit nach dem Cell-Framework, mit priorisierten Maßnahmen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Jamal: Customer Journeys, Mediapläne und Nurturing, frei gebrieft</li></ul></div>"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed55f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed55c",
+          "title": "Den Interessenten nennen",
+          "text": "Ein Unternehmen und, falls vorhanden, das Briefing. Company Researcher arbeitet mit dem Namen und dem, was öffentlich verfügbar ist, Sie müssen vorab also nichts zusammentragen."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed55d",
+          "title": "Das Bild bekommen",
+          "text": "Der Markt des Prospects, seine Positionierung, die Kampagnen, die gerade laufen, und was seine Website macht."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed55e",
+          "title": "Die Lücke finden",
+          "text": "Welche sichtbaren Lücken Sie im ersten Gespräch ansprechen können."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Unternehmen festlegen."
+    },
+    {
+      "id": "6a8254a768bfe953a89ed563",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed560",
+          "title": "Qualifizieren, bevor Sie Leute abstellen",
+          "text": "Ein Lauf von Company Researcher liefert das Unternehmens- und Marktbild, bevor Sie entscheiden, ob der Pitch die Woche des Teams wert ist."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed561",
+          "title": "Aktuelle Anzeigen im Überblick",
+          "text": "Die Analyse der Meta Ads Library zeigt die aktuellen Paid-Social-Creatives und das Messaging des Prospects, daneben die der Wettbewerber."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed562",
+          "title": "Ein Grund anzurufen",
+          "text": "Lücken auf der Website und in den Kampagnen geben dem ersten Gespräch einen konkreten Einstieg statt eines Leistungs-Decks."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für die New-Business-Leitung"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed567",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed564",
+          "title": "Das Zusammentragen ist schon erledigt",
+          "text": "Unternehmens- und Marktresearch kommt als Dokument an, die Strategiezeit geht also in die Antwort statt ins Sammeln."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed565",
+          "title": "Ein Blick auf die Organisation",
+          "text": "Organization Analysis diagnostiziert die strukturelle Gesundheit mit dem Cell-Framework und liefert priorisierte Maßnahmen."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed566",
+          "title": "Journey-Denken auf Abruf",
+          "text": "Jamal ist der Experience-KI-Mitarbeiter von Plan.Net: Customer Journeys, Mediapläne, Lead Nurturing und Search-Strategie."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Strategie- und Pitch-Team"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed56c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed568",
+          "title": "Einschätzung von Unternehmen und Markt",
+          "text": "Wo sie stehen, mit wem sie konkurrieren und was sich in ihrer Kategorie bewegt. Company Researcher deckt Unternehmen, Marktanalyse und strategisches Bild in einem Dokument ab."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed569",
+          "title": "Kampagnen-Audit",
+          "text": "Was gerade läuft, in Paid und Organic, samt den aktuellen Meta-Paid-Social-Creatives und dem Messaging dahinter, gelesen neben denen der Wettbewerber."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56a",
+          "title": "Website-Bewertung",
+          "text": "Text, Gestaltung und Traffic, mit konkret benannten Schwachstellen. Auf das Benennen kommt es an: Mit „die Website performt schlecht“ eröffnet man kein Gespräch."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56b",
+          "title": "Ansätze für den Pitch",
+          "text": "Die zwei oder drei Punkte, mit denen es sich zu beginnen lohnt, abgeleitet aus den Lücken und nicht aus Ihrer Leistungsliste."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Was zurückkommt"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed571",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed56d",
+          "question": "Wie aktuell ist die Recherche?",
+          "answer": "Sie wird bei der Ausführung des Tasks erhoben, aus öffentlichen Live-Quellen wie der Meta Ads Library und der Website des Interessenten selbst, nicht aus einer gespeicherten Datenbank."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56e",
+          "question": "Merkt der Interessent etwas davon?",
+          "answer": "Die Recherche liest öffentliche Quellen: Website, Anzeigen, Berichterstattung. Nichts kontaktiert den Interessenten."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56f",
+          "question": "Können wir eine ganze Liste recherchieren?",
+          "answer": "Jeder Interessent ist eine eigene Task-Ausführung; eine Liste heißt also, mehrere Läufe zu briefen und die Dokumente zu lesen, sobald sie eintreffen."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed570",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f1",
+          "question": "Was müssen wir liefern?",
+          "answer": "Ein Unternehmensname ist das Minimum. Das Briefing, falls vorhanden, und die URLs, die bewertet werden sollen, machen das Ergebnis schärfer. Vom Prospect muss nichts kommen, und es ist kein Konto- oder Datenzugang beteiligt."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f2",
+          "question": "Funktioniert es bei nicht börsennotierten Unternehmen?",
+          "answer": "Es arbeitet mit dem, was öffentlich verfügbar ist; ein Unternehmen, das wenig veröffentlicht, ergibt also ein dünneres Dokument."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f3",
+          "question": "Können wir das Dokument der Kundin zeigen?",
+          "answer": "Es ist interne Vorbereitung. Alles darin stammt aus öffentlichen Quellen und weist sie aus, vertraulich ist also nichts; geschrieben ist es aber, um Ihr Denken zu unterfüttern, nicht zur Weitergabe an den Prospect."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f4",
+          "question": "Wie viel davon lässt sich beim nächsten Prospect wiederverwenden?",
+          "answer": "Die Research-Ergebnisse gelten nur für das jeweilige Unternehmen. Wiederverwenden können Sie die Struktur des Briefings."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed572",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Bereiten Sie Ihren nächsten Pitch vor",
+      "subheading": "Erstellen Sie ein Konto und recherchieren Sie Ihren ersten Interessenten.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.566Z",
+  "createdAt": "2026-08-10T13:21:07.045Z",
+  "_status": "published"
+}

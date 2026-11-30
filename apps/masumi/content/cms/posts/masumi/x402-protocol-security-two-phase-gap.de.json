@@ -1,0 +1,1387 @@
+{
+  "id": 19,
+  "title": "Sicherheit im x402-Protokoll: der Two-Phase Gap erklärt",
+  "slug": "x402-protocol-security-two-phase-gap",
+  "description": "Coinbase hat x402 am 23. Juli auf drei Zeilen Code reduziert. Drei Studien fanden Verstöße bei jedem getesteten Facilitator. Was Entwickler wissen müssen.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-07-28T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Am 23. Juli hat Coinbase angekündigt, dass jedes Unternehmen mit drei Zeilen Code Zahlungen von AI Agents annehmen kann. Das CDP x402 SDK ist live. Die technische Hürde ist damit praktisch weg.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zwei Tage zuvor hatte eine Arbeit, die für USENIX Security 2026 angenommen wurde, 15 große Facilitator des x402-Protokolls getestet. Verstöße in jedem einzelnen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zwischen Mai und Juli 2026 haben drei unabhängige Forschungsgruppen Sicherheitsanalysen zum x402-Protokoll veröffentlicht. Ihre Ergebnisse laufen auf ein strukturelles Problem hinaus: den Two-Phase Gap. Wer Infrastruktur für agentische Zahlungen baut, sollte diesen Text lesen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist der Two-Phase Gap?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Inkonsistenzen im Settlement-Pfad.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Eine Reorganisation der Blockchain, nachdem der Server eine Ressource ausgeliefert hat, kann die Zahlung zurückdrehen. Die Ressource bleibt ausgeliefert. Unter realistischen Bedingungen haben die Forscher für solche Revert-Grants Wahrscheinlichkeiten von bis zu 5,18 % gemessen. Eine zweite Untervariante ist direkter: Ein Angreifer sieht den `X-PAYMENT`-Header unterwegs, reicht die Autorisierung zuerst ein, verbraucht die Nonce und blockiert das Settlement der legitimen Zahlung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Replay über die Grenze zwischen HTTP und Chain.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Die Blockchain verhindert Double Spending über Nonces. Die HTTP-Ebene bekommt diese Information nicht immer rechtzeitig. Gewährt der Server Zugriff, bevor er atomar festhält, welche Zahlungsidentitäten schon verwendet wurden, kann derselbe Nachweis mehrere Ressourcen freigeben. Im Testnet: 248 Freigaben aus einer einzigen Zahlung. [1]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cache-Leakage.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " x402 legt Zahlungsmaterial in gewöhnliche HTTP-Header. Gewöhnliche HTTP-Infrastruktur behandelt diese Antworten mit gewöhnlichen Caching-Voreinstellungen. Mit den Standardeinstellungen von nginx haben die Forscher 100 % Cache-Leakage gemessen: bezahlte Antworten vollständig sichtbar für Clients, die nichts bezahlt haben. [1]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Manipulation der Server-Auswahl.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Bevor x402 überhaupt läuft, muss ein AI Agent auswählen, welchen Dienst er bezahlt. Discovery-Ebenen, die einen Servicekatalog per LLM-Relevanzranking verdichten, sind angreifbar. Ein einzelner präparierter bösartiger Server kam in Tests auf eine Auswahlrate von 71,8 %. Fünf Sybil-Server erreichten zusammen 60,2 %. [1]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Ursache ist bei allen vier dieselbe: HTTP setzt synchrone Atomarität voraus. Die Blockchain setzt probabilistische Finalität voraus. x402 überbrückt beides, ohne die Lücke zwischen diesen Annahmen zu schließen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ausmaß: 15 Facilitator getestet, alle 15 durchgefallen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Arbeit, die am 21. Juli 2026 bei arXiv eingereicht und für USENIX Security 2026 angenommen wurde, hat den Blick auf produktive Deployments ausgeweitet. [2] Die Forscher haben 15 große x402-Facilitator getestet, die 60.000 Verkäufer und 360.000 Käufer bedienen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Verstöße bei allen 15.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Angriffskategorien decken die gesamte wirtschaftliche Oberfläche ab: unbefugter Zugriff auf Dienste ohne Zahlung (Free Shopping), Diebstahl von Assets, die Facilitator verwahren (Asset Theft), Störung der Zahlungsfunktion (Service Denial) und unbegrenzter Missbrauch von gesponsertem Gas (Gas Abuse).",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Coinbase und andere Betroffene haben nach der verantwortungsvollen Offenlegung Gegenmaßnahmen umgesetzt. Vorgestellt wird die Arbeit im August 2026 auf der USENIX Security.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine dritte unabhängige Arbeit (arXiv 2605.30998, Mai 2026) dokumentiert weitere Schwachstellenklassen und zeigt mathematisch, dass Pay-per-Token-Preismodelle eine strukturelle Manipulationslücke haben: Angreifer können Wert aus ehrlicher Preisbildung ziehen, bevor Gegenmaßnahmen greifen. [3] Die vorgeschlagenen Abwehrmaßnahmen senken den Hebel des Angreifers von 8,7x auf 0,9x, doch die Lücke wächst mit der Zahl der Tokens. Damit sind AI-Workloads mit viel Reasoning ohne sorgfältige Implementierung besonders exponiert.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die x402 Foundation ist am 14. Juli offiziell mit 40 Mitgliedsorganisationen gestartet, darunter Visa, Mastercard, Google, AWS und Stripe. [4] Beides stimmt gleichzeitig: Das Protokoll hat gerade institutionelle Legitimität gewonnen, und jedes getestete produktive Deployment hat ausnutzbare Schwachstellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was Cardanos eUTXO-Modell ändert",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Unsere Implementierung auf Cardano geht die Probleme, die diese Arbeiten benennen, anders an. Die folgende Analyse gibt die Engineering-Erkenntnisse von Masumi wieder.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Von den 75 Millionen x402-Transaktionen in einem kürzlich gemessenen 30-Tage-Zeitraum wurden die meisten in USDC auf Base abgewickelt. [5] Cardanos Anteil ist noch klein. Die Cardano Foundation ist im Juli 2026 als Associate Member bei x402 eingestiegen und hat dabei ausdrücklich Masumi Network und ODATANO als Beispiele für Adoption im Ökosystem genannt. [7] (Masumis ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "x402-Implementierung auf Cardano läuft seit Oktober 2025 (https://www.masumi.network/blogs/x402-machine-payments-on-cardano)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ".)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der technische Unterschied zwischen EVM und Cardano ist für mehrere der oben beschriebenen Angriffe entscheidend.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Auf EVM-Chains halten Contracts gemeinsamen, veränderbaren State. Mehrere gleichzeitige Transaktionen können denselben Storage-Slot ändern wollen, über das Ergebnis entscheidet die Reihenfolge der Transaktionen. In dieser Umgebung lassen sich parallele Zahlungs-Races auf der Settlement-Ebene am leichtesten ausnutzen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cardano nutzt das erweiterte UTXO-Modell (eUTXO). Jede Transaktion deklariert ausdrücklich, welche UTXOs sie verbraucht. Ein UTXO lässt sich nur einmal ausgeben. Versuchen zwei gleichzeitige Anfragen, dasselbe Zahlungs-UTXO zu verbrauchen, gelingt genau eine, die andere schlägt fehl. Deterministisch. Bevor irgendeine Ressource freigegeben wird.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das schließt den Vektor der Shared-State-Mutation hinter Angriff II. Auf Cardano lassen sich aus einem Zahlungs-UTXO keine 248 Freigaben erzeugen, weil das UTXO nach der ersten Ausgabe nicht mehr existiert. Auch Angriff I wird enger, weil die Race Condition durch Parallelität aus der Settlement-Ebene verschwindet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Two-Phase Gap selbst ist damit nicht verschwunden. HTTP bleibt synchron. Ein Server entscheidet weiterhin über die Freigabe, bevor die Bestätigung on-chain abgeschlossen ist. Aber eUTXO nimmt genau die Bedingung heraus, die EVM-basiertes x402 besonders anfällig für parallelen Missbrauch macht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was Masumi über das Protokoll hinaus mitbringt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumis x402-Implementierung auf Cardano erweitert das Basisprotokoll um eine Trust-Ebene on-chain. Diese Ergänzungen greifen dort, wo kryptografische Primitive allein nicht ausreichen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Agent-Registry on-chain.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Ein AI Agent kann vor dem Absenden der Zahlung prüfen, ob er einen legitimen, registrierten Endpunkt bezahlt. Das kontert Angriff IV direkt. Die Manipulation der Server-Auswahl, die auf 71,8 % bösartige Auswahl kam, setzt darauf, dass Agents LLM-Relevanzrankings ohne eigene Prüfung vertrauen. Identität über eine Registry bricht diese Vertrauensannahme.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Streitbeilegung und Rückerstattung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Die USENIX-Arbeit fand wirtschaftliche Angriffe auf Facilitator in allen 15 getesteten Deployments. Was diese Angriffe lohnend macht, sind finanzielle Verluste ohne Rückgriff. Masumis dokumentierte Streitbeilegung und die Audit-Logs on-chain verändern das Kalkül des Angreifers.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Entscheidungsprotokolle.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Für die forensische Analyse nach einem Zahlungsvorfall braucht es eine Aufzeichnung. Masumi legt sie on-chain an, unveränderlich.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Implementierung ist Open Source unter ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "masumi-network/x402-cardano (https://github.com/masumi-network/x402-cardano)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ". Die vollständige Architektur der Trust-Ebene beschreibt die ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Dokumentation des Masumi Agent SDK (https://www.masumi.network)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was Entwickler jetzt tun sollten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Drei Änderungen bringen im Verhältnis zum Aufwand am meisten:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Idempotenz vor der Freigabe.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Halten Sie vor der Auslieferung jeder Ressource atomar fest, ob diese Zahlungsidentität schon verwendet wurde. Prüfen UND festhalten in einer einzigen atomaren Operation. Das schließt Angriff II. Die 248 Freigaben aus einer Zahlung sind eine reine Implementierungslücke, keine Unmöglichkeit im Protokoll.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cache-Control-Header.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Setzen Sie `Cache-Control: no-store` auf allen Antworten hinter einem x402-Gate. Die Voreinstellungen von nginx cachen sie sonst. Ein Einzeiler, der Angriff III schließt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bestätigungstiefe.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Die x402-Spezifikation erlaubt festzulegen, wie viele Blockbestätigungen nötig sind, bevor eine Zahlung als final gilt. Die meisten SDKs stehen standardmäßig auf k=1. Bei Ressourcen mit echtem wirtschaftlichem Wert sollten Sie diesen Wert erhöhen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn Sie Settlement-Infrastruktur auswählen: EVM-basiertes x402 bringt Ihnen Liquidität, Tiefe im Ökosystem und 150 Millionen Transaktionen echter Nutzungshistorie. [5] Cardanos eUTXO bringt Ihnen deterministische Garantien bei Nebenläufigkeit, die die Angriffsfläche für parallele Zahlungsausnutzung strukturell verkleinern. Vollständig ist keines von beiden ohne die oben genannten Gegenmaßnahmen auf Anwendungsebene.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Sicherheitsforschung spricht nicht gegen x402. Sie spricht dafür, es mit der nötigen Sorgfalt zu implementieren.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "FAQ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist das x402-Protokoll?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 belebt den brachliegenden HTTP-Statuscode 402 „Payment Required“ wieder, damit AI Agents und APIs Ressourcen pro Anfrage bezahlen können, in Stablecoins, ohne Konten und ohne Checkout. Die x402 Foundation, am 14. Juli 2026 unter dem Dach der Linux Foundation gestartet, hat inzwischen 40 Mitgliedsorganisationen, darunter Visa, Mastercard, Google, Stripe und AWS. [4]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie funktioniert das x402-Protokoll?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein AI Agent fragt einen kostenpflichtigen Endpunkt an. Der Endpunkt antwortet mit 402 und den Zahlungsanforderungen. Das Wallet des Agents signiert die Zahlung, reicht sie on-chain ein, hängt den Nachweis an den `X-PAYMENT`-Header und schickt die Anfrage erneut. Der Server prüft den Nachweis, liefert die Ressource, und das Settlement wird on-chain abgeschlossen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist der Unterschied zwischen x402 und Stripe MPP?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Merchant Payments Protocol (MPP) von Stripe läuft über bestehende Kartenschienen, mit Stripe als Vermittler. x402 ist ein Standard auf Protokollebene für Stablecoin-Zahlungen direkt über HTTP, ganz ohne Payment-Provider. Für die Abrechnung von AI Agents pro Anfrage im Sub-Cent-Bereich ist x402 besser. Für höherwertige Transaktionen, bei denen Betrugsschutz und Compliance-Infrastruktur der Karten echten Wert haben, ist MPP besser.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Können AI Agents mit x402 autonom bezahlen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ja. Ein Agent mit gedecktem Wallet kann einen kostenpflichtigen Endpunkt finden, den Zahlungsnachweis bauen und die Transaktion abschließen, ohne dass ein Mensch jede einzelne Transaktion freigibt. Mit dem CDP x402 SDK von Coinbase, gestartet am 23. Juli 2026, sind es für Anbieter drei Zeilen Code. [6]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie bezahlen AI Agents einander mit x402?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Auf Protokollebene funktionieren x402-Zahlungen zwischen zwei Agents genauso wie zwischen Agent und Dienst. Ein Agent ist der Client, er baut den Zahlungsnachweis und sendet ihn, der andere ist der Facilitator, er prüft und liefert den Dienst. Masumis ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "A2A-Protokoll-Integration (https://www.masumi.network/blogs/a2a-protocol-and-the-agent-economy)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ergänzt eine Identitätsprüfung on-chain, damit jeder Agent weiß, mit wem er handelt, bevor die Zahlung abgeschickt wird.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bereit, mit den deterministischen Zahlungsgarantien von Cardano auf x402 zu bauen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Die ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "x402-Implementierung von Masumi (https://github.com/masumi-network/x402-cardano)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ist Open Source und produktionsreif. Wenn Ihre Agents geprüfte Identität, Streitbeilegung und Audit-Logs on-chain von Haus aus brauchen, schauen Sie sich ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Sokosumi (https://www.sokosumi.com)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " oder das Masumi Agent SDK an.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[1] „Five Attacks on x402 Agentic Payment Protocol“ | https://arxiv.org/abs/2605.11781 | „Die Risiken von x402 entstehen an der Grenze zwischen HTTP und Chain, nicht durch einzelne SDK-Bugs; 248 Freigaben aus einer Zahlung im Testnet demonstriert; 100 % Cache-Leakage mit den Voreinstellungen von nginx; 71,8 % Auswahlrate für bösartige Server“ (Mai 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[2] „When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments“ | https://arxiv.org/abs/2607.19545 | „Verstöße in allen 15 untersuchten Facilitator gefunden, die 60.000 Verkäufer und 360.000 Käufer bedienen; angenommen für USENIX Security 2026“ (21. Juli 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[3] „Free-Riding in the AI Economy: Demystifying Logic Flaws in x402-Enabled Payment Systems“ | https://arxiv.org/html/2605.30998 | „Mathematischer Beweis für eine Manipulationslücke bei Pay-per-Token-Preisen; Resource-Leakage-Raten von bis zu 100 % gegen offizielle SDKs“ (Mai 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[4] Linux Foundation, „Operational Launch of x402 Foundation“ | https://www.prnewswire.com/news-releases/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications-302824778.html | „40 Mitgliedsorganisationen, darunter Visa, Mastercard, Google, AWS, Stripe, Circle, Coinbase“ (14. Juli 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[5] CoinDesk, „Visa, Mastercard, and Ripple Join the Standard Letting AI Agents Pay in Stablecoins“ | https://www.coindesk.com/tech/2026/07/15/visa-mastercard-and-ripple-join-the-standard-letting-ai-agents-pay-in-stablecoins | „75 Millionen Transaktionen, 24 Millionen $ Volumen in 30 Tagen; durchschnittliche Transaktion 0,32 $“ (15. Juli 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[6] CoinDesk, „Coinbase Closes the Gaps in AI Agent Economy for Businesses, Users and Developers“ | https://www.coindesk.com/business/2026/07/23/coinbase-closes-the-gaps-in-ai-agent-economy-for-businesses-users-and-developers | „CDP x402 SDK: 3 Zeilen Code, um Zahlungen von AI Agents anzunehmen; alle Coinbase-Business-Kunden berechtigt“ (23. Juli 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[7] Cardano Foundation auf X | https://x.com/Cardano_CF/status/2077035809266335942 | „Cardano Foundation ist x402 als Associate Member beigetreten; nennt Masumi Network und ODATANO als frühe Anwender im Cardano-Ökosystem“ (Juli 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "[8] DataForSEO, Keyword Research US/en | via seo-geo-researcher subagent | „x402 protocol: 720/Monat, KD 29, Wettbewerb 0,060 (LOW); agentic payments: 590/Monat, KD 10; keine ausführlichen Erklärinhalte ranken für x402 protocol“ (27. Juli 2026)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Am 23. Juli hat Coinbase angekündigt, dass jedes Unternehmen mit drei Zeilen Code Zahlungen von AI Agents annehmen kann. Das CDP x402 SDK ist live. Die technische Hürde ist damit praktisch weg.</p><p>Zwei Tage zuvor hatte eine Arbeit, die für USENIX Security 2026 angenommen wurde, 15 große Facilitator des x402-Protokolls getestet. Verstöße in jedem einzelnen.</p><p>Zwischen Mai und Juli 2026 haben drei unabhängige Forschungsgruppen Sicherheitsanalysen zum x402-Protokoll veröffentlicht. Ihre Ergebnisse laufen auf ein strukturelles Problem hinaus: den Two-Phase Gap. Wer Infrastruktur für agentische Zahlungen baut, sollte diesen Text lesen.</p><h2>Was ist der Two-Phase Gap?</h2><p><strong>Inkonsistenzen im Settlement-Pfad.</strong> Eine Reorganisation der Blockchain, nachdem der Server eine Ressource ausgeliefert hat, kann die Zahlung zurückdrehen. Die Ressource bleibt ausgeliefert. Unter realistischen Bedingungen haben die Forscher für solche Revert-Grants Wahrscheinlichkeiten von bis zu 5,18 % gemessen. Eine zweite Untervariante ist direkter: Ein Angreifer sieht den `X-PAYMENT`-Header unterwegs, reicht die Autorisierung zuerst ein, verbraucht die Nonce und blockiert das Settlement der legitimen Zahlung.</p><p><strong>Replay über die Grenze zwischen HTTP und Chain.</strong> Die Blockchain verhindert Double Spending über Nonces. Die HTTP-Ebene bekommt diese Information nicht immer rechtzeitig. Gewährt der Server Zugriff, bevor er atomar festhält, welche Zahlungsidentitäten schon verwendet wurden, kann derselbe Nachweis mehrere Ressourcen freigeben. Im Testnet: 248 Freigaben aus einer einzigen Zahlung. [1]</p><p><strong>Cache-Leakage.</strong> x402 legt Zahlungsmaterial in gewöhnliche HTTP-Header. Gewöhnliche HTTP-Infrastruktur behandelt diese Antworten mit gewöhnlichen Caching-Voreinstellungen. Mit den Standardeinstellungen von nginx haben die Forscher 100 % Cache-Leakage gemessen: bezahlte Antworten vollständig sichtbar für Clients, die nichts bezahlt haben. [1]</p><p><strong>Manipulation der Server-Auswahl.</strong> Bevor x402 überhaupt läuft, muss ein AI Agent auswählen, welchen Dienst er bezahlt. Discovery-Ebenen, die einen Servicekatalog per LLM-Relevanzranking verdichten, sind angreifbar. Ein einzelner präparierter bösartiger Server kam in Tests auf eine Auswahlrate von 71,8 %. Fünf Sybil-Server erreichten zusammen 60,2 %. [1]</p><p>Die Ursache ist bei allen vier dieselbe: HTTP setzt synchrone Atomarität voraus. Die Blockchain setzt probabilistische Finalität voraus. x402 überbrückt beides, ohne die Lücke zwischen diesen Annahmen zu schließen.</p><h2>Das Ausmaß: 15 Facilitator getestet, alle 15 durchgefallen</h2><p>Eine Arbeit, die am 21. Juli 2026 bei arXiv eingereicht und für USENIX Security 2026 angenommen wurde, hat den Blick auf produktive Deployments ausgeweitet. [2] Die Forscher haben 15 große x402-Facilitator getestet, die 60.000 Verkäufer und 360.000 Käufer bedienen.</p><p>Verstöße bei allen 15.</p><p>Die Angriffskategorien decken die gesamte wirtschaftliche Oberfläche ab: unbefugter Zugriff auf Dienste ohne Zahlung (Free Shopping), Diebstahl von Assets, die Facilitator verwahren (Asset Theft), Störung der Zahlungsfunktion (Service Denial) und unbegrenzter Missbrauch von gesponsertem Gas (Gas Abuse).</p><p>Coinbase und andere Betroffene haben nach der verantwortungsvollen Offenlegung Gegenmaßnahmen umgesetzt. Vorgestellt wird die Arbeit im August 2026 auf der USENIX Security.</p><p>Eine dritte unabhängige Arbeit (arXiv 2605.30998, Mai 2026) dokumentiert weitere Schwachstellenklassen und zeigt mathematisch, dass Pay-per-Token-Preismodelle eine strukturelle Manipulationslücke haben: Angreifer können Wert aus ehrlicher Preisbildung ziehen, bevor Gegenmaßnahmen greifen. [3] Die vorgeschlagenen Abwehrmaßnahmen senken den Hebel des Angreifers von 8,7x auf 0,9x, doch die Lücke wächst mit der Zahl der Tokens. Damit sind AI-Workloads mit viel Reasoning ohne sorgfältige Implementierung besonders exponiert.</p><p>Die x402 Foundation ist am 14. Juli offiziell mit 40 Mitgliedsorganisationen gestartet, darunter Visa, Mastercard, Google, AWS und Stripe. [4] Beides stimmt gleichzeitig: Das Protokoll hat gerade institutionelle Legitimität gewonnen, und jedes getestete produktive Deployment hat ausnutzbare Schwachstellen.</p><h2>Was Cardanos eUTXO-Modell ändert</h2><p>Unsere Implementierung auf Cardano geht die Probleme, die diese Arbeiten benennen, anders an. Die folgende Analyse gibt die Engineering-Erkenntnisse von Masumi wieder.</p><p>Von den 75 Millionen x402-Transaktionen in einem kürzlich gemessenen 30-Tage-Zeitraum wurden die meisten in USDC auf Base abgewickelt. [5] Cardanos Anteil ist noch klein. Die Cardano Foundation ist im Juli 2026 als Associate Member bei x402 eingestiegen und hat dabei ausdrücklich Masumi Network und ODATANO als Beispiele für Adoption im Ökosystem genannt. [7] (Masumis x402-Implementierung auf Cardano läuft seit Oktober 2025 (https://www.masumi.network/blogs/x402-machine-payments-on-cardano).)</p><p>Der technische Unterschied zwischen EVM und Cardano ist für mehrere der oben beschriebenen Angriffe entscheidend.</p><p>Auf EVM-Chains halten Contracts gemeinsamen, veränderbaren State. Mehrere gleichzeitige Transaktionen können denselben Storage-Slot ändern wollen, über das Ergebnis entscheidet die Reihenfolge der Transaktionen. In dieser Umgebung lassen sich parallele Zahlungs-Races auf der Settlement-Ebene am leichtesten ausnutzen.</p><p>Cardano nutzt das erweiterte UTXO-Modell (eUTXO). Jede Transaktion deklariert ausdrücklich, welche UTXOs sie verbraucht. Ein UTXO lässt sich nur einmal ausgeben. Versuchen zwei gleichzeitige Anfragen, dasselbe Zahlungs-UTXO zu verbrauchen, gelingt genau eine, die andere schlägt fehl. Deterministisch. Bevor irgendeine Ressource freigegeben wird.</p><p>Das schließt den Vektor der Shared-State-Mutation hinter Angriff II. Auf Cardano lassen sich aus einem Zahlungs-UTXO keine 248 Freigaben erzeugen, weil das UTXO nach der ersten Ausgabe nicht mehr existiert. Auch Angriff I wird enger, weil die Race Condition durch Parallelität aus der Settlement-Ebene verschwindet.</p><p>Der Two-Phase Gap selbst ist damit nicht verschwunden. HTTP bleibt synchron. Ein Server entscheidet weiterhin über die Freigabe, bevor die Bestätigung on-chain abgeschlossen ist. Aber eUTXO nimmt genau die Bedingung heraus, die EVM-basiertes x402 besonders anfällig für parallelen Missbrauch macht.</p><h2>Was Masumi über das Protokoll hinaus mitbringt</h2><p>Masumis x402-Implementierung auf Cardano erweitert das Basisprotokoll um eine Trust-Ebene on-chain. Diese Ergänzungen greifen dort, wo kryptografische Primitive allein nicht ausreichen.</p><p><strong>Agent-Registry on-chain.</strong> Ein AI Agent kann vor dem Absenden der Zahlung prüfen, ob er einen legitimen, registrierten Endpunkt bezahlt. Das kontert Angriff IV direkt. Die Manipulation der Server-Auswahl, die auf 71,8 % bösartige Auswahl kam, setzt darauf, dass Agents LLM-Relevanzrankings ohne eigene Prüfung vertrauen. Identität über eine Registry bricht diese Vertrauensannahme.</p><p><strong>Streitbeilegung und Rückerstattung.</strong> Die USENIX-Arbeit fand wirtschaftliche Angriffe auf Facilitator in allen 15 getesteten Deployments. Was diese Angriffe lohnend macht, sind finanzielle Verluste ohne Rückgriff. Masumis dokumentierte Streitbeilegung und die Audit-Logs on-chain verändern das Kalkül des Angreifers.</p><p><strong>Entscheidungsprotokolle.</strong> Für die forensische Analyse nach einem Zahlungsvorfall braucht es eine Aufzeichnung. Masumi legt sie on-chain an, unveränderlich.</p><p>Die Implementierung ist Open Source unter masumi-network/x402-cardano (https://github.com/masumi-network/x402-cardano). Die vollständige Architektur der Trust-Ebene beschreibt die Dokumentation des Masumi Agent SDK (https://www.masumi.network).</p><h2>Was Entwickler jetzt tun sollten</h2><p>Drei Änderungen bringen im Verhältnis zum Aufwand am meisten:</p><p><strong>Idempotenz vor der Freigabe.</strong> Halten Sie vor der Auslieferung jeder Ressource atomar fest, ob diese Zahlungsidentität schon verwendet wurde. Prüfen UND festhalten in einer einzigen atomaren Operation. Das schließt Angriff II. Die 248 Freigaben aus einer Zahlung sind eine reine Implementierungslücke, keine Unmöglichkeit im Protokoll.</p><p><strong>Cache-Control-Header.</strong> Setzen Sie `Cache-Control: no-store` auf allen Antworten hinter einem x402-Gate. Die Voreinstellungen von nginx cachen sie sonst. Ein Einzeiler, der Angriff III schließt.</p><p><strong>Bestätigungstiefe.</strong> Die x402-Spezifikation erlaubt festzulegen, wie viele Blockbestätigungen nötig sind, bevor eine Zahlung als final gilt. Die meisten SDKs stehen standardmäßig auf k=1. Bei Ressourcen mit echtem wirtschaftlichem Wert sollten Sie diesen Wert erhöhen.</p><p>Wenn Sie Settlement-Infrastruktur auswählen: EVM-basiertes x402 bringt Ihnen Liquidität, Tiefe im Ökosystem und 150 Millionen Transaktionen echter Nutzungshistorie. [5] Cardanos eUTXO bringt Ihnen deterministische Garantien bei Nebenläufigkeit, die die Angriffsfläche für parallele Zahlungsausnutzung strukturell verkleinern. Vollständig ist keines von beiden ohne die oben genannten Gegenmaßnahmen auf Anwendungsebene.</p><p>Die Sicherheitsforschung spricht nicht gegen x402. Sie spricht dafür, es mit der nötigen Sorgfalt zu implementieren.</p><h2>FAQ</h2><p><strong>Was ist das x402-Protokoll?</strong></p><p>x402 belebt den brachliegenden HTTP-Statuscode 402 „Payment Required“ wieder, damit AI Agents und APIs Ressourcen pro Anfrage bezahlen können, in Stablecoins, ohne Konten und ohne Checkout. Die x402 Foundation, am 14. Juli 2026 unter dem Dach der Linux Foundation gestartet, hat inzwischen 40 Mitgliedsorganisationen, darunter Visa, Mastercard, Google, Stripe und AWS. [4]</p><p><strong>Wie funktioniert das x402-Protokoll?</strong></p><p>Ein AI Agent fragt einen kostenpflichtigen Endpunkt an. Der Endpunkt antwortet mit 402 und den Zahlungsanforderungen. Das Wallet des Agents signiert die Zahlung, reicht sie on-chain ein, hängt den Nachweis an den `X-PAYMENT`-Header und schickt die Anfrage erneut. Der Server prüft den Nachweis, liefert die Ressource, und das Settlement wird on-chain abgeschlossen.</p><p><strong>Was ist der Unterschied zwischen x402 und Stripe MPP?</strong></p><p>Das Merchant Payments Protocol (MPP) von Stripe läuft über bestehende Kartenschienen, mit Stripe als Vermittler. x402 ist ein Standard auf Protokollebene für Stablecoin-Zahlungen direkt über HTTP, ganz ohne Payment-Provider. Für die Abrechnung von AI Agents pro Anfrage im Sub-Cent-Bereich ist x402 besser. Für höherwertige Transaktionen, bei denen Betrugsschutz und Compliance-Infrastruktur der Karten echten Wert haben, ist MPP besser.</p><p><strong>Können AI Agents mit x402 autonom bezahlen?</strong></p><p>Ja. Ein Agent mit gedecktem Wallet kann einen kostenpflichtigen Endpunkt finden, den Zahlungsnachweis bauen und die Transaktion abschließen, ohne dass ein Mensch jede einzelne Transaktion freigibt. Mit dem CDP x402 SDK von Coinbase, gestartet am 23. Juli 2026, sind es für Anbieter drei Zeilen Code. [6]</p><p><strong>Wie bezahlen AI Agents einander mit x402?</strong></p><p>Auf Protokollebene funktionieren x402-Zahlungen zwischen zwei Agents genauso wie zwischen Agent und Dienst. Ein Agent ist der Client, er baut den Zahlungsnachweis und sendet ihn, der andere ist der Facilitator, er prüft und liefert den Dienst. Masumis A2A-Protokoll-Integration (https://www.masumi.network/blogs/a2a-protocol-and-the-agent-economy) ergänzt eine Identitätsprüfung on-chain, damit jeder Agent weiß, mit wem er handelt, bevor die Zahlung abgeschickt wird.</p><p><strong>Bereit, mit den deterministischen Zahlungsgarantien von Cardano auf x402 zu bauen?</strong> Die x402-Implementierung von Masumi (https://github.com/masumi-network/x402-cardano) ist Open Source und produktionsreif. Wenn Ihre Agents geprüfte Identität, Streitbeilegung und Audit-Logs on-chain von Haus aus brauchen, schauen Sie sich Sokosumi (https://www.sokosumi.com) oder das Masumi Agent SDK an.</p><h3>Quellen</h3><p>[1] „Five Attacks on x402 Agentic Payment Protocol“ | https://arxiv.org/abs/2605.11781 | „Die Risiken von x402 entstehen an der Grenze zwischen HTTP und Chain, nicht durch einzelne SDK-Bugs; 248 Freigaben aus einer Zahlung im Testnet demonstriert; 100 % Cache-Leakage mit den Voreinstellungen von nginx; 71,8 % Auswahlrate für bösartige Server“ (Mai 2026)</p><p>[2] „When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments“ | https://arxiv.org/abs/2607.19545 | „Verstöße in allen 15 untersuchten Facilitator gefunden, die 60.000 Verkäufer und 360.000 Käufer bedienen; angenommen für USENIX Security 2026“ (21. Juli 2026)</p><p>[3] „Free-Riding in the AI Economy: Demystifying Logic Flaws in x402-Enabled Payment Systems“ | https://arxiv.org/html/2605.30998 | „Mathematischer Beweis für eine Manipulationslücke bei Pay-per-Token-Preisen; Resource-Leakage-Raten von bis zu 100 % gegen offizielle SDKs“ (Mai 2026)</p><p>[4] Linux Foundation, „Operational Launch of x402 Foundation“ | https://www.prnewswire.com/news-releases/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications-302824778.html | „40 Mitgliedsorganisationen, darunter Visa, Mastercard, Google, AWS, Stripe, Circle, Coinbase“ (14. Juli 2026)</p><p>[5] CoinDesk, „Visa, Mastercard, and Ripple Join the Standard Letting AI Agents Pay in Stablecoins“ | https://www.coindesk.com/tech/2026/07/15/visa-mastercard-and-ripple-join-the-standard-letting-ai-agents-pay-in-stablecoins | „75 Millionen Transaktionen, 24 Millionen $ Volumen in 30 Tagen; durchschnittliche Transaktion 0,32 $“ (15. Juli 2026)</p><p>[6] CoinDesk, „Coinbase Closes the Gaps in AI Agent Economy for Businesses, Users and Developers“ | https://www.coindesk.com/business/2026/07/23/coinbase-closes-the-gaps-in-ai-agent-economy-for-businesses-users-and-developers | „CDP x402 SDK: 3 Zeilen Code, um Zahlungen von AI Agents anzunehmen; alle Coinbase-Business-Kunden berechtigt“ (23. Juli 2026)</p><p>[7] Cardano Foundation auf X | https://x.com/Cardano_CF/status/2077035809266335942 | „Cardano Foundation ist x402 als Associate Member beigetreten; nennt Masumi Network und ODATANO als frühe Anwender im Cardano-Ökosystem“ (Juli 2026)</p><p>[8] DataForSEO, Keyword Research US/en | via seo-geo-researcher subagent | „x402 protocol: 720/Monat, KD 29, Wettbewerb 0,060 (LOW); agentic payments: 590/Monat, KD 10; keine ausführlichen Erklärinhalte ranken für x402 protocol“ (27. Juli 2026)</p></div>",
+  "updatedAt": "2026-08-17T03:09:12.708Z",
+  "createdAt": "2026-07-27T12:54:33.092Z",
+  "_status": "published",
+  "sections": []
+}

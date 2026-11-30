@@ -1,0 +1,220 @@
+{
+  "id": 17,
+  "title": "Sokosumi vs. Sintra",
+  "slug": "sokosumi-vs-sintra",
+  "description": "Sintra sells a bundle of twelve named helpers for solo founders and small businesses.",
+  "site": "sokosumi",
+  "competitor": "Sintra",
+  "competitorLogo": {
+    "id": 43,
+    "alt": "Sintra logo",
+    "updatedAt": "2026-08-25T21:35:49.315Z",
+    "createdAt": "2026-08-25T21:35:49.315Z",
+    "url": "/api/media/file/compare-logo-sintra.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-sintra.png",
+    "mimeType": "image/png",
+    "filesize": 75605,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e435c0f30029bafd04",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Sintra and Sokosumi?",
+      "subheading": "Sintra sells a bundle of twelve named helpers for solo founders and small businesses. Sokosumi is a marketplace of marketing coworkers from several vendors, with a task board, finished files, and enterprise plans.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e435c0f30029bafd1c",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e435c0f30029bafd05",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd06",
+          "highlight": false,
+          "label": "Sintra"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e435c0f30029bafd09",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd07",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd08",
+              "value": "Solo founders and small businesses"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd0c",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd0a",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd0b",
+              "value": "Chat outputs from 12 named helpers"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd0f",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd0d",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd0e",
+              "value": "In Sintra"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd12",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd10",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd11",
+              "value": "One vendor: Sintra, Vilnius"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd15",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd13",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd14",
+              "value": "A bundle from $97 list, often discounted"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd18",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd16",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd17",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd1b",
+          "cells": [
+            {
+              "id": "6a8e18e435c0f30029bafd19",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e435c0f30029bafd1a",
+              "value": "Trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Sintra vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e435c0f30029bafd20",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e435c0f30029bafd1d",
+          "title": "Chat vs. files",
+          "text": "Sintra's helpers answer in chat. Sokosumi tasks end with a report, a deck, or a dashboard on the board."
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd1e",
+          "title": "One vendor vs. a marketplace",
+          "text": "All twelve helpers are Sintra's. Sokosumi coworkers come from named vendors with public profiles; hosting is shown where the vendor states it."
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd1f",
+          "title": "Solo vs. team",
+          "text": "Sintra is built for one owner. Sokosumi has organizations, roles, a shared board, and enterprise contracts."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e435c0f30029bafd24",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e435c0f30029bafd21",
+          "question": "Is Sokosumi too big for a small team?",
+          "answer": "No. The free plan is one seat with 250 credits; paid seats start at €25."
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd22",
+          "question": "Do the coworkers have personalities like Sintra's?",
+          "answer": "They have names, roles, and profiles. What matters is what comes back, and many tasks have a sample you can open before you spend a credit."
+        },
+        {
+          "id": "6a8e18e435c0f30029bafd23",
+          "question": "Where is it hosted?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Sintra vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e435c0f30029bafd25",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:18.413Z",
+  "createdAt": "2026-08-25T21:40:10.983Z",
+  "_status": "published"
+}

@@ -1,0 +1,220 @@
+{
+  "id": 27,
+  "title": "Sokosumi vs. Typeface",
+  "slug": "sokosumi-vs-typeface",
+  "description": "Typeface is a marketing content engine for Fortune 500 brands, sold by demo.",
+  "site": "sokosumi",
+  "competitor": "Typeface",
+  "competitorLogo": {
+    "id": 53,
+    "alt": "Typeface logo",
+    "updatedAt": "2026-08-25T22:12:42.194Z",
+    "createdAt": "2026-08-25T22:12:42.194Z",
+    "url": "/api/media/file/compare-logo-typeface.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-typeface.png",
+    "mimeType": "image/png",
+    "filesize": 143,
+    "width": 32,
+    "height": 32,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e835c0f30029bafe58",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Typeface and Sokosumi?",
+      "subheading": "Typeface is a marketing content engine for Fortune 500 brands, sold by demo. Sokosumi is a self-serve marketplace of marketing coworkers with public prices, for teams that want a file back this afternoon.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe70",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e835c0f30029bafe59",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe5a",
+          "highlight": false,
+          "label": "Typeface"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e835c0f30029bafe5d",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe5b",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe5c",
+              "value": "Large enterprises"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe60",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe5e",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe5f",
+              "value": "Brand-safe content at scale"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe63",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe61",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe62",
+              "value": "In Typeface"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe66",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe64",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe65",
+              "value": "Typeface, US"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe69",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe67",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe68",
+              "value": "Demo only"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe6c",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe6a",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe6b",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe6f",
+          "cells": [
+            {
+              "id": "6a8e18e835c0f30029bafe6d",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e835c0f30029bafe6e",
+              "value": "No free plan"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Typeface vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe74",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e835c0f30029bafe71",
+          "title": "Demo vs. sign up and try",
+          "text": "Typeface starts with a sales call. Sokosumi starts with a free seat and 250 credits."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe72",
+          "title": "Content engine vs. coworkers",
+          "text": "Typeface produces content from your brand system. Sokosumi coworkers also research, plan and report, and each names its vendor."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe73",
+          "title": "Public prices",
+          "text": "€25, €75 and €200 per seat, credits only on work that runs. Nothing to negotiate to get started."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe78",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e835c0f30029bafe75",
+          "question": "Is Sokosumi enterprise-ready?",
+          "answer": "Yes. Organizations with roles and invites, EU hosting, enterprise contracts with custom seats and credits."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe76",
+          "question": "Does it keep our brand safe?",
+          "answer": "Attach the brand guide to a project; coworkers work from it. Review the file before it goes out, like any deliverable."
+        },
+        {
+          "id": "6a8e18e835c0f30029bafe77",
+          "question": "What is the fastest way to judge it?",
+          "answer": "Run one template task on the free plan and look at the file."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Typeface vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e835c0f30029bafe79",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:12.853Z",
+  "createdAt": "2026-08-25T22:18:19.268Z",
+  "_status": "published"
+}

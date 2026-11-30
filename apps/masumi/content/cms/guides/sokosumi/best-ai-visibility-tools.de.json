@@ -1,0 +1,2425 @@
+{
+  "id": 24,
+  "title": "KI-Sichtbarkeits-Tools im Vergleich: Preise und Grenzen",
+  "slug": "best-ai-visibility-tools",
+  "description": "Profound, Peec AI, Otterly, Semrush, Ahrefs und mehr: welche KI-Dienste jedes Tool prüft, Einstiegspreis, deutsche Prompts, Länderabdeckung und Grenzen.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 206,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein Tool für KI-Sichtbarkeit zeigt, wie oft ChatGPT, Perplexity, Gemini, Google AI Overviews und AI Mode, Copilot oder Claude Ihre Marke nennen, welche Quellen sie zitieren und welche Wettbewerber stattdessen auftauchen. Viele Tools fragen dafür in festen Abständen ein definiertes Prompt-Set ab. Andere nutzen zusätzlich große Prompt-Indizes aus Suchdaten. Die Berichte von Google und Microsoft messen etwas anderes: Links auf Ihre Website, keine Markennamen. Eine Prompt-Stichprobe schätzt, wie oft Ihre Marke in den geprüften Antworten vorkommt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieser Vergleich stellt acht kostenpflichtige Tools nebeneinander, auf Basis ihrer eigenen Preisseiten und Dokumentation, Stand September 2026. Dazu kommen die beiden kostenlosen Berichte von Google und Microsoft. Ob Sie die Arbeit GEO-Optimierung (Generative Engine Optimization) oder AEO nennen, ändert an der Messfrage nichts.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Auf einen Blick",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " (KI-Dienste · Einstiegspreis und Abrechnung · deutsche Prompts und DACH-Abdeckung · eine Grenze):",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google Search Console:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AI Overviews, AI Mode · kostenlos · Bericht nach Ländern aufschlüsselbar · zählt angezeigte Links, keine Markennennungen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bing Webmaster Tools:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Copilot, Bing, KI-Angebote von Partnern · kostenlos · Länderabdeckung in der geprüften Quelle nicht angegeben · zählt Zitationen, keine Markennennungen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Profound:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " bis zu neun KI-Dienste im Enterprise-Tarif · kostenloser Test über sieben Tage, danach individuelle Enterprise-Preise · über 30 Sprachen, über 150 Regionen · kein Bezahltarif mit ausgewiesenem Preis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Peec AI:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " drei aus ChatGPT, AI Mode, AI Overviews, Copilot, Gemini, Naver AI · 85 € im Monat, monatliche Abrechnung · laut FAQ keine Aufpreise für Länder und Sprachen · „Multi country“ in der Tarifliste erst ab Advanced",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Otterly.AI:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ChatGPT, AI Overviews, Perplexity, Copilot, weitere gegen Aufpreis · 29 $ im Monat, monatliche Abrechnung · Deutschland, Österreich und Schweiz in der Länderliste · 15 Prompts",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Semrush AI Visibility Toolkit:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " für Prompt-Tracking werden ChatGPT und Google AI Mode genannt · 99 $ im Monat · Deutschland unter 41 Ländern, Oberfläche auf Deutsch verfügbar · 25 getrackte Prompts, kein kostenloser Test",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ahrefs Brand Radar:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, Copilot, Grok, Claude · 199 $ im Monat pro KI-Index, eigene Prompts ab 50 $ im Monat · Index-Fragen vom Standort des jeweiligen Keywords gestellt · eigenes Tracking wird in Checks abgerechnet, nicht in Prompts",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Scrunch:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ChatGPT, Claude, Gemini, Perplexity, AI Mode, AI Overviews, Meta AI · 250 $ im Monat bei jährlicher Zahlung, 300 $ bei monatlicher · Prompts in jeder Sprache und jedem Land · teuerster buchbarer Einstieg in diesem Vergleich",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rankscale:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " neun KI-Dienste · Pro für 99 € im Monat, monatliche Abrechnung (angezeigte Währung schwankte) · über 240 Regionen und Sprachen · enthaltene Credits bei Essentials unklar",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Knowatoa:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " sieben Dienste, kein Copilot · 59 $ im Monat · „alle Sprachen und Märkte“ · Prompt-Kontingent nicht angegeben",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "SEO & GEO Researcher auf Sokosumi:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ChatGPT, AI Overviews · 900 Credits pro Durchlauf · Land und Sprache pro Durchlauf wählbar · eine Momentaufnahme pro Durchlauf, kein laufendes Tracking",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gesichert ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Alle Angaben stammen von den Websites der Anbieter. Preise sind der niedrigste ausgewiesene Einstieg, in der Währung, die uns die Seite angezeigt hat, mit Abrechnungsart, Stand September 2026.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google Search Console und Bing Webmaster Tools (kostenlos).",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Hier sollten Sie anfangen, denn nur diese Daten kommen von den Suchmaschinen selbst. Die Search Console ist ein kostenloser Google-Dienst. Ihr Bericht zur Leistung generativer KI zählt, wie oft Links auf Ihre Website in AI Overviews und AI Mode angezeigt wurden, aufgeschlüsselt nach Seite, Land, Datum und Gerät. Laut Google-Hilfe wurde der Bericht zum 31. August 2026 für alle Websites weltweit eingeführt; bei wenigen Impressionen in diesen Funktionen kann er trotzdem leer bleiben, die Verfügbarkeit unterscheidet sich also je Property. AI Performance in den Bing Webmaster Tools meldet Zitationen in Copilot, Bing und KI-Angeboten von Partnern, mit Grounding Queries und der Kennzahl Citation Share. Grenze: Beide zählen Links auf Ihre Seite, nicht ob ein Modell Ihre Marke nennt, und keiner deckt ChatGPT, Perplexity oder Claude ab. Was die einzelnen Zahlen bedeuten, erklärt unser ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Leitfaden zum KI-Markenmonitoring",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Profound.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Misst Visibility Scores, Share of Voice, die in Antworten über Sie zitierten Websites und die Tonalität, also wie KI Ihre Marke beschreibt. Der Enterprise-Tarif trackt bis zu neun KI-Dienste: ChatGPT, Perplexity, Google AI Mode, Gemini, Microsoft Copilot, DeepSeek, Claude, Google AI Overviews und Exa Search, in über 30 Sprachen und über 150 Regionen. Einen Bezahltarif mit öffentlichem Preis gibt es nicht: Angeboten wird ein kostenloser Test über sieben Tage mit 50 Prompts auf ChatGPT, Gemini und AI Overviews, in einer Sprache und einer Region; die bezahlte Nutzung läuft über individuelle Enterprise-Preise nach einer Demo. Passt zu Marketingabteilungen in Konzernen, die eine betreute Plattform wollen und ein Verkaufsgespräch in Kauf nehmen. Grenze: Einen Preis sehen Sie erst im Gespräch mit dem Vertrieb.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Peec AI.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die Peec AI GmbH sitzt in Berlin. Das Tool misst Sichtbarkeit (wie oft Ihre Marke genannt wird), Ihre Position im Vergleich zu anderen Marken, Tonalität und die Quellen, auf die sich die Modelle stützen. Starter kostet 85 € im Monat bei monatlicher Abrechnung für 50 Prompts, täglich getrackt auf drei Modellen Ihrer Wahl aus ChatGPT, AI Mode, AI Overviews, Microsoft Copilot, Gemini und Naver AI; weitere Modelle gibt es gegen Aufpreis. Pro kostet 205 € für 150 Prompts, Advanced 425 € für 350. Passt zu SEO- und Content-Teams in der DACH-Region, die einen europäischen Anbieter, Preise in Euro und einen Start ohne Vertrieb wollen. Grenze: Laut FAQ kosten weitere Länder und Sprachen nichts extra, weil sich der Preis nach Prompts richtet; in der Tarifliste steht „Multi country“ aber erst ab Advanced. Klären Sie das, bevor Sie Starter für Deutschland, Österreich und die Schweiz buchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Otterly.AI.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die OtterlyAI GmbH ist in Persenbeug in Österreich eingetragen. Das Tool zählt Markennennungen und Zitationen, zeigt Ihren Anteil an den Zitationen im Vergleich zu Wettbewerbern und bietet ein GEO-Audit mit Crawlability-Prüfung und Content-Briefings. Lite kostet 29 $ im Monat bei monatlicher Abrechnung für 15 Prompts auf ChatGPT, Google AI Overviews, Perplexity und Microsoft Copilot; Claude, Google AI Mode und Gemini gibt es gegen Aufpreis. Standard kostet 189 $ für 100 Prompts. Jeder Tarif umfasst über 50 Länder, darunter Deutschland, Österreich und die Schweiz. Passt zu kleinen Teams, die günstig eine erste Baseline wollen. Grenze: Lite reicht nur, wenn Ihr Prompt-Bedarf (siehe Schritt 1 unten) bei höchstens 15 liegt, und drei der sieben KI-Dienste kosten extra.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Semrush AI Visibility Toolkit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostet einzeln 99 $ im Monat, inklusive 25 Prompts für das Prompt-Tracking, oder steckt zusammen mit SEO in den Semrush-One-Tarifen. Es umfasst eine Sichtbarkeitsübersicht, Wettbewerbs- und Prompt-Recherche, Markenperformance mit Tonalität, tägliches Prompt-Tracking und ein Site-Audit für die KI-Suche. Die Wissensdatenbank nennt für das Prompt-Tracking ChatGPT und Google AI Mode; die Preisseite für die gesamte Suite listet „Google Search, ChatGPT, Perplexity, Gemini & more“. Prüfen Sie also, welche KI-Dienste in welchem Bericht stecken. Die Visibility Overview deckt 41 Länder ab, darunter Deutschland, das Prompt-Tracking über 220 Länder und Gebiete, und die Oberfläche gibt es auf Deutsch. Passt zu Teams, die Semrush ohnehin nutzen. Grenze: 25 getrackte Prompts, und laut eigener Dokumentation gibt es für das Toolkit keinen kostenlosen Test.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ahrefs Brand Radar.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Arbeitet in zwei Modi. Der KI-Index stellt Fragen aus der Keyword-Datenbank von Ahrefs („People Also Ask“-Fragen, gestellt vom Standort des jeweiligen Keywords) an Google AI Overviews und AI Mode, ChatGPT, Perplexity, Gemini, Copilot, Grok und Claude und wertet Nennungen und Zitationen für jede beliebige Marke aus, auch für Wettbewerber; ein Index kostet 199 $ im Monat, alle zusammen 699 $. Das eigene Prompt-Tracking fragt Ihre Formulierungen ab und beginnt bei 50 $ im Monat für 2.500 Checks; im 699-$-Paket sind 2.500 solcher Checks enthalten. Passt zu Teams, die erst eine ganze Kategorie vergleichen und danach die eigenen Fragen tracken wollen. Grenze: Das eigene Tracking wird in Checks abgerechnet, nicht in Prompts. Fragen Sie Ahrefs, wie viele Checks ein Prompt über alle KI-Dienste und Durchläufe verbraucht, bevor Sie die Abdeckung schätzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Scrunch.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Trackt Prompts, Themen und Entitäten mit Zitationen, Wettbewerbern und Rankings und zeigt live, welche KI-Bots Ihre Website crawlen. Die Agent Experience Platform liefert KI-Agenten maschinenlesbare Versionen Ihrer Seiten aus. Starter kostet 250 $ im Monat bei jährlicher Abrechnung oder 300 $ bei monatlicher, für 350 Prompts auf ChatGPT, Claude, Gemini, Perplexity, Google AI Mode und AI Overviews sowie Meta AI. Nach eigener Aussage erfasst Scrunch Prompts in jeder Sprache und in jedem Land; Personas lassen sich pro Region anlegen. Passt zu Marken, die Tracking und Anpassungen für KI-Crawler von einem Anbieter wollen. Grenze: Bei beiden Abrechnungsarten ist das der teuerste buchbare Einstieg in diesem Vergleich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rankscale.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die Rankscale GmbH sitzt in Wien. Das Tool zeigt einen KI-Sichtbarkeitswert, Rankings, Tonalität und Zitationen und prüft die KI-Tauglichkeit Ihrer Seiten an über 94 Punkten, über ChatGPT, Perplexity, Google AI Mode, Gemini, DeepSeek, Mistral, Claude, Grok und Copilot, in über 240 Regionen und Sprachen. Abgerechnet wird in Credits, in der Regel 0,25 Credits pro KI-Dienst und Prompt. Auf der von uns im Browser geprüften Preisseite nennt die Pro-Karte 1.200 Credits und 10 Marken-Dashboards für 99 € im Monat bei monatlicher Abrechnung; eine Textfassung derselben Seite zeigte Dollarbeträge, die Währung hängt also womöglich davon ab, von wo Sie die Seite öffnen. Essentials beginnt bei 20 €, die Vergleichstabelle ist bei den enthaltenen Credits aber widersprüchlich; klären Sie das Kontingent vor dem Kauf. Passt zu Agenturen mit mehreren Kundenmarken. Grenze: Wie viele Prompts Sie wirklich bekommen, hängt davon ab, wie viele KI-Dienste Sie einschalten. Rechnen Sie das vor der Tarifwahl durch.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Knowatoa.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Fragt sieben Dienste ab (ChatGPT, AI Overviews, AI Mode, Claude, Gemini, Meta AI und Perplexity) und meldet Sichtbarkeitslücken gegenüber Wettbewerbern, Zitationen und Warnungen zur Tonalität. Starter kostet 59 $ im Monat, Growth 199 $ mit API, MCP und Looker Studio. Laut Anbieter lassen sich alle Sprachen und Märkte tracken. Passt zu kleinen Marketingteams und SaaS-Gründern. Grenze: Die Preistabelle nennt nicht, wie viele Fragen ein Tarif enthält, und Copilot fehlt in der Liste.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der SEO & GEO Researcher auf Sokosumi.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Das ist ein Audit, das Sie bei Bedarf beauftragen, kein laufendes Tracking. Der ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/ai-coworkers/seo-geo-researcher",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " von der Serviceplan Group bekommt eine Domain mit 3 bis 6 Keyword-Stämmen (oder eine Datei mit bis zu 100 URLs), ein Land und eine Sprache. Zurück kommen eine Excel-Arbeitsmappe mit Keyword-Clustern, Content-Lücken gegenüber Wettbewerbern und Chancen sowie ein schriftlicher Bericht, der die Empfehlungen nach Aufwand ordnet. Auf der KI-Seite prüft er ChatGPT und Google AI Overviews: wie oft die Marke in LLM-Antworten genannt wird, welche Quellen am häufigsten zitiert werden, ob Sie in AI Overviews vorkommen, dazu Stichproben live in ChatGPT. Ein Durchlauf kostet 900 Credits, die vor dem Start angezeigt werden. Grenze: Er findet nur Seiten, die bereits für ein passendes Keyword ranken, und liefert pro Durchlauf eine Momentaufnahme. Wenn Sie eine tägliche Verlaufskurve brauchen, nehmen Sie eines der Tools oben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So läuft die Arbeit",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Klären Sie diese Punkte der Reihe nach, bevor Sie Preise vergleichen. Prüfen Sie deutschsprachige Ergebnisse und die benötigten Länder, bevor Sie einen Tarif wählen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Schreiben Sie das Prompt-Set, bevor Sie das erste Tool öffnen, und zählen Sie es dann. Sammeln Sie für jedes Produkt oder jede Leistung die Fragen, die Ihre Käufer einem KI-Assistenten stellen würden, in deren Sprache und mit Schwerpunkt auf Fragen ohne Markennamen („bestes CRM für eine Agentur mit 20 Leuten“); Fragen mit Markennamen liefern meist nur Ihre eigene Website zurück. Dann rechnen Sie: Produkte × Fragen pro Produkt × Sprachen × Länder, falls der Anbieter jede Sprache und jedes Land als eigenen Prompt zählt (laut Peec-FAQ tut Peec das nicht; fragen Sie die anderen). Ein schmales zweites Produkt mit fünf Fragen passt noch in einen kleinen Tarif; ein einziges Produkt mit zehn Fragen, auf Deutsch und Englisch in Deutschland, Österreich und der Schweiz gestellt, ergibt bereits 60. Vergleichen Sie die Summe mit dem Tarif: Otterly Lite 15, Semrush 25, Peec Starter 50, Scrunch Starter 350.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wählen Sie die KI-Dienste, die Ihre Käufer nutzen, und prüfen Sie, ob der Tarif, den Sie tatsächlich buchen würden, sie abdeckt, nicht der Enterprise-Tarif. Knowatoa hat kein Copilot, bei Peec Starter wählen Sie drei Modelle, und Otterly berechnet Claude, AI Mode und Gemini extra.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Klären Sie, was „Deutsch-Support“ für Sie heißt. Gemeint sein können vier Dinge: Prompts auf Deutsch, Deutschland, Österreich oder die Schweiz als Standort der Abfrage, eine deutschsprachige Oberfläche und Kundenservice auf Deutsch. Eine Länderliste belegt nur den zweiten Punkt. In unserer Prüfung gibt es bei Semrush die Oberfläche auf Deutsch, und Ahrefs hat eine deutsche Brand-Radar-Seite; die Websites der übrigen Anbieter sind englisch, und deutschsprachigen Kundenservice haben wir bei keinem Anbieter geprüft. Lassen Sie im Probezeitraum Ihre deutschen Prompts mit gesetztem Standort laufen und prüfen Sie, ob die Antworten zu dem passen, was jemand in München oder Wien sehen würde.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie fest, ob Sie Nennungen oder Zitationen zählen. Eine Nennung ist Ihr Markenname im Antworttext, eine Zitation ein Link auf Ihre Seite als Quelle. Die Berichte von Google und Microsoft zählen nur Links, die meisten Bezahltools beides. Fragen Sie also nach, was hinter dem „Visibility Score“ auf der Startseite steckt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vergleichen Sie den Preis zuletzt, pro Prompt und pro KI-Dienst, und vergleichen Sie gleiche Abrechnungsarten (Scrunch Starter: 250 $ im Monat bei jährlicher, 300 $ bei monatlicher Abrechnung; die meisten anderen Preise hier sind monatlich).",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie sich das messen lässt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sobald ein Tool läuft, berichten Sie Zahlen, die Sie auch jemandem erklären können, der sich nie eingeloggt hat.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nennungsrate: der Anteil Ihrer Prompts, in denen ein KI-Dienst Ihre Marke genannt hat, je KI-Dienst, mit Anzahl der Prompts und Datum.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zitationsrate: der Anteil der Prompts, in denen Ihre Domain als Quelle auftaucht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Welche Wettbewerber in denselben Antworten vorkommen, und wie oft.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Impressionen aus Googles KI-Funktionen und Zitationen in Bing, getrennt geführt und als Plattformdaten gekennzeichnet.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchvolumen auf Ihre Marke und Direct Traffic nur als Nebenindikatoren. Andere Kanäle beeinflussen sie ebenfalls, deshalb belegen sie nicht, dass eine KI-Antwort einen Besuch ausgelöst hat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo Teams hier falsch abbiegen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sichtbarkeitswerte verschiedener Tools vergleichen. Jeder Anbieter berechnet seinen Wert aus eigenen Prompts und eigener Formel; eine 40 im einen Tool ist nicht dasselbe wie eine 40 im anderen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das Prompt-Set jeden Monat ändern. Dann misst die Verlaufskurve Ihre Änderungen und nicht Ihre LLM-Sichtbarkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nach der Enterprise-Featureliste kaufen. Profound nennt seine neun KI-Dienste für den individuellen Tarif; der Test umfasst drei.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Englische Prompts für den deutschen Markt tracken. Ein US-englisches Prompt-Set sagt nichts Belastbares darüber, was jemand sieht, der auf Deutsch fragt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Messen mit Verbessern verwechseln. Tracking zeigt, wo Sie fehlen und wer stattdessen zitiert wird; allein ändert es die Antworten nicht. Manche Produkte enthalten Funktionen zum Handeln (das GEO-Audit und die Content-Briefings von Otterly, die Agent Experience Platform von Scrunch, das Readiness-Audit von Rankscale). Prüfen Sie, ob diese im gebuchten Tarif enthalten sind oder extra kosten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.tryprofound.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Profound: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.tryprofound.com/features/answer-engine-insights",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Profound: Answer Engine Insights",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://peec.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Peec AI: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://docs.peec.ai/intro-to-peec-ai",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Peec AI Docs: Welcome to Peec AI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://peec.ai/legal/imprint",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Peec AI: Impressum",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://otterly.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OtterlyAI: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://otterly.ai/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OtterlyAI: Produktübersicht",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://otterly.ai/imprint",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OtterlyAI: Impressum",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.semrush.com/kb/1493-ai-visibility-toolkit",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Semrush Knowledge Base: AI Visibility Toolkit",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.semrush.com/pricing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Semrush: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://ahrefs.com/brand-radar",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ahrefs: Brand Radar",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 12,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://ahrefs.com/de/brand-radar",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ahrefs: Brand Radar (deutsche Seite)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 13,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://ahrefs.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ahrefs: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 14,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.ahrefs.com/en/articles/11064852-what-is-brand-radar-and-how-to-use-it",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ahrefs Help Center: What is Brand Radar",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 15,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://scrunch.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Scrunch: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 16,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://scrunch.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Scrunch: Produktübersicht",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 17,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://scrunch.com/faqs/does-scrunch-support-international-prompt-tracking-and-multiple-languages",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Scrunch FAQ: internationales Prompt-Tracking und Sprachen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 18,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://rankscale.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Rankscale: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 19,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://rankscale.ai/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Rankscale: Produktübersicht",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 20,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://knowatoa.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Knowatoa: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 21,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://knowatoa.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Knowatoa: Produktübersicht",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 22,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/webmasters/answer/16984139",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Search Console-Hilfe: Bericht zur Leistung generativer KI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 23,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/webmasters/answer/9128668",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Search Console-Hilfe: Über die Search Console",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 24,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Bing: New AI Visibility Insights in Bing Webmaster Tools",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 25,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.bing.com/webmasters/about",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Bing Webmaster Tools: About",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Weiterlesen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI-Markenmonitoring: was Google und Bing auswerten",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer Engine Optimization (AEO): was Google dazu schreibt",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/use-cases/seo-and-ai-visibility",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO und KI-Sichtbarkeit mit KI-Mitarbeitern",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/best-ai-marketing-tools",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Die besten KI-Tools fürs Marketing",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Tools für KI-Sichtbarkeit: häufige Fragen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was macht ein Tool für KI-Sichtbarkeit genau?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Es schätzt, wie oft KI-Assistenten wie ChatGPT, Perplexity, Gemini und Google AI Overviews Ihre Marke nennen, welche Quellen sie zitieren und welche Wettbewerber vorkommen. Viele Tools fragen dafür in festen Abständen ein definiertes Prompt-Set ab, manche nutzen zusätzlich große Prompt-Indizes. Das Ergebnis ist eine Schätzung aus den geprüften Antworten, keine Plattformstatistik.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welches Tool für KI-Sichtbarkeit ist das beste?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das hängt von Ihrem Team ab. Wer in der DACH-Region einen europäischen Anbieter und einen Start ohne Vertriebsgespräch sucht, schaut sich Peec AI (Berlin) oder Otterly.AI (Österreich) an. Wer bereits mit Semrush oder Ahrefs arbeitet, kann deren KI-Module dazubuchen. Bei größeren Vorhaben vergleichen Sie Enterprise-Abdeckung, Exporte und Vertragsbedingungen mit Ihren Anforderungen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Gibt es ein kostenloses Tool für KI-Sichtbarkeit?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Bericht zur Leistung generativer KI in der Google Search Console und AI Performance in den Bing Webmaster Tools kosten nichts. Sie zählen aber Links auf Ihre Seite statt Markennennungen und decken nur die Flächen von Google und Microsoft ab. Profound und Rankscale (Pro) bieten kostenlose Tests über sieben Tage, für das Semrush-Toolkit gibt es keinen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie komme ich in ChatGPT-Antworten vor?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Tracking allein sorgt nicht dafür, dass ChatGPT Sie nennt; es zeigt, ob das passiert. Nutzen Sie ein Tool, um die Prompts zu finden, bei denen Sie fehlen, und die Quellen, die stattdessen zitiert werden, und arbeiten Sie dann an genau diesen Seiten und Quellen. Was Google zu seinen eigenen KI-Funktionen dokumentiert, steht in unserem ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/guides/answer-engine-optimization",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Leitfaden zur Answer Engine Optimization",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Tools können deutsche Prompts tracken?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bei Prompts und Märkten: Profound unterstützt über 30 Sprachen, Scrunch erfasst nach eigener Aussage Prompts in jeder Sprache, Rankscale nennt über 240 Regionen und Sprachen, Knowatoa alle Sprachen und Märkte, und Otterly und Semrush führen Deutschland als Land. Peec berechnet laut FAQ keine Aufpreise für Länder und Sprachen, nennt „Multi country“ in der Tarifliste aber erst ab Advanced. Eine deutsche Oberfläche konnten wir nur bei Semrush bestätigen, deutschsprachigen Kundenservice bei keinem Anbieter. Testen Sie im Probezeitraum mit Ihren eigenen deutschen Prompts.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ist KI-Sichtbarkeit dasselbe wie GEO-Optimierung?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. GEO-Optimierung (Generative Engine Optimization) ist die Arbeit daran, wie KI-Antworten Sie beschreiben und zitieren. KI-Sichtbarkeit ist die Messung, die zeigt, ob diese Arbeit etwas bewegt hat.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Ein Tool für KI-Sichtbarkeit zeigt, wie oft ChatGPT, Perplexity, Gemini, Google AI Overviews und AI Mode, Copilot oder Claude Ihre Marke nennen, welche Quellen sie zitieren und welche Wettbewerber stattdessen auftauchen. Viele Tools fragen dafür in festen Abständen ein definiertes Prompt-Set ab. Andere nutzen zusätzlich große Prompt-Indizes aus Suchdaten. Die Berichte von Google und Microsoft messen etwas anderes: Links auf Ihre Website, keine Markennamen. Eine Prompt-Stichprobe schätzt, wie oft Ihre Marke in den geprüften Antworten vorkommt.</p><p>Dieser Vergleich stellt acht kostenpflichtige Tools nebeneinander, auf Basis ihrer eigenen Preisseiten und Dokumentation, Stand September 2026. Dazu kommen die beiden kostenlosen Berichte von Google und Microsoft. Ob Sie die Arbeit GEO-Optimierung (Generative Engine Optimization) oder AEO nennen, ändert an der Messfrage nichts.</p><p><strong>Auf einen Blick</strong> (KI-Dienste · Einstiegspreis und Abrechnung · deutsche Prompts und DACH-Abdeckung · eine Grenze):</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Google Search Console:</strong> AI Overviews, AI Mode · kostenlos · Bericht nach Ländern aufschlüsselbar · zählt angezeigte Links, keine Markennennungen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Bing Webmaster Tools:</strong> Copilot, Bing, KI-Angebote von Partnern · kostenlos · Länderabdeckung in der geprüften Quelle nicht angegeben · zählt Zitationen, keine Markennennungen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Profound:</strong> bis zu neun KI-Dienste im Enterprise-Tarif · kostenloser Test über sieben Tage, danach individuelle Enterprise-Preise · über 30 Sprachen, über 150 Regionen · kein Bezahltarif mit ausgewiesenem Preis</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Peec AI:</strong> drei aus ChatGPT, AI Mode, AI Overviews, Copilot, Gemini, Naver AI · 85 € im Monat, monatliche Abrechnung · laut FAQ keine Aufpreise für Länder und Sprachen · „Multi country“ in der Tarifliste erst ab Advanced</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Otterly.AI:</strong> ChatGPT, AI Overviews, Perplexity, Copilot, weitere gegen Aufpreis · 29 $ im Monat, monatliche Abrechnung · Deutschland, Österreich und Schweiz in der Länderliste · 15 Prompts</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Semrush AI Visibility Toolkit:</strong> für Prompt-Tracking werden ChatGPT und Google AI Mode genannt · 99 $ im Monat · Deutschland unter 41 Ländern, Oberfläche auf Deutsch verfügbar · 25 getrackte Prompts, kein kostenloser Test</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Ahrefs Brand Radar:</strong> AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, Copilot, Grok, Claude · 199 $ im Monat pro KI-Index, eigene Prompts ab 50 $ im Monat · Index-Fragen vom Standort des jeweiligen Keywords gestellt · eigenes Tracking wird in Checks abgerechnet, nicht in Prompts</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>Scrunch:</strong> ChatGPT, Claude, Gemini, Perplexity, AI Mode, AI Overviews, Meta AI · 250 $ im Monat bei jährlicher Zahlung, 300 $ bei monatlicher · Prompts in jeder Sprache und jedem Land · teuerster buchbarer Einstieg in diesem Vergleich</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>Rankscale:</strong> neun KI-Dienste · Pro für 99 € im Monat, monatliche Abrechnung (angezeigte Währung schwankte) · über 240 Regionen und Sprachen · enthaltene Credits bei Essentials unklar</li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><strong>Knowatoa:</strong> sieben Dienste, kein Copilot · 59 $ im Monat · „alle Sprachen und Märkte“ · Prompt-Kontingent nicht angegeben</li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><strong>SEO &amp; GEO Researcher auf Sokosumi:</strong> ChatGPT, AI Overviews · 900 Credits pro Durchlauf · Land und Sprache pro Durchlauf wählbar · eine Momentaufnahme pro Durchlauf, kein laufendes Tracking</li></ul><h2>Was gesichert ist</h2><p>Alle Angaben stammen von den Websites der Anbieter. Preise sind der niedrigste ausgewiesene Einstieg, in der Währung, die uns die Seite angezeigt hat, mit Abrechnungsart, Stand September 2026.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Google Search Console und Bing Webmaster Tools (kostenlos).</strong> Hier sollten Sie anfangen, denn nur diese Daten kommen von den Suchmaschinen selbst. Die Search Console ist ein kostenloser Google-Dienst. Ihr Bericht zur Leistung generativer KI zählt, wie oft Links auf Ihre Website in AI Overviews und AI Mode angezeigt wurden, aufgeschlüsselt nach Seite, Land, Datum und Gerät. Laut Google-Hilfe wurde der Bericht zum 31. August 2026 für alle Websites weltweit eingeführt; bei wenigen Impressionen in diesen Funktionen kann er trotzdem leer bleiben, die Verfügbarkeit unterscheidet sich also je Property. AI Performance in den Bing Webmaster Tools meldet Zitationen in Copilot, Bing und KI-Angeboten von Partnern, mit Grounding Queries und der Kennzahl Citation Share. Grenze: Beide zählen Links auf Ihre Seite, nicht ob ein Modell Ihre Marke nennt, und keiner deckt ChatGPT, Perplexity oder Claude ab. Was die einzelnen Zahlen bedeuten, erklärt unser <a href=\"/guides/ai-brand-monitoring\">Leitfaden zum KI-Markenmonitoring</a>.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Profound.</strong> Misst Visibility Scores, Share of Voice, die in Antworten über Sie zitierten Websites und die Tonalität, also wie KI Ihre Marke beschreibt. Der Enterprise-Tarif trackt bis zu neun KI-Dienste: ChatGPT, Perplexity, Google AI Mode, Gemini, Microsoft Copilot, DeepSeek, Claude, Google AI Overviews und Exa Search, in über 30 Sprachen und über 150 Regionen. Einen Bezahltarif mit öffentlichem Preis gibt es nicht: Angeboten wird ein kostenloser Test über sieben Tage mit 50 Prompts auf ChatGPT, Gemini und AI Overviews, in einer Sprache und einer Region; die bezahlte Nutzung läuft über individuelle Enterprise-Preise nach einer Demo. Passt zu Marketingabteilungen in Konzernen, die eine betreute Plattform wollen und ein Verkaufsgespräch in Kauf nehmen. Grenze: Einen Preis sehen Sie erst im Gespräch mit dem Vertrieb.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Peec AI.</strong> Die Peec AI GmbH sitzt in Berlin. Das Tool misst Sichtbarkeit (wie oft Ihre Marke genannt wird), Ihre Position im Vergleich zu anderen Marken, Tonalität und die Quellen, auf die sich die Modelle stützen. Starter kostet 85 € im Monat bei monatlicher Abrechnung für 50 Prompts, täglich getrackt auf drei Modellen Ihrer Wahl aus ChatGPT, AI Mode, AI Overviews, Microsoft Copilot, Gemini und Naver AI; weitere Modelle gibt es gegen Aufpreis. Pro kostet 205 € für 150 Prompts, Advanced 425 € für 350. Passt zu SEO- und Content-Teams in der DACH-Region, die einen europäischen Anbieter, Preise in Euro und einen Start ohne Vertrieb wollen. Grenze: Laut FAQ kosten weitere Länder und Sprachen nichts extra, weil sich der Preis nach Prompts richtet; in der Tarifliste steht „Multi country“ aber erst ab Advanced. Klären Sie das, bevor Sie Starter für Deutschland, Österreich und die Schweiz buchen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Otterly.AI.</strong> Die OtterlyAI GmbH ist in Persenbeug in Österreich eingetragen. Das Tool zählt Markennennungen und Zitationen, zeigt Ihren Anteil an den Zitationen im Vergleich zu Wettbewerbern und bietet ein GEO-Audit mit Crawlability-Prüfung und Content-Briefings. Lite kostet 29 $ im Monat bei monatlicher Abrechnung für 15 Prompts auf ChatGPT, Google AI Overviews, Perplexity und Microsoft Copilot; Claude, Google AI Mode und Gemini gibt es gegen Aufpreis. Standard kostet 189 $ für 100 Prompts. Jeder Tarif umfasst über 50 Länder, darunter Deutschland, Österreich und die Schweiz. Passt zu kleinen Teams, die günstig eine erste Baseline wollen. Grenze: Lite reicht nur, wenn Ihr Prompt-Bedarf (siehe Schritt 1 unten) bei höchstens 15 liegt, und drei der sieben KI-Dienste kosten extra.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Semrush AI Visibility Toolkit.</strong> Kostet einzeln 99 $ im Monat, inklusive 25 Prompts für das Prompt-Tracking, oder steckt zusammen mit SEO in den Semrush-One-Tarifen. Es umfasst eine Sichtbarkeitsübersicht, Wettbewerbs- und Prompt-Recherche, Markenperformance mit Tonalität, tägliches Prompt-Tracking und ein Site-Audit für die KI-Suche. Die Wissensdatenbank nennt für das Prompt-Tracking ChatGPT und Google AI Mode; die Preisseite für die gesamte Suite listet „Google Search, ChatGPT, Perplexity, Gemini &amp; more“. Prüfen Sie also, welche KI-Dienste in welchem Bericht stecken. Die Visibility Overview deckt 41 Länder ab, darunter Deutschland, das Prompt-Tracking über 220 Länder und Gebiete, und die Oberfläche gibt es auf Deutsch. Passt zu Teams, die Semrush ohnehin nutzen. Grenze: 25 getrackte Prompts, und laut eigener Dokumentation gibt es für das Toolkit keinen kostenlosen Test.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Ahrefs Brand Radar.</strong> Arbeitet in zwei Modi. Der KI-Index stellt Fragen aus der Keyword-Datenbank von Ahrefs („People Also Ask“-Fragen, gestellt vom Standort des jeweiligen Keywords) an Google AI Overviews und AI Mode, ChatGPT, Perplexity, Gemini, Copilot, Grok und Claude und wertet Nennungen und Zitationen für jede beliebige Marke aus, auch für Wettbewerber; ein Index kostet 199 $ im Monat, alle zusammen 699 $. Das eigene Prompt-Tracking fragt Ihre Formulierungen ab und beginnt bei 50 $ im Monat für 2.500 Checks; im 699-$-Paket sind 2.500 solcher Checks enthalten. Passt zu Teams, die erst eine ganze Kategorie vergleichen und danach die eigenen Fragen tracken wollen. Grenze: Das eigene Tracking wird in Checks abgerechnet, nicht in Prompts. Fragen Sie Ahrefs, wie viele Checks ein Prompt über alle KI-Dienste und Durchläufe verbraucht, bevor Sie die Abdeckung schätzen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Scrunch.</strong> Trackt Prompts, Themen und Entitäten mit Zitationen, Wettbewerbern und Rankings und zeigt live, welche KI-Bots Ihre Website crawlen. Die Agent Experience Platform liefert KI-Agenten maschinenlesbare Versionen Ihrer Seiten aus. Starter kostet 250 $ im Monat bei jährlicher Abrechnung oder 300 $ bei monatlicher, für 350 Prompts auf ChatGPT, Claude, Gemini, Perplexity, Google AI Mode und AI Overviews sowie Meta AI. Nach eigener Aussage erfasst Scrunch Prompts in jeder Sprache und in jedem Land; Personas lassen sich pro Region anlegen. Passt zu Marken, die Tracking und Anpassungen für KI-Crawler von einem Anbieter wollen. Grenze: Bei beiden Abrechnungsarten ist das der teuerste buchbare Einstieg in diesem Vergleich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>Rankscale.</strong> Die Rankscale GmbH sitzt in Wien. Das Tool zeigt einen KI-Sichtbarkeitswert, Rankings, Tonalität und Zitationen und prüft die KI-Tauglichkeit Ihrer Seiten an über 94 Punkten, über ChatGPT, Perplexity, Google AI Mode, Gemini, DeepSeek, Mistral, Claude, Grok und Copilot, in über 240 Regionen und Sprachen. Abgerechnet wird in Credits, in der Regel 0,25 Credits pro KI-Dienst und Prompt. Auf der von uns im Browser geprüften Preisseite nennt die Pro-Karte 1.200 Credits und 10 Marken-Dashboards für 99 € im Monat bei monatlicher Abrechnung; eine Textfassung derselben Seite zeigte Dollarbeträge, die Währung hängt also womöglich davon ab, von wo Sie die Seite öffnen. Essentials beginnt bei 20 €, die Vergleichstabelle ist bei den enthaltenen Credits aber widersprüchlich; klären Sie das Kontingent vor dem Kauf. Passt zu Agenturen mit mehreren Kundenmarken. Grenze: Wie viele Prompts Sie wirklich bekommen, hängt davon ab, wie viele KI-Dienste Sie einschalten. Rechnen Sie das vor der Tarifwahl durch.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>Knowatoa.</strong> Fragt sieben Dienste ab (ChatGPT, AI Overviews, AI Mode, Claude, Gemini, Meta AI und Perplexity) und meldet Sichtbarkeitslücken gegenüber Wettbewerbern, Zitationen und Warnungen zur Tonalität. Starter kostet 59 $ im Monat, Growth 199 $ mit API, MCP und Looker Studio. Laut Anbieter lassen sich alle Sprachen und Märkte tracken. Passt zu kleinen Marketingteams und SaaS-Gründern. Grenze: Die Preistabelle nennt nicht, wie viele Fragen ein Tarif enthält, und Copilot fehlt in der Liste.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><strong>Der SEO &amp; GEO Researcher auf Sokosumi.</strong> Das ist ein Audit, das Sie bei Bedarf beauftragen, kein laufendes Tracking. Der <a href=\"/ai-coworkers/seo-geo-researcher\">SEO &amp; GEO Researcher</a> von der Serviceplan Group bekommt eine Domain mit 3 bis 6 Keyword-Stämmen (oder eine Datei mit bis zu 100 URLs), ein Land und eine Sprache. Zurück kommen eine Excel-Arbeitsmappe mit Keyword-Clustern, Content-Lücken gegenüber Wettbewerbern und Chancen sowie ein schriftlicher Bericht, der die Empfehlungen nach Aufwand ordnet. Auf der KI-Seite prüft er ChatGPT und Google AI Overviews: wie oft die Marke in LLM-Antworten genannt wird, welche Quellen am häufigsten zitiert werden, ob Sie in AI Overviews vorkommen, dazu Stichproben live in ChatGPT. Ein Durchlauf kostet 900 Credits, die vor dem Start angezeigt werden. Grenze: Er findet nur Seiten, die bereits für ein passendes Keyword ranken, und liefert pro Durchlauf eine Momentaufnahme. Wenn Sie eine tägliche Verlaufskurve brauchen, nehmen Sie eines der Tools oben.</li></ul><h2>So läuft die Arbeit</h2><p>Klären Sie diese Punkte der Reihe nach, bevor Sie Preise vergleichen. Prüfen Sie deutschsprachige Ergebnisse und die benötigten Länder, bevor Sie einen Tarif wählen.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Schreiben Sie das Prompt-Set, bevor Sie das erste Tool öffnen, und zählen Sie es dann. Sammeln Sie für jedes Produkt oder jede Leistung die Fragen, die Ihre Käufer einem KI-Assistenten stellen würden, in deren Sprache und mit Schwerpunkt auf Fragen ohne Markennamen („bestes CRM für eine Agentur mit 20 Leuten“); Fragen mit Markennamen liefern meist nur Ihre eigene Website zurück. Dann rechnen Sie: Produkte × Fragen pro Produkt × Sprachen × Länder, falls der Anbieter jede Sprache und jedes Land als eigenen Prompt zählt (laut Peec-FAQ tut Peec das nicht; fragen Sie die anderen). Ein schmales zweites Produkt mit fünf Fragen passt noch in einen kleinen Tarif; ein einziges Produkt mit zehn Fragen, auf Deutsch und Englisch in Deutschland, Österreich und der Schweiz gestellt, ergibt bereits 60. Vergleichen Sie die Summe mit dem Tarif: Otterly Lite 15, Semrush 25, Peec Starter 50, Scrunch Starter 350.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Wählen Sie die KI-Dienste, die Ihre Käufer nutzen, und prüfen Sie, ob der Tarif, den Sie tatsächlich buchen würden, sie abdeckt, nicht der Enterprise-Tarif. Knowatoa hat kein Copilot, bei Peec Starter wählen Sie drei Modelle, und Otterly berechnet Claude, AI Mode und Gemini extra.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Klären Sie, was „Deutsch-Support“ für Sie heißt. Gemeint sein können vier Dinge: Prompts auf Deutsch, Deutschland, Österreich oder die Schweiz als Standort der Abfrage, eine deutschsprachige Oberfläche und Kundenservice auf Deutsch. Eine Länderliste belegt nur den zweiten Punkt. In unserer Prüfung gibt es bei Semrush die Oberfläche auf Deutsch, und Ahrefs hat eine deutsche Brand-Radar-Seite; die Websites der übrigen Anbieter sind englisch, und deutschsprachigen Kundenservice haben wir bei keinem Anbieter geprüft. Lassen Sie im Probezeitraum Ihre deutschen Prompts mit gesetztem Standort laufen und prüfen Sie, ob die Antworten zu dem passen, was jemand in München oder Wien sehen würde.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Legen Sie fest, ob Sie Nennungen oder Zitationen zählen. Eine Nennung ist Ihr Markenname im Antworttext, eine Zitation ein Link auf Ihre Seite als Quelle. Die Berichte von Google und Microsoft zählen nur Links, die meisten Bezahltools beides. Fragen Sie also nach, was hinter dem „Visibility Score“ auf der Startseite steckt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Vergleichen Sie den Preis zuletzt, pro Prompt und pro KI-Dienst, und vergleichen Sie gleiche Abrechnungsarten (Scrunch Starter: 250 $ im Monat bei jährlicher, 300 $ bei monatlicher Abrechnung; die meisten anderen Preise hier sind monatlich).</li></ol><h2>Wie sich das messen lässt</h2><p>Sobald ein Tool läuft, berichten Sie Zahlen, die Sie auch jemandem erklären können, der sich nie eingeloggt hat.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Nennungsrate: der Anteil Ihrer Prompts, in denen ein KI-Dienst Ihre Marke genannt hat, je KI-Dienst, mit Anzahl der Prompts und Datum.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Zitationsrate: der Anteil der Prompts, in denen Ihre Domain als Quelle auftaucht.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Welche Wettbewerber in denselben Antworten vorkommen, und wie oft.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Impressionen aus Googles KI-Funktionen und Zitationen in Bing, getrennt geführt und als Plattformdaten gekennzeichnet.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Suchvolumen auf Ihre Marke und Direct Traffic nur als Nebenindikatoren. Andere Kanäle beeinflussen sie ebenfalls, deshalb belegen sie nicht, dass eine KI-Antwort einen Besuch ausgelöst hat.</li></ul><h2>Wo Teams hier falsch abbiegen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Sichtbarkeitswerte verschiedener Tools vergleichen. Jeder Anbieter berechnet seinen Wert aus eigenen Prompts und eigener Formel; eine 40 im einen Tool ist nicht dasselbe wie eine 40 im anderen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Das Prompt-Set jeden Monat ändern. Dann misst die Verlaufskurve Ihre Änderungen und nicht Ihre LLM-Sichtbarkeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Nach der Enterprise-Featureliste kaufen. Profound nennt seine neun KI-Dienste für den individuellen Tarif; der Test umfasst drei.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Englische Prompts für den deutschen Markt tracken. Ein US-englisches Prompt-Set sagt nichts Belastbares darüber, was jemand sieht, der auf Deutsch fragt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Messen mit Verbessern verwechseln. Tracking zeigt, wo Sie fehlen und wer stattdessen zitiert wird; allein ändert es die Antworten nicht. Manche Produkte enthalten Funktionen zum Handeln (das GEO-Audit und die Content-Briefings von Otterly, die Agent Experience Platform von Scrunch, das Readiness-Audit von Rankscale). Prüfen Sie, ob diese im gebuchten Tarif enthalten sind oder extra kosten.</li></ul><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.tryprofound.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Profound: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.tryprofound.com/features/answer-engine-insights\" rel=\"noopener noreferrer\" target=\"_blank\">Profound: Answer Engine Insights</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://peec.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Peec AI: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://docs.peec.ai/intro-to-peec-ai\" rel=\"noopener noreferrer\" target=\"_blank\">Peec AI Docs: Welcome to Peec AI</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://peec.ai/legal/imprint\" rel=\"noopener noreferrer\" target=\"_blank\">Peec AI: Impressum</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://otterly.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">OtterlyAI: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><a href=\"https://otterly.ai/\" rel=\"noopener noreferrer\" target=\"_blank\">OtterlyAI: Produktübersicht</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><a href=\"https://otterly.ai/imprint\" rel=\"noopener noreferrer\" target=\"_blank\">OtterlyAI: Impressum</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><a href=\"https://www.semrush.com/kb/1493-ai-visibility-toolkit\" rel=\"noopener noreferrer\" target=\"_blank\">Semrush Knowledge Base: AI Visibility Toolkit</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><a href=\"https://www.semrush.com/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Semrush: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><a href=\"https://ahrefs.com/brand-radar\" rel=\"noopener noreferrer\" target=\"_blank\">Ahrefs: Brand Radar</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"12\"\n        ><a href=\"https://ahrefs.com/de/brand-radar\" rel=\"noopener noreferrer\" target=\"_blank\">Ahrefs: Brand Radar (deutsche Seite)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"13\"\n        ><a href=\"https://ahrefs.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Ahrefs: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"14\"\n        ><a href=\"https://help.ahrefs.com/en/articles/11064852-what-is-brand-radar-and-how-to-use-it\" rel=\"noopener noreferrer\" target=\"_blank\">Ahrefs Help Center: What is Brand Radar</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"15\"\n        ><a href=\"https://scrunch.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Scrunch: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"16\"\n        ><a href=\"https://scrunch.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Scrunch: Produktübersicht</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"17\"\n        ><a href=\"https://scrunch.com/faqs/does-scrunch-support-international-prompt-tracking-and-multiple-languages\" rel=\"noopener noreferrer\" target=\"_blank\">Scrunch FAQ: internationales Prompt-Tracking und Sprachen</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"18\"\n        ><a href=\"https://rankscale.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Rankscale: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"19\"\n        ><a href=\"https://rankscale.ai/\" rel=\"noopener noreferrer\" target=\"_blank\">Rankscale: Produktübersicht</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"20\"\n        ><a href=\"https://knowatoa.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Knowatoa: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"21\"\n        ><a href=\"https://knowatoa.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Knowatoa: Produktübersicht</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"22\"\n        ><a href=\"https://support.google.com/webmasters/answer/16984139\" rel=\"noopener noreferrer\" target=\"_blank\">Google Search Console-Hilfe: Bericht zur Leistung generativer KI</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"23\"\n        ><a href=\"https://support.google.com/webmasters/answer/9128668\" rel=\"noopener noreferrer\" target=\"_blank\">Google Search Console-Hilfe: Über die Search Console</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"24\"\n        ><a href=\"https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare\" rel=\"noopener noreferrer\" target=\"_blank\">Bing: New AI Visibility Insights in Bing Webmaster Tools</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"25\"\n        ><a href=\"https://www.bing.com/webmasters/about\" rel=\"noopener noreferrer\" target=\"_blank\">Bing Webmaster Tools: About</a></li></ul><h2>Weiterlesen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/guides/ai-brand-monitoring\">KI-Markenmonitoring: was Google und Bing auswerten</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/guides/answer-engine-optimization\">Answer Engine Optimization (AEO): was Google dazu schreibt</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/use-cases/seo-and-ai-visibility\">SEO und KI-Sichtbarkeit mit KI-Mitarbeitern</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"/guides/best-ai-marketing-tools\">Die besten KI-Tools fürs Marketing</a></li></ul><h2>Tools für KI-Sichtbarkeit: häufige Fragen</h2><h3>Was macht ein Tool für KI-Sichtbarkeit genau?</h3><p>Es schätzt, wie oft KI-Assistenten wie ChatGPT, Perplexity, Gemini und Google AI Overviews Ihre Marke nennen, welche Quellen sie zitieren und welche Wettbewerber vorkommen. Viele Tools fragen dafür in festen Abständen ein definiertes Prompt-Set ab, manche nutzen zusätzlich große Prompt-Indizes. Das Ergebnis ist eine Schätzung aus den geprüften Antworten, keine Plattformstatistik.</p><h3>Welches Tool für KI-Sichtbarkeit ist das beste?</h3><p>Das hängt von Ihrem Team ab. Wer in der DACH-Region einen europäischen Anbieter und einen Start ohne Vertriebsgespräch sucht, schaut sich Peec AI (Berlin) oder Otterly.AI (Österreich) an. Wer bereits mit Semrush oder Ahrefs arbeitet, kann deren KI-Module dazubuchen. Bei größeren Vorhaben vergleichen Sie Enterprise-Abdeckung, Exporte und Vertragsbedingungen mit Ihren Anforderungen.</p><h3>Gibt es ein kostenloses Tool für KI-Sichtbarkeit?</h3><p>Der Bericht zur Leistung generativer KI in der Google Search Console und AI Performance in den Bing Webmaster Tools kosten nichts. Sie zählen aber Links auf Ihre Seite statt Markennennungen und decken nur die Flächen von Google und Microsoft ab. Profound und Rankscale (Pro) bieten kostenlose Tests über sieben Tage, für das Semrush-Toolkit gibt es keinen.</p><h3>Wie komme ich in ChatGPT-Antworten vor?</h3><p>Tracking allein sorgt nicht dafür, dass ChatGPT Sie nennt; es zeigt, ob das passiert. Nutzen Sie ein Tool, um die Prompts zu finden, bei denen Sie fehlen, und die Quellen, die stattdessen zitiert werden, und arbeiten Sie dann an genau diesen Seiten und Quellen. Was Google zu seinen eigenen KI-Funktionen dokumentiert, steht in unserem <a href=\"/guides/answer-engine-optimization\">Leitfaden zur Answer Engine Optimization</a>.</p><h3>Welche Tools können deutsche Prompts tracken?</h3><p>Bei Prompts und Märkten: Profound unterstützt über 30 Sprachen, Scrunch erfasst nach eigener Aussage Prompts in jeder Sprache, Rankscale nennt über 240 Regionen und Sprachen, Knowatoa alle Sprachen und Märkte, und Otterly und Semrush führen Deutschland als Land. Peec berechnet laut FAQ keine Aufpreise für Länder und Sprachen, nennt „Multi country“ in der Tarifliste aber erst ab Advanced. Eine deutsche Oberfläche konnten wir nur bei Semrush bestätigen, deutschsprachigen Kundenservice bei keinem Anbieter. Testen Sie im Probezeitraum mit Ihren eigenen deutschen Prompts.</p><h3>Ist KI-Sichtbarkeit dasselbe wie GEO-Optimierung?</h3><p>Nein. GEO-Optimierung (Generative Engine Optimization) ist die Arbeit daran, wie KI-Antworten Sie beschreiben und zitieren. KI-Sichtbarkeit ist die Messung, die zeigt, ob diese Arbeit etwas bewegt hat.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:04.839Z",
+  "createdAt": "2026-09-27T02:53:28.294Z",
+  "_status": "published",
+  "sections": []
+}

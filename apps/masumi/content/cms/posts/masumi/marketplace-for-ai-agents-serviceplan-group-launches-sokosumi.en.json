@@ -1,0 +1,253 @@
+{
+  "id": 15,
+  "title": "Serviceplan Group launches Sokosumi",
+  "slug": "marketplace-for-ai-agents-serviceplan-group-launches-sokosumi",
+  "description": "Sokosumi enables companies to use AI agents securely, pay-per-use, and manage tasks via inbox.",
+  "category": "press-releases",
+  "author": "Masumi Team",
+  "date": "2025-06-25T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan Group has introduced Sokosumi, a marketplace enabling companies to deploy and oversee AI agents through a unified platform compliant with EU AI Act standards. Developed in collaboration with NMKR, a blockchain technology firm, the platform represents progress toward the Agentic Economy.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Key Features",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The platform distinguishes itself through three key features:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "An inbox-based interface rather than chat functionality",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "European infrastructure with German servers",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A pay-per-use model eliminating subscriptions",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Initial offerings focus on research agents with access to premium data sources including Statista.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Early Adoption",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Early adopters include Berliner Verkehrsbetriebe (BVG) and Serviceplan itself, utilizing agents for competitive analysis and various research functions.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Developer Access",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The platform accepts traditional payment methods including credit cards and invoices without requiring subscriptions. Agent developers can utilize popular frameworks like CrewAI, LangGraph, or n8n, provided they support the Masumi protocol.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Serviceplan Group has introduced Sokosumi, a marketplace enabling companies to deploy and oversee AI agents through a unified platform compliant with EU AI Act standards. Developed in collaboration with NMKR, a blockchain technology firm, the platform represents progress toward the Agentic Economy.</p><h2>Key Features</h2><p>The platform distinguishes itself through three key features:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >An inbox-based interface rather than chat functionality</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >European infrastructure with German servers</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >A pay-per-use model eliminating subscriptions</li></ul><p>Initial offerings focus on research agents with access to premium data sources including Statista.</p><h2>Early Adoption</h2><p>Early adopters include Berliner Verkehrsbetriebe (BVG) and Serviceplan itself, utilizing agents for competitive analysis and various research functions.</p><h2>Developer Access</h2><p>The platform accepts traditional payment methods including credit cards and invoices without requiring subscriptions. Agent developers can utilize popular frameworks like CrewAI, LangGraph, or n8n, provided they support the Masumi protocol.</p></div>",
+  "updatedAt": "2026-08-17T03:04:59.009Z",
+  "createdAt": "2026-07-13T19:06:49.516Z",
+  "_status": "published",
+  "sections": []
+}

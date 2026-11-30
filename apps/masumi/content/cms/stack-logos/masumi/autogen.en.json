@@ -1,0 +1,25 @@
+{
+  "id": 3,
+  "name": "AutoGen",
+  "logo": {
+    "id": 12,
+    "alt": "AutoGen logo",
+    "updatedAt": "2026-07-13T20:51:12.100Z",
+    "createdAt": "2026-07-13T20:51:12.100Z",
+    "url": "/api/media/file/autogen-1.svg",
+    "thumbnailURL": null,
+    "filename": "autogen-1.svg",
+    "mimeType": "image/svg+xml",
+    "filesize": 1780,
+    "width": 96,
+    "height": 85,
+    "focalX": null,
+    "focalY": null
+  },
+  "href": null,
+  "type": "framework",
+  "order": 3,
+  "site": "masumi",
+  "updatedAt": "2026-07-13T20:51:12.191Z",
+  "createdAt": "2026-07-13T19:06:52.723Z"
+}

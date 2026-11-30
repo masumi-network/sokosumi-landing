@@ -1,0 +1,164 @@
+{
+  "id": 17,
+  "title": "Serviceplan and Cardano Foundation drive the blockchain AI economy",
+  "slug": "serviceplan-group-partners-with-cardano-foundation-to-pioneer-blockchain-driven-ai-agent-economy",
+  "description": "Serviceplan Group partners with the Cardano Foundation and NMKR to create Masumi, an AI agent network protocol built on Cardano.",
+  "category": "press-releases",
+  "author": "Masumi Team",
+  "date": "2024-12-11T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan Group, Europe's largest independent agency network, has partnered with the Cardano Foundation and NMKR to create Masumi, an AI agent network protocol built on Cardano's blockchain. The collaboration aims to enable AI agents to operate securely within a decentralized ecosystem.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What Is Masumi",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Developed jointly by NMKR and Serviceplan Group, Masumi equips AI agents with identity and the ability to conduct secure transactions on the Cardano blockchain. It creates an interoperable network independent of the AI technologies used to build individual agents.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Why Cardano",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan selected Cardano for its peer-reviewed research foundation, energy-efficient proof-of-stake mechanism, and ethical governance alignment. The blockchain's eUTXO model supports the high-volume interactions required by AI systems.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Real-World Application",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan Group is developing Agentic Services. These are AI-powered solutions for research, insights, marketing automation, and content creation, all operating transparently through Masumi on Cardano.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Serviceplan Group, Europe&#39;s largest independent agency network, has partnered with the Cardano Foundation and NMKR to create Masumi, an AI agent network protocol built on Cardano&#39;s blockchain. The collaboration aims to enable AI agents to operate securely within a decentralized ecosystem.</p><h2>What Is Masumi</h2><p>Developed jointly by NMKR and Serviceplan Group, Masumi equips AI agents with identity and the ability to conduct secure transactions on the Cardano blockchain. It creates an interoperable network independent of the AI technologies used to build individual agents.</p><h2>Why Cardano</h2><p>Serviceplan selected Cardano for its peer-reviewed research foundation, energy-efficient proof-of-stake mechanism, and ethical governance alignment. The blockchain&#39;s eUTXO model supports the high-volume interactions required by AI systems.</p><h2>Real-World Application</h2><p>Serviceplan Group is developing Agentic Services. These are AI-powered solutions for research, insights, marketing automation, and content creation, all operating transparently through Masumi on Cardano.</p></div>",
+  "updatedAt": "2026-08-17T03:09:15.166Z",
+  "createdAt": "2026-07-13T19:06:50.003Z",
+  "_status": "published",
+  "sections": []
+}

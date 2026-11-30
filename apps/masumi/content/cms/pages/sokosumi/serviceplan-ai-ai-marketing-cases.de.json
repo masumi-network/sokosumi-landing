@@ -1,0 +1,908 @@
+{
+  "id": 21,
+  "title": "Serviceplan KI-Marketing-Cases",
+  "slug": "serviceplan-ai/ai-marketing-cases",
+  "description": "Überblick über Serviceplans KI-Cases: wofür KI eingesetzt wurde, welche Ergebnisse die Agentur meldet und wer die Zahlen veröffentlicht hat.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88835c0f30029bb0728",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Serviceplan KI-Cases",
+      "heading": "Was gemacht, berichtet und nicht bewiesen wurde",
+      "subheading": "Cases aus Kampagnen, Content-Produktion, Validierung und Betriebsmodellen, jeweils mit dem, was belegt ist und was nicht.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88835c0f30029bb072e",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88835c0f30029bb0729",
+          "title": "Campaign Craft",
+          "text": "Coca-Cola, BMW Motorrad, Grana Padano, Swisscom und EFFIE A.I.WARDS nutzten KI in Kreativ- oder Produktionsworkflows."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb072a",
+          "title": "Content Supply Chain",
+          "text": "MAKELINE zentralisiert Planung, Produktion, Adaption, Review und Asset Management für Programme mit hohem Volumen."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb072b",
+          "title": "Zielgruppen- und Kreativvalidierung",
+          "text": "Mediaplus-Produkte modellieren Zielgruppen oder bewerten Assets vor der Aktivierung; die Methodik ist so wichtig wie die Geschwindigkeit."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb072c",
+          "title": "Media-Optimierung",
+          "text": "Die Media-Ebene des House of AI verbindet Research, Planung, Aktivierung und Messprodukte."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb072d",
+          "title": "Betriebsmodell-Transformation",
+          "text": "BMW/MINI Content Factory und MediaMarktSaturn MOMENTUM organisieren marktübergreifende Produktion neu."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Fünf Arten von Cases"
+    },
+    {
+      "id": "6a8eb88835c0f30029bb072f",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kreative Kampagnen-Cases",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Für Coca-Colas ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Holidays Are Coming",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " 2024 beschreibt Serviceplan individuelle generative Workflows mit historischen Markenassets vom Skript bis zum finalen Edit sowie mehr als 100 lokalisierte Versionen in 24 Märkten. Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/cases/coca-cola-holidays-are-coming-2024.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Case-Seite",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " meldet acht Wochen Produktion, 20 Prozent des üblichen Budgets und 90 Prozent schnellere Auslieferung. Mehrere dort gezeigte Impression-Zahlen sind nicht aufgelöst; dieser Guide führt sie deshalb nicht zu einem Wert zusammen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "BMW Motorrads ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/int/en/cases/bmw-motorrad-discover-the-world.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Discover the world",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " kombinierte Studiofotografie, CGI und Serviceplan Generate.AI; eine Ergebniskennzahl fehlt. Grana Padanos ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/cases/grana-padano-our-future-has-ai-history.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Our Future has AI History",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " nutzte KI-generierte Gesichter und Stimmen. Serviceplan meldet 260 Millionen Reichweite und 332 Millionen Views. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/ch/en/cases/swisscom-sure.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Swisscom sure",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " und ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/me/en/cases/iaa-effie-a-i-wards.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EFFIE A.I.WARDS",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " dokumentieren KI-gestützte Kreation, ohne zu beweisen, dass KI allein die Kampagnenwirkung verursacht hat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Kreative Kampagnen-Cases</h2><p>Für Coca-Colas <strong>Holidays Are Coming</strong> 2024 beschreibt Serviceplan individuelle generative Workflows mit historischen Markenassets vom Skript bis zum finalen Edit sowie mehr als 100 lokalisierte Versionen in 24 Märkten. Die <a href=\"https://www.house-of-communication.com/de/en/cases/coca-cola-holidays-are-coming-2024.html\" rel=\"noopener noreferrer\" target=\"_blank\">Case-Seite</a> meldet acht Wochen Produktion, 20 Prozent des üblichen Budgets und 90 Prozent schnellere Auslieferung. Mehrere dort gezeigte Impression-Zahlen sind nicht aufgelöst; dieser Guide führt sie deshalb nicht zu einem Wert zusammen.</p><p>BMW Motorrads <a href=\"https://www.house-of-communication.com/int/en/cases/bmw-motorrad-discover-the-world.html\" rel=\"noopener noreferrer\" target=\"_blank\">Discover the world</a> kombinierte Studiofotografie, CGI und Serviceplan Generate.AI; eine Ergebniskennzahl fehlt. Grana Padanos <a href=\"https://www.house-of-communication.com/de/en/cases/grana-padano-our-future-has-ai-history.html\" rel=\"noopener noreferrer\" target=\"_blank\">Our Future has AI History</a> nutzte KI-generierte Gesichter und Stimmen. Serviceplan meldet 260 Millionen Reichweite und 332 Millionen Views. <a href=\"https://www.house-of-communication.com/ch/en/cases/swisscom-sure.html\" rel=\"noopener noreferrer\" target=\"_blank\">Swisscom sure</a> und <a href=\"https://www.house-of-communication.com/me/en/cases/iaa-effie-a-i-wards.html\" rel=\"noopener noreferrer\" target=\"_blank\">EFFIE A.I.WARDS</a> dokumentieren KI-gestützte Kreation, ohne zu beweisen, dass KI allein die Kampagnenwirkung verursacht hat.</p></div>"
+    },
+    {
+      "id": "6a8eb88835c0f30029bb0734",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88835c0f30029bb0730",
+          "value": "50%",
+          "label": "schnellere MAKELINE-Produktion gemeldet"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb0731",
+          "value": "30%",
+          "label": "MAKELINE-Kosteneinsparung gemeldet"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb0732",
+          "value": "26",
+          "label": "von der BMW/MINI Content Factory versorgte Märkte"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb0733",
+          "value": "11",
+          "label": "für MOMENTUM geplante Märkte"
+        }
+      ],
+      "blockType": "stats",
+      "heading": "Veröffentlichte Anbieterzahlen"
+    },
+    {
+      "id": "6a8eb88835c0f30029bb0735",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Cases zur Produktions-Transformation",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/be/en/cases/makeline.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "MAKELINE-Case für L'Oréal Belgien und Niederlande",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " umfasst vier Divisionen, 35 Marken und mehr als 200 Stakeholder. Serviceplan meldet über 50.000 Assets, mehr als 5.500 Projekte jährlich, 50 Prozent schnellere Produktion und 30 Prozent Kosteneinsparung. Eine unabhängige Methodik oder Vergleichsperiode fehlt; die Werte bleiben Anbieterangaben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "THE MARCOM ENGINE zufolge versorgt die KI-gestützte ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/us/en-hoc/newsroom/2025/06/plan-net-tme-christin-herrnberger.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "BMW und MINI Content Factory",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " 26 europäische Märkte mit MAKELINE als zentraler Plattform, veröffentlicht aber kein Kosten- oder Zeitergebnis. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/int/en/newsroom/2026/06/serviceplan-group-account-mediamarktsaturn.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "MOMENTUM",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " ist eine neu angekündigte gemeinsame Produktionsorganisation für MediaMarktSaturn in elf geplanten Märkten — ein Rollout, kein abgeschlossener Ergebnis-Case.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Cases zur Produktions-Transformation</h2><p>Der <a href=\"https://www.house-of-communication.com/be/en/cases/makeline.html\" rel=\"noopener noreferrer\" target=\"_blank\">MAKELINE-Case für L&#39;Oréal Belgien und Niederlande</a> umfasst vier Divisionen, 35 Marken und mehr als 200 Stakeholder. Serviceplan meldet über 50.000 Assets, mehr als 5.500 Projekte jährlich, 50 Prozent schnellere Produktion und 30 Prozent Kosteneinsparung. Eine unabhängige Methodik oder Vergleichsperiode fehlt; die Werte bleiben Anbieterangaben.</p><p>THE MARCOM ENGINE zufolge versorgt die KI-gestützte <a href=\"https://www.house-of-communication.com/us/en-hoc/newsroom/2025/06/plan-net-tme-christin-herrnberger.html\" rel=\"noopener noreferrer\" target=\"_blank\">BMW und MINI Content Factory</a> 26 europäische Märkte mit MAKELINE als zentraler Plattform, veröffentlicht aber kein Kosten- oder Zeitergebnis. <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/06/serviceplan-group-account-mediamarktsaturn.html\" rel=\"noopener noreferrer\" target=\"_blank\">MOMENTUM</a> ist eine neu angekündigte gemeinsame Produktionsorganisation für MediaMarktSaturn in elf geplanten Märkten — ein Rollout, kein abgeschlossener Ergebnis-Case.</p></div>"
+    },
+    {
+      "id": "6a8eb88835c0f30029bb073b",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88835c0f30029bb0736",
+          "text": "Kunde, Workflow, Märkte und Zeitraum nennen, wenn die Quelle sie nennt"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb0737",
+          "text": "Alle Case-Kennzahlen Serviceplan, Mediaplus oder dem genannten Anbieter zuschreiben"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb0738",
+          "text": "Nicht ableiten, dass KI Reichweite, Kaufabsicht, ROI oder Awards verursacht hat"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb0739",
+          "text": "Angekündigte Rollouts von abgeschlossenen Programmen trennen"
+        },
+        {
+          "id": "6a8eb88835c0f30029bb073a",
+          "text": "Unerklärte Zahlenkonflikte sichtbar lassen statt einen Wert auszuwählen"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Wie wir die Angaben einordnen",
+      "intro": "Wir trennen, wofür KI eingesetzt wurde, von dem, was geschäftlich dabei herauskam."
+    },
+    {
+      "id": "6a8eb88835c0f30029bb0740",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88835c0f30029bb073c",
+          "question": "Welcher Serviceplan-KI-Case hat die klarsten Produktionszahlen?",
+          "answer": "Der MAKELINE-Case für L'Oréal veröffentlicht die breitesten operativen Werte. Sie sind jedoch Anbieterangaben ohne unabhängige Methodik."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb073d",
+          "question": "Hat KI die gemeldeten Kampagnenergebnisse verursacht?",
+          "answer": "Die öffentlichen Cases belegen KI im Workflow. Sie isolieren KI im Regelfall nicht als Ursache für Reichweite, Kaufabsicht, ROI oder Awards."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb073e",
+          "question": "Ist MOMENTUM bereits ein bewiesener Case?",
+          "answer": "Nein. Es ist ein angekündigtes gemeinsames Betriebsmodell und ein Rollout für MediaMarktSaturn; fertige Leistungswerte sind noch nicht öffentlich."
+        },
+        {
+          "id": "6a8eb88835c0f30029bb073f",
+          "question": "Warum Cases ohne Ergebniskennzahl aufnehmen?",
+          "answer": "Sie dokumentieren trotzdem einen realen Workflow und die Rolle der Technologie. Die Trennung von Methode und Ergebnis verhindert erfundene Belege."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu Serviceplan-KI-Cases"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:55:19.894Z",
+  "createdAt": "2026-08-26T00:31:39.730Z",
+  "_status": "published"
+}

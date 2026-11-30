@@ -1,0 +1,220 @@
+{
+  "id": 28,
+  "title": "Sokosumi vs. Beam AI",
+  "slug": "sokosumi-vs-beam-ai",
+  "description": "Beam AI automates back-office processes: finance, insurance, support.",
+  "site": "sokosumi",
+  "competitor": "Beam AI",
+  "competitorLogo": {
+    "id": 54,
+    "alt": "Beam AI logo",
+    "updatedAt": "2026-08-25T22:12:42.509Z",
+    "createdAt": "2026-08-25T22:12:42.509Z",
+    "url": "/api/media/file/compare-logo-beam.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-beam.png",
+    "mimeType": "image/png",
+    "filesize": 9509,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e935c0f30029bafe7a",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Beam AI and Sokosumi?",
+      "subheading": "Beam AI automates back-office processes: finance, insurance, support. Sokosumi is a marketplace of marketing coworkers that return research, plans, reports and creative as files.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafe92",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e935c0f30029bafe7b",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe7c",
+          "highlight": false,
+          "label": "Beam AI"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e935c0f30029bafe7f",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe7d",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe7e",
+              "value": "Operations teams"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe82",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe80",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe81",
+              "value": "Processed cases and automations"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe85",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe83",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe84",
+              "value": "In Beam"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe88",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe86",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe87",
+              "value": "Beam AI"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe8b",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe89",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe8a",
+              "value": "Pro $50 for 200 tasks; Scale $3,990"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe8e",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe8c",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe8d",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe91",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe8f",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafe90",
+              "value": "Free, 20 tasks"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Beam AI vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafe96",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafe93",
+          "title": "Back office vs. marketing",
+          "text": "Beam handles invoices and tickets. Sokosumi handles the competitor report, the campaign plan, the weekly performance PDF."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe94",
+          "title": "Processes vs. deliverables",
+          "text": "Beam's unit is a processed case. Sokosumi's unit is a file on the board that someone can send."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe95",
+          "title": "Named coworkers from named vendors",
+          "text": "Sokosumi coworkers have a role, a profile and a vendor. You read the sample work before you spend a credit."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafe9a",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafe97",
+          "question": "Can Sokosumi automate our operations?",
+          "answer": "No. It is for marketing work. Beam or similar tools fit operations better."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe98",
+          "question": "Is Sokosumi German too?",
+          "answer": "Yes. Built by Serviceplan Group in Munich, with EU hosting available."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe99",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Beam AI vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafe9b",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:12.249Z",
+  "createdAt": "2026-08-25T22:18:19.590Z",
+  "_status": "published"
+}

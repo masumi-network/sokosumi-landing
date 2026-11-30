@@ -1,0 +1,368 @@
+{
+  "id": 11,
+  "title": "Serviceplan Group and AI",
+  "slug": "serviceplan-ai",
+  "description": "A sourced map of Serviceplan Group's House of AI, agency units, platforms, partnerships and AI marketing products, including Sokosumi and Masumi.",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88435c0f30029bb0656",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Serviceplan Group and AI",
+      "heading": "How Serviceplan is building AI into marketing",
+      "subheading": "A sourced guide to the House of AI, the work inside Serviceplan, Mediaplus and Plan.Net, and the products that make it usable.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88435c0f30029bb0657",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "One system, several kinds of work",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Serviceplan Group describes the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "House of AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " as the digital twin of its House of Communication: a connected operating system for insight, creative work, media activation and specialised agents. It is not one chatbot and it is not one agency. The public structure spans the group's three main brands (Serviceplan, Mediaplus and Plan.Net) plus a data foundation, partner technologies and products such as Sokosumi.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "This guide separates those layers. It is published by Sokosumi, which is operated by Plan.Net Germany and belongs to the Serviceplan AI ecosystem. Claims are linked to Serviceplan Group, partner and product sources so readers can distinguish the group's statements from independent facts. Start with the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "official House of AI overview",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " and the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "latest group results",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>One system, several kinds of work</h2><p>Serviceplan Group describes the <strong>House of AI</strong> as the digital twin of its House of Communication: a connected operating system for insight, creative work, media activation and specialised agents. It is not one chatbot and it is not one agency. The public structure spans the group&#39;s three main brands (Serviceplan, Mediaplus and Plan.Net) plus a data foundation, partner technologies and products such as Sokosumi.</p><p>This guide separates those layers. It is published by Sokosumi, which is operated by Plan.Net Germany and belongs to the Serviceplan AI ecosystem. Claims are linked to Serviceplan Group, partner and product sources so readers can distinguish the group&#39;s statements from independent facts. Start with the <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">official House of AI overview</a> and the <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">latest group results</a>.</p></div>"
+    },
+    {
+      "id": "6a8eb88435c0f30029bb065c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88435c0f30029bb0658",
+          "value": "6.500+",
+          "label": "people in the group"
+        },
+        {
+          "id": "6a8eb88435c0f30029bb0659",
+          "value": "43",
+          "label": "locations worldwide"
+        },
+        {
+          "id": "6a8eb88435c0f30029bb065a",
+          "value": "24",
+          "label": "countries"
+        },
+        {
+          "id": "6a8eb88435c0f30029bb065b",
+          "value": "19",
+          "label": "Houses of Communication"
+        }
+      ],
+      "blockType": "stats",
+      "heading": "Serviceplan Group in 2026"
+    },
+    {
+      "id": "6a8eb88435c0f30029bb0661",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88435c0f30029bb065d",
+          "title": "Data foundation",
+          "text": "A Global Data Platform is presented as the common, compliant foundation for intelligence and activation across markets."
+        },
+        {
+          "id": "6a8eb88435c0f30029bb065e",
+          "title": "Insight.AI",
+          "text": "Audience, behaviour and journey data become research, personas and decision support."
+        },
+        {
+          "id": "6a8eb88435c0f30029bb065f",
+          "title": "Creative.AI",
+          "text": "Human teams use generative systems and production workflows to develop and adapt content at scale."
+        },
+        {
+          "id": "6a8eb88435c0f30029bb0660",
+          "title": "Activate.AI and Agentic.AI",
+          "text": "Media is optimised continuously while specialised agents take on bounded work and orchestrate execution."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "The House of AI in one pass",
+      "subheading": "The public model follows the marketing value chain rather than a list of disconnected tools."
+    },
+    {
+      "id": "6a8eb88435c0f30029bb0662",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Why Sokosumi is part of this story",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The agency offer and the self-service product are related but not identical. Serviceplan and its units build consulting, campaigns and custom systems for larger organisations. Sokosumi gives teams direct access to named AI coworkers and specialist agents. Serviceplan's March 2026 announcement calls Sokosumi the first small-business offer from the House of AI. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Read the announcement",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " or ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/ai-coworkers",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "meet the coworkers",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Why Sokosumi is part of this story</h2><p>The agency offer and the self-service product are related but not identical. Serviceplan and its units build consulting, campaigns and custom systems for larger organisations. Sokosumi gives teams direct access to named AI coworkers and specialist agents. Serviceplan&#39;s March 2026 announcement calls Sokosumi the first small-business offer from the House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Read the announcement</a> or <a href=\"/ai-coworkers\">meet the coworkers</a>.</p></div>"
+    },
+    {
+      "id": "6a8eb88435c0f30029bb0666",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88435c0f30029bb0663",
+          "question": "What is Serviceplan's House of AI?",
+          "answer": "It is Serviceplan Group's operating model for AI across data, insight, creative work, media activation and specialised agents. The public structure names Insight.AI, Creative.AI, Activate.AI and Agentic.AI on a Global Data Platform."
+        },
+        {
+          "id": "6a8eb88435c0f30029bb0664",
+          "question": "Which Serviceplan agencies work on AI?",
+          "answer": "Publicly documented work sits mainly in Serviceplan and Serviceplan Make, Mediaplus, Plan.Net and Plan.Net Studios, with specialist initiatives including Behave.AI, HealthContent.AI and Wien Nord Serviceplan's ACT unit."
+        },
+        {
+          "id": "6a8eb88435c0f30029bb0665",
+          "question": "Is Sokosumi owned by Serviceplan?",
+          "answer": "Sokosumi is operated by Plan.Net Germany GmbH & Co. KG. Serviceplan Group presents it as its self-service platform for standardised AI agents and as part of the House of AI."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Serviceplan AI: quick answers"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:41:12.087Z",
+  "createdAt": "2026-08-25T23:55:39.842Z",
+  "_status": "published"
+}

@@ -1,0 +1,1427 @@
+{
+  "id": 19,
+  "title": "KI in der Krisenkommunikation: welche Regeln gelten",
+  "slug": "ai-crisis-communications",
+  "description": "Wann ein mit KI entworfenes Statement nach dem EU AI Act gekennzeichnet werden muss, ab wann die Pflicht gilt und was PR-Kodizes ergänzen.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 204,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Krise komprimiert alles: das Statement, die rechtliche Prüfung, die Freigabe. Genau unter diesem Druck greifen Teams zum Modell, und genau dann ist die Regulierung am wenigsten nachsichtig. Die gute Nachricht: Die bindenden Regeln sind eng und zitierbar, und eine davon enthält eine Ausnahme, die viele Teams ohnehin erfüllen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zwei Fristen wiegen schwerer als alles andere. Wer daran vorbei textet, hatte nie ein Methodenproblem.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gesichert ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Aus den Verordnungen und der veröffentlichten Ethik-Leitlinie der Branche.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der EU AI Act hat eine Pressemitteilungs-Klausel.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Artikel 50(4): Betreiber eines Systems, das Text erzeugt oder verändert, der zur Information der Öffentlichkeit über Angelegenheiten von öffentlichem Interesse veröffentlicht wird, müssen offenlegen, dass der Text künstlich erzeugt oder verändert wurde.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die menschliche Prüfung ist die Ausnahme.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Dieselbe Klausel gilt nicht, wenn der Inhalt einer menschlichen Überprüfung oder redaktionellen Kontrolle unterzogen wurde und eine natürliche oder juristische Person die redaktionelle Verantwortung trägt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Deepfakes sind immer offenzulegen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Artikel 50(4) Unterabsatz 1 verlangt die Offenlegung bei Bild-, Audio- oder Videoinhalten, die einen Deepfake darstellen, und zwar unabhängig von einer Prüfung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Offenlegung hat eine Frist innerhalb der Interaktion.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Artikel 50(5): klar und unterscheidbar, spätestens zum Zeitpunkt der ersten Interaktion oder Exposition.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stichtag ist der 2. August 2026.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Artikel 50 steht in Kapitel IV, das nach Artikel 113 ab diesem Datum gilt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Verhaltenskodex der Kommission ist freiwillig, die Pflicht nicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die Transparenzanforderungen aus Artikel 50 sind rechtliche Verpflichtungen; Nicht-Unterzeichner müssen die Angemessenheit ihrer Maßnahmen nachweisen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Meldefristen sind kürzer als eine Abstimmungsschleife.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Ein wesentlicher Cybersicherheitsvorfall gehört in SEC Form 8-K Item 1.05, in der Regel vier Geschäftstage nach der Wesentlichkeitsfeststellung. DSGVO Artikel 33 verlangt die Meldung an die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Risikoreiche Verletzungen müssen die Betroffenen erreichen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " DSGVO Artikel 34 verlangt die Benachrichtigung unverzüglich und in klarer, einfacher Sprache, es sei denn, die Daten wurden unverständlich gemacht, etwa durch Verschlüsselung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Branche stellt Krisen außerhalb der Automatisierungsgrenze.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die PRSA sieht KI bei Entwürfen, Zusammenfassungen und Ideen; bei Strategie, Ethik, Krisenreaktion und Reputationsmanagement soll das menschliche Urteil führen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Manches gilt ausdrücklich als unethisch:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " gefälschte Accounts, Chatbots oder Doppelgänger, die sich als authentische Stimmen ausgeben, sowie unkorrigierte, KI-verstärkte Falschinformationen auf Website oder im Presseraum.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erfundene Empfehlungen sind in den USA bußgeldbewehrt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die FTC-Regel zu Fake Reviews erfasst Bewertungen, die vortäuschen, dass die bewertende Person existiert. KI-generierte Fake-Bewertungen nennt die FTC ausdrücklich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 12,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sensibles bleibt in geschlossenen Systemen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die PRSA empfiehlt geschlossene KI-Systeme für sensible Kundenarbeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So läuft die Arbeit",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Vor dem Vorfall entscheiden, denn währenddessen geht es nicht mehr.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Jetzt schriftlich festhalten, wer die redaktionelle Verantwortung für öffentliche Statements trägt. Diese Person trägt die Ausnahme nach Artikel 50(4).",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die menschliche Prüfung als dokumentierten Schritt führen, nicht als Annahme: wer hat wann geprüft.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Fristen zuerst kartieren: 72 Stunden für die DSGVO-Meldung, vier Geschäftstage nach Wesentlichkeitsfeststellung für ein SEC-8-K. Den Prozess darin unterbringen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine geschlossene KI-Umgebung für Vorfallarbeit vorab freigeben; öffentliche Tools für personenbezogene Daten, unveröffentlichte Fakten und rechtliche Bewertungen sperren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nie eine Sprecherin oder einen Sprecher synthetisieren. Deepfake-Offenlegung ist unabhängig von der Prüfung Pflicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine Verifikationsroutine für eingehendes synthetisches Material bereithalten: Ursprungsquelle suchen, Rückwärtssuche, Abgleich mit vertrauenswürdiger Berichterstattung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Einen Korrekturpfad offenhalten. Unkorrigierte KI-verstärkte Falschinformation gilt selbst als Fehlverhalten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie sich das messen lässt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In der Krise zählen Zeit und Nachvollziehbarkeit, nicht Sentiment.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zeit von der Wesentlichkeitsfeststellung bis zur eingereichten Offenlegung, gegen die Vier-Tage- und 72-Stunden-Frist.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Anteil öffentlicher Statements mit dokumentierter menschlicher Prüfung und benannter verantwortlicher Person. Das ist Ihr Nachweis für Artikel 50(4).",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zahl veröffentlichter Statements mit KI-Kennzeichnung ohne dokumentierte Prüfung; sie sollte null sein.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zeit bis zur Korrektur unrichtiger veröffentlichter Informationen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bearbeitungszeit für eingehendes Verdachtsmaterial bis zum Provenienz-Urteil.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo Teams hier falsch abbiegen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Annehmen, eine KI-Kennzeichnung sei immer nötig. Mit dokumentierter Prüfung und benannter Verantwortung verlangt Artikel 50(4) für Text keine.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Annehmen, sie sei nie nötig. Für Deepfakes in Bild, Audio und Video gilt sie unabhängig von der Prüfung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vorfalldetails in einen öffentlichen Chatbot geben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein KI-entworfenes Holding Statement ohne dokumentierte Prüfung freigeben und damit Ausnahme und Verantwortlichkeit zugleich verlieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Synthetisches Audio oder Video einer realen Sprecherin veröffentlichen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Den Verhaltenskodex der Kommission inhaltlich für optional halten. Die Unterzeichnung ist freiwillig, die Pflichten aus Artikel 50 sind ab dem 2. August 2026 Recht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EU AI Act, Regulation (EU) 2024/1689, Article 50 — official consolidated text",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "European Commission — Code of Practice on Transparency of AI-generated Content",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sec.gov/newsroom/press-releases/2023-139",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEC — Cybersecurity Risk Management and Incident Disclosure rules (26 Jul 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GDPR Articles 33–34, breach notification and communication",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "FTC — Final Rule Banning Fake Reviews and Testimonials (14 Aug 2024)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Weiterlesen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer Engine Optimization (AEO): was Google dazu schreibt",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI-Markenmonitoring: was Google und Bing auswerten",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/ai-media-relations",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI in der Medienarbeit: was Redaktionen untersagen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "KI in der Krisenkommunikation: häufige Fragen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Müssen wir ein KI-entworfenes Statement kennzeichnen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nach Artikel 50(4) EU AI Act nicht, wenn es einer menschlichen Überprüfung oder redaktionellen Kontrolle unterzogen wurde und eine benannte Person oder Organisation die redaktionelle Verantwortung trägt. Ohne diese Prüfung ist die Offenlegung Pflicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ab wann gilt das?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Artikel 50 steht in Kapitel IV der Verordnung (EU) 2024/1689 und gilt nach Artikel 113 ab dem 2. August 2026.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dürfen wir das Holding Statement mit KI entwerfen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die PRSA sieht das menschliche Urteil bei der Krisenreaktion in der Führung, KI bei Entwurf und Zusammenfassung. Zusammen mit Artikel 50(4) ergibt das: KI-gestützter Entwurf plus dokumentierte Prüfung plus benannte Verantwortung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was, wenn ein Deepfake unserer Geschäftsführung kursiert?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die eigene Antwort darf keine synthetischen Medien einsetzen; die Offenlegungspflicht für Deepfakes gilt unabhängig von der Prüfung. Eingehendes Material zuerst über Quellensuche und Rückwärtssuche verifizieren.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Eine Krise komprimiert alles: das Statement, die rechtliche Prüfung, die Freigabe. Genau unter diesem Druck greifen Teams zum Modell, und genau dann ist die Regulierung am wenigsten nachsichtig. Die gute Nachricht: Die bindenden Regeln sind eng und zitierbar, und eine davon enthält eine Ausnahme, die viele Teams ohnehin erfüllen.</p><p>Zwei Fristen wiegen schwerer als alles andere. Wer daran vorbei textet, hatte nie ein Methodenproblem.</p><h2>Was gesichert ist</h2><p>Aus den Verordnungen und der veröffentlichten Ethik-Leitlinie der Branche.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Der EU AI Act hat eine Pressemitteilungs-Klausel.</strong> Artikel 50(4): Betreiber eines Systems, das Text erzeugt oder verändert, der zur Information der Öffentlichkeit über Angelegenheiten von öffentlichem Interesse veröffentlicht wird, müssen offenlegen, dass der Text künstlich erzeugt oder verändert wurde.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Die menschliche Prüfung ist die Ausnahme.</strong> Dieselbe Klausel gilt nicht, wenn der Inhalt einer menschlichen Überprüfung oder redaktionellen Kontrolle unterzogen wurde und eine natürliche oder juristische Person die redaktionelle Verantwortung trägt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Deepfakes sind immer offenzulegen.</strong> Artikel 50(4) Unterabsatz 1 verlangt die Offenlegung bei Bild-, Audio- oder Videoinhalten, die einen Deepfake darstellen, und zwar unabhängig von einer Prüfung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Die Offenlegung hat eine Frist innerhalb der Interaktion.</strong> Artikel 50(5): klar und unterscheidbar, spätestens zum Zeitpunkt der ersten Interaktion oder Exposition.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Stichtag ist der 2. August 2026.</strong> Artikel 50 steht in Kapitel IV, das nach Artikel 113 ab diesem Datum gilt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Der Verhaltenskodex der Kommission ist freiwillig, die Pflicht nicht.</strong> Die Transparenzanforderungen aus Artikel 50 sind rechtliche Verpflichtungen; Nicht-Unterzeichner müssen die Angemessenheit ihrer Maßnahmen nachweisen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Die Meldefristen sind kürzer als eine Abstimmungsschleife.</strong> Ein wesentlicher Cybersicherheitsvorfall gehört in SEC Form 8-K Item 1.05, in der Regel vier Geschäftstage nach der Wesentlichkeitsfeststellung. DSGVO Artikel 33 verlangt die Meldung an die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>Risikoreiche Verletzungen müssen die Betroffenen erreichen.</strong> DSGVO Artikel 34 verlangt die Benachrichtigung unverzüglich und in klarer, einfacher Sprache, es sei denn, die Daten wurden unverständlich gemacht, etwa durch Verschlüsselung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>Die Branche stellt Krisen außerhalb der Automatisierungsgrenze.</strong> Die PRSA sieht KI bei Entwürfen, Zusammenfassungen und Ideen; bei Strategie, Ethik, Krisenreaktion und Reputationsmanagement soll das menschliche Urteil führen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><strong>Manches gilt ausdrücklich als unethisch:</strong> gefälschte Accounts, Chatbots oder Doppelgänger, die sich als authentische Stimmen ausgeben, sowie unkorrigierte, KI-verstärkte Falschinformationen auf Website oder im Presseraum.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><strong>Erfundene Empfehlungen sind in den USA bußgeldbewehrt.</strong> Die FTC-Regel zu Fake Reviews erfasst Bewertungen, die vortäuschen, dass die bewertende Person existiert. KI-generierte Fake-Bewertungen nennt die FTC ausdrücklich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"12\"\n        ><strong>Sensibles bleibt in geschlossenen Systemen.</strong> Die PRSA empfiehlt geschlossene KI-Systeme für sensible Kundenarbeit.</li></ul><h2>So läuft die Arbeit</h2><p>Vor dem Vorfall entscheiden, denn währenddessen geht es nicht mehr.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Jetzt schriftlich festhalten, wer die redaktionelle Verantwortung für öffentliche Statements trägt. Diese Person trägt die Ausnahme nach Artikel 50(4).</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Die menschliche Prüfung als dokumentierten Schritt führen, nicht als Annahme: wer hat wann geprüft.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Die Fristen zuerst kartieren: 72 Stunden für die DSGVO-Meldung, vier Geschäftstage nach Wesentlichkeitsfeststellung für ein SEC-8-K. Den Prozess darin unterbringen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eine geschlossene KI-Umgebung für Vorfallarbeit vorab freigeben; öffentliche Tools für personenbezogene Daten, unveröffentlichte Fakten und rechtliche Bewertungen sperren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Nie eine Sprecherin oder einen Sprecher synthetisieren. Deepfake-Offenlegung ist unabhängig von der Prüfung Pflicht.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Eine Verifikationsroutine für eingehendes synthetisches Material bereithalten: Ursprungsquelle suchen, Rückwärtssuche, Abgleich mit vertrauenswürdiger Berichterstattung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >Einen Korrekturpfad offenhalten. Unkorrigierte KI-verstärkte Falschinformation gilt selbst als Fehlverhalten.</li></ol><h2>Wie sich das messen lässt</h2><p>In der Krise zählen Zeit und Nachvollziehbarkeit, nicht Sentiment.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Zeit von der Wesentlichkeitsfeststellung bis zur eingereichten Offenlegung, gegen die Vier-Tage- und 72-Stunden-Frist.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Anteil öffentlicher Statements mit dokumentierter menschlicher Prüfung und benannter verantwortlicher Person. Das ist Ihr Nachweis für Artikel 50(4).</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Zahl veröffentlichter Statements mit KI-Kennzeichnung ohne dokumentierte Prüfung; sie sollte null sein.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Zeit bis zur Korrektur unrichtiger veröffentlichter Informationen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Bearbeitungszeit für eingehendes Verdachtsmaterial bis zum Provenienz-Urteil.</li></ul><h2>Wo Teams hier falsch abbiegen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Annehmen, eine KI-Kennzeichnung sei immer nötig. Mit dokumentierter Prüfung und benannter Verantwortung verlangt Artikel 50(4) für Text keine.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Annehmen, sie sei nie nötig. Für Deepfakes in Bild, Audio und Video gilt sie unabhängig von der Prüfung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Vorfalldetails in einen öffentlichen Chatbot geben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Ein KI-entworfenes Holding Statement ohne dokumentierte Prüfung freigeben und damit Ausnahme und Verantwortlichkeit zugleich verlieren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Synthetisches Audio oder Video einer realen Sprecherin veröffentlichen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Den Verhaltenskodex der Kommission inhaltlich für optional halten. Die Unterzeichnung ist freiwillig, die Pflichten aus Artikel 50 sind ab dem 2. August 2026 Recht.</li></ul><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng\" rel=\"noopener noreferrer\" target=\"_blank\">EU AI Act, Regulation (EU) 2024/1689, Article 50 — official consolidated text</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content\" rel=\"noopener noreferrer\" target=\"_blank\">European Commission — Code of Practice on Transparency of AI-generated Content</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.sec.gov/newsroom/press-releases/2023-139\" rel=\"noopener noreferrer\" target=\"_blank\">SEC — Cybersecurity Risk Management and Incident Disclosure rules (26 Jul 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679\" rel=\"noopener noreferrer\" target=\"_blank\">GDPR Articles 33–34, breach notification and communication</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials\" rel=\"noopener noreferrer\" target=\"_blank\">FTC — Final Rule Banning Fake Reviews and Testimonials (14 Aug 2024)</a></li></ul><h2>Weiterlesen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/de/guides/answer-engine-optimization\">Answer Engine Optimization (AEO): was Google dazu schreibt</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/de/guides/ai-brand-monitoring\">KI-Markenmonitoring: was Google und Bing auswerten</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/de/guides/ai-media-relations\">KI in der Medienarbeit: was Redaktionen untersagen</a></li></ul><h2>KI in der Krisenkommunikation: häufige Fragen</h2><h3>Müssen wir ein KI-entworfenes Statement kennzeichnen?</h3><p>Nach Artikel 50(4) EU AI Act nicht, wenn es einer menschlichen Überprüfung oder redaktionellen Kontrolle unterzogen wurde und eine benannte Person oder Organisation die redaktionelle Verantwortung trägt. Ohne diese Prüfung ist die Offenlegung Pflicht.</p><h3>Ab wann gilt das?</h3><p>Artikel 50 steht in Kapitel IV der Verordnung (EU) 2024/1689 und gilt nach Artikel 113 ab dem 2. August 2026.</p><h3>Dürfen wir das Holding Statement mit KI entwerfen?</h3><p>Die PRSA sieht das menschliche Urteil bei der Krisenreaktion in der Führung, KI bei Entwurf und Zusammenfassung. Zusammen mit Artikel 50(4) ergibt das: KI-gestützter Entwurf plus dokumentierte Prüfung plus benannte Verantwortung.</p><h3>Was, wenn ein Deepfake unserer Geschäftsführung kursiert?</h3><p>Die eigene Antwort darf keine synthetischen Medien einsetzen; die Offenlegungspflicht für Deepfakes gilt unabhängig von der Prüfung. Eingehendes Material zuerst über Quellensuche und Rückwärtssuche verifizieren.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:03.853Z",
+  "createdAt": "2026-08-26T19:00:18.679Z",
+  "_status": "published",
+  "sections": []
+}

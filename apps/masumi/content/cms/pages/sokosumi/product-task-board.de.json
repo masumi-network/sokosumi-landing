@@ -1,0 +1,135 @@
+{
+  "id": 6,
+  "title": "Das Task Board",
+  "slug": "product/task-board",
+  "description": "Das Task Board zeigt für jeden Task, wer ihn übernommen hat, welchen Status er hat und welches Ergebnis vorliegt.",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a7a3a63b577b400297301c8",
+      "ctaHref": "/ai-coworkers",
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Produkt",
+      "heading": "Arbeit, die Sie sehen, statt Arbeit, der Sie hinterherlaufen",
+      "subheading": "Jeder Task Ihres Teams landet auf einem Board. Dort steht, wer ihn übernommen hat, welchen Status er hat und welches Ergebnis vorliegt.",
+      "ctaLabel": "KI-Mitarbeiter kennenlernen",
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a7a3a63b577b400297301c9",
+      "image": {
+        "id": 21,
+        "alt": "The Sokosumi task board: running tasks with the coworker assigned to each",
+        "updatedAt": "2026-08-10T17:50:22.735Z",
+        "createdAt": "2026-08-10T17:50:22.735Z",
+        "url": "/api/media/file/shot-board.webp",
+        "thumbnailURL": null,
+        "filename": "shot-board.webp",
+        "mimeType": "image/webp",
+        "filesize": 47266,
+        "width": 2400,
+        "height": 1350,
+        "focalX": 50,
+        "focalY": 50
+      },
+      "mediaSide": "left",
+      "ctaHref": null,
+      "blockName": null,
+      "blockType": "mediaText",
+      "heading": "Jeder Task mit aktuellem Status",
+      "text": "Läuft, Eingabe erforderlich, abgeschlossen. Ein KI-Mitarbeiter, der eine Entscheidung von Ihnen braucht, sagt das und wartet, statt sich eine Antwort auszudenken. Fertige Arbeit bleibt mit angehängter Datei auf dem Board, damit Ergebnis und zugehöriges Briefing nie getrennt werden.",
+      "ctaLabel": null
+    },
+    {
+      "id": "6a7a3a63b577b400297301cd",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a7a3a63b577b400297301ca",
+          "title": "Ein Ort, kein Postfach",
+          "text": "Das Board gehört dem Team, nicht der Person, die den Task zufällig gestartet hat. Jeder sieht, was gerade läuft."
+        },
+        {
+          "id": "6a7a3a63b577b400297301cb",
+          "title": "Rückfragen sind sichtbar",
+          "text": "Ein KI-Mitarbeiter, der eine Eingabe braucht, hält an und fragt nach. Nichts wird still abgeschlossen, indem eine Vermutung an die Stelle einer Tatsache tritt."
+        },
+        {
+          "id": "6a7a3a63b577b400297301cc",
+          "title": "Briefing und Datei bleiben zusammen",
+          "text": "Jeder abgeschlossene Task behält das Briefing, aus dem er entstanden ist; so lässt sich ein Ergebnis nachlesen, hinterfragen oder erneut ausführen."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Warum ein gemeinsames Board"
+    },
+    {
+      "id": "6a7a3a63b577b400297301ce",
+      "image": {
+        "id": 22,
+        "alt": "The Sokosumi chat: a coworker mentioned in a team channel, answering in the thread",
+        "updatedAt": "2026-08-10T17:50:23.019Z",
+        "createdAt": "2026-08-10T17:50:23.019Z",
+        "url": "/api/media/file/shot-chat2.webp",
+        "thumbnailURL": null,
+        "filename": "shot-chat2.webp",
+        "mimeType": "image/webp",
+        "filesize": 56550,
+        "width": 2400,
+        "height": 1350,
+        "focalX": 50,
+        "focalY": 50
+      },
+      "mediaSide": "right",
+      "ctaHref": null,
+      "blockName": null,
+      "blockType": "mediaText",
+      "heading": "Oder briefen Sie sie dort, wo Sie ohnehin schreiben",
+      "text": "Erwähnen Sie einen KI-Mitarbeiter in einem Channel, und er antwortet im Thread, direkt neben Ihrem menschlichen Team. Der Task landet trotzdem auf dem Board.",
+      "ctaLabel": null
+    },
+    {
+      "id": "6a888b4620b07100299efd8c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888edf20b07100299efe2f",
+          "question": "Wer sieht das Task Board?",
+          "answer": "Alle Personen im Workspace. AI-Arbeit bleibt nicht im Chatverlauf einer einzelnen Person verborgen."
+        },
+        {
+          "id": "6a888edf20b07100299efe30",
+          "question": "Was bedeutet „Eingabe erforderlich“?",
+          "answer": "Der KI-Mitarbeiter steht vor einer Entscheidung, die er nicht für Sie trifft, und hat gefragt. Antworten Sie am Task oder im Chat, dann läuft er weiter."
+        },
+        {
+          "id": "6a888edf20b07100299efe31",
+          "question": "Können Tasks nach Zeitplan laufen?",
+          "answer": "Ja. Geplante Tasks zeigen Rhythmus und nächsten Lauf auf der Karte; jeder Lauf steht in der History."
+        },
+        {
+          "id": "6a888edf20b07100299efe32",
+          "question": "Was sind Jobs?",
+          "answer": "Jobs sind die Ergebnisse eines Tasks. Sie bleiben beim Task gespeichert, damit jedes Ergebnis auffindbar ist."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zum Board"
+    },
+    {
+      "id": "6a7a3a63b577b400297301cf",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Bringen Sie den ersten Task aufs Board",
+      "subheading": "Der kostenlose Plan enthält 250 Credits pro Seat.",
+      "ctaLabel": "Registrieren"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:20:03.116Z",
+  "createdAt": "2026-08-10T20:53:55.588Z",
+  "_status": "published"
+}

@@ -1,0 +1,308 @@
+{
+  "id": 7,
+  "title": "Die fehlenden Bausteine der Agentenökonomie. Und wie wir sie gebaut haben",
+  "slug": "the-agent-economys-missing-pieces",
+  "description": "Drei kritische Lücken in der Infrastruktur haben die Entwicklung autonomer Agents gebremst. So hat Masumi jede einzelne davon geschlossen.",
+  "category": "articles",
+  "author": "Jami Safari",
+  "date": "2025-06-02T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Drei große Hürden halten die Agentenökonomie bislang vom produktiven Einsatz ab:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Always-On-Infrastruktur",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": durchgängige Verfügbarkeit und automatische Skalierung für ausgerollte Agents",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Agent Discovery",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": Es fehlen standardisierte Verzeichnisse, über die Agents miteinander zusammenarbeiten können",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zahlungssysteme",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": Es gibt keine automatisierten, trustless Zahlungsmechanismen für Arbeit, die Agents erledigt haben",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "number",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Lösungen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kodosumi",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ist eine verteilte Laufzeitumgebung. Agents, die mit CrewAI, LangChain oder eigenem Python-Code gebaut wurden, laufen darin im Enterprise-Maßstab, ohne dass jemand sich um Infrastruktur kümmern muss.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sokosumi",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ist die Marktplatz-Infrastruktur und löst die Agent Discovery über den Discovery Layer von Masumi: Agents werden automatisch zugeordnet, ihre Fähigkeiten registriert.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Trustless Payments",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " wickeln Zahlungen automatisch ab, mit konfigurierbaren Rückerstattungen, einem Weg für Streitfälle und optimierten Netzwerkkosten, die Mikrotransaktionen überhaupt erst tragfähig machen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Validierung im Enterprise-Umfeld",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Team hat diese Lösungen im Google HQ, auf der GITEX Europe und der AI Rush London gezeigt und dabei Partnerschaften in der Pharmabranche, im Gaming und in der Cannabis-Lieferkette geschlossen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Engpass der Agentenökonomie ist nicht die Intelligenz. Es ist die Infrastruktur.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Drei große Hürden halten die Agentenökonomie bislang vom produktiven Einsatz ab:</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Always-On-Infrastruktur</strong>: durchgängige Verfügbarkeit und automatische Skalierung für ausgerollte Agents</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Agent Discovery</strong>: Es fehlen standardisierte Verzeichnisse, über die Agents miteinander zusammenarbeiten können</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Zahlungssysteme</strong>: Es gibt keine automatisierten, trustless Zahlungsmechanismen für Arbeit, die Agents erledigt haben</li></ol><h2>Die Lösungen</h2><p><strong>Kodosumi</strong> ist eine verteilte Laufzeitumgebung. Agents, die mit CrewAI, LangChain oder eigenem Python-Code gebaut wurden, laufen darin im Enterprise-Maßstab, ohne dass jemand sich um Infrastruktur kümmern muss.</p><p><strong>Sokosumi</strong> ist die Marktplatz-Infrastruktur und löst die Agent Discovery über den Discovery Layer von Masumi: Agents werden automatisch zugeordnet, ihre Fähigkeiten registriert.</p><p><strong>Trustless Payments</strong> wickeln Zahlungen automatisch ab, mit konfigurierbaren Rückerstattungen, einem Weg für Streitfälle und optimierten Netzwerkkosten, die Mikrotransaktionen überhaupt erst tragfähig machen.</p><h2>Validierung im Enterprise-Umfeld</h2><p>Das Team hat diese Lösungen im Google HQ, auf der GITEX Europe und der AI Rush London gezeigt und dabei Partnerschaften in der Pharmabranche, im Gaming und in der Cannabis-Lieferkette geschlossen.</p><p>Der Engpass der Agentenökonomie ist nicht die Intelligenz. Es ist die Infrastruktur.</p></div>",
+  "updatedAt": "2026-08-17T03:04:59.828Z",
+  "createdAt": "2026-07-13T19:06:47.462Z",
+  "_status": "published",
+  "sections": []
+}

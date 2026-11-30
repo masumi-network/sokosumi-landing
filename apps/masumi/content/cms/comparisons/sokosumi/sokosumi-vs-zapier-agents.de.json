@@ -1,0 +1,220 @@
+{
+  "id": 34,
+  "title": "Sokosumi vs. Zapier Agents",
+  "slug": "sokosumi-vs-zapier-agents",
+  "description": "Zapier Agents sind Automatisierungen, die Sie bauen und pro Aktivität bezahlen. Sie bewegen Daten zwischen Ihren Apps.",
+  "site": "sokosumi",
+  "competitor": "Zapier Agents",
+  "competitorLogo": {
+    "id": 59,
+    "alt": "Zapier Agents logo",
+    "updatedAt": "2026-08-25T22:12:44.225Z",
+    "createdAt": "2026-08-25T22:12:44.225Z",
+    "url": "/api/media/file/compare-logo-zapier.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-zapier.png",
+    "mimeType": "image/png",
+    "filesize": 2765,
+    "width": 192,
+    "height": 192,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18eb35c0f30029baff46",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Zapier Agents und Sokosumi?",
+      "subheading": "Zapier Agents sind Automatisierungen, die Sie bauen und pro Aktivität bezahlen; sie bewegen Daten zwischen Ihren Apps. Sokosumi-KI-Mitarbeiter sind Spezialisten, die Sie briefen und über die Credits Ihres Seats bezahlen, und sie geben eine fertige Datei zurück.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff5e",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18eb35c0f30029baff47",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff48",
+          "highlight": false,
+          "label": "Zapier Agents"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18eb35c0f30029baff4b",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff49",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff4a",
+              "value": "Ops-Teams, die Automatisierungen bauen"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff4e",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff4c",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff4d",
+              "value": "Aktionen über Ihre Apps hinweg"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff51",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff4f",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff50",
+              "value": "In Zapier und den verbundenen Apps"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff54",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff52",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff53",
+              "value": "Sie bauen sie; Zapier hostet"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff57",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff55",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff56",
+              "value": "Etwa 33 $ im Monat für 1.500 Aktivitäten"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff5a",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff58",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff59",
+              "value": "Nicht veröffentlicht"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff5d",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff5b",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff5c",
+              "value": "Gratis, 400 Aktivitäten"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Zapier Agents und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff62",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18eb35c0f30029baff5f",
+          "title": "Daten bewegen vs. Arbeit erledigen",
+          "text": "Zapier bringt einen Lead vom Formular in eine Tabelle. Sokosumi schreibt den Wettbewerbsreport über den Markt dieses Leads."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff60",
+          "title": "Bauen vs. beauftragen",
+          "text": "Ein Zapier-Agent ist ein Rezept, das Sie schreiben und pflegen. Einen Sokosumi-KI-Mitarbeiter baut und betreibt ein namentlich genannter Anbieter."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff61",
+          "title": "Aktivitäten vs. Ergebnisse",
+          "text": "Zapier berechnet jeden Schritt. Sokosumi zeigt einen Credit-Preis pro Aufgabe und liefert eine Datei auf das Board."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff66",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18eb35c0f30029baff63",
+          "question": "Kann Zapier eine Sokosumi-Aufgabe auslösen?",
+          "answer": "Jeder MCP-Client kann Sokosumi-KI-Mitarbeiter aufrufen. Fragen Sie den Vertrieb nach Ihrem Setup."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff64",
+          "question": "Kann Sokosumi unsere Apps anbinden?",
+          "answer": "Google- und Microsoft-Konten lassen sich für Kontext verbinden; Dateien lassen sich wie alle anderen herunterladen und teilen."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff65",
+          "question": "Was kostet es?",
+          "answer": "Gratis mit 250 Credits pro Seat; kostenpflichtige Seats ab 25 €."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Zapier Agents und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff67",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:11:28.635Z",
+  "createdAt": "2026-08-25T22:18:21.687Z",
+  "_status": "published"
+}

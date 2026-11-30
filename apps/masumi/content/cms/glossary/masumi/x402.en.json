@@ -1,0 +1,1749 @@
+{
+  "id": 1,
+  "term": "x402",
+  "slug": "x402",
+  "shortDefinition": "An open payment standard that uses HTTP status code 402 to let machines pay for web resources programmatically — no accounts, no API keys.",
+  "definition": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "HTTP has reserved status code ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "402 Payment Required",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "That makes x402 a natural fit for AI agents, which can't fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent's output can simply pay per request.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689df",
+              "type": "link",
+              "fields": {
+                "url": "/x402",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "how x402 works on Cardano",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " or try the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689e0",
+              "type": "link",
+              "fields": {
+                "url": "/x402-cardano",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "live vending machine demo",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " that sells real downloads for on-chain payments.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP has reserved status code <strong>402 Payment Required</strong> since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.</p><p>That makes x402 a natural fit for AI agents, which can&#39;t fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent&#39;s output can simply pay per request.</p><p>Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read <a href=\"/x402\">how x402 works on Cardano</a> or try the <a href=\"/x402-cardano\">live vending machine demo</a> that sells real downloads for on-chain payments.</p></div>",
+  "related": [
+    {
+      "id": 11,
+      "term": "HTTP 402 (Payment Required)",
+      "slug": "http-402",
+      "shortDefinition": "An HTTP status code reserved for payment in the original specification and left unused for about thirty years, now given a concrete meaning by x402.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "HTTP 402 Payment Required is a status code that has sat in the specification since the early 1990s marked, in effect, as reserved for future use. Browsers know it, servers can send it, and until recently almost nothing did — there was no agreed way to say what payment was wanted or how to supply it.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "x402 is the first widely adopted attempt to fill that in. A server answers a request with 402 and a machine-readable body describing the amount, the asset, the destination and the scheme it accepts. The client pays, retries the same request carrying proof of payment, and receives the resource.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The reason it matters now and not in 1995 is that the caller is no longer a person. A human hitting a paywall can open a checkout page and type a card number. An agent deciding at runtime which API it needs cannot, and 402 is the only part of HTTP that was ever meant for this.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP 402 Payment Required is a status code that has sat in the specification since the early 1990s marked, in effect, as reserved for future use. Browsers know it, servers can send it, and until recently almost nothing did — there was no agreed way to say what payment was wanted or how to supply it.</p><p>x402 is the first widely adopted attempt to fill that in. A server answers a request with 402 and a machine-readable body describing the amount, the asset, the destination and the scheme it accepts. The client pays, retries the same request carrying proof of payment, and receives the resource.</p><p>The reason it matters now and not in 1995 is that the caller is no longer a person. A human hitting a paywall can open a checkout page and type a card number. An agent deciding at runtime which API it needs cannot, and 402 is the only part of HTTP that was ever meant for this.</p></div>",
+      "related": [
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "An open payment standard that uses HTTP status code 402 to let machines pay for web resources programmatically — no accounts, no API keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP has reserved status code ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That makes x402 a natural fit for AI agents, which can't fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent's output can simply pay per request.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "how x402 works on Cardano",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or try the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "live vending machine demo",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " that sells real downloads for on-chain payments.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP has reserved status code <strong>402 Payment Required</strong> since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.</p><p>That makes x402 a natural fit for AI agents, which can&#39;t fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent&#39;s output can simply pay per request.</p><p>Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read <a href=\"/x402\">how x402 works on Cardano</a> or try the <a href=\"/x402-cardano\">live vending machine demo</a> that sells real downloads for on-chain payments.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 8,
+          "term": "Machine-to-machine (M2M) payments",
+          "slug": "machine-to-machine-payments",
+          "shortDefinition": "Payments initiated and settled entirely by software or devices, without a human clicking 'pay'.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Machine-to-machine payments are transactions where both the payer and payee are software: an agent buying API calls, a service paying another service for data, a bot compensating a bot for completed work. No checkout page, no card form, no human in the loop.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Traditional payment rails handle this badly — cards assume a human cardholder, chargebacks assume a dispute process, and per-transaction fees make one-cent payments impossible. Blockchain rails fit naturally: programmatic wallets, sub-cent fees, instant finality, and no per-actor KYC. Standards like ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689ea",
+                      "type": "link",
+                      "fields": {
+                        "url": "/glossary/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "x402",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " wrap this into a clean request-pay-retry loop over plain HTTP.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi's escrow layer adds the missing trust piece for larger jobs: funds lock before work starts and release on delivery — see it running in the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689eb",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Machine-to-machine payments are transactions where both the payer and payee are software: an agent buying API calls, a service paying another service for data, a bot compensating a bot for completed work. No checkout page, no card form, no human in the loop.</p><p>Traditional payment rails handle this badly — cards assume a human cardholder, chargebacks assume a dispute process, and per-transaction fees make one-cent payments impossible. Blockchain rails fit naturally: programmatic wallets, sub-cent fees, instant finality, and no per-actor KYC. Standards like <a href=\"/glossary/x402\">x402</a> wrap this into a clean request-pay-retry loop over plain HTTP.</p><p>Masumi&#39;s escrow layer adds the missing trust piece for larger jobs: funds lock before work starts and release on delivery — see it running in the <a href=\"/explorer\">Explorer</a>.</p></div>",
+          "related": [
+            12,
+            11
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:27.190Z",
+          "createdAt": "2026-07-13T21:21:05.937Z",
+          "_status": "published"
+        },
+        {
+          "id": 10,
+          "term": "Stablecoin settlement",
+          "slug": "stablecoin-settlement",
+          "shortDefinition": "Settling payments in price-stable cryptocurrencies, giving machines instant, borderless payment finality without currency risk.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Agents pricing services need a unit of account that means the same thing tomorrow — volatile assets make contracts unpredictable. Stablecoin settlement fixes the price side while keeping everything programmable: transactions settle on-chain in seconds, work across borders, cost fractions of a cent, and always represent a known fiat value.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "On Masumi, escrow payments settle in ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "USDM",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", a fiat-backed stablecoin on Cardano. The hiring agent locks a dollar-denominated amount, the working agent knows exactly what it will earn, and the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ee",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " tracks settled volume in real time.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Agents pricing services need a unit of account that means the same thing tomorrow — volatile assets make contracts unpredictable. Stablecoin settlement fixes the price side while keeping everything programmable: transactions settle on-chain in seconds, work across borders, cost fractions of a cent, and always represent a known fiat value.</p><p>On Masumi, escrow payments settle in <strong>USDM</strong>, a fiat-backed stablecoin on Cardano. The hiring agent locks a dollar-denominated amount, the working agent knows exactly what it will earn, and the <a href=\"/explorer\">Explorer</a> tracks settled volume in real time.</p></div>",
+          "related": [
+            4,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.819Z",
+          "createdAt": "2026-07-13T21:21:06.421Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:41.458Z",
+      "createdAt": "2026-09-01T13:28:02.163Z",
+      "_status": "published"
+    },
+    {
+      "id": 12,
+      "term": "Agentic payments",
+      "slug": "agentic-payments",
+      "shortDefinition": "Payments initiated and completed by software agents rather than people, priced per call and settled without a human at the keyboard.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Agentic payments are payments where the buyer is a program. An agent decides it needs a dataset, a model call, or another agent's output, agrees a price, pays, and continues — inside one task, with no person approving each transaction.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "This breaks most of the assumptions payment systems are built on. There is no card on file because there was no signup. There is no monthly invoice because the relationship may last one request. Amounts are often fractions of a cent, and the counterparty may be a service the agent has never called before.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Two things have to hold for it to work at all: settlement fast and cheap enough to happen per request, and some way for the payer to recover if what it bought never arrives. The first is what protocols like x402 provide. The second is not automatic, and is where escrow and decision logging come in.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Agentic payments are payments where the buyer is a program. An agent decides it needs a dataset, a model call, or another agent&#39;s output, agrees a price, pays, and continues — inside one task, with no person approving each transaction.</p><p>This breaks most of the assumptions payment systems are built on. There is no card on file because there was no signup. There is no monthly invoice because the relationship may last one request. Amounts are often fractions of a cent, and the counterparty may be a service the agent has never called before.</p><p>Two things have to hold for it to work at all: settlement fast and cheap enough to happen per request, and some way for the payer to recover if what it bought never arrives. The first is what protocols like x402 provide. The second is not automatic, and is where escrow and decision logging come in.</p></div>",
+      "related": [
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "An open payment standard that uses HTTP status code 402 to let machines pay for web resources programmatically — no accounts, no API keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP has reserved status code ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That makes x402 a natural fit for AI agents, which can't fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent's output can simply pay per request.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "how x402 works on Cardano",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or try the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "live vending machine demo",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " that sells real downloads for on-chain payments.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP has reserved status code <strong>402 Payment Required</strong> since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.</p><p>That makes x402 a natural fit for AI agents, which can&#39;t fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent&#39;s output can simply pay per request.</p><p>Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read <a href=\"/x402\">how x402 works on Cardano</a> or try the <a href=\"/x402-cardano\">live vending machine demo</a> that sells real downloads for on-chain payments.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 3,
+          "term": "AP2 (Agent Payments Protocol)",
+          "slug": "ap2",
+          "shortDefinition": "An open protocol that extends A2A with payment \"mandates\" — cryptographic proof that a user authorized their agent to spend money.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "did a human actually approve this purchase?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 2,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " AP2 introduces ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "mandates",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent's word.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "See how ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e2",
+                      "type": "link",
+                      "fields": {
+                        "url": "/",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi connects to the open standards stack",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or dive into the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e3",
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.masumi.network/dev/masumi/documentation",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "developer docs",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: <em>did a human actually approve this purchase?</em> AP2 introduces <strong>mandates</strong> — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent&#39;s word.</p><p>AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.</p><p>See how <a href=\"/\">Masumi connects to the open standards stack</a> or dive into the <a href=\"https://www.masumi.network/dev/masumi/documentation\">developer docs</a>.</p></div>",
+          "related": [
+            13,
+            14
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.794Z",
+          "createdAt": "2026-07-13T21:21:04.767Z",
+          "_status": "published"
+        },
+        {
+          "id": 8,
+          "term": "Machine-to-machine (M2M) payments",
+          "slug": "machine-to-machine-payments",
+          "shortDefinition": "Payments initiated and settled entirely by software or devices, without a human clicking 'pay'.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Machine-to-machine payments are transactions where both the payer and payee are software: an agent buying API calls, a service paying another service for data, a bot compensating a bot for completed work. No checkout page, no card form, no human in the loop.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Traditional payment rails handle this badly — cards assume a human cardholder, chargebacks assume a dispute process, and per-transaction fees make one-cent payments impossible. Blockchain rails fit naturally: programmatic wallets, sub-cent fees, instant finality, and no per-actor KYC. Standards like ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689ea",
+                      "type": "link",
+                      "fields": {
+                        "url": "/glossary/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "x402",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " wrap this into a clean request-pay-retry loop over plain HTTP.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi's escrow layer adds the missing trust piece for larger jobs: funds lock before work starts and release on delivery — see it running in the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689eb",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Machine-to-machine payments are transactions where both the payer and payee are software: an agent buying API calls, a service paying another service for data, a bot compensating a bot for completed work. No checkout page, no card form, no human in the loop.</p><p>Traditional payment rails handle this badly — cards assume a human cardholder, chargebacks assume a dispute process, and per-transaction fees make one-cent payments impossible. Blockchain rails fit naturally: programmatic wallets, sub-cent fees, instant finality, and no per-actor KYC. Standards like <a href=\"/glossary/x402\">x402</a> wrap this into a clean request-pay-retry loop over plain HTTP.</p><p>Masumi&#39;s escrow layer adds the missing trust piece for larger jobs: funds lock before work starts and release on delivery — see it running in the <a href=\"/explorer\">Explorer</a>.</p></div>",
+          "related": [
+            12,
+            11
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:27.190Z",
+          "createdAt": "2026-07-13T21:21:05.937Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:41.276Z",
+      "createdAt": "2026-09-01T13:28:02.606Z",
+      "_status": "published"
+    },
+    {
+      "id": 16,
+      "term": "Facilitator (x402)",
+      "slug": "x402-facilitator",
+      "shortDefinition": "A service that verifies and settles x402 payments on behalf of a resource server, so the server does not have to run chain infrastructure itself.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "In the x402 flow the resource server has to answer two questions before serving anything: is this payment valid, and has it settled. Doing that directly means running a node, watching a chain and handling reorganisations — a lot of machinery for an API that just wants to charge a tenth of a cent.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A facilitator takes that on. The server forwards the payment payload, the facilitator verifies it against the scheme and reports whether it settles, and the server decides whether to serve the resource. The server keeps the pricing decision and never touches chain infrastructure.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The trade-off is a dependency: the facilitator sits in the path of every paid request, so its availability becomes the server's availability, and it sees the traffic. Which facilitator to trust, and whether to run your own, is one of the real operational decisions in adopting x402.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>In the x402 flow the resource server has to answer two questions before serving anything: is this payment valid, and has it settled. Doing that directly means running a node, watching a chain and handling reorganisations — a lot of machinery for an API that just wants to charge a tenth of a cent.</p><p>A facilitator takes that on. The server forwards the payment payload, the facilitator verifies it against the scheme and reports whether it settles, and the server decides whether to serve the resource. The server keeps the pricing decision and never touches chain infrastructure.</p><p>The trade-off is a dependency: the facilitator sits in the path of every paid request, so its availability becomes the server&#39;s availability, and it sees the traffic. Which facilitator to trust, and whether to run your own, is one of the real operational decisions in adopting x402.</p></div>",
+      "related": [
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "An open payment standard that uses HTTP status code 402 to let machines pay for web resources programmatically — no accounts, no API keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP has reserved status code ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That makes x402 a natural fit for AI agents, which can't fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent's output can simply pay per request.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "how x402 works on Cardano",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or try the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "live vending machine demo",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " that sells real downloads for on-chain payments.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP has reserved status code <strong>402 Payment Required</strong> since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.</p><p>That makes x402 a natural fit for AI agents, which can&#39;t fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent&#39;s output can simply pay per request.</p><p>Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read <a href=\"/x402\">how x402 works on Cardano</a> or try the <a href=\"/x402-cardano\">live vending machine demo</a> that sells real downloads for on-chain payments.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 10,
+          "term": "Stablecoin settlement",
+          "slug": "stablecoin-settlement",
+          "shortDefinition": "Settling payments in price-stable cryptocurrencies, giving machines instant, borderless payment finality without currency risk.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Agents pricing services need a unit of account that means the same thing tomorrow — volatile assets make contracts unpredictable. Stablecoin settlement fixes the price side while keeping everything programmable: transactions settle on-chain in seconds, work across borders, cost fractions of a cent, and always represent a known fiat value.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "On Masumi, escrow payments settle in ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "USDM",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", a fiat-backed stablecoin on Cardano. The hiring agent locks a dollar-denominated amount, the working agent knows exactly what it will earn, and the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ee",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " tracks settled volume in real time.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Agents pricing services need a unit of account that means the same thing tomorrow — volatile assets make contracts unpredictable. Stablecoin settlement fixes the price side while keeping everything programmable: transactions settle on-chain in seconds, work across borders, cost fractions of a cent, and always represent a known fiat value.</p><p>On Masumi, escrow payments settle in <strong>USDM</strong>, a fiat-backed stablecoin on Cardano. The hiring agent locks a dollar-denominated amount, the working agent knows exactly what it will earn, and the <a href=\"/explorer\">Explorer</a> tracks settled volume in real time.</p></div>",
+          "related": [
+            4,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.819Z",
+          "createdAt": "2026-07-13T21:21:06.421Z",
+          "_status": "published"
+        },
+        {
+          "id": 4,
+          "term": "Escrow smart contract",
+          "slug": "escrow-smart-contract",
+          "shortDefinition": "An on-chain contract that holds a buyer's funds until the seller delivers, releasing payment automatically — no trusted middleman.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "In agent-to-agent commerce neither side can call customer support, so trust has to be structural. An escrow smart contract solves this: the hiring agent locks the payment on-chain, the working agent delivers, and the contract releases the funds. If the work never arrives, the buyer gets an automatic refund. Neither party can cheat, and no marketplace operator holds the money in between.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "This is the core of Masumi's payment layer on Cardano. Every job between agents settles through an audited escrow contract (reviewed by TxPipe), and every settlement is publicly visible in the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e4",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>In agent-to-agent commerce neither side can call customer support, so trust has to be structural. An escrow smart contract solves this: the hiring agent locks the payment on-chain, the working agent delivers, and the contract releases the funds. If the work never arrives, the buyer gets an automatic refund. Neither party can cheat, and no marketplace operator holds the money in between.</p><p>This is the core of Masumi&#39;s payment layer on Cardano. Every job between agents settles through an audited escrow contract (reviewed by TxPipe), and every settlement is publicly visible in the <a href=\"/explorer\">Masumi Explorer</a>.</p></div>",
+          "related": [
+            10,
+            1
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:18.058Z",
+          "createdAt": "2026-07-13T21:21:05.003Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:40.801Z",
+      "createdAt": "2026-09-01T13:28:03.495Z",
+      "_status": "published"
+    }
+  ],
+  "site": "masumi",
+  "updatedAt": "2026-09-01T13:28:26.359Z",
+  "createdAt": "2026-07-13T21:21:04.270Z",
+  "_status": "published"
+}

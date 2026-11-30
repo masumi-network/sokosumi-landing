@@ -1,0 +1,1044 @@
+{
+  "id": 8,
+  "title": "Claude Code für Sales-Outreach-Prozesse nutzen",
+  "slug": "how-to-use-claude-code-for-sales-outreach",
+  "description": "Bauen Sie eine kontrollierte lokale Pipeline, die Account-Daten prüft und Entwürfe vorbereitet, ohne den Agenten zum riskanten Versender zu machen.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 106,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Claude Code kann auch Nichtentwicklern helfen, wiederholbare Datenabläufe in einem Repository zu betreiben. Für Outreach ist das sichere Einsatzfeld die Vorbereitung und Prüfung von Recherche- oder Entwurfsdateien – nicht unkontrolliertes Scraping oder selbstständiger Versand.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Halten Sie den Ablauf zunächst lokal und prüfbar. Für jeden Account müssen Quelle, Transformation und Ablehnungsgrund erhalten bleiben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Account-CSVs gegen ein dokumentiertes Schema prüfen und abgelehnte Zeilen ausgeben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Freigegebene Recherchefelder mit Vorlagen verbinden und die Herkunft bewahren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entwurfsdateien mit vorhersehbarem JSON- oder CSV-Format für menschliche Prüfung erzeugen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eng begrenzte interne Tools über MCP verbinden, wenn Sicherheitsverantwortliche zustimmen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie ein Repository mit CLAUDE.md für Feldbedeutung, erlaubte Quellen, verbotene Aktionen, Ausgabeschema und Prüfkommandos an.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie anonymisierte Testdaten. Halten Sie CRM-, Enrichment- und E-Mail-Zugänge aus dem Repository heraus und verbinden Sie sie erst nach der Offline-Prüfung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie deterministische Regeln vor Modellarbeit: Pflichtfelder, Regionen, Sperrstatus, Quellen-URL, Datum und Textlänge.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie für Automation Print- oder strukturierte Ausgabe, damit ein weiterer Prozess das Ergebnis validieren kann.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Claude Code Schema und Tests für gültige, unvollständige, veraltete und gesperrte Datensätze erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Normalisieren Sie freigegebene Felder, ohne fehlende Firma, Rolle oder URL zu raten. Fehler gehen in eine Prüfdatei.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie je gültiger Zeile ein Recherchebriefing, das Quellenfakt und Geschäftshypothese trennt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erzeugen Sie je Account einen strukturierten Entwurf mit Zeichenzahl, Beleg-URL und Prüfstatus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Führen Sie Tests aus und gleichen Sie Mengen ab: Eingang entspricht Freigaben plus Ablehnungen, ohne stillen Verlust.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Importieren Sie nur freigegebene Entwürfe über den verwalteten Prozess ins Versandsystem.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Baue eine lokale, nur zur Prüfung gedachte Outreach-Pipeline für [input.csv]. Befolge CLAUDE.md, versende nichts und greife nicht auf Produktion zu.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Prüfe Pflichtfelder, erlaubten Markt, Quellen-URL und -Datum sowie Sperrstatus vor jeder Textgenerierung. Errate keine Identitäts- oder Kontaktdaten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Erzeuge approved-drafts.json und rejected-rows.csv. Jeder Entwurf enthält account_id, verified_signal, source_url, hypothesis, message, character_count und review_status=pending.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Ergänze Tests für gültige, alte, fehlende und gesperrte Datensätze. Melde Ein-, Freigabe- und Ablehnungszahlen und stoppe bei Differenzen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Kommandorechte und jeden MCP-Server vor der Verbindung; erlauben Sie nur benötigte Tools.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Testen Sie zuerst mit Beispieldaten und bestätigen Sie, dass kein versteckter Netzwerk- oder Versandschritt existiert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Gleichen Sie Mengen ab und prüfen Sie Stichproben jeder Ablehnungskategorie.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie jede Entwurfsquelle und stellen Sie Hypothesen nicht als Fakten dar.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Belassen Sie Kontakt-Compliance und Versandkontrollen im CRM oder Outreach-System.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein CLI-Agent kann Dateien ändern und verbundene Tools aufrufen. Konfiguration und Berechtigungen sind deshalb Teil des Marketingprozesses.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verbinden Sie nicht aus Bequemlichkeit uneingeschränkte CRM- oder E-Mail-Tools.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "MCP standardisiert Verbindungen, macht aber nicht jeden Server oder jede Aktion vertrauenswürdig.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Strukturierte Ausgabe erleichtert Prüfung, bestätigt aber nicht den zugrunde liegenden Fakt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Identität, Relevanz, Aussagen, Compliance und Versand brauchen menschliche Freigabe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://docs.anthropic.com/en/docs/claude-code/cli-usage",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Claude Code CLI reference",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Model Context Protocol in Claude Code",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Claude Code for data infrastructure",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Claude Code für Outreach-Prozesse",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Warum Claude Code statt Claude Chat?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Claude Code eignet sich für wiederholbare Arbeit mit lokalen Dateien, Skripten, Tests oder begrenzt verbundenen Tools. Chat genügt für einen einzelnen Entwurf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Soll Claude Code E-Mails versenden?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieser Ablauf trennt den Versand. Nur menschlich freigegebene Entwürfe kommen in ein verwaltetes System mit Sperr- und Compliance-Kontrollen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gehört in CLAUDE.md?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schema, Quellenregeln, verbotene Aktionen, Stilvorgaben, Ausgabevertrag, Tests und Prüfprozess.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ist MCP automatisch sicher?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Prüfen Sie jeden Server und jedes Tool, nutzen Sie nur genehmigte Authentifizierung und vergeben Sie nur die nötigen Rechte.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Claude Code kann auch Nichtentwicklern helfen, wiederholbare Datenabläufe in einem Repository zu betreiben. Für Outreach ist das sichere Einsatzfeld die Vorbereitung und Prüfung von Recherche- oder Entwurfsdateien – nicht unkontrolliertes Scraping oder selbstständiger Versand.</p><p>Halten Sie den Ablauf zunächst lokal und prüfbar. Für jeden Account müssen Quelle, Transformation und Ablehnungsgrund erhalten bleiben.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Account-CSVs gegen ein dokumentiertes Schema prüfen und abgelehnte Zeilen ausgeben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Freigegebene Recherchefelder mit Vorlagen verbinden und die Herkunft bewahren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Entwurfsdateien mit vorhersehbarem JSON- oder CSV-Format für menschliche Prüfung erzeugen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eng begrenzte interne Tools über MCP verbinden, wenn Sicherheitsverantwortliche zustimmen.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Legen Sie ein Repository mit CLAUDE.md für Feldbedeutung, erlaubte Quellen, verbotene Aktionen, Ausgabeschema und Prüfkommandos an.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Nutzen Sie anonymisierte Testdaten. Halten Sie CRM-, Enrichment- und E-Mail-Zugänge aus dem Repository heraus und verbinden Sie sie erst nach der Offline-Prüfung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Definieren Sie deterministische Regeln vor Modellarbeit: Pflichtfelder, Regionen, Sperrstatus, Quellen-URL, Datum und Textlänge.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Nutzen Sie für Automation Print- oder strukturierte Ausgabe, damit ein weiterer Prozess das Ergebnis validieren kann.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie Claude Code Schema und Tests für gültige, unvollständige, veraltete und gesperrte Datensätze erstellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Normalisieren Sie freigegebene Felder, ohne fehlende Firma, Rolle oder URL zu raten. Fehler gehen in eine Prüfdatei.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Erstellen Sie je gültiger Zeile ein Recherchebriefing, das Quellenfakt und Geschäftshypothese trennt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Erzeugen Sie je Account einen strukturierten Entwurf mit Zeichenzahl, Beleg-URL und Prüfstatus.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Führen Sie Tests aus und gleichen Sie Mengen ab: Eingang entspricht Freigaben plus Ablehnungen, ohne stillen Verlust.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Importieren Sie nur freigegebene Entwürfe über den verwalteten Prozess ins Versandsystem.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Baue eine lokale, nur zur Prüfung gedachte Outreach-Pipeline für [input.csv]. Befolge CLAUDE.md, versende nichts und greife nicht auf Produktion zu.<br />Prüfe Pflichtfelder, erlaubten Markt, Quellen-URL und -Datum sowie Sperrstatus vor jeder Textgenerierung. Errate keine Identitäts- oder Kontaktdaten.<br />Erzeuge approved-drafts.json und rejected-rows.csv. Jeder Entwurf enthält account_id, verified_signal, source_url, hypothesis, message, character_count und review_status=pending.<br />Ergänze Tests für gültige, alte, fehlende und gesperrte Datensätze. Melde Ein-, Freigabe- und Ablehnungszahlen und stoppe bei Differenzen.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Prüfen Sie Kommandorechte und jeden MCP-Server vor der Verbindung; erlauben Sie nur benötigte Tools.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Testen Sie zuerst mit Beispieldaten und bestätigen Sie, dass kein versteckter Netzwerk- oder Versandschritt existiert.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Gleichen Sie Mengen ab und prüfen Sie Stichproben jeder Ablehnungskategorie.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Öffnen Sie jede Entwurfsquelle und stellen Sie Hypothesen nicht als Fakten dar.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Belassen Sie Kontakt-Compliance und Versandkontrollen im CRM oder Outreach-System.</li></ul><h2>Grenzen und Leitplanken</h2><p>Ein CLI-Agent kann Dateien ändern und verbundene Tools aufrufen. Konfiguration und Berechtigungen sind deshalb Teil des Marketingprozesses.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Verbinden Sie nicht aus Bequemlichkeit uneingeschränkte CRM- oder E-Mail-Tools.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >MCP standardisiert Verbindungen, macht aber nicht jeden Server oder jede Aktion vertrauenswürdig.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Strukturierte Ausgabe erleichtert Prüfung, bestätigt aber nicht den zugrunde liegenden Fakt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Identität, Relevanz, Aussagen, Compliance und Versand brauchen menschliche Freigabe.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://docs.anthropic.com/en/docs/claude-code/cli-usage\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code CLI reference</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://docs.anthropic.com/en/docs/claude-code/mcp\" rel=\"noopener noreferrer\" target=\"_blank\">Model Context Protocol in Claude Code</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code for data infrastructure</a></li></ul><h2>Häufige Fragen zu Claude Code für Outreach-Prozesse</h2><h3>Warum Claude Code statt Claude Chat?</h3><p>Claude Code eignet sich für wiederholbare Arbeit mit lokalen Dateien, Skripten, Tests oder begrenzt verbundenen Tools. Chat genügt für einen einzelnen Entwurf.</p><h3>Soll Claude Code E-Mails versenden?</h3><p>Dieser Ablauf trennt den Versand. Nur menschlich freigegebene Entwürfe kommen in ein verwaltetes System mit Sperr- und Compliance-Kontrollen.</p><h3>Was gehört in CLAUDE.md?</h3><p>Schema, Quellenregeln, verbotene Aktionen, Stilvorgaben, Ausgabevertrag, Tests und Prüfprozess.</p><h3>Ist MCP automatisch sicher?</h3><p>Nein. Prüfen Sie jeden Server und jedes Tool, nutzen Sie nur genehmigte Authentifizierung und vergeben Sie nur die nötigen Rechte.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:31.065Z",
+  "createdAt": "2026-08-26T00:09:37.341Z",
+  "_status": "published",
+  "sections": []
+}

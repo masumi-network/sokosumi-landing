@@ -1,0 +1,4400 @@
+{
+  "id": 17,
+  "title": "Die besten KI-Marketing-Tools 2026: 16 Empfehlungen",
+  "slug": "best-ai-marketing-tools",
+  "description": "16 KI-Marketing-Tools nach Aufgabe, Ergebnis, Preis und EU-Hosting: Assistenten, Workspaces, Kreativtools, Agenten, KI-Mitarbeiter und Builder.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 1,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Frage lautet 2026 nicht mehr, ob ein Marketingteam KI verwendet, sondern welche Art von Werkzeug zu welcher Arbeit passt. Chat-Assistenten beantworten Fragen. Builder verbinden Modelle mit Abläufen. KI-Mitarbeiter und Agenten übernehmen ein Briefing und liefern eine Datei oder einen abgeschlossenen Task zurück. Die meisten Teams brauchen nicht einen Sieger, sondern eine klare Kombination.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die kurze Antwort",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wählen Sie zuerst die Produktkategorie. Für schnelle Einzelarbeit reicht oft ein allgemeiner Assistent. Für die unternehmensweite Einführung zählen Governance und Datenresidenz. Content- und Design-Tools sind stark in ihrem eigenen Editor. Automation Builder passen, wenn jemand die Workflows pflegt. KI-Mitarbeiter passen, wenn aus einem Briefing ein fertiger Bericht, ein Deck, eine Tabelle oder ein Dashboard werden soll.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die besten KI-Marketing-Tools für kleine Unternehmen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein kleines Unternehmen braucht selten sechzehn Tools, sondern zwei, und zwar so gewählt, dass die Monatsrechnung unter etwa 50 € bleibt und die wiederkehrende Arbeit trotzdem erledigt wird. Der Weg, der einem echten Budget standhält:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mit einem allgemeinen Assistenten im Gratis-Tarif starten:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " ChatGPT, Claude oder Gemini, je nachdem, was das Team ohnehin öffnet. Das deckt Entwürfe, Umformulierungen und schnelle Fragen ab, bis die Nutzung einen 20-Dollar-Seat rechtfertigt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein Tool für das wichtigste wiederkehrende Deliverable ergänzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Sind es Social-Grafiken, reicht der Gratis-Tarif von Canva. Ist es ein monatlicher Wettbewerbsbericht oder Kampagnen-Research, passt ein Marktplatz für KI-Mitarbeiter wie Sokosumi. Er wird pro Seat mit monatlichen Credits verkauft, und jede Aufgabe verbraucht Credits (heute 30–1.850 pro Aufgabe), sodass die 250 Credits pro Seat im Gratis-Plan einen ersten echten Lauf abdecken, bevor Sie für einen Seat zahlen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Automation Builder erst, wenn jemand sie betreut.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " n8n und Zapier belohnen einen Verantwortlichen; ohne ihn gehen Workflows still kaputt, und niemand merkt es, bis die Leads ausbleiben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Falle: drei 29-Dollar-Abos stapeln, die je ein Fünftel der Arbeit erledigen. Legen Sie das eine Deliverable fest, das zählt, kaufen Sie dafür ein und lassen Sie die Gratis-Tarife den Rest tragen, bis es sichtbar nicht mehr reicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So haben wir die 16 Tools ausgewählt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Aufgenommen wurden Produkte, die Marketingteams in Deutschland, Österreich, der Schweiz oder den USA tatsächlich testen können. Verglichen werden Eignung, Ausgabe, veröffentlichter Preis, Teamfunktionen und eine nachvollziehbare Aussage zum Hosting. Preise und Bedingungen wurden am 26. August 2026 geprüft. Wo der Anbieter automatisierte Abfragen blockiert, wird die Einschränkung offengelegt. Sokosumi ist unser eigenes Produkt und wird mit denselben Feldern und sichtbaren Grenzen beschrieben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Allgemeine Assistenten, die Marketingteams bereits nutzen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://chatgpt.com",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "ChatGPT",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "OpenAIs Allround-Assistent mit Deep Research, Agent Mode, Projekten und Custom GPTs.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Einzelne Marketer, die möglichst viele Funktionen in einem Chat-Produkt möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenlos; Plus $20/Monat; Business $20 pro Nutzer und Monat bei Jahreszahlung oder $25 monatlich; Enterprise auf Anfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Für ChatGPT Business wird Datenresidenz je Workspace ausgerollt und betrifft primäre Inhalte im Ruhezustand; für berechtigte Enterprise- und Edu-Workspaces gibt es zusätzlich europäische Inferenzresidenz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://claude.com",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Claude",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Anthropics Assistent für lange Dokumente, Dateierstellung und mehrstufige Arbeit mit Cowork.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Sorgfältige Texte und Briefings, die als Word-, Excel- oder PowerPoint-Datei enden sollen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenlos; Pro $17/Monat bei Jahreszahlung oder $20 monatlich; Team ab $20 pro Nutzer und Monat; weitere Tarife nach Nutzung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Keine EU-Region im direkten Produkt; EU-Regionen erfordern AWS Bedrock oder Google Vertex.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://gemini.google",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google Gemini",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Googles Assistent in Gmail, Docs, Sheets und Slides sowie als eigene App mit NotebookLM.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Teams, deren tägliche Arbeit bereits in Google Workspace stattfindet.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Google AI Pro ab CHF 17/Monat; Workspace-Tarife mit Gemini ab CHF 7 pro Nutzer und Monat in der Schweiz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Workspace-Kunden können Datenregionen nutzen; die verfügbaren Richtlinien hängen vom Tarif ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.microsoft.com/en-us/microsoft-365-copilot",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Microsoft 365 Copilot",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Microsofts Assistent in Word, Excel, PowerPoint, Outlook und Teams, ergänzt um Researcher- und Analyst-Agenten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Unternehmen auf Microsoft 365, die KI direkt in Office-Dateien und Teams einsetzen möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Copilot Business ab $18 pro Nutzer und Monat bei Jahreszahlung; Enterprise Copilot $30 pro Nutzer und Monat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " EU Data Boundary für EU-Tenants, mit dokumentierten Ausnahmen bei Kapazitätsengpässen und für bestimmte Modelle.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "KI-Workspaces mit EU-Hosting",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.langdock.com",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Langdock",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein Berliner KI-Workspace mit Chat, eigenen Assistenten und Workflows über mehr als 40 Modelle.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Deutsche Unternehmen, die ein zentrales KI-Werkzeug breit ausrollen möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Business ab €25 pro Nutzer und Monat; Business Max €99; Workflows ab €539/Monat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " EU-Hosting; der Anbieter nennt ISO 27001 und SOC 2.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://dust.tt",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Dust",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Pariser Plattform für eigene Agenten auf Daten aus Notion, Drive, Slack und weiteren Quellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Teams, die Agenten auf internem Wissen selbst bauen und Zugriffe fein steuern möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenloser Einstieg; Pro ab $24 pro Nutzer und Monat bei Jahreszahlung; Max $150.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " EU- oder US-Datenresidenz auf Pro und Max; Enterprise kann wählen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.nele.ai",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "nele.ai",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Deutscher Multi-Modell-Chat mit Prompt-Bibliothek und Add-ins für Word und Excel.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kleine deutsche Unternehmen, die einen sicheren ChatGPT-ähnlichen Einstieg suchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Gemeinsame Credit-Pakete ab €10/Monat; Wissensdatenbank als Zusatzoption.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Server in der EU; der Anbieter nennt ISO 27001.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Content und Text",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.jasper.ai",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Jasper",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Marketing-Content-Plattform mit Brand Voice, Canvas und spezialisierten Marketing-Agenten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Content-Teams, die große Mengen markenkonformer Texte produzieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Pro ab $59 pro Nutzer und Monat bei Jahreszahlung; Business auf Anfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Laut Sicherheitsseite werden Daten in US-Rechenzentren gespeichert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Design und Kreation",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.canva.com",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Canva",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Browserbasierte Design-Suite mit Magic Studio für Bilder, Text, Video und Präsentationen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Nicht-Designer, die Social Posts, Präsentationen und Anzeigen schnell umsetzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenloser Einstieg; Pro und Business pro Nutzer; AI Pass als zusätzliche Option. Preise vor Kauf beim Anbieter prüfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Für die hier verglichenen Tarife ist keine eindeutige EU-Hosting-Zusage veröffentlicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.adobe.com/products/firefly.html",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Adobe Firefly",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Adobes generative Modelle für Bilder, Video und Audio, einzeln oder in Creative Cloud verfügbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Brand-Teams, die kommerziell nutzbare Visuals brauchen und bereits Adobe verwenden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenloser Einstieg; kostenpflichtige Firefly-Tarife werden nach monatlichen Generative Credits gestaffelt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Für die regulären Firefly-Tarife ist keine eindeutige EU-Hosting-Zusage veröffentlicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Research",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.perplexity.ai",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Perplexity",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Suchorientierter Assistent mit Quellen, Deep Research und Werkzeugen für Berichte und Dashboards.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Schnelle Markt- und Wettbewerbsrecherche, bei der jede Aussage überprüfbar sein soll.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenlos; Pro $20/Monat; Max $200/Monat; Enterprise-Tarife pro Nutzer.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Standardverarbeitung auf US-Infrastruktur; keine veröffentlichte EU-Rechenzentrumsoption.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "KI-Mitarbeiter und Agenten, die Dateien liefern",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sokosumi",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Marktplatz für benannte KI-Mitarbeiter und Spezialagenten, die von ausgewiesenen Anbietern betrieben werden.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Marketingteams, die einen Bericht, ein Deck oder Dashboard zurückbekommen möchten statt eines weiteren Chats.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " 250 Credits pro Nutzer und Monat kostenlos; Starter €25, Standard €75 und Pro €200 pro Nutzer und Monat; Enterprise auf Anfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Abhängig vom KI-Mitarbeiter; das Profil nennt Modelle und Hosting, wo der Anbieter sie angibt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://viktor.com",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Viktor",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein allgemeiner AI Employee in Slack und Teams mit Integrationen und Datei-Ausgaben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Operations-lastige Teams, die einen Agenten eng mit ihrem bestehenden Tool-Stack verbinden möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenloses Startguthaben; Team-Pakete ab $50/Monat; Enterprise auf Anfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die Hosting-Region ist nicht veröffentlicht; der Anbieter nennt SOC 2 Type 1.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.whaaat.ai",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Whaaat AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Berliner Sammlung benannter Marketing-Agenten für LinkedIn, Blog, Landingpages und SEO.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Start-ups und kleine Teams mit regelmäßigem Social- und Blog-Content.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " $25/Monat für alle Agenten; Testphase ohne Kreditkarte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die Hosting-Region ist nicht veröffentlicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Automation Builder",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://n8n.io",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "n8n",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Workflow- und AI-Agent-Builder aus Berlin, als Cloud in Frankfurt oder selbst gehostet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Teams mit technischer Betreuung, die Automationen und Datenflüsse selbst kontrollieren möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Cloud Starter ab €20/Monat bei Jahreszahlung; Pro €50; Community-Version zum Selbsthosten kostenlos.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Cloud-Daten in Frankfurt oder in der selbst gewählten Region beim Self-Hosting.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://zapier.com/agents",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zapier Agents",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "No-Code-Agenten auf Zapiers großem Integrationskatalog; Aktivitäten werden zusätzlich zu Zap-Tasks gezählt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Geeignet für:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Nicht-technische Marketer, die bereits Zaps betreiben und leichte Agenten ergänzen möchten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis, geprüft am 26. August 2026:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Kostenloser Einstieg; Professional ab $19,99/Monat bei Jahreszahlung; Team ab $69.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "EU-Hosting:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Für die verglichenen Tarife ist keine eindeutige EU-Hosting-Zusage veröffentlicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So vermeiden Sie einen doppelten Einkauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie das Ergebnis: Antwort, editierbare Datei, automatisierter Ablauf oder fertiges Deliverable.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie fest, wer Prompting, Qualitätskontrolle und laufende Wartung übernimmt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Datenstandort, Unterauftragsverarbeiter, Aufbewahrung und Modelltraining für den konkreten Tarif.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Testen Sie zwei Finalisten mit demselben echten Briefing und messen Sie Quellenqualität, Nacharbeit und Gesamtkosten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Behalten Sie eine menschliche Freigabe für Behauptungen, personenbezogene Daten, regulierte Arbeit und Veröffentlichungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Preise und Tarife ändern sich. Verstehen Sie jede Preisangabe als datierte Beobachtung und prüfen Sie vor dem Kauf die verlinkte Anbieter-Seite.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen und Prüfhinweise",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Liste wurde am 26. August 2026 geprüft. Offizielle Produkt-, Preis- und Sicherheitsseiten haben Vorrang; verwendete Drittquellen sind in der englischen Fassung und in der Quellenliste erkennbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://langdock.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "langdock.com 1",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.teamazing.com/blog/langdock-enterprise-review-2026/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "teamazing.com 2",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.usagepricing.com/blueprint/dust",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "usagepricing.com 3",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://dust.tt/home/security",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "dust.tt 4",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.nele.ai/de/ki-preise",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "nele.ai 5",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.jasper.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "jasper.ai 6",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.jasper.ai/security",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "jasper.ai 7",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.usecarly.com/blog/canva-pricing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "usecarly.com 8",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://costbench.com/software/design/canva/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "costbench.com 9",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.eesel.ai/blog/canva-ai-pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "eesel.ai 10",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://costbench.com/software/ai-image-generators/adobe-firefly/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "costbench.com 11",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 12,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://aiproductivity.ai/pricing/adobe-firefly/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "aiproductivity.ai 12",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 13,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.finout.io/blog/perplexity-pricing-in-2026",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "finout.io 13",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 14,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://compound.law/en-DE/tools/perplexity/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "compound.law 14",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 15,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.whaaat.ai/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "whaaat.ai 15",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 16,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.adzine.de/2026/06/berliner-startup-buendelt-ki-agenten-fuer-marketingaufgaben/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "adzine.de 16",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 17,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://viktor.com/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "viktor.com 17",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 18,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://viktor.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "viktor.com 18",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 19,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://fortune.com/2026/05/19/viktor-ai-startup-raises-75-million-for-virtual-coworker-exclusive/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "fortune.com 19",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 20,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sokosumi.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "sokosumi.com 20",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 21,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sokosumi.com/product",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "sokosumi.com 21",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 22,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://n8n.io/pricing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "n8n.io 22",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 23,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://zapier.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "zapier.com 23",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 24,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://zapier.com/agents",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "zapier.com 24",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 25,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://claude.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "claude.com 25",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 26,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://privacy.anthropic.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "privacy.anthropic.com 26",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 27,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "help.openai.com 27",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 28,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.cloudzero.com/blog/how-much-does-chatgpt-cost/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "cloudzero.com 28",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 29,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "microsoft.com 29",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 30,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "learn.microsoft.com 30",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 31,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://gemini.google/subscriptions/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "gemini.google 31",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 32,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://workspace.google.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "workspace.google.com 32",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 33,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://workspaceupdates.googleblog.com/2026/06/gemini-app-data-regions-support.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "workspaceupdates.googleblog.com 33",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 34,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "knowledge.workspace.google.com 34",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 35,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://coworker.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "coworker.ai 35",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 36,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://sintra.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "sintra.ai 36",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 37,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.eesel.ai/blog/sintra-ai-review",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "eesel.ai 37",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 38,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.lindy.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "lindy.ai 38",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 39,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.usecarly.com/blog/lindy-ai-review/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "usecarly.com 39",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 40,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.copy.ai/prices",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "copy.ai 40",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 41,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.eesel.ai/blog/writer-com-pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "eesel.ai 41",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu KI-Marketing-Tools",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist ein KI-Agent im Marketing?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein KI-Agent erhält ein Ziel, arbeitet mehrere Schritte selbstständig ab und liefert ein Ergebnis. Ein Chat-Tool zeigt meist Text im persönlichen Verlauf. Eine KI-Mitarbeiter-Plattform kann stattdessen eine Datei oder einen Task auf einem gemeinsamen Board zurückgeben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welches KI-Marketing-Tool passt zu einem kleinen Team in Deutschland?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Für einen sicheren Chat-Einstieg kommen EU-gehostete Workspaces wie Langdock oder nele.ai infrage. Wenn fertige Marketingdateien statt Chats gefragt sind, vergleichen Sie spezialisierte KI-Mitarbeiter-Plattformen. Prüfen Sie Hosting und Vertrag immer für den konkreten Tarif.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Brauche ich ChatGPT zusätzlich zu einer KI-Mitarbeiter-Plattform?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Oft ja. Chat-Assistenten eignen sich für schnelle Fragen und Entwürfe. KI-Mitarbeiter eignen sich für Aufgaben mit einem klar definierten Ergebnis, etwa Wettbewerbsbericht, Kampagnenplan oder monatliches Dashboard.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sind KI-Marketing-Tools DSGVO-konform?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine allgemeine Zusage reicht nicht. Prüfen Sie Datenstandort, Unterauftragsverarbeiter, Aufbewahrung, Training und Löschung für Ihren Tarif und Ihren Anwendungsfall. Bei personenbezogenen oder regulierten Daten gehört die Rechts- und Datenschutzprüfung in den Einkauf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was kosten KI-Marketing-Tools 2026?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Chat- und Workspace-Tarife beginnen häufig bei etwa 20 bis 25 Euro oder Dollar pro Nutzer und Monat. Kreativtools, Agenten und Automationen ergänzen oft Credits, Ausführungen oder Aktivitäten. Vergleichen Sie deshalb die Kosten eines echten Beispiel-Workflows, nicht nur den Einstiegspreis.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche KI-Marketing-Tools passen zu kleinen Unternehmen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zwei Tools statt sechzehn: ein allgemeiner Assistent im Gratis-Tarif (ChatGPT, Claude oder Gemini) für Entwürfe und schnelle Fragen, plus ein Tool für das wichtigste wiederkehrende Deliverable: Canva für Grafiken oder ein Marktplatz für KI-Mitarbeiter wie Sokosumi für Berichte und Research, dessen Gratis-Plan 250 Credits pro Seat und Monat enthält. Automation Builder erst, wenn jemand ihre Pflege übernimmt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Die Frage lautet 2026 nicht mehr, ob ein Marketingteam KI verwendet, sondern welche Art von Werkzeug zu welcher Arbeit passt. Chat-Assistenten beantworten Fragen. Builder verbinden Modelle mit Abläufen. KI-Mitarbeiter und Agenten übernehmen ein Briefing und liefern eine Datei oder einen abgeschlossenen Task zurück. Die meisten Teams brauchen nicht einen Sieger, sondern eine klare Kombination.</p><h2>Die kurze Antwort</h2><p>Wählen Sie zuerst die Produktkategorie. Für schnelle Einzelarbeit reicht oft ein allgemeiner Assistent. Für die unternehmensweite Einführung zählen Governance und Datenresidenz. Content- und Design-Tools sind stark in ihrem eigenen Editor. Automation Builder passen, wenn jemand die Workflows pflegt. KI-Mitarbeiter passen, wenn aus einem Briefing ein fertiger Bericht, ein Deck, eine Tabelle oder ein Dashboard werden soll.</p><h2>Die besten KI-Marketing-Tools für kleine Unternehmen</h2><p>Ein kleines Unternehmen braucht selten sechzehn Tools, sondern zwei, und zwar so gewählt, dass die Monatsrechnung unter etwa 50 € bleibt und die wiederkehrende Arbeit trotzdem erledigt wird. Der Weg, der einem echten Budget standhält:</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Mit einem allgemeinen Assistenten im Gratis-Tarif starten:</strong> ChatGPT, Claude oder Gemini, je nachdem, was das Team ohnehin öffnet. Das deckt Entwürfe, Umformulierungen und schnelle Fragen ab, bis die Nutzung einen 20-Dollar-Seat rechtfertigt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Ein Tool für das wichtigste wiederkehrende Deliverable ergänzen.</strong> Sind es Social-Grafiken, reicht der Gratis-Tarif von Canva. Ist es ein monatlicher Wettbewerbsbericht oder Kampagnen-Research, passt ein Marktplatz für KI-Mitarbeiter wie Sokosumi. Er wird pro Seat mit monatlichen Credits verkauft, und jede Aufgabe verbraucht Credits (heute 30–1.850 pro Aufgabe), sodass die 250 Credits pro Seat im Gratis-Plan einen ersten echten Lauf abdecken, bevor Sie für einen Seat zahlen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Automation Builder erst, wenn jemand sie betreut.</strong> n8n und Zapier belohnen einen Verantwortlichen; ohne ihn gehen Workflows still kaputt, und niemand merkt es, bis die Leads ausbleiben.</li></ol><p>Die Falle: drei 29-Dollar-Abos stapeln, die je ein Fünftel der Arbeit erledigen. Legen Sie das eine Deliverable fest, das zählt, kaufen Sie dafür ein und lassen Sie die Gratis-Tarife den Rest tragen, bis es sichtbar nicht mehr reicht.</p><h2>So haben wir die 16 Tools ausgewählt</h2><p>Aufgenommen wurden Produkte, die Marketingteams in Deutschland, Österreich, der Schweiz oder den USA tatsächlich testen können. Verglichen werden Eignung, Ausgabe, veröffentlichter Preis, Teamfunktionen und eine nachvollziehbare Aussage zum Hosting. Preise und Bedingungen wurden am 26. August 2026 geprüft. Wo der Anbieter automatisierte Abfragen blockiert, wird die Einschränkung offengelegt. Sokosumi ist unser eigenes Produkt und wird mit denselben Feldern und sichtbaren Grenzen beschrieben.</p><h2>Allgemeine Assistenten, die Marketingteams bereits nutzen</h2><h3><a href=\"https://chatgpt.com\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT</a></h3><p>OpenAIs Allround-Assistent mit Deep Research, Agent Mode, Projekten und Custom GPTs.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Einzelne Marketer, die möglichst viele Funktionen in einem Chat-Produkt möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenlos; Plus $20/Monat; Business $20 pro Nutzer und Monat bei Jahreszahlung oder $25 monatlich; Enterprise auf Anfrage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Für ChatGPT Business wird Datenresidenz je Workspace ausgerollt und betrifft primäre Inhalte im Ruhezustand; für berechtigte Enterprise- und Edu-Workspaces gibt es zusätzlich europäische Inferenzresidenz.</li></ul><h3><a href=\"https://claude.com\" rel=\"noopener noreferrer\" target=\"_blank\">Claude</a></h3><p>Anthropics Assistent für lange Dokumente, Dateierstellung und mehrstufige Arbeit mit Cowork.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Sorgfältige Texte und Briefings, die als Word-, Excel- oder PowerPoint-Datei enden sollen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenlos; Pro $17/Monat bei Jahreszahlung oder $20 monatlich; Team ab $20 pro Nutzer und Monat; weitere Tarife nach Nutzung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Keine EU-Region im direkten Produkt; EU-Regionen erfordern AWS Bedrock oder Google Vertex.</li></ul><h3><a href=\"https://gemini.google\" rel=\"noopener noreferrer\" target=\"_blank\">Google Gemini</a></h3><p>Googles Assistent in Gmail, Docs, Sheets und Slides sowie als eigene App mit NotebookLM.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Teams, deren tägliche Arbeit bereits in Google Workspace stattfindet.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Google AI Pro ab CHF 17/Monat; Workspace-Tarife mit Gemini ab CHF 7 pro Nutzer und Monat in der Schweiz.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Workspace-Kunden können Datenregionen nutzen; die verfügbaren Richtlinien hängen vom Tarif ab.</li></ul><h3><a href=\"https://www.microsoft.com/en-us/microsoft-365-copilot\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft 365 Copilot</a></h3><p>Microsofts Assistent in Word, Excel, PowerPoint, Outlook und Teams, ergänzt um Researcher- und Analyst-Agenten.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Unternehmen auf Microsoft 365, die KI direkt in Office-Dateien und Teams einsetzen möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Copilot Business ab $18 pro Nutzer und Monat bei Jahreszahlung; Enterprise Copilot $30 pro Nutzer und Monat.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> EU Data Boundary für EU-Tenants, mit dokumentierten Ausnahmen bei Kapazitätsengpässen und für bestimmte Modelle.</li></ul><h2>KI-Workspaces mit EU-Hosting</h2><h3><a href=\"https://www.langdock.com\" rel=\"noopener noreferrer\" target=\"_blank\">Langdock</a></h3><p>Ein Berliner KI-Workspace mit Chat, eigenen Assistenten und Workflows über mehr als 40 Modelle.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Deutsche Unternehmen, die ein zentrales KI-Werkzeug breit ausrollen möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Business ab €25 pro Nutzer und Monat; Business Max €99; Workflows ab €539/Monat.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> EU-Hosting; der Anbieter nennt ISO 27001 und SOC 2.</li></ul><h3><a href=\"https://dust.tt\" rel=\"noopener noreferrer\" target=\"_blank\">Dust</a></h3><p>Eine Pariser Plattform für eigene Agenten auf Daten aus Notion, Drive, Slack und weiteren Quellen.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Teams, die Agenten auf internem Wissen selbst bauen und Zugriffe fein steuern möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenloser Einstieg; Pro ab $24 pro Nutzer und Monat bei Jahreszahlung; Max $150.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> EU- oder US-Datenresidenz auf Pro und Max; Enterprise kann wählen.</li></ul><h3><a href=\"https://www.nele.ai\" rel=\"noopener noreferrer\" target=\"_blank\">nele.ai</a></h3><p>Deutscher Multi-Modell-Chat mit Prompt-Bibliothek und Add-ins für Word und Excel.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Kleine deutsche Unternehmen, die einen sicheren ChatGPT-ähnlichen Einstieg suchen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Gemeinsame Credit-Pakete ab €10/Monat; Wissensdatenbank als Zusatzoption.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Server in der EU; der Anbieter nennt ISO 27001.</li></ul><h2>Content und Text</h2><h3><a href=\"https://www.jasper.ai\" rel=\"noopener noreferrer\" target=\"_blank\">Jasper</a></h3><p>Marketing-Content-Plattform mit Brand Voice, Canvas und spezialisierten Marketing-Agenten.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Content-Teams, die große Mengen markenkonformer Texte produzieren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Pro ab $59 pro Nutzer und Monat bei Jahreszahlung; Business auf Anfrage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Laut Sicherheitsseite werden Daten in US-Rechenzentren gespeichert.</li></ul><h2>Design und Kreation</h2><h3><a href=\"https://www.canva.com\" rel=\"noopener noreferrer\" target=\"_blank\">Canva</a></h3><p>Browserbasierte Design-Suite mit Magic Studio für Bilder, Text, Video und Präsentationen.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Nicht-Designer, die Social Posts, Präsentationen und Anzeigen schnell umsetzen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenloser Einstieg; Pro und Business pro Nutzer; AI Pass als zusätzliche Option. Preise vor Kauf beim Anbieter prüfen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Für die hier verglichenen Tarife ist keine eindeutige EU-Hosting-Zusage veröffentlicht.</li></ul><h3><a href=\"https://www.adobe.com/products/firefly.html\" rel=\"noopener noreferrer\" target=\"_blank\">Adobe Firefly</a></h3><p>Adobes generative Modelle für Bilder, Video und Audio, einzeln oder in Creative Cloud verfügbar.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Brand-Teams, die kommerziell nutzbare Visuals brauchen und bereits Adobe verwenden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenloser Einstieg; kostenpflichtige Firefly-Tarife werden nach monatlichen Generative Credits gestaffelt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Für die regulären Firefly-Tarife ist keine eindeutige EU-Hosting-Zusage veröffentlicht.</li></ul><h2>Research</h2><h3><a href=\"https://www.perplexity.ai\" rel=\"noopener noreferrer\" target=\"_blank\">Perplexity</a></h3><p>Suchorientierter Assistent mit Quellen, Deep Research und Werkzeugen für Berichte und Dashboards.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Schnelle Markt- und Wettbewerbsrecherche, bei der jede Aussage überprüfbar sein soll.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenlos; Pro $20/Monat; Max $200/Monat; Enterprise-Tarife pro Nutzer.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Standardverarbeitung auf US-Infrastruktur; keine veröffentlichte EU-Rechenzentrumsoption.</li></ul><h2>KI-Mitarbeiter und Agenten, die Dateien liefern</h2><h3><a href=\"https://www.sokosumi.com\" rel=\"noopener noreferrer\" target=\"_blank\">Sokosumi</a></h3><p>Marktplatz für benannte KI-Mitarbeiter und Spezialagenten, die von ausgewiesenen Anbietern betrieben werden.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Marketingteams, die einen Bericht, ein Deck oder Dashboard zurückbekommen möchten statt eines weiteren Chats.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> 250 Credits pro Nutzer und Monat kostenlos; Starter €25, Standard €75 und Pro €200 pro Nutzer und Monat; Enterprise auf Anfrage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Abhängig vom KI-Mitarbeiter; das Profil nennt Modelle und Hosting, wo der Anbieter sie angibt.</li></ul><h3><a href=\"https://viktor.com\" rel=\"noopener noreferrer\" target=\"_blank\">Viktor</a></h3><p>Ein allgemeiner AI Employee in Slack und Teams mit Integrationen und Datei-Ausgaben.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Operations-lastige Teams, die einen Agenten eng mit ihrem bestehenden Tool-Stack verbinden möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenloses Startguthaben; Team-Pakete ab $50/Monat; Enterprise auf Anfrage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Die Hosting-Region ist nicht veröffentlicht; der Anbieter nennt SOC 2 Type 1.</li></ul><h3><a href=\"https://www.whaaat.ai\" rel=\"noopener noreferrer\" target=\"_blank\">Whaaat AI</a></h3><p>Berliner Sammlung benannter Marketing-Agenten für LinkedIn, Blog, Landingpages und SEO.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Start-ups und kleine Teams mit regelmäßigem Social- und Blog-Content.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> $25/Monat für alle Agenten; Testphase ohne Kreditkarte.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Die Hosting-Region ist nicht veröffentlicht.</li></ul><h2>Automation Builder</h2><h3><a href=\"https://n8n.io\" rel=\"noopener noreferrer\" target=\"_blank\">n8n</a></h3><p>Workflow- und AI-Agent-Builder aus Berlin, als Cloud in Frankfurt oder selbst gehostet.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Teams mit technischer Betreuung, die Automationen und Datenflüsse selbst kontrollieren möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Cloud Starter ab €20/Monat bei Jahreszahlung; Pro €50; Community-Version zum Selbsthosten kostenlos.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Cloud-Daten in Frankfurt oder in der selbst gewählten Region beim Self-Hosting.</li></ul><h3><a href=\"https://zapier.com/agents\" rel=\"noopener noreferrer\" target=\"_blank\">Zapier Agents</a></h3><p>No-Code-Agenten auf Zapiers großem Integrationskatalog; Aktivitäten werden zusätzlich zu Zap-Tasks gezählt.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Geeignet für:</strong> Nicht-technische Marketer, die bereits Zaps betreiben und leichte Agenten ergänzen möchten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Preis, geprüft am 26. August 2026:</strong> Kostenloser Einstieg; Professional ab $19,99/Monat bei Jahreszahlung; Team ab $69.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>EU-Hosting:</strong> Für die verglichenen Tarife ist keine eindeutige EU-Hosting-Zusage veröffentlicht.</li></ul><h2>So vermeiden Sie einen doppelten Einkauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Definieren Sie das Ergebnis: Antwort, editierbare Datei, automatisierter Ablauf oder fertiges Deliverable.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Legen Sie fest, wer Prompting, Qualitätskontrolle und laufende Wartung übernimmt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Prüfen Sie Datenstandort, Unterauftragsverarbeiter, Aufbewahrung und Modelltraining für den konkreten Tarif.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Testen Sie zwei Finalisten mit demselben echten Briefing und messen Sie Quellenqualität, Nacharbeit und Gesamtkosten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Behalten Sie eine menschliche Freigabe für Behauptungen, personenbezogene Daten, regulierte Arbeit und Veröffentlichungen.</li></ol><p>Preise und Tarife ändern sich. Verstehen Sie jede Preisangabe als datierte Beobachtung und prüfen Sie vor dem Kauf die verlinkte Anbieter-Seite.</p><h2>Quellen und Prüfhinweise</h2><p>Die Liste wurde am 26. August 2026 geprüft. Offizielle Produkt-, Preis- und Sicherheitsseiten haben Vorrang; verwendete Drittquellen sind in der englischen Fassung und in der Quellenliste erkennbar.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://langdock.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">langdock.com 1</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.teamazing.com/blog/langdock-enterprise-review-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">teamazing.com 2</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.usagepricing.com/blueprint/dust\" rel=\"noopener noreferrer\" target=\"_blank\">usagepricing.com 3</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://dust.tt/home/security\" rel=\"noopener noreferrer\" target=\"_blank\">dust.tt 4</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://www.nele.ai/de/ki-preise\" rel=\"noopener noreferrer\" target=\"_blank\">nele.ai 5</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.jasper.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">jasper.ai 6</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><a href=\"https://www.jasper.ai/security\" rel=\"noopener noreferrer\" target=\"_blank\">jasper.ai 7</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><a href=\"https://www.usecarly.com/blog/canva-pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">usecarly.com 8</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><a href=\"https://costbench.com/software/design/canva/\" rel=\"noopener noreferrer\" target=\"_blank\">costbench.com 9</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><a href=\"https://www.eesel.ai/blog/canva-ai-pricing\" rel=\"noopener noreferrer\" target=\"_blank\">eesel.ai 10</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><a href=\"https://costbench.com/software/ai-image-generators/adobe-firefly/\" rel=\"noopener noreferrer\" target=\"_blank\">costbench.com 11</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"12\"\n        ><a href=\"https://aiproductivity.ai/pricing/adobe-firefly/\" rel=\"noopener noreferrer\" target=\"_blank\">aiproductivity.ai 12</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"13\"\n        ><a href=\"https://www.finout.io/blog/perplexity-pricing-in-2026\" rel=\"noopener noreferrer\" target=\"_blank\">finout.io 13</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"14\"\n        ><a href=\"https://compound.law/en-DE/tools/perplexity/\" rel=\"noopener noreferrer\" target=\"_blank\">compound.law 14</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"15\"\n        ><a href=\"https://www.whaaat.ai/\" rel=\"noopener noreferrer\" target=\"_blank\">whaaat.ai 15</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"16\"\n        ><a href=\"https://www.adzine.de/2026/06/berliner-startup-buendelt-ki-agenten-fuer-marketingaufgaben/\" rel=\"noopener noreferrer\" target=\"_blank\">adzine.de 16</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"17\"\n        ><a href=\"https://viktor.com/\" rel=\"noopener noreferrer\" target=\"_blank\">viktor.com 17</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"18\"\n        ><a href=\"https://viktor.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">viktor.com 18</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"19\"\n        ><a href=\"https://fortune.com/2026/05/19/viktor-ai-startup-raises-75-million-for-virtual-coworker-exclusive/\" rel=\"noopener noreferrer\" target=\"_blank\">fortune.com 19</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"20\"\n        ><a href=\"https://www.sokosumi.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">sokosumi.com 20</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"21\"\n        ><a href=\"https://www.sokosumi.com/product\" rel=\"noopener noreferrer\" target=\"_blank\">sokosumi.com 21</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"22\"\n        ><a href=\"https://n8n.io/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">n8n.io 22</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"23\"\n        ><a href=\"https://zapier.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">zapier.com 23</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"24\"\n        ><a href=\"https://zapier.com/agents\" rel=\"noopener noreferrer\" target=\"_blank\">zapier.com 24</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"25\"\n        ><a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com 25</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"26\"\n        ><a href=\"https://privacy.anthropic.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers\" rel=\"noopener noreferrer\" target=\"_blank\">privacy.anthropic.com 26</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"27\"\n        ><a href=\"https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored\" rel=\"noopener noreferrer\" target=\"_blank\">help.openai.com 27</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"28\"\n        ><a href=\"https://www.cloudzero.com/blog/how-much-does-chatgpt-cost/\" rel=\"noopener noreferrer\" target=\"_blank\">cloudzero.com 28</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"29\"\n        ><a href=\"https://www.microsoft.com/en-us/microsoft-365-copilot/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">microsoft.com 29</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"30\"\n        ><a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy\" rel=\"noopener noreferrer\" target=\"_blank\">learn.microsoft.com 30</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"31\"\n        ><a href=\"https://gemini.google/subscriptions/\" rel=\"noopener noreferrer\" target=\"_blank\">gemini.google 31</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"32\"\n        ><a href=\"https://workspace.google.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">workspace.google.com 32</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"33\"\n        ><a href=\"https://workspaceupdates.googleblog.com/2026/06/gemini-app-data-regions-support.html\" rel=\"noopener noreferrer\" target=\"_blank\">workspaceupdates.googleblog.com 33</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"34\"\n        ><a href=\"https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data\" rel=\"noopener noreferrer\" target=\"_blank\">knowledge.workspace.google.com 34</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"35\"\n        ><a href=\"https://coworker.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">coworker.ai 35</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"36\"\n        ><a href=\"https://sintra.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">sintra.ai 36</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"37\"\n        ><a href=\"https://www.eesel.ai/blog/sintra-ai-review\" rel=\"noopener noreferrer\" target=\"_blank\">eesel.ai 37</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"38\"\n        ><a href=\"https://www.lindy.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">lindy.ai 38</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"39\"\n        ><a href=\"https://www.usecarly.com/blog/lindy-ai-review/\" rel=\"noopener noreferrer\" target=\"_blank\">usecarly.com 39</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"40\"\n        ><a href=\"https://www.copy.ai/prices\" rel=\"noopener noreferrer\" target=\"_blank\">copy.ai 40</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"41\"\n        ><a href=\"https://www.eesel.ai/blog/writer-com-pricing\" rel=\"noopener noreferrer\" target=\"_blank\">eesel.ai 41</a></li></ul><h2>Häufige Fragen zu KI-Marketing-Tools</h2><h3>Was ist ein KI-Agent im Marketing?</h3><p>Ein KI-Agent erhält ein Ziel, arbeitet mehrere Schritte selbstständig ab und liefert ein Ergebnis. Ein Chat-Tool zeigt meist Text im persönlichen Verlauf. Eine KI-Mitarbeiter-Plattform kann stattdessen eine Datei oder einen Task auf einem gemeinsamen Board zurückgeben.</p><h3>Welches KI-Marketing-Tool passt zu einem kleinen Team in Deutschland?</h3><p>Für einen sicheren Chat-Einstieg kommen EU-gehostete Workspaces wie Langdock oder nele.ai infrage. Wenn fertige Marketingdateien statt Chats gefragt sind, vergleichen Sie spezialisierte KI-Mitarbeiter-Plattformen. Prüfen Sie Hosting und Vertrag immer für den konkreten Tarif.</p><h3>Brauche ich ChatGPT zusätzlich zu einer KI-Mitarbeiter-Plattform?</h3><p>Oft ja. Chat-Assistenten eignen sich für schnelle Fragen und Entwürfe. KI-Mitarbeiter eignen sich für Aufgaben mit einem klar definierten Ergebnis, etwa Wettbewerbsbericht, Kampagnenplan oder monatliches Dashboard.</p><h3>Sind KI-Marketing-Tools DSGVO-konform?</h3><p>Eine allgemeine Zusage reicht nicht. Prüfen Sie Datenstandort, Unterauftragsverarbeiter, Aufbewahrung, Training und Löschung für Ihren Tarif und Ihren Anwendungsfall. Bei personenbezogenen oder regulierten Daten gehört die Rechts- und Datenschutzprüfung in den Einkauf.</p><h3>Was kosten KI-Marketing-Tools 2026?</h3><p>Chat- und Workspace-Tarife beginnen häufig bei etwa 20 bis 25 Euro oder Dollar pro Nutzer und Monat. Kreativtools, Agenten und Automationen ergänzen oft Credits, Ausführungen oder Aktivitäten. Vergleichen Sie deshalb die Kosten eines echten Beispiel-Workflows, nicht nur den Einstiegspreis.</p><h3>Welche KI-Marketing-Tools passen zu kleinen Unternehmen?</h3><p>Zwei Tools statt sechzehn: ein allgemeiner Assistent im Gratis-Tarif (ChatGPT, Claude oder Gemini) für Entwürfe und schnelle Fragen, plus ein Tool für das wichtigste wiederkehrende Deliverable: Canva für Grafiken oder ein Marktplatz für KI-Mitarbeiter wie Sokosumi für Berichte und Research, dessen Gratis-Plan 250 Credits pro Seat und Monat enthält. Automation Builder erst, wenn jemand ihre Pflege übernimmt.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:06.131Z",
+  "createdAt": "2026-08-26T00:41:26.888Z",
+  "_status": "published",
+  "sections": []
+}

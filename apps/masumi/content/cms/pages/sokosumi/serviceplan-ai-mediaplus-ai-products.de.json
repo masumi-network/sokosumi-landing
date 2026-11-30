@@ -1,0 +1,751 @@
+{
+  "id": 23,
+  "title": "Mediaplus KI-Produkte erklärt",
+  "slug": "serviceplan-ai/mediaplus-ai-products",
+  "description": "Überblick über die KI-Produkte von Mediaplus in Insight.AI, Creative.AI und Activate.AI: Aufgaben, benötigte Daten, Ergebnisse und veröffentlichte Belege.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group und KI",
+    "slug": "serviceplan-ai",
+    "description": "Ein belegter Überblick zu Serviceplans House of AI, Agenturen, Plattformen, Partnerschaften und KI-Produkten einschließlich Sokosumi und Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group und KI",
+        "heading": "Wie Serviceplan KI ins Marketing einbaut",
+        "subheading": "Ein belegter Wegweiser durch das House of AI, die Arbeit von Serviceplan, Mediaplus und Plan.Net sowie die daraus entstandenen Produkte.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Ein System, mehrere Arten von Arbeit",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Die Serviceplan Group beschreibt das ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "offizielle House-of-AI-Seite",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " und der ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "aktuelle Geschäftsbericht der Gruppe",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Ein System, mehrere Arten von Arbeit</h2><p>Die Serviceplan Group beschreibt das <strong>House of AI</strong> als digitalen Zwilling ihres House of Communication: ein verbundenes Betriebssystem für Insights, Kreation, Media-Aktivierung und spezialisierte Agents. Es ist weder ein einzelner Chatbot noch eine einzelne Agentur. Die öffentlich beschriebene Struktur umfasst die drei Hauptmarken Serviceplan, Mediaplus und Plan.Net, eine gemeinsame Datenbasis, Technologiepartner und Produkte wie Sokosumi.</p><p>Dieser Guide trennt diese Ebenen. Er erscheint auf Sokosumi, das von Plan.Net Germany betrieben wird und zum KI-Ökosystem der Serviceplan Group gehört. Aussagen sind mit Quellen der Gruppe, ihrer Partner und der Produkte verlinkt. So bleibt erkennbar, was eine Selbstaussage ist und was sich anderweitig belegen lässt. Ausgangspunkte sind die <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">offizielle House-of-AI-Seite</a> und der <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">aktuelle Geschäftsbericht der Gruppe</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "Mitarbeitende in der Gruppe"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "Standorte weltweit"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "Länder"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Die Serviceplan Group 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Datenbasis",
+            "text": "Eine Global Data Platform bildet die gemeinsame, als compliant beschriebene Grundlage für Intelligence und Aktivierung über Märkte hinweg."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Zielgruppen-, Verhaltens- und Journey-Daten werden zu Research, Personas und Entscheidungshilfen."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Menschliche Teams nutzen generative Systeme und Produktionsprozesse, um Inhalte zu entwickeln und zu skalieren."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI und Agentic.AI",
+            "text": "Media wird laufend optimiert, während spezialisierte Agents klar begrenzte Aufgaben übernehmen und die Ausführung koordinieren."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "Das House of AI in vier Schritten",
+        "subheading": "Das öffentliche Modell folgt der Marketing-Wertschöpfungskette statt einer Liste voneinander getrennter Tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Warum Sokosumi zu dieser Geschichte gehört",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Zur Mitteilung",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " oder ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/de/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "zu den KI-Mitarbeitern",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Warum Sokosumi zu dieser Geschichte gehört</h2><p>Das Agenturangebot und das Self-Service-Produkt sind verbunden, aber nicht identisch. Serviceplan und seine Einheiten entwickeln Beratung, Kampagnen und individuelle Systeme für größere Organisationen. Sokosumi gibt Teams direkten Zugang zu benannten KI-Mitarbeitern und spezialisierten Agents. In der Mitteilung vom März 2026 nennt Serviceplan Sokosumi das erste KMU-Angebot aus dem House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Zur Mitteilung</a> oder <a href=\"/de/ai-coworkers\">zu den KI-Mitarbeitern</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "Was ist Serviceplans House of AI?",
+            "answer": "Es ist das Betriebsmodell der Serviceplan Group für KI in Daten, Insights, Kreation, Media-Aktivierung und spezialisierten Agents. Öffentlich genannt werden Insight.AI, Creative.AI, Activate.AI und Agentic.AI auf einer Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Welche Serviceplan-Agenturen arbeiten an KI?",
+            "answer": "Öffentlich dokumentierte Arbeit liegt vor allem bei Serviceplan und Serviceplan Make, Mediaplus, Plan.Net und Plan.Net Studios. Hinzu kommen spezialisierte Initiativen wie Behave.AI, HealthContent.AI und die ACT-Unit von Wien Nord Serviceplan."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Gehört Sokosumi zu Serviceplan?",
+            "answer": "Sokosumi wird von der Plan.Net Germany GmbH & Co. KG betrieben. Die Serviceplan Group beschreibt die Plattform als ihr Self-Service-Angebot für standardisierte KI-Agenten und als Teil des House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan KI: kurze Antworten"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88935c0f30029bb0754",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Mediaplus KI-Produkte im Überblick",
+      "heading": "Die Produkte hinter Insight, Kreativtests und Aktivierung",
+      "subheading": "Das öffentliche Portfolio auf einer Seite, statt einer dünnen Seite für jeden .AI-Namen.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0755",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Was die benannten Produkte leisten",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Data-&-AI-Portfolio",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " von Mediaplus gruppiert Strategie, Audience, Media-Modellierung und Messung. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "Research.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " erzeugt synthetische Profile und führt agentenbasierte Interviews. Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/research-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Produktseite",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " nennt 100 Profile als Standard und gibt über 90 Prozent Genauigkeit gegenüber realen Stichproben an. Human- und Hybrid-Panels werden dort als zukünftige Erweiterung genannt; das aktuelle öffentliche Angebot ist daher synthetisches Panel-Research.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Search.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " erstellt statistisch plausible Digital Twins aus GWI-Verhaltensdaten und simuliert Journeys über ChatGPT, Claude, Gemini und Perplexity. Die ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/search-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "öffentliche Seite",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " nennt Mention Rate, Tonalität, Wettbewerbsposition und Content-Empfehlungen als Ergebnisse. Das sind wiederholte Modellbeobachtungen, kein stabiler universeller Rang.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Pretest.AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " bewertet Video- und Static-Assets gegen mehr als 250.000 Benchmark-Evaluationen und 15 Metriken. Mediaplus nennt 15 bis 30 Minuten Ergebniszeit, mehr als 20 Märkte und 1.500 Euro für ein einzelnes Asset. Laut ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/pretest-ai.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Seite",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " betreibt ein nicht genannter Spezialanbieter das Tool; Mediaplus liefert Integration und Interpretation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Was die benannten Produkte leisten</h2><p>Das <a href=\"https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">Data-&amp;-AI-Portfolio</a> von Mediaplus gruppiert Strategie, Audience, Media-Modellierung und Messung. <strong>Research.AI</strong> erzeugt synthetische Profile und führt agentenbasierte Interviews. Die <a href=\"https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/research-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">Produktseite</a> nennt 100 Profile als Standard und gibt über 90 Prozent Genauigkeit gegenüber realen Stichproben an. Human- und Hybrid-Panels werden dort als zukünftige Erweiterung genannt; das aktuelle öffentliche Angebot ist daher synthetisches Panel-Research.</p><p><strong>Search.AI</strong> erstellt statistisch plausible Digital Twins aus GWI-Verhaltensdaten und simuliert Journeys über ChatGPT, Claude, Gemini und Perplexity. Die <a href=\"https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/search-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">öffentliche Seite</a> nennt Mention Rate, Tonalität, Wettbewerbsposition und Content-Empfehlungen als Ergebnisse. Das sind wiederholte Modellbeobachtungen, kein stabiler universeller Rang.</p><p><strong>Pretest.AI</strong> bewertet Video- und Static-Assets gegen mehr als 250.000 Benchmark-Evaluationen und 15 Metriken. Mediaplus nennt 15 bis 30 Minuten Ergebniszeit, mehr als 20 Märkte und 1.500 Euro für ein einzelnes Asset. Laut <a href=\"https://www.house-of-communication.com/de/en/brands/mediaplus/services/media-data/data-ai/pretest-ai.html\" rel=\"noopener noreferrer\" target=\"_blank\">Seite</a> betreibt ein nicht genannter Spezialanbieter das Tool; Mediaplus liefert Integration und Interpretation.</p></div>"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb075a",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0756",
+          "value": "80%",
+          "label": "weniger Zeit für Insights"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0757",
+          "value": "18%",
+          "label": "durchschnittlich höherer Media-ROI in Piloten"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0758",
+          "value": "40%",
+          "label": "schnellere Strategiezyklen"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0759",
+          "value": "250k+",
+          "label": "angegebene Pretest.AI-Benchmark-Evaluationen"
+        }
+      ],
+      "blockType": "stats",
+      "heading": "Von Mediaplus gemeldete Portfoliozahlen"
+    },
+    {
+      "id": "6a8eb88935c0f30029bb075f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb075b",
+          "title": "Entscheidung definieren",
+          "text": "Geht es um Marktforschung, Zielgruppenauswahl, Kreativvalidierung, Mediaplanung, Targeting oder Messung?"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb075c",
+          "title": "Daten prüfen",
+          "text": "Klären Sie, ob die Daten von beobachteten Menschen stammen oder aus synthetischen Profilen, eigenen Kundendaten, lizenzierten Panels, Inhalten oder Modellausgaben."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb075d",
+          "title": "Metrik validieren",
+          "text": "Fragen Sie bei Angaben zu Genauigkeit, Prognosen oder ROI nach Vergleichsgruppe, Stichprobe, Fehlerspanne und Methode."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb075e",
+          "title": "Betrieb planen",
+          "text": "Dokumentieren Sie Interpretation, Freigabe und Drift-Kontrolle nach Änderungen von Markt, Modell oder Creative."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So bewerten Sie ein Mediaplus-KI-Produkt",
+      "subheading": "Prüfen Sie jedes Produkt einzeln, statt der ganzen Suite eine Gesamtnote zu geben."
+    },
+    {
+      "id": "6a8eb88935c0f30029bb0765",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0760",
+          "text": "Stichprobe und Methode hinter dem portfolioweiten 18-Prozent-ROI-Wert"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0761",
+          "text": "Externe Prüfung der Genauigkeitsangabe von Research.AI"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0762",
+          "text": "Betreiber- und Modelldetails für Pretest.AI"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0763",
+          "text": "Kontrolle von Prompt-, Modell-, Orts- und Zeitvarianz in Search.AI"
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0764",
+          "text": "Produktspezifische Aufbewahrung, Subprozessoren, Security und Audits"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Was öffentlich nicht belegt ist",
+      "intro": "Die Portfolioseiten erklären ausführlich, was die Produkte tun, aber kaum, wie die Ergebnisse geprüft wurden."
+    },
+    {
+      "id": "6a8eb88935c0f30029bb076a",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88935c0f30029bb0766",
+          "question": "Was ist Plus.AI?",
+          "answer": "Mediaplus beschreibt Plus.AI als dialogorientiertes Betriebssystem für datenbasierte Mediaplanung, verbunden mit Global Data Platform und Produktmodulen."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0767",
+          "question": "Interviewt Research.AI echte Menschen?",
+          "answer": "Das aktuelle Produkt beschreibt synthetische Profile und agentenbasierte Interviews. Human- und Hybrid-Panels werden als zukünftige Ergänzungen genannt."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0768",
+          "question": "Was misst Search.AI?",
+          "answer": "Mediaplus nennt Mention Rate, Tonalität, Wettbewerbsposition und Content-Empfehlungen über große generative Assistenten anhand simulierter Zielgruppen-Journeys."
+        },
+        {
+          "id": "6a8eb88935c0f30029bb0769",
+          "question": "Sind die Mediaplus-Leistungswerte unabhängig auditiert?",
+          "answer": "Auf den geprüften Portfolioseiten wird keine unabhängige Methodik veröffentlicht. Die Werte bleiben Mediaplus zugeschrieben."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zu Mediaplus-KI-Produkten"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:48:26.870Z",
+  "createdAt": "2026-08-26T00:31:40.641Z",
+  "_status": "published"
+}

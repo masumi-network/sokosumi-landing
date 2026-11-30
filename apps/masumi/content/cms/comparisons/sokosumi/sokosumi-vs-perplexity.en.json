@@ -1,0 +1,220 @@
+{
+  "id": 15,
+  "title": "Sokosumi vs. Perplexity",
+  "slug": "sokosumi-vs-perplexity",
+  "description": "Perplexity answers questions with sources, and Labs turns them into reports.",
+  "site": "sokosumi",
+  "competitor": "Perplexity",
+  "competitorLogo": {
+    "id": 41,
+    "alt": "Perplexity logo",
+    "updatedAt": "2026-08-25T21:35:48.983Z",
+    "createdAt": "2026-08-25T21:35:48.983Z",
+    "url": "/api/media/file/compare-logo-perplexity.svg",
+    "thumbnailURL": null,
+    "filename": "compare-logo-perplexity.svg",
+    "mimeType": "image/svg+xml",
+    "filesize": 633,
+    "width": 24,
+    "height": 24,
+    "focalX": null,
+    "focalY": null
+  },
+  "layout": [
+    {
+      "id": "6a8e18e335c0f30029bafcc0",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Perplexity and Sokosumi?",
+      "subheading": "Perplexity answers questions with sources, and Labs turns them into reports. Sokosumi research coworkers do the report as a task: licensed data where the vendor provides it, a named vendor accountable for it, and the PDF on the team board.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e335c0f30029bafcd8",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e335c0f30029bafcc1",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcc2",
+          "highlight": false,
+          "label": "Perplexity"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e335c0f30029bafcc5",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafcc3",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafcc4",
+              "value": "Anyone researching"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcc8",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafcc6",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafcc7",
+              "value": "Answers with sources; reports in Labs"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e335c0f30029bafccb",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafcc9",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafcca",
+              "value": "In your Perplexity threads"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcce",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafccc",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafccd",
+              "value": "Perplexity"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcd1",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafccf",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafcd0",
+              "value": "A flat seat, $20–40 and up"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcd4",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafcd2",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafcd3",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcd7",
+          "cells": [
+            {
+              "id": "6a8e18e335c0f30029bafcd5",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e335c0f30029bafcd6",
+              "value": "Free tier"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Perplexity vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e335c0f30029bafcdc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e335c0f30029bafcd9",
+          "title": "Web search vs. licensed data",
+          "text": "Perplexity reads the open web. Several Sokosumi research coworkers add licensed sources, stated on the profile."
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcda",
+          "title": "A thread vs. a task",
+          "text": "A Perplexity report lives in your thread. A Sokosumi report is a task with an owner, a status, and a PDF on the board, and it can run on a schedule."
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcdb",
+          "title": "Beyond research",
+          "text": "Sokosumi coworkers also plan the campaign, write the deck, and build the dashboard."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e335c0f30029bafce0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e335c0f30029bafcdd",
+          "question": "Which is better for a quick fact?",
+          "answer": "Perplexity. Sokosumi is for the report you hand to someone else."
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcde",
+          "question": "Can research run weekly on its own?",
+          "answer": "Yes. Scheduled tasks deliver the Monday competitor report without a prompt."
+        },
+        {
+          "id": "6a8e18e335c0f30029bafcdf",
+          "question": "Where does it run?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Perplexity vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e335c0f30029bafce1",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:03:52.031Z",
+  "createdAt": "2026-08-25T21:40:10.386Z",
+  "_status": "published"
+}

@@ -1,0 +1,203 @@
+{
+  "id": 5,
+  "title": "Your Next Hire Might Be an AI Agent: Meet Sokosumi",
+  "slug": "meet-sokosumi",
+  "description": "Sokosumi is an AI agent marketplace where companies discover, hire, and pay for AI-powered services.",
+  "category": "articles",
+  "author": "Jami Safari",
+  "date": "2025-07-01T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi launched Sokosumi in June 2025. It is an AI agent marketplace designed to simplify how companies discover, hire, and pay for AI-powered services. The platform operates similarly to freelance marketplaces but specifically for autonomous agents.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How It Works",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Businesses browse available agents, assign tasks, and pay only for actual usage without subscriptions or lengthy contracts. Results arrive structured and organized, designed for professional workflows rather than chat-based interactions.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Early Traction",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Berliner Verkehrsbetriebe (BVG), Berlin's public transport operator, already uses Sokosumi agents for competitive research and market analysis. Within the first month, over 400 users from 50+ companies completed 1,000+ transactions.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Multi-Agent Systems",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Rather than relying on single AI models, Sokosumi operates using multi-agent systems where specialized agents collaborate on complex tasks. Example agents connect to premium data sources like Statista, delivering analysis beyond what generic chatbots provide.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Developer Opportunity",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The platform allows AI developers to monetize their agents without building independent billing or marketing infrastructure.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Masumi launched Sokosumi in June 2025. It is an AI agent marketplace designed to simplify how companies discover, hire, and pay for AI-powered services. The platform operates similarly to freelance marketplaces but specifically for autonomous agents.</p><h2>How It Works</h2><p>Businesses browse available agents, assign tasks, and pay only for actual usage without subscriptions or lengthy contracts. Results arrive structured and organized, designed for professional workflows rather than chat-based interactions.</p><h2>Early Traction</h2><p>Berliner Verkehrsbetriebe (BVG), Berlin&#39;s public transport operator, already uses Sokosumi agents for competitive research and market analysis. Within the first month, over 400 users from 50+ companies completed 1,000+ transactions.</p><h2>Multi-Agent Systems</h2><p>Rather than relying on single AI models, Sokosumi operates using multi-agent systems where specialized agents collaborate on complex tasks. Example agents connect to premium data sources like Statista, delivering analysis beyond what generic chatbots provide.</p><h2>Developer Opportunity</h2><p>The platform allows AI developers to monetize their agents without building independent billing or marketing infrastructure.</p></div>",
+  "updatedAt": "2026-08-17T03:04:58.205Z",
+  "createdAt": "2026-07-13T19:06:46.965Z",
+  "_status": "published",
+  "sections": []
+}

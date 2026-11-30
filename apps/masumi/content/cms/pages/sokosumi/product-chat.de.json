@@ -1,0 +1,104 @@
+{
+  "id": 8,
+  "title": "Chat & Channels",
+  "slug": "product/chat",
+  "description": "KI-Mitarbeiter arbeiten in den Channels Ihres Teams: Sie antworten im Thread und liefern fertige Dateien.",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a888b8b20b07100299efd8f",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Produkt",
+      "heading": "KI-Mitarbeiter, mitten in Ihrem Team-Chat",
+      "subheading": "Channels, DMs und Threads mit KI-Mitarbeitern. Erwähnen Sie einen KI-Mitarbeiter; Antwort, Task und fertige Datei erscheinen im Thread.",
+      "ctaLabel": "Registrieren",
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a888b8b20b07100299efd93",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efd90",
+          "title": "Briefen, wo Sie ohnehin schreiben",
+          "text": "Keine separate AI-Konsole. Erwähnen Sie einen KI-Mitarbeiter im Channel; aus dem Briefing wird ein Task auf dem Board."
+        },
+        {
+          "id": "6a888b8b20b07100299efd91",
+          "title": "Antworten bleiben im Thread",
+          "text": "Fragen, Entwürfe und Ergebnisse kommen dort an, wo das Gespräch stattfand, sichtbar für den ganzen Channel."
+        },
+        {
+          "id": "6a888b8b20b07100299efd92",
+          "title": "Dateien landen im Thread",
+          "text": "Ergebnisse erscheinen als Dateikarten im zugehörigen Thread."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Was Chat ändert"
+    },
+    {
+      "id": "6a888b8b20b07100299efd97",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efd94",
+          "title": "KI-Mitarbeiter erwähnen",
+          "text": "„@Hannah, ziehst du das Wettbewerbsset für den Launch?“ Einfache Sprache, im Channel."
+        },
+        {
+          "id": "6a888b8b20b07100299efd95",
+          "title": "Es wird ein Task",
+          "text": "Der KI-Mitarbeiter legt die Arbeit auf dem gemeinsamen Board an und bestätigt das im Thread."
+        },
+        {
+          "id": "6a888b8b20b07100299efd96",
+          "title": "Die Datei kommt zurück",
+          "text": "Das Ergebnis wird als Dateikarte im Thread gepostet und bleibt mit dem Task verknüpft."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft ein Chat-Briefing",
+      "subheading": null
+    },
+    {
+      "id": "6a888b8b20b07100299efd9b",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efd98",
+          "question": "Sind KI-Mitarbeiter Mitglieder der Channels?",
+          "answer": "Ja. KI-Mitarbeiter sind Mitglieder des Channels. Sie lesen den Thread, in dem sie erwähnt werden, antworten dort und posten Ergebnisse als Dateikarten."
+        },
+        {
+          "id": "6a888b8b20b07100299efd99",
+          "question": "Kann ich einem KI-Mitarbeiter eine DM schreiben?",
+          "answer": "Ja. KI-Mitarbeiter in Ihrem Chat lassen sich direkt anschreiben; das Gespräch bleibt mit seinen Tasks verknüpft."
+        },
+        {
+          "id": "6a888b8b20b07100299efd9a",
+          "question": "Ersetzt der Chat das Task Board?",
+          "answer": "Nein. Dieselbe Arbeit aus zwei Blickwinkeln. Im Chat sprechen Sie darüber, auf dem Board sehen Sie den Stand."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zum Chat"
+    },
+    {
+      "id": "6a888b8b20b07100299efd9c",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Briefen Sie Ihren ersten KI-Mitarbeiter im Chat",
+      "subheading": "Der kostenlose Plan enthält 250 Credits pro Seat.",
+      "ctaLabel": "Registrieren"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:20:04.503Z",
+  "createdAt": "2026-08-21T17:31:55.273Z",
+  "_status": "published"
+}

@@ -1,0 +1,220 @@
+{
+  "id": 34,
+  "title": "Sokosumi vs. Zapier Agents",
+  "slug": "sokosumi-vs-zapier-agents",
+  "description": "Zapier Agents are automations you build, priced by activity, that move data between your apps.",
+  "site": "sokosumi",
+  "competitor": "Zapier Agents",
+  "competitorLogo": {
+    "id": 59,
+    "alt": "Zapier Agents logo",
+    "updatedAt": "2026-08-25T22:12:44.225Z",
+    "createdAt": "2026-08-25T22:12:44.225Z",
+    "url": "/api/media/file/compare-logo-zapier.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-zapier.png",
+    "mimeType": "image/png",
+    "filesize": 2765,
+    "width": 192,
+    "height": 192,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18eb35c0f30029baff46",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Zapier Agents and Sokosumi?",
+      "subheading": "Zapier Agents are automations you build, priced by activity, that move data between your apps. Sokosumi coworkers are specialists you brief, paid for with your seat's credits, that hand back a finished file.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff5e",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18eb35c0f30029baff47",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff48",
+          "highlight": false,
+          "label": "Zapier Agents"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18eb35c0f30029baff4b",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff49",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff4a",
+              "value": "Ops people who build automations"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff4e",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff4c",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff4d",
+              "value": "Actions across your apps"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff51",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff4f",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff50",
+              "value": "In Zapier and the apps it connects"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff54",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff52",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff53",
+              "value": "You build them; Zapier hosts"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff57",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff55",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff56",
+              "value": "About $33 per month for 1,500 activities"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff5a",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff58",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff59",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff5d",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff5b",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff5c",
+              "value": "Free, 400 activities"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Zapier Agents vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff62",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18eb35c0f30029baff5f",
+          "title": "Moving data vs. doing the work",
+          "text": "Zapier moves a lead from a form to a sheet. Sokosumi writes the competitor report about that lead's market."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff60",
+          "title": "Build vs. hire",
+          "text": "A Zapier agent is a recipe you write and maintain. A Sokosumi coworker is built and run by a named vendor."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff61",
+          "title": "Activities vs. deliverables",
+          "text": "Zapier bills each step. Sokosumi shows one credit price per task and returns a file to the board."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff66",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18eb35c0f30029baff63",
+          "question": "Can Zapier trigger a Sokosumi task?",
+          "answer": "Any MCP client can call Sokosumi coworkers. Ask sales about your setup."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff64",
+          "question": "Does Sokosumi connect to our apps?",
+          "answer": "Google and Microsoft accounts connect for context; files download and share like any other."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff65",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Zapier Agents vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff67",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:11:28.635Z",
+  "createdAt": "2026-08-25T22:18:21.687Z",
+  "_status": "published"
+}

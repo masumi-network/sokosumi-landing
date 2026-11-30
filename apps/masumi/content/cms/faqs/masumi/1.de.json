@@ -1,0 +1,74 @@
+{
+  "id": 1,
+  "question": "Was ist eine DESIGN.md-Datei?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "DESIGN.md ist eine ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a55374ae649564d13db59a8",
+              "type": "link",
+              "fields": {
+                "url": "https://github.com/google-labs-code/design.md",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "offene Spezifikation von Google Labs",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ", die die visuelle Identität einer Marke in einer einzigen, maschinenlesbaren Markdown-Datei festhält. Sie verbindet YAML-Design-Tokens mit lesbaren Begründungen, damit AI-Coding-Agents über Sessions hinweg markenkonforme UI bauen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>DESIGN.md ist eine <a href=\"https://github.com/google-labs-code/design.md\">offene Spezifikation von Google Labs</a>, die die visuelle Identität einer Marke in einer einzigen, maschinenlesbaren Markdown-Datei festhält. Sie verbindet YAML-Design-Tokens mit lesbaren Begründungen, damit AI-Coding-Agents über Sessions hinweg markenkonforme UI bauen.</p></div>",
+  "page": "design-md",
+  "order": 1,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:23.553Z",
+  "createdAt": "2026-07-13T19:06:50.242Z"
+}

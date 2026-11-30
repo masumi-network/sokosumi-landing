@@ -1,0 +1,220 @@
+{
+  "id": 8,
+  "title": "Sokosumi vs. Microsoft 365 Copilot",
+  "slug": "sokosumi-vs-microsoft-365-copilot",
+  "description": "Copilot is a general assistant inside Word, Excel, PowerPoint, and Teams, paid per user.",
+  "site": "sokosumi",
+  "competitor": "Microsoft 365 Copilot",
+  "competitorLogo": {
+    "id": 31,
+    "alt": "Microsoft 365 Copilot logo",
+    "updatedAt": "2026-08-25T21:35:47.327Z",
+    "createdAt": "2026-08-25T21:35:47.327Z",
+    "url": "/api/media/file/compare-logo-copilot.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-copilot.png",
+    "mimeType": "image/png",
+    "filesize": 426,
+    "width": 128,
+    "height": 128,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18de35c0f30029bafb6c",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Microsoft 365 Copilot and Sokosumi?",
+      "subheading": "Copilot is a general assistant inside Word, Excel, PowerPoint, and Teams, paid per user. Sokosumi adds marketing specialists that post into your Teams channels; it's also paid per seat, and each seat's credits go on the tasks you run.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18de35c0f30029bafb84",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18de35c0f30029bafb6d",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb6e",
+          "highlight": false,
+          "label": "Microsoft 365 Copilot"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18de35c0f30029bafb71",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb6f",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb70",
+              "value": "Microsoft 365 users"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb74",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb72",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb73",
+              "value": "Word, Excel, and PowerPoint files; Researcher and Analyst reports"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb77",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb75",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb76",
+              "value": "In Office apps and Teams"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb7a",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb78",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb79",
+              "value": "Microsoft"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb7d",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb7b",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb7c",
+              "value": "An add-on per user; Business from $18 a month on annual billing (promotion until 31 Dec 2026)"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb80",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb7e",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb7f",
+              "value": "EU Data Boundary, with documented exceptions such as Anthropic models"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb83",
+          "cells": [
+            {
+              "id": "6a8e18de35c0f30029bafb81",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18de35c0f30029bafb82",
+              "value": "Paid add-on, no free plan"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Microsoft 365 Copilot vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18de35c0f30029bafb88",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18de35c0f30029bafb85",
+          "title": "Complementary, not either-or",
+          "text": "Coworkers deliver Office files into a Teams channel. Teams that run Copilot keep it for their own documents and add Sokosumi for the work that needs a specialist."
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb86",
+          "title": "A specialist beats a generalist for this",
+          "text": "Copilot's Researcher is one agent for everything. Sokosumi has a coworker for competitor research, one for SEO audits, one for the weekly report, each with a vendor behind it."
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb87",
+          "title": "Where inference runs",
+          "text": "Microsoft keeps Copilot data for EU customers inside its EU Data Boundary, with documented exceptions such as Anthropic models. On Sokosumi the marketplace runs in the EU and each coworker's hosting depends on its vendor, shown on the profile where the vendor states it."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18de35c0f30029bafb8c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18de35c0f30029bafb89",
+          "question": "We already pay for Copilot. Why add this?",
+          "answer": "Both are a monthly fee per person. Copilot helps with documents you're already writing; a Sokosumi seat (from €25, with credits) buys finished reports from specialists."
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb8a",
+          "question": "Does it work in Teams?",
+          "answer": "Yes. Mention a coworker in a channel and it answers in the thread; the file lands on the task board."
+        },
+        {
+          "id": "6a8e18de35c0f30029bafb8b",
+          "question": "Can we build our own agents instead?",
+          "answer": "Copilot Studio lets you, for credits. Sokosumi's vendors have already built and operate theirs, and custom coworkers can be listed for your workspace."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Microsoft 365 Copilot vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18de35c0f30029bafb8d",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:21.972Z",
+  "createdAt": "2026-08-25T21:40:06.883Z",
+  "_status": "published"
+}

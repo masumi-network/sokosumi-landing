@@ -1,0 +1,491 @@
+{
+  "id": 23,
+  "title": "The Session Was the Problem",
+  "slug": "the-session-was-the-problem",
+  "description": "MCP's July 28, 2026 shift to stateless requests removed session bottlenecks for agentic commerce and exposed the new critical constraint: per-transaction identity.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-08-05T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "By Masumi Network | August 2026",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "On July 28, 2026, the Model Context Protocol released a new spec. Most coverage focused on the technical delta. The commercial implication was much bigger: the session was the hidden bottleneck in agentic commerce.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The old MCP required a handshake and persistent session setup before useful work could start. That model works for one user in one conversation. It does not work for N-to-M commerce where any buyer can transact with any seller at any moment.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Web commerce solved this in 1994 by standardizing on stateless HTTP. Requests became self-contained, horizontally routable, and cheap to scale. MCP has now learned the same lesson.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Under session-based MCP, production commerce scale implied either millions of sticky persistent connections or a globally shared session store across replicas. Both are expensive and operationally fragile. That constraint helps explain why agentic demos advanced faster than production deployments.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What Changed on July 28",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The updated MCP spec removes server-side sessions. Each request now carries its own protocol version, client identity, and declared capabilities. Any instance can serve any request. Standard load balancing works. Autoscaling works. Edge and serverless deployments work. Internet-native infrastructure is now a direct fit.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The session bottleneck is gone.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Problem That Replaced It",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sessions used to provide ambient identity. After the handshake, the server remembered who it was talking to. In a stateless model, every request arrives cold. Identity and state have to travel explicitly at the application layer.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AWS implementation guidance for the 2026-07-28 spec is explicit: basket IDs, spending limits, and account context now move through tool parameters instead of session memory.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Commercially, this flips the architecture: identity is no longer a one-time session problem, it is now a per-transaction problem. Agents must prove who they are and what they are authorized to do on every single request.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Race for Per-Transaction Identity",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Multiple approaches are converging on transaction-level proofs: invocation-bound capability tokens, task-scoped authorization models (PAuth), ERC-8004 identity registries, and verifiable credential registries accessible across server instances.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Different stacks, same direction: push trust decisions down to each transaction because the protocol no longer carries persistent identity context.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Obvious Conclusion",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For the last 18 months, the industry focused on payment rails: x402, AP4M, AP2, stablecoins, programmable wallets, and chargeback logic. Most of that work assumed the identity layer was solved.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Stateless MCP made clear it is not solved. The session was the training wheel. Once it came off, per-request agent identity became the limiting factor for commerce at scale.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The next winners in agentic commerce will not just move money. They will verify agent identity and authority at transaction speed.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Model Context Protocol blog - 2026-07-28 specification release: blog.modelcontextprotocol.io/posts/2026-07-28/",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AWS Machine Learning Blog - AgentCore Gateway support for MCP 2026-07-28: aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "DigitalApplied - MCP 2026-07-28 stateless spec analysis: www.digitalapplied.com/blog/mcp-2026-07-28-stateless-spec-agent-infrastructure-2026",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>By Masumi Network | August 2026</p><p>On July 28, 2026, the Model Context Protocol released a new spec. Most coverage focused on the technical delta. The commercial implication was much bigger: the session was the hidden bottleneck in agentic commerce.</p><p>The old MCP required a handshake and persistent session setup before useful work could start. That model works for one user in one conversation. It does not work for N-to-M commerce where any buyer can transact with any seller at any moment.</p><p>Web commerce solved this in 1994 by standardizing on stateless HTTP. Requests became self-contained, horizontally routable, and cheap to scale. MCP has now learned the same lesson.</p><p>Under session-based MCP, production commerce scale implied either millions of sticky persistent connections or a globally shared session store across replicas. Both are expensive and operationally fragile. That constraint helps explain why agentic demos advanced faster than production deployments.</p><h2><strong>What Changed on July 28</strong></h2><p>The updated MCP spec removes server-side sessions. Each request now carries its own protocol version, client identity, and declared capabilities. Any instance can serve any request. Standard load balancing works. Autoscaling works. Edge and serverless deployments work. Internet-native infrastructure is now a direct fit.</p><p>The session bottleneck is gone.</p><h2><strong>The Problem That Replaced It</strong></h2><p>Sessions used to provide ambient identity. After the handshake, the server remembered who it was talking to. In a stateless model, every request arrives cold. Identity and state have to travel explicitly at the application layer.</p><p>AWS implementation guidance for the 2026-07-28 spec is explicit: basket IDs, spending limits, and account context now move through tool parameters instead of session memory.</p><p>Commercially, this flips the architecture: identity is no longer a one-time session problem, it is now a per-transaction problem. Agents must prove who they are and what they are authorized to do on every single request.</p><h2><strong>The Race for Per-Transaction Identity</strong></h2><p>Multiple approaches are converging on transaction-level proofs: invocation-bound capability tokens, task-scoped authorization models (PAuth), ERC-8004 identity registries, and verifiable credential registries accessible across server instances.</p><p>Different stacks, same direction: push trust decisions down to each transaction because the protocol no longer carries persistent identity context.</p><h2><strong>The Obvious Conclusion</strong></h2><p>For the last 18 months, the industry focused on payment rails: x402, AP4M, AP2, stablecoins, programmable wallets, and chargeback logic. Most of that work assumed the identity layer was solved.</p><p>Stateless MCP made clear it is not solved. The session was the training wheel. Once it came off, per-request agent identity became the limiting factor for commerce at scale.</p><p>The next winners in agentic commerce will not just move money. They will verify agent identity and authority at transaction speed.</p><h2><strong>Sources</strong></h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Model Context Protocol blog - 2026-07-28 specification release: blog.modelcontextprotocol.io/posts/2026-07-28/</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >AWS Machine Learning Blog - AgentCore Gateway support for MCP 2026-07-28: aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/</li><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >DigitalApplied - MCP 2026-07-28 stateless spec analysis: www.digitalapplied.com/blog/mcp-2026-07-28-stateless-spec-agent-infrastructure-2026</li></ul></div>",
+  "updatedAt": "2026-08-17T03:06:45.453Z",
+  "createdAt": "2026-08-05T10:18:47.067Z",
+  "_status": "published",
+  "sections": []
+}

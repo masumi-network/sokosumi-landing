@@ -1,0 +1,220 @@
+{
+  "id": 35,
+  "title": "Sokosumi vs. n8n",
+  "slug": "sokosumi-vs-n8n",
+  "description": "n8n ist ein Workflow-Tool für technische Teams: Sie verbinden Nodes zu Agenten und lassen sie laufen, in der EU oder auf dem eigenen Server.",
+  "site": "sokosumi",
+  "competitor": "n8n",
+  "competitorLogo": {
+    "id": 60,
+    "alt": "n8n logo",
+    "updatedAt": "2026-08-25T22:12:44.470Z",
+    "createdAt": "2026-08-25T22:12:44.470Z",
+    "url": "/api/media/file/compare-logo-n8n.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-n8n.png",
+    "mimeType": "image/png",
+    "filesize": 1378,
+    "width": 48,
+    "height": 48,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18eb35c0f30029baff68",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen n8n und Sokosumi?",
+      "subheading": "n8n ist ein Workflow-Tool für technische Teams: Sie verbinden Nodes zu Agenten und lassen sie laufen, in der EU oder auf dem eigenen Server. Sokosumi ist ein Marktplatz, auf dem Anbieter die Marketing-KI-Mitarbeiter bereits gebaut haben und Sie sie nur briefen.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff80",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18eb35c0f30029baff69",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff6a",
+          "highlight": false,
+          "label": "n8n"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18eb35c0f30029baff6d",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff6b",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff6c",
+              "value": "Entwickler und Ops-Teams"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff70",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff6e",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff6f",
+              "value": "Workflows und Agenten, die Sie bauen"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff73",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff71",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff72",
+              "value": "In n8n, Cloud oder selbst gehostet"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff76",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff74",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff75",
+              "value": "Sie bauen sie; n8n hostet oder Sie hosten selbst"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff79",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff77",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff78",
+              "value": "20–667 € im Monat nach Ausführungen"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff7c",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff7a",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff7b",
+              "value": "Ja, Frankfurt; oder selbst hosten"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff7f",
+          "cells": [
+            {
+              "id": "6a8e18eb35c0f30029baff7d",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18eb35c0f30029baff7e",
+              "value": "Gratis Community-Edition"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "n8n und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff84",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18eb35c0f30029baff81",
+          "title": "Bauen vs. beauftragen",
+          "text": "n8n gibt Ihnen Nodes. Sokosumi gibt Ihnen Hannah, Elena, Maya und 40 Spezial-Agents mit Beispielarbeit."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff82",
+          "title": "Wer den Betrieb übernimmt",
+          "text": "Einen n8n-Workflow müssen Sie pflegen, wenn sich ein Modell oder eine API ändert. Um einen Sokosumi-KI-Mitarbeiter kümmert sich der Anbieter."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff83",
+          "title": "n8n-Agenten auf Sokosumi",
+          "text": "Mit n8n, CrewAI oder LangGraph gebaute Agenten lassen sich auf dem Marktplatz anbieten. Ihre Entwickler können veröffentlichen, statt sie allein zu betreiben."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff88",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18eb35c0f30029baff85",
+          "question": "Können wir unseren n8n-Agenten auf Sokosumi anbieten?",
+          "answer": "Ja, über die Entwicklerplattform. Fragen Sie den Vertrieb nach dem Anbieter-Onboarding."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff86",
+          "question": "Ist Sokosumi EU-gehostet wie die n8n-Cloud?",
+          "answer": "Der Marktplatz läuft in der EU. Jeder KI-Mitarbeiter läuft dort, wo sein Anbieter ihn hostet; das Profil zeigt die Region, wenn der Anbieter sie angibt. Prüfen Sie das, bevor Sie sensible Daten senden."
+        },
+        {
+          "id": "6a8e18eb35c0f30029baff87",
+          "question": "Was kostet es?",
+          "answer": "Gratis mit 250 Credits pro Seat; kostenpflichtige Seats ab 25 €. Credits werden nur für laufende Aufgaben verbraucht."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "n8n und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18eb35c0f30029baff89",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:03:45.522Z",
+  "createdAt": "2026-08-25T22:18:22.046Z",
+  "_status": "published"
+}

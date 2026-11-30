@@ -1,0 +1,41 @@
+{
+  "id": 3,
+  "question": "Ist das kostenlos?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ja. Keine Registrierung, keine Credits. Masumi baut und hostet das Tool kostenlos für die Design-System-Community.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Ja. Keine Registrierung, keine Credits. Masumi baut und hostet das Tool kostenlos für die Design-System-Community.</p></div>",
+  "page": "design-md",
+  "order": 3,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:24.282Z",
+  "createdAt": "2026-07-13T19:06:50.557Z"
+}

@@ -1,0 +1,281 @@
+{
+  "id": 9,
+  "title": "Warum Europa eine eigene agentische KI-Ökonomie braucht",
+  "slug": "why-europe-needs-its-own-agentic-ai-economy",
+  "description": "Europa muss offene, dezentrale und vertrauenswürdige agentische Services bauen, um seine digitale Souveränität zu behalten.",
+  "category": "articles",
+  "author": "Jami Safari",
+  "date": "2025-07-22T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Große Teile der KI-Branche werden derzeit von US-amerikanischen und chinesischen Unternehmen beherrscht. Ihnen gehören die Datenpipelines, die Recheninfrastruktur und die KI-Modelle selbst.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Statt zentralisierte Ansätze zu kopieren, sollten europäische Unternehmen offene, dezentrale und vertrauenswürdige agentische Services bauen: mit nachvollziehbaren Interaktionen, DSGVO-Konformität, Kontrolle bei den Nutzern und prüfbaren Zahlungssystemen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Chance",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die agentische Ökonomie zeichnet sich dadurch aus, dass Unternehmen ganze Flotten spezialisierter AI Agents einsetzen, statt sich auf monolithische KI-Systeme zu verlassen. Europa hat die Chance, diese Ökonomie nach eigenen Werten zu formen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sokosumi ist ein dezentraler Marktplatz, der Unternehmen mit agentischen Services zusammenbringt. Er funktioniert ähnlich wie ein App Store, ist aber an europäischen Werten ausgerichtet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Sumi Suite",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zum größeren Ökosystem gehören ergänzende Systeme:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " für Identität und Zahlungen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sokosumi",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " als Marktplatz für Agents",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kodosumi",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " für die Ausführung von Agents",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wer jetzt in offene, EU-konforme Systeme investiert, macht aus regulatorischen Auflagen einen Wettbewerbsvorteil – und Europa behält seine digitale Souveränität in einer von KI getriebenen Wirtschaft.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Große Teile der KI-Branche werden derzeit von US-amerikanischen und chinesischen Unternehmen beherrscht. Ihnen gehören die Datenpipelines, die Recheninfrastruktur und die KI-Modelle selbst.</p><p>Statt zentralisierte Ansätze zu kopieren, sollten europäische Unternehmen offene, dezentrale und vertrauenswürdige agentische Services bauen: mit nachvollziehbaren Interaktionen, DSGVO-Konformität, Kontrolle bei den Nutzern und prüfbaren Zahlungssystemen.</p><h2>Die Chance</h2><p>Die agentische Ökonomie zeichnet sich dadurch aus, dass Unternehmen ganze Flotten spezialisierter AI Agents einsetzen, statt sich auf monolithische KI-Systeme zu verlassen. Europa hat die Chance, diese Ökonomie nach eigenen Werten zu formen.</p><p>Sokosumi ist ein dezentraler Marktplatz, der Unternehmen mit agentischen Services zusammenbringt. Er funktioniert ähnlich wie ein App Store, ist aber an europäischen Werten ausgerichtet.</p><h2>Die Sumi Suite</h2><p>Zum größeren Ökosystem gehören ergänzende Systeme:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Masumi</strong> für Identität und Zahlungen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Sokosumi</strong> als Marktplatz für Agents</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Kodosumi</strong> für die Ausführung von Agents</li></ul><p>Wer jetzt in offene, EU-konforme Systeme investiert, macht aus regulatorischen Auflagen einen Wettbewerbsvorteil – und Europa behält seine digitale Souveränität in einer von KI getriebenen Wirtschaft.</p></div>",
+  "updatedAt": "2026-08-17T03:04:57.383Z",
+  "createdAt": "2026-07-13T19:06:48.003Z",
+  "_status": "published",
+  "sections": []
+}

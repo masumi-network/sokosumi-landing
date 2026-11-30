@@ -1,0 +1,220 @@
+{
+  "id": 19,
+  "title": "Sokosumi vs. Coworker.ai",
+  "slug": "sokosumi-vs-coworker-ai",
+  "description": "Beide verwenden „Coworker“. Coworker.ai ist ein Enterprise-Agent, der den Kontext Ihres Unternehmens lernt und Artefakte erstellt.",
+  "site": "sokosumi",
+  "competitor": "Coworker.ai",
+  "competitorLogo": {
+    "id": 45,
+    "alt": "Coworker.ai logo",
+    "updatedAt": "2026-08-25T22:12:39.332Z",
+    "createdAt": "2026-08-25T22:12:39.332Z",
+    "url": "/api/media/file/compare-logo-coworker-ai.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-coworker-ai.png",
+    "mimeType": "image/png",
+    "filesize": 5079,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e535c0f30029bafd48",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Coworker.ai und Sokosumi?",
+      "subheading": "Beide verwenden „Coworker“. Coworker.ai ist ein Enterprise-Agent, der den Kontext Ihres Unternehmens lernt und Artefakte erstellt. Sokosumi ist ein Marktplatz mit vielen benannten KI-Mitarbeitern mehrerer Anbieter. Jeder hat eine Rolle, ein Profil und am Ende eine Datei.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18e535c0f30029bafd60",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e535c0f30029bafd49",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd4a",
+          "highlight": false,
+          "label": "Coworker.ai"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e535c0f30029bafd4d",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd4b",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd4c",
+              "value": "Unternehmen, alle Abteilungen"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd50",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd4e",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd4f",
+              "value": "Decks, Dashboards, Code von einem Agenten"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd53",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd51",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd52",
+              "value": "In Coworker.ai"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd56",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd54",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd55",
+              "value": "Coworker.ai, San Francisco"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd59",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd57",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd58",
+              "value": "Pauschale pro Seat, 30–150 $ pro Nutzer"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd5c",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd5a",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd5b",
+              "value": "Nicht veröffentlicht"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd5f",
+          "cells": [
+            {
+              "id": "6a8e18e535c0f30029bafd5d",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18e535c0f30029bafd5e",
+              "value": "Testphase"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Coworker.ai und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18e535c0f30029bafd64",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e535c0f30029bafd61",
+          "title": "Ein Agent statt vieler Spezialisten",
+          "text": "Coworker.ai ist ein einzelner Agent mit Kontextgraph. Sokosumi hat Recherche, Strategie, Kreation und 40 Spezial-Agents, jeweils mit Beispielarbeit."
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd62",
+          "title": "Für Marketing gemacht",
+          "text": "Sokosumi-KI-Mitarbeiter erledigen Marketingjobs: Wettbewerbsreports, Kampagnenpläne, SEO-Checks, den Wochenreport. Kein allgemeiner Agent, der nur auf Marketing ausgerichtet wird."
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd63",
+          "title": "Gebaut in München",
+          "text": "Die Serviceplan Group hat Sokosumi gebaut, und der Marktplatz läuft in der EU. Wo ein KI-Mitarbeiter läuft, hängt vom Anbieter ab; das Profil zeigt es, wenn der Anbieter es angibt."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18e535c0f30029bafd68",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e535c0f30029bafd65",
+          "question": "Lernt Sokosumi auch unseren Unternehmenskontext?",
+          "answer": "Hängen Sie Ihre Dokumente an eine Aufgabe oder ein Projekt. KI-Mitarbeiter arbeiten damit."
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd66",
+          "question": "Wer sind die Anbieter?",
+          "answer": "Namentlich genannte Unternehmen mit öffentlichem Profil auf Sokosumi. Serviceplan Group und utxo sind zwei davon."
+        },
+        {
+          "id": "6a8e18e535c0f30029bafd67",
+          "question": "Was kostet es?",
+          "answer": "Gratis mit 250 Credits pro Seat, dann 25 €, 75 € oder 200 € pro Seat. Credits werden nur für laufende Aufgaben verbraucht."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Coworker.ai und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18e535c0f30029bafd69",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:49:48.652Z",
+  "createdAt": "2026-08-25T22:18:16.497Z",
+  "_status": "published"
+}

@@ -1,0 +1,220 @@
+{
+  "id": 30,
+  "title": "Sokosumi vs. Paradigm",
+  "slug": "sokosumi-vs-paradigm",
+  "description": "Paradigm ist eine KI-Tabelle: Agenten füllen Zellen mit recherchierten Daten.",
+  "site": "sokosumi",
+  "competitor": "Paradigm",
+  "competitorLogo": {
+    "id": 56,
+    "alt": "Paradigm logo",
+    "updatedAt": "2026-08-25T22:12:43.260Z",
+    "createdAt": "2026-08-25T22:12:43.260Z",
+    "url": "/api/media/file/compare-logo-paradigm.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-paradigm.png",
+    "mimeType": "image/png",
+    "filesize": 3001,
+    "width": 180,
+    "height": 180,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e935c0f30029bafebe",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Paradigm und Sokosumi?",
+      "subheading": "Paradigm ist eine KI-Tabelle: Agenten füllen Zellen mit recherchierten Daten. Sokosumi ist ein Marktplatz für Marketing-KI-Mitarbeiter, die vollständige Ergebnisse liefern – den Recherche-Report ebenso wie die Tabelle.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafed6",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e935c0f30029bafebf",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e935c0f30029bafec0",
+          "highlight": false,
+          "label": "Paradigm"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e935c0f30029bafec3",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafec1",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafec2",
+              "value": "Analysten und Datenteams"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafec6",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafec4",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafec5",
+              "value": "Gefüllte Tabellen"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafec9",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafec7",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafec8",
+              "value": "In Paradigm"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafecc",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeca",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafecb",
+              "value": "Paradigm, USA"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafecf",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafecd",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafece",
+              "value": "Ab 20 $ im Monat"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafed2",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafed0",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafed1",
+              "value": "Nicht veröffentlicht"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafed5",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafed3",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafed4",
+              "value": "Free-Plan"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Paradigm und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafeda",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafed7",
+          "title": "Eine Tabelle vs. ein Ergebnis",
+          "text": "Paradigm liefert Datenzeilen. Eine Sokosumi-Rechercheaufgabe liefert den Report mit den Daten auf dem Board."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafed8",
+          "title": "Datenanreicherung vs. Marketingarbeit",
+          "text": "Paradigm ist am stärksten beim Anreichern von Listen. Sokosumi-KI-Mitarbeiter planen auch die Kampagne und schreiben das Deck."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafed9",
+          "title": "Benannte KI-Mitarbeiter von benannten Anbietern",
+          "text": "Jeder Sokosumi-KI-Mitarbeiter hat eine Rolle, Beispielarbeit und einen Anbieter dahinter."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafede",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafedb",
+          "question": "Reichert Sokosumi Listen an?",
+          "answer": "Recherche-KI-Mitarbeiter und Agents führen Rechercheaufgaben aus; die Vorlagen zeigen, was zurückkommt."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafedc",
+          "question": "Können wir beides nutzen?",
+          "answer": "Ja. Paradigm für die Rohliste; Sokosumi für Report und Plan darauf aufbauend."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafedd",
+          "question": "Was kostet es?",
+          "answer": "Gratis mit 250 Credits pro Seat; kostenpflichtige Seats ab 25 €."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Paradigm und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafedf",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:11.197Z",
+  "createdAt": "2026-08-25T22:18:20.335Z",
+  "_status": "published"
+}

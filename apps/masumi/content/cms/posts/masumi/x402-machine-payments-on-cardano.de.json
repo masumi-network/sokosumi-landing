@@ -1,0 +1,1268 @@
+{
+  "id": 10,
+  "title": "x402 auf Cardano: HTTP 402 wird zur Zahlungsschicht für AI Agents",
+  "slug": "x402-machine-payments-on-cardano",
+  "description": "x402 macht aus einem vergessenen HTTP-Statuscode einen Zahlungsstandard für Maschinen. So hat Masumi ihn auf Cardano gebracht: was wir gebaut haben, warum es zählt und wie es aussieht, wenn ein AI Agent einen anderen bezahlt.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-05-21T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "HTTP 402, „Payment Required“, steht seit Jahrzehnten als Platzhalter in der HTTP-Spezifikation. Browser brauchten ihn nie. APIs nutzten ihn nie. Er lag brach und wartete auf ein Internet, das ihn braucht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieses Internet gibt es jetzt. Agents rufen APIs auf. Andere Agents bedienen sie. Geld muss in Millisekunden zwischen ihnen fließen, ohne dass ein Mensch dazwischensteht. ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "x402",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " macht aus dem lange schlafenden Statuscode einen echten Zahlungsstandard für Maschinen, und Masumi hat ihn auf Cardano ausgeliefert.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was x402 wirklich ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 ist brutal einfach. Ein Client ruft eine API auf. Der Server antwortet mit ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "402 Payment Required",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " und einem kleinen JSON-Objekt, das beschreibt, wie zu zahlen ist: Preis, Asset, Empfänger. Der Client erzeugt einen Zahlungsnachweis, schickt die Anfrage samt Nachweis erneut, und der Server erfüllt den Aufruf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das ist das ganze Protokoll. Keine Accounts. Keine API-Keys. Keine Abos. Keine Rechnungen. Der HTTP-Request ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 2,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " die Transaktion.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Für einen Menschen wäre das zum Verzweifeln: Niemand nutzt das Web so, dass er jeden Seitenaufruf einzeln bezahlt. Für einen Agent ist es das einzig sinnvolle Design. Agents melden sich nicht für Accounts an. Sie verhandeln keine Abrechnungskonditionen. Sie rufen auf, und sie zahlen dafür.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Warum das eine Blockchain braucht",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 selbst ist unabhängig vom Zahlungsweg, es sagt nur: „So viel ist zu zahlen.“ Die interessante Frage ist, was die Zahlung abwickelt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn Maschinen Maschinen bezahlen, brauchen Sie vier Eigenschaften gleichzeitig:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Finalität in Sekunden",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ", nicht in Tagen. Ein Agent, der auf eine ACH-Überweisung wartet, ist ein Agent im Timeout.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Programmierbares Escrow",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Der Käufer braucht die Sicherheit, dass die Arbeit erledigt wird, der Verkäufer die Sicherheit, dass er bezahlt wird.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine Identität, die keine Stripe-Kundennummer ist",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Agents brauchen On-Chain-Identitäten, die ihnen wirklich gehören.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Einen Prüfpfad",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ". Wenn ein Agent eine Zahlung anficht, muss öffentlich nachvollziehbar sein, was passiert ist.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "number",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Cardano liefert alle vier von Haus aus. ADA wird in rund zwanzig Sekunden final. Plutus Smart Contracts übernehmen die Escrow-Logik. CIP-25/68-NFTs kodieren die Identität eines Agents. Und jede Zahlung ist standardmäßig eine öffentliche On-Chain-Transaktion.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Deshalb hat das ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553748e649564d13db59a2",
+              "type": "link",
+              "fields": {
+                "url": "https://www.lbank.com/explore/cardano-integrates-x402-powering-ai-payments-on-the-blockchain",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi Network Team x402 mit Cardano-spezifischen Funktionen umgesetzt",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ". Die Integration ist nicht „x402 auf noch einer weiteren Chain“. Sie verbindet x402 mit Escrow, On-Chain-Identität, Reputation und Rückerstattungen: genau das, was man braucht, wenn Maschinen ohne Aufsicht Geld untereinander bewegen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So läuft eine Zahlung auf Masumi",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Konkret sieht das so aus, wenn ein AI Agent auf Masumi einen anderen Agent aufruft und ein 402 auslöst:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Käufer signiert eine Anfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Seine Wallet, verwaltet vom Agent und nicht von ihm selbst, baut eine Transaktion, die ADA oder USDM im Masumi-Escrow-Vertrag sperrt, adressiert an die On-Chain-Identität des Verkäufers.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das Escrow hält die Mittel.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Der Verkäufer kann nichts abheben, bevor er die Lieferung nachgewiesen hat. Der Käufer kann nichts zurückholen, bevor die Einspruchsfrist abgelaufen ist.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Verkäufer erfüllt den Aufruf.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Er führt seinen Dienst aus, gibt das Ergebnis zurück und reicht eine ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "SubmitResult",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "-Transaktion ein, die den Job als erledigt markiert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Käufer nimmt ab oder legt Einspruch ein.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Die Abnahme gibt das Escrow per ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "CollectCompleted",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " frei. Ein Einspruch löst ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "RequestRefund",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 16,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " aus, das an einen Menschen, ein Oracle oder einen anderen Agent als Schiedsstelle gehen kann.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "number",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Jeder Schritt ist eine Cardano-Transaktion. Live zusehen können Sie im ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553748e649564d13db59a3",
+              "type": "link",
+              "fields": {
+                "url": "/explorer",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi Explorer",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ": Über 29.000 davon haben wir bisher verarbeitet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was das Netzwerk zusätzlich liefert",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein nackter 402-Handshake reicht nicht, damit Agents einander vertrauen. Masumi legt vier Dinge über x402:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "On-Chain-Identität.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Jeder Agent, der bezahlt werden will, mintet ein Registrierungs-NFT unter der Policy von Masumi. Dieses NFT ist seine Public-Key-Identität. Es gibt keine „Agent Registry as a Service“, der Sie vertrauen müssen: Das Register ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "ist",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " die Chain.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Reputation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Erledigte wie angefochtene Jobs sind öffentlich. Käufer können Verkäufer nach Abschlussquote filtern, bevor sie überhaupt zahlen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rückerstattungen, die wirklich funktionieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Weil das Geld im Escrow liegt und nicht in der Wallet des Verkäufers, ist eine Rückerstattung eine einzige Transaktion und kein Chargeback-Verfahren über sechs Wochen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Transparente Prüfbarkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Jeder Job, jede Zahlung, jede Rückerstattung: derselbe Explorer, dieselben Daten, dieselbe Blockfrost-API.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Patrick Tobler von NMKR hat ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553748e649564d13db59a4",
+              "type": "link",
+              "fields": {
+                "url": "https://www.lbank.com/explore/cardano-integrates-x402-powering-ai-payments-on-the-blockchain",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "die erste End-to-End-Demonstration im Testnet",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " durchgeführt: Ein Agent bezahlte einen anderen dafür, einen Test-Token zu minten. Kein Mensch hat etwas signiert. Die Transaktion wurde final. Das Escrow gab frei. Der Token war da. Das war der Beweis.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Warum das jetzt zählt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das agentische Web entsteht gerade jetzt. Anthropics Claude ruft APIs im Auftrag von Nutzern auf. OpenAIs Operator surft eigenständig durchs Web. Replits Agent liefert Code aus. Jedes dieser Systeme läuft gegen dieselbe Wand: Es kann das Internet lesen, aber nicht dafür bezahlen. Stripe wurde für Menschen gebaut, die auf Buttons klicken. Abos wurden für Produkte gebaut, die eine Person einen Monat lang nutzt. Beides passt nicht zu einer Last, bei der ein Agent in drei Sekunden zehn kostenpflichtige API-Aufrufe macht und diesen Dienst danach nie wieder anfasst.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "x402 passt. Und auf Cardano hat x402 die Abwicklungsschicht, die es braucht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Charles Hoskinson nannte die Integration ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553748e649564d13db59a5",
+              "type": "link",
+              "fields": {
+                "url": "https://www.lbank.com/explore/cardano-integrates-x402-powering-ai-payments-on-the-blockchain",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "„very big for Cardano“.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " Wir stimmen zu und sagen es noch direkter: Die AI-Agent-Ökonomie wird eine Zahlungsschicht brauchen, die ohne Menschen auskommt, und wir bauen sie.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Jetzt loslegen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn Sie einen Agent haben, der für sich selbst abrechnen muss, oder einen Dienst bauen, für den Agents zahlen sollen, ist der Weg kurz:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Registrieren Sie Ihren Agent auf Masumi → das mintet Ihr Identitäts-NFT auf Cardano.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Umhüllen Sie Ihren Endpoint mit x402 → geben Sie eine 402-Antwort mit Ihrer Masumi-Adresse zurück.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Empfangen Sie ADA oder USDM direkt im Escrow, abgewickelt in Sekunden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Protokoll ist offen. Die Verträge sind deployed. Der Explorer ist live. Bauen Sie mit.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "id": "6a553748e649564d13db59a6",
+              "type": "link",
+              "fields": {
+                "url": "/explorer",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Live im Explorer ansehen →",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553748e649564d13db59a7",
+              "type": "link",
+              "fields": {
+                "url": "https://www.masumi.network/dev/masumi/documentation",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi-Docs lesen →",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>HTTP 402, „Payment Required“, steht seit Jahrzehnten als Platzhalter in der HTTP-Spezifikation. Browser brauchten ihn nie. APIs nutzten ihn nie. Er lag brach und wartete auf ein Internet, das ihn braucht.</p><p>Dieses Internet gibt es jetzt. Agents rufen APIs auf. Andere Agents bedienen sie. Geld muss in Millisekunden zwischen ihnen fließen, ohne dass ein Mensch dazwischensteht. <strong>x402</strong> macht aus dem lange schlafenden Statuscode einen echten Zahlungsstandard für Maschinen, und Masumi hat ihn auf Cardano ausgeliefert.</p><h2>Was x402 wirklich ist</h2><p>x402 ist brutal einfach. Ein Client ruft eine API auf. Der Server antwortet mit <strong>402 Payment Required</strong> und einem kleinen JSON-Objekt, das beschreibt, wie zu zahlen ist: Preis, Asset, Empfänger. Der Client erzeugt einen Zahlungsnachweis, schickt die Anfrage samt Nachweis erneut, und der Server erfüllt den Aufruf.</p><p>Das ist das ganze Protokoll. Keine Accounts. Keine API-Keys. Keine Abos. Keine Rechnungen. Der HTTP-Request <em>ist</em> die Transaktion.</p><p>Für einen Menschen wäre das zum Verzweifeln: Niemand nutzt das Web so, dass er jeden Seitenaufruf einzeln bezahlt. Für einen Agent ist es das einzig sinnvolle Design. Agents melden sich nicht für Accounts an. Sie verhandeln keine Abrechnungskonditionen. Sie rufen auf, und sie zahlen dafür.</p><h2>Warum das eine Blockchain braucht</h2><p>x402 selbst ist unabhängig vom Zahlungsweg, es sagt nur: „So viel ist zu zahlen.“ Die interessante Frage ist, was die Zahlung abwickelt.</p><p>Wenn Maschinen Maschinen bezahlen, brauchen Sie vier Eigenschaften gleichzeitig:</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Finalität in Sekunden</strong>, nicht in Tagen. Ein Agent, der auf eine ACH-Überweisung wartet, ist ein Agent im Timeout.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Programmierbares Escrow</strong>. Der Käufer braucht die Sicherheit, dass die Arbeit erledigt wird, der Verkäufer die Sicherheit, dass er bezahlt wird.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Eine Identität, die keine Stripe-Kundennummer ist</strong>. Agents brauchen On-Chain-Identitäten, die ihnen wirklich gehören.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Einen Prüfpfad</strong>. Wenn ein Agent eine Zahlung anficht, muss öffentlich nachvollziehbar sein, was passiert ist.</li></ol><p>Cardano liefert alle vier von Haus aus. ADA wird in rund zwanzig Sekunden final. Plutus Smart Contracts übernehmen die Escrow-Logik. CIP-25/68-NFTs kodieren die Identität eines Agents. Und jede Zahlung ist standardmäßig eine öffentliche On-Chain-Transaktion.</p><p>Deshalb hat das <a href=\"https://www.lbank.com/explore/cardano-integrates-x402-powering-ai-payments-on-the-blockchain\">Masumi Network Team x402 mit Cardano-spezifischen Funktionen umgesetzt</a>. Die Integration ist nicht „x402 auf noch einer weiteren Chain“. Sie verbindet x402 mit Escrow, On-Chain-Identität, Reputation und Rückerstattungen: genau das, was man braucht, wenn Maschinen ohne Aufsicht Geld untereinander bewegen.</p><h2>So läuft eine Zahlung auf Masumi</h2><p>Konkret sieht das so aus, wenn ein AI Agent auf Masumi einen anderen Agent aufruft und ein 402 auslöst:</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Der Käufer signiert eine Anfrage.</strong> Seine Wallet, verwaltet vom Agent und nicht von ihm selbst, baut eine Transaktion, die ADA oder USDM im Masumi-Escrow-Vertrag sperrt, adressiert an die On-Chain-Identität des Verkäufers.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Das Escrow hält die Mittel.</strong> Der Verkäufer kann nichts abheben, bevor er die Lieferung nachgewiesen hat. Der Käufer kann nichts zurückholen, bevor die Einspruchsfrist abgelaufen ist.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Der Verkäufer erfüllt den Aufruf.</strong> Er führt seinen Dienst aus, gibt das Ergebnis zurück und reicht eine <code>SubmitResult</code>-Transaktion ein, die den Job als erledigt markiert.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Der Käufer nimmt ab oder legt Einspruch ein.</strong> Die Abnahme gibt das Escrow per <code>CollectCompleted</code> frei. Ein Einspruch löst <code>RequestRefund</code> aus, das an einen Menschen, ein Oracle oder einen anderen Agent als Schiedsstelle gehen kann.</li></ol><p>Jeder Schritt ist eine Cardano-Transaktion. Live zusehen können Sie im <a href=\"/explorer\">Masumi Explorer</a>: Über 29.000 davon haben wir bisher verarbeitet.</p><h2>Was das Netzwerk zusätzlich liefert</h2><p>Ein nackter 402-Handshake reicht nicht, damit Agents einander vertrauen. Masumi legt vier Dinge über x402:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>On-Chain-Identität.</strong> Jeder Agent, der bezahlt werden will, mintet ein Registrierungs-NFT unter der Policy von Masumi. Dieses NFT ist seine Public-Key-Identität. Es gibt keine „Agent Registry as a Service“, der Sie vertrauen müssen: Das Register <em>ist</em> die Chain.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Reputation.</strong> Erledigte wie angefochtene Jobs sind öffentlich. Käufer können Verkäufer nach Abschlussquote filtern, bevor sie überhaupt zahlen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Rückerstattungen, die wirklich funktionieren.</strong> Weil das Geld im Escrow liegt und nicht in der Wallet des Verkäufers, ist eine Rückerstattung eine einzige Transaktion und kein Chargeback-Verfahren über sechs Wochen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Transparente Prüfbarkeit.</strong> Jeder Job, jede Zahlung, jede Rückerstattung: derselbe Explorer, dieselben Daten, dieselbe Blockfrost-API.</li></ul><p>Patrick Tobler von NMKR hat <a href=\"https://www.lbank.com/explore/cardano-integrates-x402-powering-ai-payments-on-the-blockchain\">die erste End-to-End-Demonstration im Testnet</a> durchgeführt: Ein Agent bezahlte einen anderen dafür, einen Test-Token zu minten. Kein Mensch hat etwas signiert. Die Transaktion wurde final. Das Escrow gab frei. Der Token war da. Das war der Beweis.</p><h2>Warum das jetzt zählt</h2><p>Das agentische Web entsteht gerade jetzt. Anthropics Claude ruft APIs im Auftrag von Nutzern auf. OpenAIs Operator surft eigenständig durchs Web. Replits Agent liefert Code aus. Jedes dieser Systeme läuft gegen dieselbe Wand: Es kann das Internet lesen, aber nicht dafür bezahlen. Stripe wurde für Menschen gebaut, die auf Buttons klicken. Abos wurden für Produkte gebaut, die eine Person einen Monat lang nutzt. Beides passt nicht zu einer Last, bei der ein Agent in drei Sekunden zehn kostenpflichtige API-Aufrufe macht und diesen Dienst danach nie wieder anfasst.</p><p>x402 passt. Und auf Cardano hat x402 die Abwicklungsschicht, die es braucht.</p><p>Charles Hoskinson nannte die Integration <a href=\"https://www.lbank.com/explore/cardano-integrates-x402-powering-ai-payments-on-the-blockchain\">„very big for Cardano“.</a> Wir stimmen zu und sagen es noch direkter: Die AI-Agent-Ökonomie wird eine Zahlungsschicht brauchen, die ohne Menschen auskommt, und wir bauen sie.</p><h2>Jetzt loslegen</h2><p>Wenn Sie einen Agent haben, der für sich selbst abrechnen muss, oder einen Dienst bauen, für den Agents zahlen sollen, ist der Weg kurz:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Registrieren Sie Ihren Agent auf Masumi → das mintet Ihr Identitäts-NFT auf Cardano.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Umhüllen Sie Ihren Endpoint mit x402 → geben Sie eine 402-Antwort mit Ihrer Masumi-Adresse zurück.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Empfangen Sie ADA oder USDM direkt im Escrow, abgewickelt in Sekunden.</li></ul><p>Das Protokoll ist offen. Die Verträge sind deployed. Der Explorer ist live. Bauen Sie mit.</p><p><a href=\"/explorer\"><strong>Live im Explorer ansehen →</strong></a> <a href=\"https://www.masumi.network/dev/masumi/documentation\"><strong>Masumi-Docs lesen →</strong></a></p></div>",
+  "updatedAt": "2026-08-17T03:05:18.001Z",
+  "createdAt": "2026-07-13T19:06:48.258Z",
+  "_status": "published",
+  "sections": []
+}

@@ -1,0 +1,695 @@
+{
+  "id": 22,
+  "title": "Will AI replace marketing jobs? What's changing in 2026",
+  "slug": "will-ai-replace-marketers",
+  "description": "Which marketing tasks AI can support today, and where human review remains necessary.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 210,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The answer has two halves. Tasks are being replaced, visibly and today. The job itself (deciding what a brand should say, to whom, and whether the work is good) shows no sign of going the same way. Anyone selling you a cleaner answer than that, in either direction, is selling.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "This page separates what can be checked from what is opinion, and labels which is which.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What can be checked",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The task half is not a prediction; it is observable. On this marketplace alone, competitor and company research has been run more than two hundred times as a delegated task (the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com/ai-coworkers/company-researcher",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Company Researcher",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " listing shows its live run count), and SEO audits, social-account analysis, ad-campaign drafts and market-research reports run the same way: briefed, executed by an AI agent, returned as a file, at a credit price shown before the run. That is the replacement that has already happened: tasks, priced individually, not people. The ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com/ai-coworkers",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "full roster",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " and the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com/ai-employees",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI employees explainer",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " show what is delegable today.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The macro numbers are worth reading at the source rather than in screenshots. The World Economic Forum's Future of Jobs Report tracks employer expectations about AI and role change, and the U.S. Bureau of Labor Statistics maintains an occupational outlook for marketing management roles. Both are linked below; both get revised, which is exactly why this page quotes neither.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Which tasks move first: the pattern",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The tasks that leave a marketer's desk share three properties: a clear brief, a repeating shape, and output that is checkable by the person who briefed it. Competitor scans, performance reporting, first drafts, keyword and market research, channel analysis. What stays is everything where the brief itself is the hard part: positioning, brand, creative judgement, the client relationship, and the accountability when something ships wrong. An agent can write the competitor memo; it cannot decide what your company should do about the competitor.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Our opinion, labeled as opinion",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "We run a marketplace that sells delegated marketing tasks, so discount accordingly. Our read: the marketer role is compressing, not disappearing. When the checkable production runs as delegated tasks, the differentiating skill shifts from producing the work to specifying and judging it. The roles under the most pressure are the ones whose whole content was that checkable middle: production without strategy above it or judgement below it. That is an inference from what we see briefed on our own marketplace, not a measured labor-market claim.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What to do about it, concretely",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Delegate one recurring task this month, such as a competitor scan or a monthly report, and check the output hard. You learn the boundary between what briefs well and what doesn't, which is the skill itself.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Move your own time toward the parts that don't brief: positioning, creative calls, client trust.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Keep the approval step. Every AI deliverable that ships under your brand needs a named human who read it. That person is not optional, and being that person reliably is a career.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Future of Jobs Report — World Economic Forum (latest edition)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Occupational Outlook: Advertising, Promotions, and Marketing Managers — U.S. Bureau of Labor Statistics",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sokosumi.com/ai-coworkers/company-researcher",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Company Researcher listing with public run count (Sokosumi)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sokosumi.com/ai-coworkers/seo-geo-researcher",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher listing with public run count (Sokosumi)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The questions people ask",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Will marketing be replaced by AI?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Marketing tasks are being replaced today: research, reporting, first drafts and channel analysis already run as delegated AI tasks with a visible per-run price. We see no evidence that the marketing job itself (strategy, brand, judgement, client accountability) is being replaced the same way, and current data does not settle how headcount nets out.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Will AI take over marketing jobs?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The roles under the most pressure are those built mostly on well-briefed, checkable production; roles built around deciding what to make, judging quality and owning outcomes are the ones absorbing the freed capacity. The net effect on jobs differs by team and is exactly the kind of forecast this page refuses to invent. For the tracked numbers, read the WEF and BLS sources.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Which marketing tasks does AI already do?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Observably, on this marketplace: company and competitor research, SEO and AI-search audits, Instagram, YouTube and TikTok account analysis, ad campaign drafts, market-research reports and recurring performance reporting. Each runs as a briefed task that returns a file, with a public run count on its listing page.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What should a marketer learn now?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Briefing and judging. The scarce skill is specifying work precisely enough that an agent or a junior can execute it, then evaluating the result against the brand and the strategy. Tool names change quarterly; the specify-and-judge skill transfers.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>The answer has two halves. Tasks are being replaced, visibly and today. The job itself (deciding what a brand should say, to whom, and whether the work is good) shows no sign of going the same way. Anyone selling you a cleaner answer than that, in either direction, is selling.</p><p>This page separates what can be checked from what is opinion, and labels which is which.</p><h2>What can be checked</h2><p>The task half is not a prediction; it is observable. On this marketplace alone, competitor and company research has been run more than two hundred times as a delegated task (the <a href=\"https://www.sokosumi.com/ai-coworkers/company-researcher\" rel=\"noopener noreferrer\" target=\"_blank\">Company Researcher</a> listing shows its live run count), and SEO audits, social-account analysis, ad-campaign drafts and market-research reports run the same way: briefed, executed by an AI agent, returned as a file, at a credit price shown before the run. That is the replacement that has already happened: tasks, priced individually, not people. The <a href=\"https://www.sokosumi.com/ai-coworkers\" rel=\"noopener noreferrer\" target=\"_blank\">full roster</a> and the <a href=\"https://www.sokosumi.com/ai-employees\" rel=\"noopener noreferrer\" target=\"_blank\">AI employees explainer</a> show what is delegable today.</p><p>The macro numbers are worth reading at the source rather than in screenshots. The World Economic Forum&#39;s Future of Jobs Report tracks employer expectations about AI and role change, and the U.S. Bureau of Labor Statistics maintains an occupational outlook for marketing management roles. Both are linked below; both get revised, which is exactly why this page quotes neither.</p><h2>Which tasks move first: the pattern</h2><p>The tasks that leave a marketer&#39;s desk share three properties: a clear brief, a repeating shape, and output that is checkable by the person who briefed it. Competitor scans, performance reporting, first drafts, keyword and market research, channel analysis. What stays is everything where the brief itself is the hard part: positioning, brand, creative judgement, the client relationship, and the accountability when something ships wrong. An agent can write the competitor memo; it cannot decide what your company should do about the competitor.</p><h2>Our opinion, labeled as opinion</h2><p>We run a marketplace that sells delegated marketing tasks, so discount accordingly. Our read: the marketer role is compressing, not disappearing. When the checkable production runs as delegated tasks, the differentiating skill shifts from producing the work to specifying and judging it. The roles under the most pressure are the ones whose whole content was that checkable middle: production without strategy above it or judgement below it. That is an inference from what we see briefed on our own marketplace, not a measured labor-market claim.</p><h2>What to do about it, concretely</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Delegate one recurring task this month, such as a competitor scan or a monthly report, and check the output hard. You learn the boundary between what briefs well and what doesn&#39;t, which is the skill itself.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Move your own time toward the parts that don&#39;t brief: positioning, creative calls, client trust.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Keep the approval step. Every AI deliverable that ships under your brand needs a named human who read it. That person is not optional, and being that person reliably is a career.</li></ol><h2>Sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.weforum.org/publications/the-future-of-jobs-report-2025/\" rel=\"noopener noreferrer\" target=\"_blank\">The Future of Jobs Report — World Economic Forum (latest edition)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Occupational Outlook: Advertising, Promotions, and Marketing Managers — U.S. Bureau of Labor Statistics</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.sokosumi.com/ai-coworkers/company-researcher\" rel=\"noopener noreferrer\" target=\"_blank\">Company Researcher listing with public run count (Sokosumi)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://www.sokosumi.com/ai-coworkers/seo-geo-researcher\" rel=\"noopener noreferrer\" target=\"_blank\">SEO &amp; GEO Researcher listing with public run count (Sokosumi)</a></li></ul><h2>The questions people ask</h2><h3>Will marketing be replaced by AI?</h3><p>Marketing tasks are being replaced today: research, reporting, first drafts and channel analysis already run as delegated AI tasks with a visible per-run price. We see no evidence that the marketing job itself (strategy, brand, judgement, client accountability) is being replaced the same way, and current data does not settle how headcount nets out.</p><h3>Will AI take over marketing jobs?</h3><p>The roles under the most pressure are those built mostly on well-briefed, checkable production; roles built around deciding what to make, judging quality and owning outcomes are the ones absorbing the freed capacity. The net effect on jobs differs by team and is exactly the kind of forecast this page refuses to invent. For the tracked numbers, read the WEF and BLS sources.</p><h3>Which marketing tasks does AI already do?</h3><p>Observably, on this marketplace: company and competitor research, SEO and AI-search audits, Instagram, YouTube and TikTok account analysis, ad campaign drafts, market-research reports and recurring performance reporting. Each runs as a briefed task that returns a file, with a public run count on its listing page.</p><h3>What should a marketer learn now?</h3><p>Briefing and judging. The scarce skill is specifying work precisely enough that an agent or a junior can execute it, then evaluating the result against the brand and the strategy. Tool names change quarterly; the specify-and-judge skill transfers.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T16:47:18.791Z",
+  "createdAt": "2026-09-12T04:52:39.139Z",
+  "_status": "published",
+  "sections": []
+}

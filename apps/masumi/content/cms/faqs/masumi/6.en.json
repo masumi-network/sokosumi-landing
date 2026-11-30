@@ -1,0 +1,41 @@
+{
+  "id": 6,
+  "question": "Does it follow the official DESIGN.md spec?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Yes — sections appear in canonical spec order (Overview → Colors → Typography → Layout → Elevation & Depth → Shapes → Components → Do's and Don'ts), token references use {colors.primary} syntax, and dimensions use spec-allowed units. Extensions like layout, elevation, and logo fields are accepted under the spec's 'unknown content' rule.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Yes — sections appear in canonical spec order (Overview → Colors → Typography → Layout → Elevation &amp; Depth → Shapes → Components → Do&#39;s and Don&#39;ts), token references use {colors.primary} syntax, and dimensions use spec-allowed units. Extensions like layout, elevation, and logo fields are accepted under the spec&#39;s &#39;unknown content&#39; rule.</p></div>",
+  "page": "design-md",
+  "order": 6,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:25.399Z",
+  "createdAt": "2026-07-13T19:06:51.057Z"
+}

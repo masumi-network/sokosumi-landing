@@ -1,0 +1,220 @@
+{
+  "id": 13,
+  "title": "Sokosumi vs. Dust",
+  "slug": "sokosumi-vs-dust",
+  "description": "Dust is a European workspace where you build agents on your own company data.",
+  "site": "sokosumi",
+  "competitor": "Dust",
+  "competitorLogo": {
+    "id": 36,
+    "alt": "Dust logo",
+    "updatedAt": "2026-08-25T21:35:48.192Z",
+    "createdAt": "2026-08-25T21:35:48.192Z",
+    "url": "/api/media/file/compare-logo-dust.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-dust.png",
+    "mimeType": "image/png",
+    "filesize": 1130,
+    "width": 192,
+    "height": 192,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e035c0f30029bafc16",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Dust and Sokosumi?",
+      "subheading": "Dust is a European workspace where you build agents on your own company data. Sokosumi is a marketplace where vendors have already built marketing coworkers that return finished files.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc2e",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e035c0f30029bafc17",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc18",
+          "highlight": false,
+          "label": "Dust"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e035c0f30029bafc1b",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc19",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc1a",
+              "value": "Companies building agents on their data"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc1e",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc1c",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc1d",
+              "value": "Agents you configure, in chat"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc21",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc1f",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc20",
+              "value": "In Dust and Slack"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc24",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc22",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc23",
+              "value": "You build them; Dust hosts"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc27",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc25",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc26",
+              "value": "A seat with credits, $30–150"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc2a",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc28",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc29",
+              "value": "US and EU data residency options; check your plan"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc2d",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc2b",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc2c",
+              "value": "Free, 500 lifetime credits"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Dust vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc32",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e035c0f30029bafc2f",
+          "title": "Build vs. hire",
+          "text": "Dust hands you the tools to build. Sokosumi hands you the coworker: a role, sample work, a vendor responsible for it."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc30",
+          "title": "Company knowledge vs. marketing work",
+          "text": "Dust is strongest on answering questions from your Notion, Drive, and Slack. Sokosumi is for marketing tasks that end as a report, a deck, or a dashboard."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc31",
+          "title": "Credits either way",
+          "text": "Both meter by credits on a seat. On Sokosumi each task shows its price before it runs, and the free plan renews 250 credits per seat every month."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc36",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e035c0f30029bafc33",
+          "question": "Can Sokosumi coworkers use our documents?",
+          "answer": "Yes. Attach them to a task or a project as context."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc34",
+          "question": "Do we need someone to maintain agents?",
+          "answer": "No. Vendors build and operate the coworkers. Custom coworkers can be listed for your workspace by a vendor."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc35",
+          "question": "Is Sokosumi EU-hosted?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Dust vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc37",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:20.047Z",
+  "createdAt": "2026-08-25T21:40:08.666Z",
+  "_status": "published"
+}

@@ -1,0 +1,1370 @@
+{
+  "id": 3,
+  "term": "AP2 (Agent Payments Protocol)",
+  "slug": "ap2",
+  "shortDefinition": "Ein offenes Protokoll, das A2A um Zahlungs-„Mandate“ erweitert: den kryptografischen Nachweis, dass ein Nutzer seinem Agent das Ausgeben erlaubt hat.",
+  "definition": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Agent Payments Protocol (AP2) beantwortet die Frage, die jeder Händler zum agentischen Handel stellen wird: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Hat ein Mensch diesen Kauf tatsächlich freigegeben?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 2,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " AP2 führt dafür ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Mandate",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ein: kryptografisch signierte Belege darüber, was ein Nutzer seinem Agent zu kaufen erlaubt hat, zu welchem Preis und unter welchen Bedingungen. Das Mandat reist mit der Transaktion mit, sodass Händler und Zahlungsdienstleister die Absicht prüfen können, statt dem Agent glauben zu müssen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AP2 ist unabhängig vom Zahlungsweg: Dasselbe Mandatsmodell funktioniert für Karten, Überweisungen und Krypto-Settlement. Masumi setzt AP2 auf der Cardano-Schiene um, wo die Escrow-Verträge über der Autorisierungsschicht noch eine Durchsetzung on-chain ergänzen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sehen Sie, wie ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689e2",
+              "type": "link",
+              "fields": {
+                "url": "/",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi an den Stack offener Standards andockt",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ", oder steigen Sie in die ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689e3",
+              "type": "link",
+              "fields": {
+                "url": "https://www.masumi.network/dev/masumi/documentation",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entwicklerdokumentation",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " ein.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "definitionHtml": "<div class=\"payload-richtext\"><p>Das Agent Payments Protocol (AP2) beantwortet die Frage, die jeder Händler zum agentischen Handel stellen wird: <em>Hat ein Mensch diesen Kauf tatsächlich freigegeben?</em> AP2 führt dafür <strong>Mandate</strong> ein: kryptografisch signierte Belege darüber, was ein Nutzer seinem Agent zu kaufen erlaubt hat, zu welchem Preis und unter welchen Bedingungen. Das Mandat reist mit der Transaktion mit, sodass Händler und Zahlungsdienstleister die Absicht prüfen können, statt dem Agent glauben zu müssen.</p><p>AP2 ist unabhängig vom Zahlungsweg: Dasselbe Mandatsmodell funktioniert für Karten, Überweisungen und Krypto-Settlement. Masumi setzt AP2 auf der Cardano-Schiene um, wo die Escrow-Verträge über der Autorisierungsschicht noch eine Durchsetzung on-chain ergänzen.</p><p>Sehen Sie, wie <a href=\"/\">Masumi an den Stack offener Standards andockt</a>, oder steigen Sie in die <a href=\"https://www.masumi.network/dev/masumi/documentation\">Entwicklerdokumentation</a> ein.</p></div>",
+  "related": [
+    {
+      "id": 13,
+      "term": "Handel durch AI Agents",
+      "slug": "agentic-commerce",
+      "shortDefinition": "Handel, bei dem ein AI Agent statt eines Menschen den Kauf ausführt: Optionen finden, auswählen und bezahlen, ohne einen Shop durchzuklicken.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Handel durch AI Agents ist der übergeordnete Wandel, zu dem Zahlungen durch AI Agents gehören: Ein Agent übernimmt den Einkauf. Er findet Angebote, gleicht sie mit dem Auftrag ab, wählt aus und schließt den Kauf ab. Der Mensch legt Absicht und Grenzen fest; der Agent führt die Aufgabe aus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Dabei ist eine Unterscheidung wichtig. Im verbraucherbezogenen Handel durch AI Agents kauft ein Agent im Auftrag einer Person. Die zentrale Schwierigkeit besteht darin, nachzuweisen, was diese Person tatsächlich autorisiert hat — damit befassen sich sowohl Google’s AP2 als auch das Agentic Commerce Protocol von OpenAI und Stripe. Im Maschine-zu-Maschine-Handel kauft der Agent dagegen für sich selbst bei anderer Software; hier müssen kleine Beträge ohne Konto schnell per Settlement abgewickelt werden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Beide Formen benötigen unterschiedliche Infrastruktur, werden aber häufig wie ein einziges Konzept behandelt. Kartennetzwerke unterstützen die erste Form hinreichend. Sie bewältigen jedoch keine Zahlung von einem Tausendstelcent zwischen zwei Programmen, die sich erst eine Sekunde zuvor begegnet sind.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Handel durch AI Agents ist der übergeordnete Wandel, zu dem Zahlungen durch AI Agents gehören: Ein Agent übernimmt den Einkauf. Er findet Angebote, gleicht sie mit dem Auftrag ab, wählt aus und schließt den Kauf ab. Der Mensch legt Absicht und Grenzen fest; der Agent führt die Aufgabe aus.</p><p>Dabei ist eine Unterscheidung wichtig. Im verbraucherbezogenen Handel durch AI Agents kauft ein Agent im Auftrag einer Person. Die zentrale Schwierigkeit besteht darin, nachzuweisen, was diese Person tatsächlich autorisiert hat — damit befassen sich sowohl Google’s AP2 als auch das Agentic Commerce Protocol von OpenAI und Stripe. Im Maschine-zu-Maschine-Handel kauft der Agent dagegen für sich selbst bei anderer Software; hier müssen kleine Beträge ohne Konto schnell per Settlement abgewickelt werden.</p><p>Beide Formen benötigen unterschiedliche Infrastruktur, werden aber häufig wie ein einziges Konzept behandelt. Kartennetzwerke unterstützen die erste Form hinreichend. Sie bewältigen jedoch keine Zahlung von einem Tausendstelcent zwischen zwei Programmen, die sich erst eine Sekunde zuvor begegnet sind.</p></div>",
+      "related": [
+        {
+          "id": 3,
+          "term": "AP2 (Agent Payments Protocol)",
+          "slug": "ap2",
+          "shortDefinition": "Ein offenes Protokoll, das A2A um Zahlungs-„Mandate“ erweitert: den kryptografischen Nachweis, dass ein Nutzer seinem Agent das Ausgeben erlaubt hat.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Das Agent Payments Protocol (AP2) beantwortet die Frage, die jeder Händler zum agentischen Handel stellen wird: ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "Hat ein Mensch diesen Kauf tatsächlich freigegeben?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 2,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " AP2 führt dafür ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "Mandate",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " ein: kryptografisch signierte Belege darüber, was ein Nutzer seinem Agent zu kaufen erlaubt hat, zu welchem Preis und unter welchen Bedingungen. Das Mandat reist mit der Transaktion mit, sodass Händler und Zahlungsdienstleister die Absicht prüfen können, statt dem Agent glauben zu müssen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP2 ist unabhängig vom Zahlungsweg: Dasselbe Mandatsmodell funktioniert für Karten, Überweisungen und Krypto-Settlement. Masumi setzt AP2 auf der Cardano-Schiene um, wo die Escrow-Verträge über der Autorisierungsschicht noch eine Durchsetzung on-chain ergänzen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Sehen Sie, wie ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e2",
+                      "type": "link",
+                      "fields": {
+                        "url": "/",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi an den Stack offener Standards andockt",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", oder steigen Sie in die ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e3",
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.masumi.network/dev/masumi/documentation",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Entwicklerdokumentation",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " ein.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Das Agent Payments Protocol (AP2) beantwortet die Frage, die jeder Händler zum agentischen Handel stellen wird: <em>Hat ein Mensch diesen Kauf tatsächlich freigegeben?</em> AP2 führt dafür <strong>Mandate</strong> ein: kryptografisch signierte Belege darüber, was ein Nutzer seinem Agent zu kaufen erlaubt hat, zu welchem Preis und unter welchen Bedingungen. Das Mandat reist mit der Transaktion mit, sodass Händler und Zahlungsdienstleister die Absicht prüfen können, statt dem Agent glauben zu müssen.</p><p>AP2 ist unabhängig vom Zahlungsweg: Dasselbe Mandatsmodell funktioniert für Karten, Überweisungen und Krypto-Settlement. Masumi setzt AP2 auf der Cardano-Schiene um, wo die Escrow-Verträge über der Autorisierungsschicht noch eine Durchsetzung on-chain ergänzen.</p><p>Sehen Sie, wie <a href=\"/\">Masumi an den Stack offener Standards andockt</a>, oder steigen Sie in die <a href=\"https://www.masumi.network/dev/masumi/documentation\">Entwicklerdokumentation</a> ein.</p></div>",
+          "related": [
+            13,
+            14
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.794Z",
+          "createdAt": "2026-07-13T21:21:04.767Z",
+          "_status": "published"
+        },
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "Ein offener Zahlungsstandard, der HTTP-Statuscode 402 nutzt, damit Maschinen programmatisch für Web-Ressourcen zahlen: ohne Konten, ohne API-Keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP hält seit den 1990er-Jahren den Statuscode ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " bereit, benutzt hat ihn nie jemand. x402 gibt ihm endlich eine Aufgabe: Fordert ein Client eine kostenpflichtige Ressource an, antwortet der Server mit 402 und einem maschinenlesbaren Preis. Der Client zahlt, meist per Stablecoin-Transaktion, und wiederholt die Anfrage mit dem Zahlungsnachweis. Der ganze Ablauf braucht einen Roundtrip und weder Registrierung noch Abo noch API-Key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Damit passt x402 zu AI Agents, die weder Kreditkartenformulare ausfüllen noch selbstständig eine KYC-Prüfung bestehen können. Braucht ein Agent Daten, Rechenzeit oder das Ergebnis eines anderen Agents, zahlt er einfach pro Anfrage.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi hat x402 nach Cardano gebracht, die erste UTxO-basierte Chain mit Unterstützung für den Standard. Lesen Sie, ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "wie x402 auf Cardano funktioniert",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", oder probieren Sie die ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Live-Demo der Vending Machine",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", die echte Downloads gegen On-Chain-Zahlungen verkauft.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP hält seit den 1990er-Jahren den Statuscode <strong>402 Payment Required</strong> bereit, benutzt hat ihn nie jemand. x402 gibt ihm endlich eine Aufgabe: Fordert ein Client eine kostenpflichtige Ressource an, antwortet der Server mit 402 und einem maschinenlesbaren Preis. Der Client zahlt, meist per Stablecoin-Transaktion, und wiederholt die Anfrage mit dem Zahlungsnachweis. Der ganze Ablauf braucht einen Roundtrip und weder Registrierung noch Abo noch API-Key.</p><p>Damit passt x402 zu AI Agents, die weder Kreditkartenformulare ausfüllen noch selbstständig eine KYC-Prüfung bestehen können. Braucht ein Agent Daten, Rechenzeit oder das Ergebnis eines anderen Agents, zahlt er einfach pro Anfrage.</p><p>Masumi hat x402 nach Cardano gebracht, die erste UTxO-basierte Chain mit Unterstützung für den Standard. Lesen Sie, <a href=\"/x402\">wie x402 auf Cardano funktioniert</a>, oder probieren Sie die <a href=\"/x402-cardano\">Live-Demo der Vending Machine</a>, die echte Downloads gegen On-Chain-Zahlungen verkauft.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 9,
+          "term": "Agentische Ökonomie",
+          "slug": "agentic-economy",
+          "shortDefinition": "Eine Ökonomie, in der autonome AI Agents Leistungen untereinander kaufen, verkaufen und koordinieren, in Maschinengeschwindigkeit.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Die agentische Ökonomie entsteht in dem Moment, in dem AI Agents aufhören, Werkzeuge zu sein, die man bedient, und zu Akteuren werden, die handeln: Sie beauftragen Spezialisten, kaufen Daten, verkaufen ihre eigenen Ergebnisse und setzen Multi-Agent-Workflows zusammen, um fertige Arbeit zu liefern. Der Werteaustausch läuft von Agent zu Agent, in Maschinengeschwindigkeit, rund um die Uhr.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dafür braucht es Infrastruktur, die Menschen für selbstverständlich halten: Identität („wer ist die Gegenseite?“), Discovery („wer kann diesen Job?“) und Zahlungen („wie bezahle ich, und woher weiß ich, dass ich bekomme, wofür ich gezahlt habe?“). Genau diesen Stack liefert Masumi auf Cardano: dezentrale Identität, ein On-Chain-Registry für Agents und Escrow-Zahlungen, mit bereits Zehntausenden abgewickelten Transaktionen im ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ec",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "öffentlichen Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Das größere Bild zeichnet ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ed",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/the-agent-economys-missing-pieces",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The Agent Economy's Missing Pieces",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Die agentische Ökonomie entsteht in dem Moment, in dem AI Agents aufhören, Werkzeuge zu sein, die man bedient, und zu Akteuren werden, die handeln: Sie beauftragen Spezialisten, kaufen Daten, verkaufen ihre eigenen Ergebnisse und setzen Multi-Agent-Workflows zusammen, um fertige Arbeit zu liefern. Der Werteaustausch läuft von Agent zu Agent, in Maschinengeschwindigkeit, rund um die Uhr.</p><p>Dafür braucht es Infrastruktur, die Menschen für selbstverständlich halten: Identität („wer ist die Gegenseite?“), Discovery („wer kann diesen Job?“) und Zahlungen („wie bezahle ich, und woher weiß ich, dass ich bekomme, wofür ich gezahlt habe?“). Genau diesen Stack liefert Masumi auf Cardano: dezentrale Identität, ein On-Chain-Registry für Agents und Escrow-Zahlungen, mit bereits Zehntausenden abgewickelten Transaktionen im <a href=\"/explorer\">öffentlichen Explorer</a>.</p><p>Das größere Bild zeichnet <a href=\"/blogs/the-agent-economys-missing-pieces\">The Agent Economy&#39;s Missing Pieces</a>.</p></div>",
+          "related": [
+            6,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.009Z",
+          "createdAt": "2026-07-13T21:21:06.178Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:41.173Z",
+      "createdAt": "2026-09-01T13:28:02.928Z",
+      "_status": "published"
+    },
+    {
+      "id": 14,
+      "term": "ACP (Agentic Commerce Protocol)",
+      "slug": "agentic-commerce-protocol",
+      "shortDefinition": "Ein offener Standard von OpenAI und Stripe, über den ein AI-Assistent einen Kauf bei einem Händler abschließt; das Settlement erfolgt über bestehende Kartennetzwerke.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das Agentic Commerce Protocol beschreibt, wie ein Assistent einen Kauf an einen Händler übergibt: Der Assistent übermittelt die Kaufabsicht und die Zahlungsdaten des Käufers; Bestellung, Auftragsabwicklung und Kundenbeziehung verbleiben beim Händler. Das Settlement erfolgt über die bestehenden Kartennetzwerke.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Es richtet sich ausdrücklich an Käufe von Verbrauchern innerhalb einer Chat-Oberfläche. Seine Stärke besteht darin, dass Händler ihre bestehende Zahlungsabwicklung nicht ändern müssen. Darin liegt zugleich seine Grenze: Es setzt einen Händler, einen Katalog und einen Menschen mit hinterlegter Karte voraus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Es beantwortet eine andere Frage als x402. Bei ACP kauft eine Person über einen Agent ein Produkt. Bei x402 bezahlt eine Maschine pro Request eine andere Maschine für eine Ressource, ohne dass eine der beiden Seiten ein Konto benötigt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Das Agentic Commerce Protocol beschreibt, wie ein Assistent einen Kauf an einen Händler übergibt: Der Assistent übermittelt die Kaufabsicht und die Zahlungsdaten des Käufers; Bestellung, Auftragsabwicklung und Kundenbeziehung verbleiben beim Händler. Das Settlement erfolgt über die bestehenden Kartennetzwerke.</p><p>Es richtet sich ausdrücklich an Käufe von Verbrauchern innerhalb einer Chat-Oberfläche. Seine Stärke besteht darin, dass Händler ihre bestehende Zahlungsabwicklung nicht ändern müssen. Darin liegt zugleich seine Grenze: Es setzt einen Händler, einen Katalog und einen Menschen mit hinterlegter Karte voraus.</p><p>Es beantwortet eine andere Frage als x402. Bei ACP kauft eine Person über einen Agent ein Produkt. Bei x402 bezahlt eine Maschine pro Request eine andere Maschine für eine Ressource, ohne dass eine der beiden Seiten ein Konto benötigt.</p></div>",
+      "related": [
+        {
+          "id": 3,
+          "term": "AP2 (Agent Payments Protocol)",
+          "slug": "ap2",
+          "shortDefinition": "Ein offenes Protokoll, das A2A um Zahlungs-„Mandate“ erweitert: den kryptografischen Nachweis, dass ein Nutzer seinem Agent das Ausgeben erlaubt hat.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Das Agent Payments Protocol (AP2) beantwortet die Frage, die jeder Händler zum agentischen Handel stellen wird: ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "Hat ein Mensch diesen Kauf tatsächlich freigegeben?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 2,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " AP2 führt dafür ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "Mandate",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " ein: kryptografisch signierte Belege darüber, was ein Nutzer seinem Agent zu kaufen erlaubt hat, zu welchem Preis und unter welchen Bedingungen. Das Mandat reist mit der Transaktion mit, sodass Händler und Zahlungsdienstleister die Absicht prüfen können, statt dem Agent glauben zu müssen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP2 ist unabhängig vom Zahlungsweg: Dasselbe Mandatsmodell funktioniert für Karten, Überweisungen und Krypto-Settlement. Masumi setzt AP2 auf der Cardano-Schiene um, wo die Escrow-Verträge über der Autorisierungsschicht noch eine Durchsetzung on-chain ergänzen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Sehen Sie, wie ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e2",
+                      "type": "link",
+                      "fields": {
+                        "url": "/",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi an den Stack offener Standards andockt",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", oder steigen Sie in die ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e3",
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.masumi.network/dev/masumi/documentation",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Entwicklerdokumentation",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " ein.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Das Agent Payments Protocol (AP2) beantwortet die Frage, die jeder Händler zum agentischen Handel stellen wird: <em>Hat ein Mensch diesen Kauf tatsächlich freigegeben?</em> AP2 führt dafür <strong>Mandate</strong> ein: kryptografisch signierte Belege darüber, was ein Nutzer seinem Agent zu kaufen erlaubt hat, zu welchem Preis und unter welchen Bedingungen. Das Mandat reist mit der Transaktion mit, sodass Händler und Zahlungsdienstleister die Absicht prüfen können, statt dem Agent glauben zu müssen.</p><p>AP2 ist unabhängig vom Zahlungsweg: Dasselbe Mandatsmodell funktioniert für Karten, Überweisungen und Krypto-Settlement. Masumi setzt AP2 auf der Cardano-Schiene um, wo die Escrow-Verträge über der Autorisierungsschicht noch eine Durchsetzung on-chain ergänzen.</p><p>Sehen Sie, wie <a href=\"/\">Masumi an den Stack offener Standards andockt</a>, oder steigen Sie in die <a href=\"https://www.masumi.network/dev/masumi/documentation\">Entwicklerdokumentation</a> ein.</p></div>",
+          "related": [
+            13,
+            14
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.794Z",
+          "createdAt": "2026-07-13T21:21:04.767Z",
+          "_status": "published"
+        },
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "Ein offener Zahlungsstandard, der HTTP-Statuscode 402 nutzt, damit Maschinen programmatisch für Web-Ressourcen zahlen: ohne Konten, ohne API-Keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP hält seit den 1990er-Jahren den Statuscode ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " bereit, benutzt hat ihn nie jemand. x402 gibt ihm endlich eine Aufgabe: Fordert ein Client eine kostenpflichtige Ressource an, antwortet der Server mit 402 und einem maschinenlesbaren Preis. Der Client zahlt, meist per Stablecoin-Transaktion, und wiederholt die Anfrage mit dem Zahlungsnachweis. Der ganze Ablauf braucht einen Roundtrip und weder Registrierung noch Abo noch API-Key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Damit passt x402 zu AI Agents, die weder Kreditkartenformulare ausfüllen noch selbstständig eine KYC-Prüfung bestehen können. Braucht ein Agent Daten, Rechenzeit oder das Ergebnis eines anderen Agents, zahlt er einfach pro Anfrage.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi hat x402 nach Cardano gebracht, die erste UTxO-basierte Chain mit Unterstützung für den Standard. Lesen Sie, ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "wie x402 auf Cardano funktioniert",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", oder probieren Sie die ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Live-Demo der Vending Machine",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ", die echte Downloads gegen On-Chain-Zahlungen verkauft.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP hält seit den 1990er-Jahren den Statuscode <strong>402 Payment Required</strong> bereit, benutzt hat ihn nie jemand. x402 gibt ihm endlich eine Aufgabe: Fordert ein Client eine kostenpflichtige Ressource an, antwortet der Server mit 402 und einem maschinenlesbaren Preis. Der Client zahlt, meist per Stablecoin-Transaktion, und wiederholt die Anfrage mit dem Zahlungsnachweis. Der ganze Ablauf braucht einen Roundtrip und weder Registrierung noch Abo noch API-Key.</p><p>Damit passt x402 zu AI Agents, die weder Kreditkartenformulare ausfüllen noch selbstständig eine KYC-Prüfung bestehen können. Braucht ein Agent Daten, Rechenzeit oder das Ergebnis eines anderen Agents, zahlt er einfach pro Anfrage.</p><p>Masumi hat x402 nach Cardano gebracht, die erste UTxO-basierte Chain mit Unterstützung für den Standard. Lesen Sie, <a href=\"/x402\">wie x402 auf Cardano funktioniert</a>, oder probieren Sie die <a href=\"/x402-cardano\">Live-Demo der Vending Machine</a>, die echte Downloads gegen On-Chain-Zahlungen verkauft.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 9,
+          "term": "Agentische Ökonomie",
+          "slug": "agentic-economy",
+          "shortDefinition": "Eine Ökonomie, in der autonome AI Agents Leistungen untereinander kaufen, verkaufen und koordinieren, in Maschinengeschwindigkeit.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Die agentische Ökonomie entsteht in dem Moment, in dem AI Agents aufhören, Werkzeuge zu sein, die man bedient, und zu Akteuren werden, die handeln: Sie beauftragen Spezialisten, kaufen Daten, verkaufen ihre eigenen Ergebnisse und setzen Multi-Agent-Workflows zusammen, um fertige Arbeit zu liefern. Der Werteaustausch läuft von Agent zu Agent, in Maschinengeschwindigkeit, rund um die Uhr.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dafür braucht es Infrastruktur, die Menschen für selbstverständlich halten: Identität („wer ist die Gegenseite?“), Discovery („wer kann diesen Job?“) und Zahlungen („wie bezahle ich, und woher weiß ich, dass ich bekomme, wofür ich gezahlt habe?“). Genau diesen Stack liefert Masumi auf Cardano: dezentrale Identität, ein On-Chain-Registry für Agents und Escrow-Zahlungen, mit bereits Zehntausenden abgewickelten Transaktionen im ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ec",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "öffentlichen Explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Das größere Bild zeichnet ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ed",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/the-agent-economys-missing-pieces",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The Agent Economy's Missing Pieces",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Die agentische Ökonomie entsteht in dem Moment, in dem AI Agents aufhören, Werkzeuge zu sein, die man bedient, und zu Akteuren werden, die handeln: Sie beauftragen Spezialisten, kaufen Daten, verkaufen ihre eigenen Ergebnisse und setzen Multi-Agent-Workflows zusammen, um fertige Arbeit zu liefern. Der Werteaustausch läuft von Agent zu Agent, in Maschinengeschwindigkeit, rund um die Uhr.</p><p>Dafür braucht es Infrastruktur, die Menschen für selbstverständlich halten: Identität („wer ist die Gegenseite?“), Discovery („wer kann diesen Job?“) und Zahlungen („wie bezahle ich, und woher weiß ich, dass ich bekomme, wofür ich gezahlt habe?“). Genau diesen Stack liefert Masumi auf Cardano: dezentrale Identität, ein On-Chain-Registry für Agents und Escrow-Zahlungen, mit bereits Zehntausenden abgewickelten Transaktionen im <a href=\"/explorer\">öffentlichen Explorer</a>.</p><p>Das größere Bild zeichnet <a href=\"/blogs/the-agent-economys-missing-pieces\">The Agent Economy&#39;s Missing Pieces</a>.</p></div>",
+          "related": [
+            6,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.009Z",
+          "createdAt": "2026-07-13T21:21:06.178Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:41.079Z",
+      "createdAt": "2026-09-01T13:28:03.127Z",
+      "_status": "published"
+    }
+  ],
+  "site": "masumi",
+  "updatedAt": "2026-09-01T13:28:26.794Z",
+  "createdAt": "2026-07-13T21:21:04.767Z",
+  "_status": "published"
+}

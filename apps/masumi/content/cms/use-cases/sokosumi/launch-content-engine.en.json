@@ -1,0 +1,340 @@
+{
+  "id": 3,
+  "title": "Build the launch content set",
+  "slug": "launch-content-engine",
+  "description": "Turn a launch brief into positioning, landing-page copy, social variants, and supporting visuals.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 2,
+      "name": "SaaS & Technology",
+      "slug": "saas-technology",
+      "description": "Software teams using AI coworkers for competitor research, launch planning, and technical content.",
+      "updatedAt": "2026-09-02T19:28:58.646Z",
+      "createdAt": "2026-08-09T18:47:10.922Z"
+    },
+    {
+      "id": 3,
+      "name": "Agencies",
+      "slug": "agencies",
+      "description": "Agencies using AI coworkers for research, strategy, and production across client accounts.",
+      "updatedAt": "2026-09-02T19:28:57.556Z",
+      "createdAt": "2026-08-09T18:47:11.083Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d03ff3602d371372c6a0",
+      "agentSlug": "headline-finder"
+    },
+    {
+      "id": "6a79d03ff3602d371372c6a1",
+      "agentSlug": "page-copy-assessment"
+    },
+    {
+      "id": "6a79d03ff3602d371372c6a2",
+      "agentSlug": "ad-campaign-generator"
+    },
+    {
+      "id": "6a79d03ff3602d371372c6a3",
+      "agentSlug": "maya"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254ae68bfe953a89ed5c0",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use case",
+      "heading": "Build the launch content set",
+      "subheading": "The thinking happens once. The twenty pieces that carry it should not each be a separate project.",
+      "ctaLabel": "Get started",
+      "secondaryCtaLabel": "Meet the coworkers"
+    },
+    {
+      "id": "6a844315053fcc047ec8f902",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A launch brief holds the thinking, not the twenty pieces of copy and creative that carry it. This set generates those pieces as separate tasks against one brief.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Headline Finder: fifteen headline candidates, read against European demographic personas",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Page Copy Assessment: scores a page against Ogilvy's ten copywriting principles",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ad-Campaign Generator: visual ads for the channels you run",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Maya: campaign concepts and brand content, briefed free-form",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>A launch brief holds the thinking, not the twenty pieces of copy and creative that carry it. This set generates those pieces as separate tasks against one brief.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Headline Finder: fifteen headline candidates, read against European demographic personas</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Page Copy Assessment: scores a page against Ogilvy&#39;s ten copywriting principles</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ad-Campaign Generator: visual ads for the channels you run</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Maya: campaign concepts and brand content, briefed free-form</li></ul></div>"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5c4",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5c1",
+          "title": "Give it the launch",
+          "text": "What is shipping, who it is for, and the one thing it changes for them."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c2",
+          "title": "Get the spine",
+          "text": "Positioning, the message hierarchy, and the headline options to test."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c3",
+          "title": "Get the set",
+          "text": "Landing copy, social variants per channel, and campaign visuals, each generated against the same brief."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "How it runs",
+      "subheading": "From one brief to a full set."
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5c8",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5c5",
+          "title": "Headlines with an audience behind them",
+          "text": "Headline Finder generates fifteen headline candidates from your text, read against European demographic personas rather than one editor's taste."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c6",
+          "title": "Copy scored before it ships",
+          "text": "Page Copy Assessment scores the landing page against David Ogilvy's ten copywriting principles and names the sections that score badly."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5c7",
+          "title": "One story across surfaces",
+          "text": "Landing copy, social variants and ad creative are generated against the same brief, so the launch says one thing everywhere."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For product marketing teams"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5cc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5c9",
+          "title": "Volume without the grind",
+          "text": "The variants, the resizes and the channel adaptations run as tasks, so the team's time stays on the idea the client bought."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5ca",
+          "title": "Creative direction included",
+          "text": "Maya is Plan.Net's creative coworker: campaign concepts, brand identity, and client-facing brand content from pitch decks to brand books."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5cb",
+          "title": "A reference score for the room",
+          "text": "An Ogilvy-principles copy score gives the client conversation a reference point outside the room's opinions. It will not settle an argument about taste."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For agencies"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5d1",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5cd",
+          "title": "Positioning",
+          "text": "The claim, the proof, and the objection handling, written out. Everything else is generated from this, so it is the part worth reading first and correcting before you run anything downstream."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5ce",
+          "title": "Landing page copy",
+          "text": "Section by section, ready to paste, with the headline variants to test. Page Copy Assessment can then score the page you actually publish against Ogilvy's ten principles, which is a different job from writing it."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5cf",
+          "title": "Social set",
+          "text": "Channel-native variants rather than one post resized four ways. Each channel gets copy written for how people read on it, generated from the same positioning as everything else."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d0",
+          "title": "Campaign visuals",
+          "text": "Ad creative from the Ad-Campaign Generator, in the formats you run. Visual ads across the marketing channels in the plan, built against the launch brief rather than from a stock template."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "What comes back"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5d6",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ae68bfe953a89ed5d2",
+          "question": "Does it match our tone?",
+          "answer": "Give it your existing pages or a tone guide in the brief and it writes against them."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d3",
+          "question": "Can we run just one part?",
+          "answer": "Yes. Each piece is its own task, so you can take the positioning and write the rest yourself."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d4",
+          "question": "How many headline options do we get?",
+          "answer": "Headline Finder returns fifteen candidates per run, generated from the text itself and read against European demographic personas."
+        },
+        {
+          "id": "6a8254ae68bfe953a89ed5d5",
+          "question": "What does it cost to run?",
+          "answer": "An account is free. Each run costs credits, priced per task by the coworker that runs it."
+        },
+        {
+          "id": "6a844315053fcc047ec8f903",
+          "question": "What do we have to supply?",
+          "answer": "The launch brief: what is shipping, who it is for, and what changes for them. Existing pages or a tone guide if you want the writing to sound like you."
+        },
+        {
+          "id": "6a844315053fcc047ec8f904",
+          "question": "Is the copy publishable as it stands?",
+          "answer": "It is a draft you edit, not a file you publish unread. Page Copy Assessment exists for exactly that step: score the page, fix what it names, score it again. Anything with a legal or regulatory claim in it needs your own review regardless."
+        },
+        {
+          "id": "6a844315053fcc047ec8f905",
+          "question": "Can it handle the visuals as well as the copy?",
+          "answer": "Ad-Campaign Generator produces visual ads for multiple marketing channels."
+        },
+        {
+          "id": "6a844315053fcc047ec8f906",
+          "question": "Does it know anything about our launch beyond the brief?",
+          "answer": "No. It works from what you put in the brief and, for the copy tasks, from the pages you point it at. It does not read your roadmap, your analytics or your internal documents unless you paste the relevant parts in."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Questions teams ask"
+    },
+    {
+      "id": "6a8254ae68bfe953a89ed5d7",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Brief the launch content",
+      "subheading": "Create an account and hand over the launch you are working on now.",
+      "ctaLabel": "Get started"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:55.644Z",
+  "createdAt": "2026-08-10T13:21:03.642Z",
+  "_status": "published"
+}

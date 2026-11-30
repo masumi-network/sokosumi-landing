@@ -1,0 +1,342 @@
+{
+  "id": 8,
+  "title": "Saisonkampagnen nach aktueller Nachfrage planen",
+  "slug": "seasonal-campaign-planning",
+  "description": "Saisonkampagnen auf Basis aktueller Suchnachfrage und Zielgruppensignale planen und die passenden Inhalte erstellen.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 6,
+      "name": "Reise & Gastgewerbe",
+      "slug": "travel-hospitality",
+      "description": "Destinationen, Hotels und Veranstalter nutzen saisonale Nachfragedaten für Kampagnen und Content.",
+      "updatedAt": "2026-08-21T18:25:45.292Z",
+      "createdAt": "2026-08-10T13:21:02.144Z"
+    },
+    {
+      "id": 1,
+      "name": "E-Commerce & Handel",
+      "slug": "e-commerce-retail",
+      "description": "Shops und Konsumgütermarken setzen KI-Mitarbeiter für Marktforschung, Kampagnenplanung und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d043f3602d371372c6ee",
+      "agentSlug": "statista-research"
+    },
+    {
+      "id": "6a79d043f3602d371372c6ef",
+      "agentSlug": "google-maps-intelligence"
+    },
+    {
+      "id": "6a79d043f3602d371372c6f0",
+      "agentSlug": "ad-campaign-generator"
+    },
+    {
+      "id": "6a79d043f3602d371372c6f1",
+      "agentSlug": "dite"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a668bfe953a89ed542",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "Saisonkampagnen planen, ausgehend vom Nachfragesignal",
+      "subheading": "Saisonale Nachfrage lässt sich im Voraus beobachten. Beginnen Sie den Plan mit aktuellen Daten statt mit dem Vorjahresplan.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a84431e053fcc047ec8f90a",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Prozess beginnt mit Nachfragedaten und dem lokalen Wettbewerbsbild. Plan und Creatives basieren auf diesen Daten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Statista Research: Nachfragedaten zur Saison mit Quellenangaben",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Maps Intelligence: vergleicht konkurrierende Hotels und Locations in Ihrer Nähe",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ad-Campaign Generator: visuelle Ads für die Kanäle im Plan",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dite: Landingpages und Grafiken nach Ihren Markenvorgaben",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Der Prozess beginnt mit Nachfragedaten und dem lokalen Wettbewerbsbild. Plan und Creatives basieren auf diesen Daten.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Statista Research: Nachfragedaten zur Saison mit Quellenangaben</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Google Maps Intelligence: vergleicht konkurrierende Hotels und Locations in Ihrer Nähe</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ad-Campaign Generator: visuelle Ads für die Kanäle im Plan</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Dite: Landingpages und Grafiken nach Ihren Markenvorgaben</li></ul></div>"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed546",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed543",
+          "title": "Die Saison lesen",
+          "text": "Nachfrage, Suchverhalten und wie das Vorjahr tatsächlich gelaufen ist."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed544",
+          "title": "Den Plan bauen",
+          "text": "Kanäle, Timing und Budgetverlauf entlang der Kurve."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed545",
+          "title": "Das Set produzieren",
+          "text": "Kampagnen-Creatives und Texte für jeden Kanal im Plan. Ad-Campaign Generator übernimmt die visuellen Ads für die Kanäle, die Sie bespielen; Dite nimmt die Landingpages und die postfertigen Grafiken."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Erst das Signal, dann der Plan."
+    },
+    {
+      "id": "6a8254a668bfe953a89ed54a",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed547",
+          "title": "Das lokale Wettbewerbsbild",
+          "text": "Google Maps Intelligence vergleicht konkurrierende Häuser und Locations anhand von Google-Maps-Daten, der Plan startet also mit dem, was Gäste tatsächlich finden, wenn sie sich in Ihrer Umgebung umsehen."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed548",
+          "title": "Saisonale Nachfrage mit Quellen",
+          "text": "Statista Research holt die Marktzahlen hinter der Saison aus der Statista-Datenbank, mit Quellenangaben, statt eines Bauchgefühls darüber, wie sich das Vorjahr anfühlte."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed549",
+          "title": "Kreation für das Buchungsfenster",
+          "text": "Ad-Campaign Generator erstellt visuelle Ads für die Kanäle im Plan."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Reise und Gastgewerbe"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed54f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed54b",
+          "title": "Nachfrage vor den Bestandsentscheidungen",
+          "text": "Die Nachfrageeinschätzung kommt an, bevor Sie Budget und Ware festlegen, samt Quellen, damit Einkauf und Marketing mit denselben Zahlen argumentieren."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed54c",
+          "title": "Kontext auf Kategorieebene",
+          "text": "Statista Research deckt die Kategorieebene ab: die Statistiken hinter dem saisonalen Ausschlag, mit prüfbaren Quellen."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed54d",
+          "title": "Ein Set je Kanal",
+          "text": "Kampagnen-Creatives und Texte in den Formaten, die Sie einsetzen, erzeugt gegen denselben Plan statt eines Masters, der viermal umformatiert wird."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed54e",
+          "title": "Ein Ziel, das die Landung wert ist",
+          "text": "Dite baut markenkonforme Landingpages und postfertige Grafiken, damit bezahlter Traffic nicht auf einer Standardvorlage landet."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für E-Commerce und Handel"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed554",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed550",
+          "text": "Eine Nachfrageeinschätzung mit den Quellen dahinter"
+        },
+        {
+          "id": "6a8254a668bfe953a89ed551",
+          "text": "Ein Kanal- und Timingplan entlang der Kurve"
+        },
+        {
+          "id": "6a8254a668bfe953a89ed552",
+          "text": "Motive und Texte je Kanal"
+        },
+        {
+          "id": "6a8254a668bfe953a89ed553",
+          "text": "Die Messung, die Sie zuerst aufsetzen sollten"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Das bekommen Sie",
+      "intro": "Genug, um das Team am Montag zu briefen. Die Nachfrageeinschätzung kommt mit ihren Quellen, der Plan lässt sich also an den Zahlen hinterfragen und nicht daran, wessen Bauchgefühl dahinterstand."
+    },
+    {
+      "id": "6a8254a668bfe953a89ed559",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed555",
+          "question": "Brauchen wir eigene Daten?",
+          "answer": "Nein. Die Einschätzung entsteht aus der Statista-Datenbank und Google-Maps-Daten. Wenn Sie die Ergebnisse der letzten Saison haben, legen Sie sie ins Briefing, dann berücksichtigt der Plan sie."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed556",
+          "question": "Können wir nur die Nachfrageeinschätzung bekommen?",
+          "answer": "Ja. Jeder Teil ist ein eigener Task. Manche Teams führen nur die Nachfrageeinschätzung aus und planen intern."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed557",
+          "question": "Wann sollten wir anfangen?",
+          "answer": "Sobald das Planungsgespräch beginnt. Die Nachfrageeinschätzung ist der erste Task, alles andere baut darauf auf; je früher, desto mehr Raum bleibt der kreativen Arbeit."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed558",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90b",
+          "question": "Was müssen wir liefern?",
+          "answer": "Die Saison, den Markt und die Kanäle, die Sie bespielen. Die Ergebnisse der letzten Saison, falls vorhanden; der Plan berücksichtigt sie, sobald sie im Briefing stehen."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90c",
+          "question": "Wie lokal wird die Wettbewerbsanalyse?",
+          "answer": "Google Maps Intelligence arbeitet mit Google-Maps-Daten, es ist also so lokal wie die Karte: die Häuser und Locations um einen bestimmten Ort, im Vergleich zueinander."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90d",
+          "question": "Sind die Creatives fertig zum Veröffentlichen?",
+          "answer": "Nein. Beides sind Entwürfe. Prüfen Sie Ads und Seiten gegen Ihre Markenregeln, bevor etwas live geht."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90e",
+          "question": "Was, wenn unsere Saison nicht in den Daten auftaucht?",
+          "answer": "Dann schreiben Sie das ins Briefing, und der Plan stützt sich stärker auf Ihre eigene Historie und die lokale Wettbewerbsanalyse."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed55a",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Planen Sie die nächste Saison",
+      "subheading": "Erstellen Sie ein Konto und starten Sie mit der Nachfrageeinschätzung.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.268Z",
+  "createdAt": "2026-08-10T13:21:07.929Z",
+  "_status": "published"
+}

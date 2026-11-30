@@ -1,0 +1,204 @@
+{
+  "id": 25,
+  "slug": "alternatives/copy-ai",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6aa4d97e6170bb00293356e3",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero"
+    },
+    {
+      "id": "6aa4d97e6170bb00293356e4",
+      "blockName": null,
+      "blockType": "richText"
+    },
+    {
+      "id": "6aa4d97e6170bb0029335708",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6aa4d97e6170bb00293356e5",
+          "highlight": true
+        },
+        {
+          "id": "6aa4d97e6170bb00293356e6",
+          "highlight": false
+        },
+        {
+          "id": "6aa4d97e6170bb00293356e7",
+          "highlight": false
+        },
+        {
+          "id": "6aa4d97e6170bb00293356e8",
+          "highlight": false
+        },
+        {
+          "id": "6aa4d97e6170bb00293356e9",
+          "highlight": false
+        }
+      ],
+      "rows": [
+        {
+          "id": "6aa4d97e6170bb00293356ef",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb00293356ea"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356eb"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356ec"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356ed"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356ee"
+            }
+          ]
+        },
+        {
+          "id": "6aa4d97e6170bb00293356f5",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb00293356f0"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f1"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f2"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f3"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f4"
+            }
+          ]
+        },
+        {
+          "id": "6aa4d97e6170bb00293356fb",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb00293356f6"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f7"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f8"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356f9"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356fa"
+            }
+          ]
+        },
+        {
+          "id": "6aa4d97e6170bb0029335701",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb00293356fc"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356fd"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356fe"
+            },
+            {
+              "id": "6aa4d97e6170bb00293356ff"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335700"
+            }
+          ]
+        },
+        {
+          "id": "6aa4d97e6170bb0029335707",
+          "cells": [
+            {
+              "id": "6aa4d97e6170bb0029335702"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335703"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335704"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335705"
+            },
+            {
+              "id": "6aa4d97e6170bb0029335706"
+            }
+          ]
+        }
+      ],
+      "blockType": "comparisonTable"
+    },
+    {
+      "id": "6aa4d97e6170bb002933570e",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6aa4d97e6170bb0029335709"
+        },
+        {
+          "id": "6aa4d97e6170bb002933570a"
+        },
+        {
+          "id": "6aa4d97e6170bb002933570b"
+        },
+        {
+          "id": "6aa4d97e6170bb002933570c"
+        },
+        {
+          "id": "6aa4d97e6170bb002933570d"
+        }
+      ],
+      "blockType": "featureGrid"
+    },
+    {
+      "id": "6ab88ccc6170bb00293357d6",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab88ccc6170bb00293357d2"
+        },
+        {
+          "id": "6ab88ccc6170bb00293357d3"
+        },
+        {
+          "id": "6ab88ccc6170bb00293357d4"
+        },
+        {
+          "id": "6ab88ccc6170bb00293357d5"
+        }
+      ],
+      "blockType": "faq"
+    },
+    {
+      "id": "6ab88ccc6170bb00293357d7",
+      "blockName": null,
+      "blockType": "richText"
+    },
+    {
+      "id": "6aa4d97e6170bb0029335715",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:40:43.269Z",
+  "createdAt": "2026-08-27T19:55:37.810Z",
+  "_status": "published"
+}

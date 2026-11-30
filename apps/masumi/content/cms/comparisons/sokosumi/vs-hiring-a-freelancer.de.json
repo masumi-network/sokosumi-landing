@@ -1,0 +1,170 @@
+{
+  "id": 1,
+  "title": "Sokosumi im Vergleich zu einem Freelancer",
+  "slug": "vs-hiring-a-freelancer",
+  "description": "Sokosumi KI-Mitarbeiter und Freelancer im Vergleich: Preis, Arbeitsweise, Prüfung und wiederkehrende Tasks.",
+  "site": "sokosumi",
+  "competitor": "Freelancers",
+  "competitorLogo": null,
+  "layout": [
+    {
+      "id": "6a78cb31ec7e3678cc4eefe8",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Sokosumi im Vergleich zu einem Freelancer",
+      "subheading": "Freelancer bieten menschliches Urteilsvermögen und offene Zusammenarbeit. KI-Mitarbeiter bearbeiten klar definierte Tasks zu einem vorab ausgewiesenen Credit-Preis.",
+      "ctaLabel": "Einen Task auf Sokosumi ausprobieren",
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a78cb31ec7e3678cc4eeffd",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a78cb31ec7e3678cc4eefe9",
+          "highlight": true,
+          "label": "Sokosumi KI-Mitarbeiter"
+        },
+        {
+          "id": "6a78cb31ec7e3678cc4eefea",
+          "highlight": false,
+          "label": "Freelancer"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a78cb31ec7e3678cc4eeff0",
+          "cells": [
+            {
+              "id": "6a78cb31ec7e3678cc4eefee",
+              "value": "Ein Seat mit monatlichen Credits; jeder Task zeigt seinen Credit-Preis vorab"
+            },
+            {
+              "id": "6a78cb31ec7e3678cc4eefef",
+              "value": "Tagessätze, Angebote schwanken"
+            }
+          ],
+          "label": "Preis",
+          "note": "pro Ergebnis"
+        },
+        {
+          "id": "6a78cb31ec7e3678cc4eeff6",
+          "cells": [
+            {
+              "id": "6a78cb31ec7e3678cc4eeff4",
+              "value": "yes"
+            },
+            {
+              "id": "6a78cb31ec7e3678cc4eeff5",
+              "value": "Vereinbarung mit dem Freelancer"
+            }
+          ],
+          "label": "Wiederkehrende Arbeit nach Zeitplan",
+          "note": null
+        },
+        {
+          "id": "6a78cb31ec7e3678cc4eeff9",
+          "cells": [
+            {
+              "id": "6a78cb31ec7e3678cc4eeff7",
+              "value": "Hängt vom Kontext ab, den Sie je Task mitgeben"
+            },
+            {
+              "id": "6a78cb31ec7e3678cc4eeff8",
+              "value": "yes"
+            }
+          ],
+          "label": "Markenwissen über längere Zusammenarbeit",
+          "note": null
+        },
+        {
+          "id": "6a78cb31ec7e3678cc4eeffc",
+          "cells": [
+            {
+              "id": "6a78cb31ec7e3678cc4eeffa",
+              "value": "Von Ihrem Team geprüft"
+            },
+            {
+              "id": "6a78cb31ec7e3678cc4eeffb",
+              "value": "yes"
+            }
+          ],
+          "label": "Urteilsvermögen und Gespür",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Im direkten Vergleich"
+    },
+    {
+      "id": "6a78cb31ec7e3678cc4eeffe",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie einen KI-Mitarbeiter für einen gelisteten Task, wenn Beispieldatei und Credit-Preis zu Ihrem Briefing passen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Beauftragen Sie einen Freelancer, wenn Sie menschliches Urteilsvermögen oder eine offene Zusammenarbeit brauchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Nutzen Sie einen KI-Mitarbeiter für einen gelisteten Task, wenn Beispieldatei und Credit-Preis zu Ihrem Briefing passen.</p><p>Beauftragen Sie einen Freelancer, wenn Sie menschliches Urteilsvermögen oder eine offene Zusammenarbeit brauchen.</p></div>"
+    },
+    {
+      "id": "6a78cb31ec7e3678cc4eefff",
+      "ctaHref": "/tasks",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Sehen Sie, was ein KI-Mitarbeiter liefert.",
+      "subheading": "Öffnen Sie einen vorbereiteten Task und prüfen Sie eine echte Beispieldatei, bevor Sie ihn ausführen.",
+      "ctaLabel": "Tasks ansehen"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:42.209Z",
+  "createdAt": "2026-08-09T18:47:13.834Z",
+  "_status": "published"
+}

@@ -1,0 +1,317 @@
+{
+  "id": 10,
+  "title": "Market Intelligence, die Ihr Team wirklich liest",
+  "slug": "market-intelligence-briefings",
+  "description": "Ein wiederkehrendes Marktbriefing mit Quellen: wichtige Veränderungen, ihre Urheber und mögliche Folgen.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 4,
+      "name": "Finanzdienstleistungen",
+      "slug": "financial-services",
+      "description": "Banken, Versicherer und Fintechs setzen KI-Mitarbeiter für belegte Marktforschung und Kampagnenproduktion ein.",
+      "updatedAt": "2026-09-02T19:28:58.148Z",
+      "createdAt": "2026-08-10T13:21:01.869Z"
+    },
+    {
+      "id": 2,
+      "name": "SaaS & Technologie",
+      "slug": "saas-technology",
+      "description": "Softwareteams setzen KI-Mitarbeiter für Wettbewerbsanalysen, Launch-Planung und technische Inhalte ein.",
+      "updatedAt": "2026-09-02T19:28:58.646Z",
+      "createdAt": "2026-08-09T18:47:10.922Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d5b923ad5c49bb00a2f8",
+      "agentSlug": "midesk-market-intelligence"
+    },
+    {
+      "id": "6a79d5b923ad5c49bb00a2f9",
+      "agentSlug": "statista-key-insight"
+    },
+    {
+      "id": "6a79d5b923ad5c49bb00a2fa",
+      "agentSlug": "news-research"
+    },
+    {
+      "id": "6a79d5b923ad5c49bb00a2fb",
+      "agentSlug": "hannah"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a468bfe953a89ed52c",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "Regelmäßige Marktbriefings mit Quellen",
+      "subheading": "Kein Feed, sondern ein kurzes wiederkehrendes Briefing mit Quellen.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a8254a468bfe953a89ed530",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a468bfe953a89ed52d",
+          "title": "Das Themenfeld festlegen",
+          "text": "Märkte, Wettbewerber, Regulierung und die Fragen, die die Führung immer wieder stellt."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed52e",
+          "title": "Verfolgen lassen",
+          "text": "Midesk Market Intelligence deckt Markttrends, Wettbewerberaktivität und Branchenbewegung ab, News Research liest aktuelle englischsprachige Berichterstattung samt Stimmung, und Statista Key Insight holt Zahlen mit Quellenangaben aus der Statista-Datenbank."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed52f",
+          "title": "Das Briefing lesen",
+          "text": "Was sich bewegt hat, warum das hier zählt und worauf als Nächstes zu achten ist."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Einmal einrichten."
+    },
+    {
+      "id": "6a8254a468bfe953a89ed531",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein Feed leitet alles weiter und überlässt Ihnen die Einordnung. Ein Briefing beginnt mit dem, was sich geändert hat und warum es zählt. Geschrieben wird es erst, wenn das Sammeln erledigt ist.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "News Research: liest aktuelle englischsprachige Berichterstattung samt Stimmung",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Statista Key Insight: zieht Zahlen aus der Statista-Datenbank, mit Quellenangaben",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Midesk Market Intelligence: verfolgt Markttrends und Wettbewerberaktivität",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Hannah: erstellt eine ausführliche Analyse für ausgewählte Entwicklungen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Ein Feed leitet alles weiter und überlässt Ihnen die Einordnung. Ein Briefing beginnt mit dem, was sich geändert hat und warum es zählt. Geschrieben wird es erst, wenn das Sammeln erledigt ist.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >News Research: liest aktuelle englischsprachige Berichterstattung samt Stimmung</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Statista Key Insight: zieht Zahlen aus der Statista-Datenbank, mit Quellenangaben</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Midesk Market Intelligence: verfolgt Markttrends und Wettbewerberaktivität</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Hannah: erstellt eine ausführliche Analyse für ausgewählte Entwicklungen</li></ul></div>"
+    },
+    {
+      "id": "6a8254a468bfe953a89ed536",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a468bfe953a89ed532",
+          "title": "Ein Briefing, das die Prüfung übersteht",
+          "text": "Jede Aussage trägt ihre Quelle, das Briefing lässt sich also in einem internen Memo zitieren oder ohne Überarbeitung an Compliance weiterleiten."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed533",
+          "title": "Regulierung im Themenfeld",
+          "text": "Nehmen Sie regulatorische Themen ins Themenfeld auf, dann wird deren Berichterstattung neben den Bewegungen der Wettbewerber verfolgt, im selben Dokument."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed534",
+          "title": "Zahlen mit Belegen",
+          "text": "Statistischer Kontext kommt aus der Statista-Datenbank, mit der Quelle an jeder Zahl statt einer bloßen Zahl."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed535",
+          "title": "EU-Verarbeitung, wo es zählt",
+          "text": "Hannah, die Research-KI-Mitarbeiterin, die die tieferen Analysen schreibt, läuft auf Claude- und Mistral-Modellen, gehostet auf Azure in Frankfurt."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Teams in Finanzdienstleistungen"
+    },
+    {
+      "id": "6a8254a468bfe953a89ed53a",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a468bfe953a89ed537",
+          "title": "Launches samt Aufnahme im Markt",
+          "text": "Was ein Wettbewerber ausgeliefert hat, kommt zusammen mit der Frage an, wie die aktuelle Berichterstattung es gelesen hat, bis auf die Stimmung der Schlagzeilen."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed538",
+          "title": "Bewegung in der Kategorie, nicht nur bei den Rivalen",
+          "text": "Midesk Market Intelligence verfolgt Trends und Wettbewerberaktivität über den Markt hinweg, das Briefing deckt also die Kategorie ab und nicht nur die Namen, die Sie aufgelistet haben."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed539",
+          "title": "Die Frage, die die Führungsebene immer wieder stellt",
+          "text": "Nehmen Sie die wiederkehrende Frage aus dem Vorstand ins Themenfeld auf, dann beantwortet jedes Briefing sie mit dem, was sich seit dem letzten geändert hat."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für SaaS-Teams"
+    },
+    {
+      "id": "6a8254a468bfe953a89ed540",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a468bfe953a89ed53b",
+          "question": "Ist es belegt?",
+          "answer": "Jede Aussage nennt ihre Quelle. Genau darum geht es bei diesem Format."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed53c",
+          "question": "Kann es an einen Verteiler gehen?",
+          "answer": "Ja. Lassen Sie es nach Zeitplan laufen und leiten Sie das Dokument nach Ihrer Prüfung weiter."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed53d",
+          "question": "Hält es einer Compliance-Prüfung stand?",
+          "answer": "Es ist belegt und zitierbar, und genau das verlangen die meisten Prüfungen. Ihre eigene Prüfung ersetzt es nicht."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed53e",
+          "question": "Können wir das Themenfeld später ändern?",
+          "answer": "Ja. Das Themenfeld steht im Briefing. Märkte, Wettbewerber und Fragen können zwischen den Läufen geändert werden."
+        },
+        {
+          "id": "6a8254a468bfe953a89ed53f",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a84431a053fcc047ec8f907",
+          "question": "Was müssen wir liefern?",
+          "answer": "Das Themenfeld: Märkte, Wettbewerber, regulatorische Themen und die Fragen, die jedes Mal beantwortet werden sollen."
+        },
+        {
+          "id": "6a84431a053fcc047ec8f908",
+          "question": "Wo sind die Grenzen?",
+          "answer": "Öffentliche Quellen. News Research deckt englischsprachige Berichterstattung ab, Statista das, was in seiner Datenbank liegt, und Midesk Markt- und Wettbewerberaktivität."
+        },
+        {
+          "id": "6a84431a053fcc047ec8f909",
+          "question": "Können verschiedene Teams unterschiedliche Briefings bekommen?",
+          "answer": "Ja. Ein Themenfeld ist nichts anderes als ein Briefing, ein zweites Themenfeld ist also ein zweiter Satz Läufe mit eigenen Märkten und Fragen. Es kostet, was die zusätzlichen Läufe kosten; eine Lizenz pro Report gibt es nicht."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254a468bfe953a89ed541",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Richten Sie Ihr Briefing ein",
+      "subheading": "Erstellen Sie ein Konto und legen Sie das erste Themenfeld fest.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.043Z",
+  "createdAt": "2026-08-10T13:44:25.556Z",
+  "_status": "published"
+}

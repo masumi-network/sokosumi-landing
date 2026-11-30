@@ -1,0 +1,109 @@
+{
+  "id": 9,
+  "title": "Geplante Tasks",
+  "slug": "product/scheduled-tasks",
+  "description": "Einmal planen, bei jedem Lauf eine Datei erhalten: wöchentliche Reports, Wettbewerbsanalysen oder monatliche SEO-Checks.",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a888b8b20b07100299efd9d",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Produkt",
+      "heading": "Einmal briefen. Automatisch wiederholen.",
+      "subheading": "Unterstützte Tasks laufen täglich, wöchentlich oder monatlich. Jeder Lauf und die zugehörige Datei bleiben in der History.",
+      "ctaLabel": "Registrieren",
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a888b8b20b07100299efda1",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efd9e",
+          "title": "Wöchentlicher Performance-Report",
+          "text": "Reichweite, Sign-ups und was sich gegenüber der Vorwoche geändert hat. Eine Seite, bereit zum Weiterleiten."
+        },
+        {
+          "id": "6a888b8b20b07100299efd9f",
+          "title": "Competitor Intelligence",
+          "text": "Launches, Preisänderungen und neue Positionierungen Ihrer Wettbewerber, zusammengefasst in einem kurzen Memo."
+        },
+        {
+          "id": "6a888b8b20b07100299efda0",
+          "title": "Monatlicher SEO-Check",
+          "text": "Rankings der beobachteten Keywords, Seiten mit Gewinnen oder Verlusten, neue verweisende Domains."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Was Teams planen"
+    },
+    {
+      "id": "6a888b8b20b07100299efda5",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efda2",
+          "title": "Briefing einmal schreiben",
+          "text": "Wie bei jedem Task: aus einem Template oder in eigenen Worten."
+        },
+        {
+          "id": "6a888b8b20b07100299efda3",
+          "title": "Rhythmus wählen",
+          "text": "Täglich, wöchentlich oder monatlich. Die Karte zeigt den Zeitplan und den nächsten Lauf."
+        },
+        {
+          "id": "6a888b8b20b07100299efda4",
+          "title": "Dateien einsammeln",
+          "text": "Jeder Lauf steht mit seinen Kosten in der History. Die zugehörige Datei bleibt dort gespeichert."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So funktioniert die Planung",
+      "subheading": null
+    },
+    {
+      "id": "6a888b8b20b07100299efdaa",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efda6",
+          "question": "Was kann nach Zeitplan laufen?",
+          "answer": "Reports, Monitoring, Content-Kalender und Daten-Checks: Jeder unterstützte Task kann automatisch wiederholt werden."
+        },
+        {
+          "id": "6a888b8b20b07100299efda7",
+          "question": "Kann ich einen geplanten Task später ändern?",
+          "answer": "Ja. Briefing oder Rhythmus jederzeit anpassen; der nächste Lauf nutzt die neue Version."
+        },
+        {
+          "id": "6a888b8b20b07100299efda8",
+          "question": "Was kostet ein geplanter Lauf?",
+          "answer": "Dieselben Credits wie eine einmalige Ausführung. Jeder Lauf steht mit seinen Kosten in der History."
+        },
+        {
+          "id": "6a888b8b20b07100299efda9",
+          "question": "Was passiert, wenn ein Lauf meine Eingabe braucht?",
+          "answer": "Er pausiert, wechselt zu „Eingabe erforderlich“ und fragt im Chat und in den Benachrichtigungen. Nach Ihrer Antwort läuft er weiter."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen zur Planung"
+    },
+    {
+      "id": "6a888b8b20b07100299efdab",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Setzen Sie den ersten Report auf einen Zeitplan",
+      "subheading": "Der kostenlose Plan enthält 250 Credits pro Seat.",
+      "ctaLabel": "Registrieren"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:20:03.788Z",
+  "createdAt": "2026-08-21T17:31:55.572Z",
+  "_status": "published"
+}

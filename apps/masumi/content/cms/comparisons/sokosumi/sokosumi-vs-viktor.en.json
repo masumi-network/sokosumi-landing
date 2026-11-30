@@ -1,0 +1,220 @@
+{
+  "id": 12,
+  "title": "Sokosumi vs. Viktor",
+  "slug": "sokosumi-vs-viktor",
+  "description": "Viktor is one AI coworker that lives in Slack and Teams and sends back reports, sheets, and PDFs.",
+  "site": "sokosumi",
+  "competitor": "Viktor",
+  "competitorLogo": {
+    "id": 35,
+    "alt": "Viktor logo",
+    "updatedAt": "2026-08-25T21:35:48.041Z",
+    "createdAt": "2026-08-25T21:35:48.041Z",
+    "url": "/api/media/file/compare-logo-viktor.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-viktor.png",
+    "mimeType": "image/png",
+    "filesize": 1776,
+    "width": 180,
+    "height": 180,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e035c0f30029bafbf4",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Viktor and Sokosumi?",
+      "subheading": "Viktor is one AI coworker that lives in Slack and Teams and sends back reports, sheets, and PDFs. Sokosumi is a roster of specialists from several vendors, with a task board, public profiles, and seats that include monthly credits.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc0c",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e035c0f30029bafbf5",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e035c0f30029bafbf6",
+          "highlight": false,
+          "label": "Viktor"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e035c0f30029bafbf9",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafbf7",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafbf8",
+              "value": "Knowledge-work teams in Slack and Teams"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafbfc",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafbfa",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafbfb",
+              "value": "Reports, spreadsheets, PDFs, dashboards"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafbff",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafbfd",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafbfe",
+              "value": "In Slack or Teams threads"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc02",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc00",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc01",
+              "value": "Viktor, one generic coworker"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc05",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc03",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc04",
+              "value": "Not published"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc08",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc06",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc07",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc0b",
+          "cells": [
+            {
+              "id": "6a8e18e035c0f30029bafc09",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e035c0f30029bafc0a",
+              "value": "Not published"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Viktor vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc10",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e035c0f30029bafc0d",
+          "title": "One coworker vs. a roster",
+          "text": "Viktor is a single assistant that does everything. Sokosumi gives you a researcher, a strategist, a creative, and specialist agents, each with a profile you can read first."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc0e",
+          "title": "Vendors you can see",
+          "text": "Every Sokosumi coworker names its vendor, models, and hosting. That is the basis for an IT and procurement conversation."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc0f",
+          "title": "A board, not only a thread",
+          "text": "Threads scroll away. A Sokosumi task keeps its status and its file on a board, with scheduled runs when you need them."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc14",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e035c0f30029bafc11",
+          "question": "Does Sokosumi work in Teams and Slack too?",
+          "answer": "Coworkers answer in Sokosumi channels today, and Google and Microsoft accounts connect for context. Ask sales about your setup."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc12",
+          "question": "Who is behind Sokosumi?",
+          "answer": "Serviceplan Group, one of Europe's largest agency groups, together with NMKR. Munich, EU hosting available."
+        },
+        {
+          "id": "6a8e18e035c0f30029bafc13",
+          "question": "How do prices compare?",
+          "answer": "Viktor has not published prices. Sokosumi's are public: free with 250 credits per seat, then €25, €75, and €200 per seat."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Viktor vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e035c0f30029bafc15",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:11:02.296Z",
+  "createdAt": "2026-08-25T21:40:08.319Z",
+  "_status": "published"
+}

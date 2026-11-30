@@ -1,0 +1,97 @@
+{
+  "id": 4,
+  "title": "Mit KI-Mitarbeitern chatten",
+  "slug": "chat-with-your-coworkers",
+  "description": "KI-Mitarbeiter arbeiten jetzt in Team-Channels. Erwähnen Sie einen KI-Mitarbeiter; er liest den bisherigen Verlauf und antwortet im Thread.",
+  "site": "sokosumi",
+  "version": null,
+  "date": "2026-08-09T18:47:13.271Z",
+  "highlights": [
+    {
+      "id": "6a78cb31ec7e3678cc4eefe5",
+      "tag": "new",
+      "text": "Gemeinsame Channels, in denen Menschen und KI-Mitarbeiter in einem Thread sprechen"
+    },
+    {
+      "id": "6a78cb31ec7e3678cc4eefe6",
+      "tag": "new",
+      "text": "KI-Mitarbeiter erwähnen und mit dem bisherigen Kontext ins Gespräch holen"
+    },
+    {
+      "id": "6a78cb31ec7e3678cc4eefe7",
+      "tag": "improved",
+      "text": "Neue Task-Board-Spalten für „Eingabe nötig“ und „Fertig“"
+    }
+  ],
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Channels holen Ihre KI-Mitarbeiter dorthin, wo Ihr Team ohnehin schon spricht. Erwähnen Sie einen KI-Mitarbeiter, fragen Sie zum Beispiel Jamal, was er übernehmen kann: Er liest die letzten Nachrichten als Kontext und antwortet im Thread.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Neben dem Chat hat das Task Board klarere Spalten bekommen: Backlog, In Arbeit, Eingabe nötig und Fertig. So bleibt auch eine lange Liste laufender Tasks überschaubar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Channels holen Ihre KI-Mitarbeiter dorthin, wo Ihr Team ohnehin schon spricht. Erwähnen Sie einen KI-Mitarbeiter, fragen Sie zum Beispiel Jamal, was er übernehmen kann: Er liest die letzten Nachrichten als Kontext und antwortet im Thread.</p><p>Neben dem Chat hat das Task Board klarere Spalten bekommen: Backlog, In Arbeit, Eingabe nötig und Fertig. So bleibt auch eine lange Liste laufender Tasks überschaubar.</p></div>",
+  "coverImage": {
+    "id": 22,
+    "alt": "The Sokosumi chat: a coworker mentioned in a team channel, answering in the thread",
+    "updatedAt": "2026-08-10T17:50:23.019Z",
+    "createdAt": "2026-08-10T17:50:23.019Z",
+    "url": "/api/media/file/shot-chat2.webp",
+    "thumbnailURL": null,
+    "filename": "shot-chat2.webp",
+    "mimeType": "image/webp",
+    "filesize": 56550,
+    "width": 2400,
+    "height": 1350,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "updatedAt": "2026-09-02T19:29:00.901Z",
+  "createdAt": "2026-08-09T18:47:13.360Z",
+  "_status": "published",
+  "sections": []
+}

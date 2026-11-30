@@ -1,0 +1,596 @@
+[
+  {
+    "id": 19,
+    "filename": "shot-roster.webp",
+    "alt": "The Sokosumi roster: named AI coworkers with their roles, models, and region",
+    "mimeType": "image/webp",
+    "width": 2400,
+    "height": 1350,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/shot-roster.webp"
+  },
+  {
+    "id": 21,
+    "filename": "shot-board.webp",
+    "alt": "The Sokosumi task board: running tasks with the coworker assigned to each",
+    "mimeType": "image/webp",
+    "width": 2400,
+    "height": 1350,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/shot-board.webp"
+  },
+  {
+    "id": 22,
+    "filename": "shot-chat2.webp",
+    "alt": "The Sokosumi chat: a coworker mentioned in a team channel, answering in the thread",
+    "mimeType": "image/webp",
+    "width": 2400,
+    "height": 1350,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/shot-chat2.webp"
+  },
+  {
+    "id": 20,
+    "filename": "shot-brief.webp",
+    "alt": "The Sokosumi briefing bar asking what you want to get done, with suggested tasks below",
+    "mimeType": "image/webp",
+    "width": 2400,
+    "height": 1350,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/shot-brief.webp"
+  },
+  {
+    "id": 10,
+    "filename": "langchain.png",
+    "alt": "LangChain logo",
+    "mimeType": "image/png",
+    "width": 195,
+    "height": 195,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/langchain.png"
+  },
+  {
+    "id": 11,
+    "filename": "crewai.png",
+    "alt": "CrewAI logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/crewai.png"
+  },
+  {
+    "id": 12,
+    "filename": "autogen-1.svg",
+    "alt": "AutoGen logo",
+    "mimeType": "image/svg+xml",
+    "width": 96,
+    "height": 85,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/autogen-1.svg"
+  },
+  {
+    "id": 13,
+    "filename": "agno.png",
+    "alt": "Agno logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/agno.png"
+  },
+  {
+    "id": 15,
+    "filename": "openai-sdk-1.svg",
+    "alt": "OpenAI Agents SDK logo",
+    "mimeType": "image/svg+xml",
+    "width": 512,
+    "height": 512,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/openai-sdk-1.svg"
+  },
+  {
+    "id": 66,
+    "filename": "compare-logo-marblism.png",
+    "alt": "Marblism logo",
+    "mimeType": "image/png",
+    "width": 160,
+    "height": 160,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-marblism.png"
+  },
+  {
+    "id": 65,
+    "filename": "compare-logo-neuroflash.png",
+    "alt": "neuroflash logo",
+    "mimeType": "image/png",
+    "width": 192,
+    "height": 192,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-neuroflash.png"
+  },
+  {
+    "id": 62,
+    "filename": "compare-logo-nele.png",
+    "alt": "nele.ai logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-nele.png"
+  },
+  {
+    "id": 61,
+    "filename": "compare-logo-the-need.png",
+    "alt": "The NEED logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-the-need.png"
+  },
+  {
+    "id": 60,
+    "filename": "compare-logo-n8n.png",
+    "alt": "n8n logo",
+    "mimeType": "image/png",
+    "width": 48,
+    "height": 48,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-n8n.png"
+  },
+  {
+    "id": 59,
+    "filename": "compare-logo-zapier.png",
+    "alt": "Zapier Agents logo",
+    "mimeType": "image/png",
+    "width": 192,
+    "height": 192,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-zapier.png"
+  },
+  {
+    "id": 58,
+    "filename": "compare-logo-github-copilot.png",
+    "alt": "GitHub Copilot logo",
+    "mimeType": "image/png",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-github-copilot.png"
+  },
+  {
+    "id": 57,
+    "filename": "compare-logo-cursor.png",
+    "alt": "Cursor logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-cursor.png"
+  },
+  {
+    "id": 28,
+    "filename": "compare-logo-chatgpt.png",
+    "alt": "ChatGPT logo",
+    "mimeType": "image/png",
+    "width": 180,
+    "height": 180,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-chatgpt.png"
+  },
+  {
+    "id": 56,
+    "filename": "compare-logo-paradigm.png",
+    "alt": "Paradigm logo",
+    "mimeType": "image/png",
+    "width": 180,
+    "height": 180,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-paradigm.png"
+  },
+  {
+    "id": 55,
+    "filename": "compare-logo-motion.png",
+    "alt": "Motion logo",
+    "mimeType": "image/png",
+    "width": 126,
+    "height": 126,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-motion.png"
+  },
+  {
+    "id": 54,
+    "filename": "compare-logo-beam.png",
+    "alt": "Beam AI logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-beam.png"
+  },
+  {
+    "id": 53,
+    "filename": "compare-logo-typeface.png",
+    "alt": "Typeface logo",
+    "mimeType": "image/png",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-typeface.png"
+  },
+  {
+    "id": 52,
+    "filename": "compare-logo-copy-ai.png",
+    "alt": "Copy.ai logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-copy-ai.png"
+  },
+  {
+    "id": 51,
+    "filename": "compare-logo-writer.png",
+    "alt": "Writer logo",
+    "mimeType": "image/png",
+    "width": 192,
+    "height": 192,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-writer.png"
+  },
+  {
+    "id": 50,
+    "filename": "compare-logo-adobe.png",
+    "alt": "Adobe GenStudio logo",
+    "mimeType": "image/png",
+    "width": 180,
+    "height": 180,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-adobe.png"
+  },
+  {
+    "id": 49,
+    "filename": "compare-logo-canva.png",
+    "alt": "Canva AI logo",
+    "mimeType": "image/png",
+    "width": 193,
+    "height": 192,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-canva.png"
+  },
+  {
+    "id": 48,
+    "filename": "compare-logo-notion.png",
+    "alt": "Notion AI logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-notion.png"
+  },
+  {
+    "id": 47,
+    "filename": "compare-logo-deepl.png",
+    "alt": "DeepL Agent logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-deepl.png"
+  },
+  {
+    "id": 46,
+    "filename": "compare-logo-agentforce.png",
+    "alt": "Salesforce Agentforce logo",
+    "mimeType": "image/png",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-agentforce.png"
+  },
+  {
+    "id": 45,
+    "filename": "compare-logo-coworker-ai.png",
+    "alt": "Coworker.ai logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-coworker-ai.png"
+  },
+  {
+    "id": 44,
+    "filename": "compare-logo-genspark.png",
+    "alt": "Genspark logo",
+    "mimeType": "image/png",
+    "width": 80,
+    "height": 80,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-genspark.png"
+  },
+  {
+    "id": 43,
+    "filename": "compare-logo-sintra.png",
+    "alt": "Sintra logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-sintra.png"
+  },
+  {
+    "id": 42,
+    "filename": "compare-logo-hubspot.svg",
+    "alt": "HubSpot Breeze logo",
+    "mimeType": "image/svg+xml",
+    "width": 24,
+    "height": 24,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-hubspot.svg"
+  },
+  {
+    "id": 41,
+    "filename": "compare-logo-perplexity.svg",
+    "alt": "Perplexity logo",
+    "mimeType": "image/svg+xml",
+    "width": 24,
+    "height": 24,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-perplexity.svg"
+  },
+  {
+    "id": 37,
+    "filename": "compare-logo-jasper.png",
+    "alt": "Jasper logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-jasper.png"
+  },
+  {
+    "id": 36,
+    "filename": "compare-logo-dust.png",
+    "alt": "Dust logo",
+    "mimeType": "image/png",
+    "width": 192,
+    "height": 192,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-dust.png"
+  },
+  {
+    "id": 35,
+    "filename": "compare-logo-viktor.png",
+    "alt": "Viktor logo",
+    "mimeType": "image/png",
+    "width": 180,
+    "height": 180,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-viktor.png"
+  },
+  {
+    "id": 34,
+    "filename": "compare-logo-whaaat.png",
+    "alt": "Whaaat AI logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-whaaat.png"
+  },
+  {
+    "id": 33,
+    "filename": "compare-logo-langdock.png",
+    "alt": "Langdock logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-langdock.png"
+  },
+  {
+    "id": 32,
+    "filename": "compare-logo-gemini.png",
+    "alt": "Google Gemini logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-gemini.png"
+  },
+  {
+    "id": 31,
+    "filename": "compare-logo-copilot.png",
+    "alt": "Microsoft 365 Copilot logo",
+    "mimeType": "image/png",
+    "width": 128,
+    "height": 128,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-copilot.png"
+  },
+  {
+    "id": 30,
+    "filename": "compare-logo-claude-code.svg",
+    "alt": "Claude Code logo",
+    "mimeType": "image/svg+xml",
+    "width": 24,
+    "height": 24,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-claude-code.svg"
+  },
+  {
+    "id": 29,
+    "filename": "compare-logo-claude.svg",
+    "alt": "Claude logo",
+    "mimeType": "image/svg+xml",
+    "width": 24,
+    "height": 24,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-claude.svg"
+  },
+  {
+    "id": 39,
+    "filename": "compare-logo-manus.png",
+    "alt": "Manus logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-manus.png"
+  },
+  {
+    "id": 38,
+    "filename": "compare-logo-lindy.png",
+    "alt": "Lindy logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-lindy.png"
+  },
+  {
+    "id": 40,
+    "filename": "compare-logo-relevance.png",
+    "alt": "Relevance AI logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/compare-logo-relevance.png"
+  },
+  {
+    "id": 14,
+    "filename": "anthropic-sdk.png",
+    "alt": "Anthropic SDK logo",
+    "mimeType": "image/png",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/anthropic-sdk.png"
+  },
+  {
+    "id": 16,
+    "filename": "a2a-logo-1.svg",
+    "alt": "A2A logo",
+    "mimeType": "image/svg+xml",
+    "width": 199,
+    "height": 198,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/a2a-logo-1.svg"
+  },
+  {
+    "id": 17,
+    "filename": "ap2-logo-1.svg",
+    "alt": "AP2 logo",
+    "mimeType": "image/svg+xml",
+    "width": 100,
+    "height": 106,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/ap2-logo-1.svg"
+  },
+  {
+    "id": 18,
+    "filename": "x402-logo-1.svg",
+    "alt": "x402 logo",
+    "mimeType": "image/svg+xml",
+    "width": 486,
+    "height": 187,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/x402-logo-1.svg"
+  },
+  {
+    "id": 64,
+    "filename": "maya-ai-coworker-restored.jpg",
+    "alt": "Maya, AI creative coworker",
+    "mimeType": "image/jpeg",
+    "width": 1024,
+    "height": 1024,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/maya-ai-coworker-restored.jpg"
+  },
+  {
+    "id": 63,
+    "filename": "jamal-ai-coworker-restored.jpg",
+    "alt": "Jamal, AI experience coworker",
+    "mimeType": "image/jpeg",
+    "width": 1024,
+    "height": 1024,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/jamal-ai-coworker-restored.jpg"
+  },
+  {
+    "id": 27,
+    "filename": "michael-wolff.png",
+    "alt": "Michael Wolff, General Manager, thaltegos GmbH",
+    "mimeType": "image/png",
+    "width": 468,
+    "height": 468,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/michael-wolff.png"
+  },
+  {
+    "id": 26,
+    "filename": "florian-von-keyserlingk.webp",
+    "alt": "Florian von Keyserlingk, Owner and Sound Engineer, fiftyfour audio post production",
+    "mimeType": "image/webp",
+    "width": 60,
+    "height": 60,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/florian-von-keyserlingk.webp"
+  },
+  {
+    "id": 25,
+    "filename": "stevan-paul.png",
+    "alt": "Stevan Paul, Food journalist and author",
+    "mimeType": "image/png",
+    "width": 800,
+    "height": 800,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/stevan-paul.png"
+  },
+  {
+    "id": 24,
+    "filename": "michael-trautmann.webp",
+    "alt": "Michael Trautmann, Former Global CMO of Audi, entrepreneur, author, and podcaster",
+    "mimeType": "image/webp",
+    "width": 60,
+    "height": 60,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/michael-trautmann.webp"
+  },
+  {
+    "id": 23,
+    "filename": "arne-tiddens.png",
+    "alt": "Arne Tiddens, CEO & Co-Founder, Lumoview Building Analytics",
+    "mimeType": "image/png",
+    "width": 800,
+    "height": 800,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/arne-tiddens.png"
+  },
+  {
+    "id": 9,
+    "filename": "x402-logo.svg",
+    "alt": "x402 logo",
+    "mimeType": "image/svg+xml",
+    "width": 130,
+    "height": 49,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/x402-logo.svg"
+  },
+  {
+    "id": 8,
+    "filename": "ap2-logo.svg",
+    "alt": "AP2 logo",
+    "mimeType": "image/svg+xml",
+    "width": 100,
+    "height": 106,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/ap2-logo.svg"
+  },
+  {
+    "id": 7,
+    "filename": "a2a-logo.svg",
+    "alt": "A2A logo",
+    "mimeType": "image/svg+xml",
+    "width": 860,
+    "height": 860,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/a2a-logo.svg"
+  },
+  {
+    "id": 6,
+    "filename": "openai-sdk.svg",
+    "alt": "OpenAI Agents SDK logo",
+    "mimeType": "image/svg+xml",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/openai-sdk.svg"
+  },
+  {
+    "id": 5,
+    "filename": "anthropic-sdk.svg",
+    "alt": "Anthropic SDK logo",
+    "mimeType": "image/svg+xml",
+    "width": 256,
+    "height": 256,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/anthropic-sdk.svg"
+  },
+  {
+    "id": 4,
+    "filename": "agno.svg",
+    "alt": "Agno logo",
+    "mimeType": "image/svg+xml",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/agno.svg"
+  },
+  {
+    "id": 3,
+    "filename": "autogen.svg",
+    "alt": "AutoGen logo",
+    "mimeType": "image/svg+xml",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/autogen.svg"
+  },
+  {
+    "id": 2,
+    "filename": "crewai.svg",
+    "alt": "CrewAI logo",
+    "mimeType": "image/svg+xml",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/crewai.svg"
+  },
+  {
+    "id": 1,
+    "filename": "langchain.svg",
+    "alt": "LangChain logo",
+    "mimeType": "image/svg+xml",
+    "width": 32,
+    "height": 32,
+    "source": "https://payload-production-6f43.up.railway.app/api/media/file/langchain.svg"
+  }
+]

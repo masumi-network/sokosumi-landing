@@ -1,0 +1,695 @@
+{
+  "id": 22,
+  "title": "Ersetzt KI Marketing-Jobs? Was sich 2026 ändert",
+  "slug": "will-ai-replace-marketers",
+  "description": "Welche Marketingaufgaben KI heute unterstützen kann und wo Menschen die Ergebnisse prüfen müssen.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 210,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Antwort hat zwei Teile. Aufgaben werden ersetzt, sichtbar und schon heute. Der Job selbst (zu entscheiden, was eine Marke wem sagen soll und ob die Arbeit gut ist) zeigt keinerlei Anzeichen, denselben Weg zu gehen. Wer eine glattere Antwort verkauft, in welche Richtung auch immer, verkauft.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Diese Seite trennt das Überprüfbare von der Meinung und kennzeichnet beides.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was sich tatsächlich prüfen lässt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Aufgaben-Hälfte ist keine Prognose, sondern beobachtbar. Allein auf diesem Marktplatz lief Wettbewerber- und Unternehmens-Research bereits über zweihundert Mal als delegierter Task (das ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com/ai-coworkers/company-researcher",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Company-Researcher-Listing",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " zeigt seine aktuelle Laufzahl), und SEO-Audits, Social-Account-Analysen, Kampagnenentwürfe und Marktforschungsberichte laufen genauso: gebrieft, von einem KI-Agenten ausgeführt, als Datei zurückgeliefert, zu einem Credit-Preis, der vor dem Lauf sichtbar ist. Ersetzt wurden also bereits Aufgaben, einzeln bepreist, nicht Menschen. Was heute delegierbar ist, zeigen die ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com/de/ai-coworkers",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "komplette Übersicht",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " und der ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://www.sokosumi.com/de/ai-employees",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "KI-Mitarbeiter-Erklärer",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Makro-Zahlen liest man besser an der Quelle als in Screenshots. Der Future of Jobs Report des Weltwirtschaftsforums erfasst Arbeitgeber-Erwartungen zu KI und Rollenwandel, das U.S. Bureau of Labor Statistics führt einen Berufsausblick für Marketing-Management-Rollen. Beide sind unten verlinkt; beide werden revidiert, und genau deshalb zitiert diese Seite keine der Zahlen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Aufgaben zuerst wandern: das Muster",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Aufgaben, die den Schreibtisch eines Marketers verlassen, teilen drei Eigenschaften: ein klares Briefing, eine wiederkehrende Form und ein Ergebnis, das die briefende Person prüfen kann. Wettbewerber-Scans, Performance-Reporting, erste Entwürfe, Keyword- und Marktresearch, Kanalanalysen. Es bleibt alles, bei dem das Briefing selbst der schwierige Teil ist: Positionierung, Marke, kreatives Urteil, die Kundenbeziehung und die Verantwortung, wenn etwas falsch rausgeht. Ein Agent kann das Wettbewerber-Memo schreiben; er kann nicht entscheiden, was Ihr Unternehmen mit dem Wettbewerber macht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Unsere Meinung, als Meinung gekennzeichnet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wir betreiben einen Marktplatz für delegierte Marketingaufgaben; rechnen Sie das ein. Unsere Lesart: Die Marketer-Rolle verdichtet sich, sie verschwindet nicht. Wenn die prüfbare Produktion als delegierte Tasks läuft, verschiebt sich die entscheidende Fähigkeit vom Produzieren zum Spezifizieren und Beurteilen. Unter dem größten Druck stehen die Rollen, deren ganzer Inhalt diese prüfbare Mitte war: Produktion ohne Strategie darüber und ohne Urteil darunter. Das ist eine Folgerung aus dem, was auf unserem eigenen Marktplatz gebrieft wird, und keine gemessene Arbeitsmarkt-Aussage.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was konkret zu tun ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Delegieren Sie diesen Monat eine wiederkehrende Aufgabe, etwa einen Wettbewerber-Scan oder einen Monatsreport, und prüfen Sie das Ergebnis hart. So lernen Sie, wo die Grenze zwischen briefbarer und nicht briefbarer Arbeit verläuft, und genau darin besteht die Fähigkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verschieben Sie Ihre eigene Zeit zu den Teilen, die sich nicht briefen lassen: Positionierung, kreative Entscheidungen, Kundenvertrauen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Behalten Sie die Freigabe. Jedes KI-Deliverable unter Ihrer Marke braucht einen benannten Menschen, der es gelesen hat. Diese Person ist nicht optional, und diese Person verlässlich zu sein, ist eine Karriere.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Future of Jobs Report — World Economic Forum (latest edition)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Occupational Outlook: Advertising, Promotions, and Marketing Managers — U.S. Bureau of Labor Statistics",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sokosumi.com/ai-coworkers/company-researcher",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Company Researcher listing with public run count (Sokosumi)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.sokosumi.com/ai-coworkers/seo-geo-researcher",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "SEO & GEO Researcher listing with public run count (Sokosumi)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Fragen, die wirklich gestellt werden",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wird Marketing durch KI ersetzt?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Marketingaufgaben werden heute ersetzt: Research, Reporting, erste Entwürfe und Kanalanalysen laufen bereits als delegierte KI-Tasks mit sichtbarem Preis pro Lauf. Dass der Marketing-Job selbst (Strategie, Marke, Urteil, Kundenverantwortung) ebenso ersetzt wird, dafür sehen wir keine Belege; wie sich Stellenzahlen netto entwickeln, klären die aktuellen Daten nicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Übernimmt KI Marketing-Jobs?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Unter dem größten Druck stehen Rollen, die überwiegend aus gut briefbarer, prüfbarer Produktion bestanden; Rollen rund um Entscheiden, Beurteilen und Verantworten nehmen die freigewordene Kapazität auf. Der Netto-Effekt auf Stellen unterscheidet sich je Team und ist genau die Art Prognose, die diese Seite nicht erfindet. Die erfassten Zahlen stehen bei WEF und BLS.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Marketingaufgaben erledigt KI heute schon?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Beobachtbar, auf diesem Marktplatz: Unternehmens- und Wettbewerber-Research, Audits zu SEO und KI-Suche, Analysen von Instagram-, YouTube- und TikTok-Konten, Kampagnenentwürfe, Marktforschungsberichte und wiederkehrendes Reporting. Jede Aufgabe läuft als gebriefter Task mit Datei als Ergebnis und öffentlicher Laufzahl auf der Listing-Seite.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was sollte ein Marketer jetzt lernen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Briefen und Beurteilen. Knapp ist die Fähigkeit, Arbeit so präzise zu spezifizieren, dass ein Agent oder ein Junior sie ausführen kann, und das Ergebnis dann gegen Marke und Strategie zu bewerten. Toolnamen wechseln quartalsweise; Spezifizieren-und-Beurteilen bleibt übertragbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Die Antwort hat zwei Teile. Aufgaben werden ersetzt, sichtbar und schon heute. Der Job selbst (zu entscheiden, was eine Marke wem sagen soll und ob die Arbeit gut ist) zeigt keinerlei Anzeichen, denselben Weg zu gehen. Wer eine glattere Antwort verkauft, in welche Richtung auch immer, verkauft.</p><p>Diese Seite trennt das Überprüfbare von der Meinung und kennzeichnet beides.</p><h2>Was sich tatsächlich prüfen lässt</h2><p>Die Aufgaben-Hälfte ist keine Prognose, sondern beobachtbar. Allein auf diesem Marktplatz lief Wettbewerber- und Unternehmens-Research bereits über zweihundert Mal als delegierter Task (das <a href=\"https://www.sokosumi.com/ai-coworkers/company-researcher\" rel=\"noopener noreferrer\" target=\"_blank\">Company-Researcher-Listing</a> zeigt seine aktuelle Laufzahl), und SEO-Audits, Social-Account-Analysen, Kampagnenentwürfe und Marktforschungsberichte laufen genauso: gebrieft, von einem KI-Agenten ausgeführt, als Datei zurückgeliefert, zu einem Credit-Preis, der vor dem Lauf sichtbar ist. Ersetzt wurden also bereits Aufgaben, einzeln bepreist, nicht Menschen. Was heute delegierbar ist, zeigen die <a href=\"https://www.sokosumi.com/de/ai-coworkers\" rel=\"noopener noreferrer\" target=\"_blank\">komplette Übersicht</a> und der <a href=\"https://www.sokosumi.com/de/ai-employees\" rel=\"noopener noreferrer\" target=\"_blank\">KI-Mitarbeiter-Erklärer</a>.</p><p>Die Makro-Zahlen liest man besser an der Quelle als in Screenshots. Der Future of Jobs Report des Weltwirtschaftsforums erfasst Arbeitgeber-Erwartungen zu KI und Rollenwandel, das U.S. Bureau of Labor Statistics führt einen Berufsausblick für Marketing-Management-Rollen. Beide sind unten verlinkt; beide werden revidiert, und genau deshalb zitiert diese Seite keine der Zahlen.</p><h2>Welche Aufgaben zuerst wandern: das Muster</h2><p>Die Aufgaben, die den Schreibtisch eines Marketers verlassen, teilen drei Eigenschaften: ein klares Briefing, eine wiederkehrende Form und ein Ergebnis, das die briefende Person prüfen kann. Wettbewerber-Scans, Performance-Reporting, erste Entwürfe, Keyword- und Marktresearch, Kanalanalysen. Es bleibt alles, bei dem das Briefing selbst der schwierige Teil ist: Positionierung, Marke, kreatives Urteil, die Kundenbeziehung und die Verantwortung, wenn etwas falsch rausgeht. Ein Agent kann das Wettbewerber-Memo schreiben; er kann nicht entscheiden, was Ihr Unternehmen mit dem Wettbewerber macht.</p><h2>Unsere Meinung, als Meinung gekennzeichnet</h2><p>Wir betreiben einen Marktplatz für delegierte Marketingaufgaben; rechnen Sie das ein. Unsere Lesart: Die Marketer-Rolle verdichtet sich, sie verschwindet nicht. Wenn die prüfbare Produktion als delegierte Tasks läuft, verschiebt sich die entscheidende Fähigkeit vom Produzieren zum Spezifizieren und Beurteilen. Unter dem größten Druck stehen die Rollen, deren ganzer Inhalt diese prüfbare Mitte war: Produktion ohne Strategie darüber und ohne Urteil darunter. Das ist eine Folgerung aus dem, was auf unserem eigenen Marktplatz gebrieft wird, und keine gemessene Arbeitsmarkt-Aussage.</p><h2>Was konkret zu tun ist</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Delegieren Sie diesen Monat eine wiederkehrende Aufgabe, etwa einen Wettbewerber-Scan oder einen Monatsreport, und prüfen Sie das Ergebnis hart. So lernen Sie, wo die Grenze zwischen briefbarer und nicht briefbarer Arbeit verläuft, und genau darin besteht die Fähigkeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Verschieben Sie Ihre eigene Zeit zu den Teilen, die sich nicht briefen lassen: Positionierung, kreative Entscheidungen, Kundenvertrauen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Behalten Sie die Freigabe. Jedes KI-Deliverable unter Ihrer Marke braucht einen benannten Menschen, der es gelesen hat. Diese Person ist nicht optional, und diese Person verlässlich zu sein, ist eine Karriere.</li></ol><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.weforum.org/publications/the-future-of-jobs-report-2025/\" rel=\"noopener noreferrer\" target=\"_blank\">The Future of Jobs Report — World Economic Forum (latest edition)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Occupational Outlook: Advertising, Promotions, and Marketing Managers — U.S. Bureau of Labor Statistics</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.sokosumi.com/ai-coworkers/company-researcher\" rel=\"noopener noreferrer\" target=\"_blank\">Company Researcher listing with public run count (Sokosumi)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://www.sokosumi.com/ai-coworkers/seo-geo-researcher\" rel=\"noopener noreferrer\" target=\"_blank\">SEO &amp; GEO Researcher listing with public run count (Sokosumi)</a></li></ul><h2>Die Fragen, die wirklich gestellt werden</h2><h3>Wird Marketing durch KI ersetzt?</h3><p>Marketingaufgaben werden heute ersetzt: Research, Reporting, erste Entwürfe und Kanalanalysen laufen bereits als delegierte KI-Tasks mit sichtbarem Preis pro Lauf. Dass der Marketing-Job selbst (Strategie, Marke, Urteil, Kundenverantwortung) ebenso ersetzt wird, dafür sehen wir keine Belege; wie sich Stellenzahlen netto entwickeln, klären die aktuellen Daten nicht.</p><h3>Übernimmt KI Marketing-Jobs?</h3><p>Unter dem größten Druck stehen Rollen, die überwiegend aus gut briefbarer, prüfbarer Produktion bestanden; Rollen rund um Entscheiden, Beurteilen und Verantworten nehmen die freigewordene Kapazität auf. Der Netto-Effekt auf Stellen unterscheidet sich je Team und ist genau die Art Prognose, die diese Seite nicht erfindet. Die erfassten Zahlen stehen bei WEF und BLS.</p><h3>Welche Marketingaufgaben erledigt KI heute schon?</h3><p>Beobachtbar, auf diesem Marktplatz: Unternehmens- und Wettbewerber-Research, Audits zu SEO und KI-Suche, Analysen von Instagram-, YouTube- und TikTok-Konten, Kampagnenentwürfe, Marktforschungsberichte und wiederkehrendes Reporting. Jede Aufgabe läuft als gebriefter Task mit Datei als Ergebnis und öffentlicher Laufzahl auf der Listing-Seite.</p><h3>Was sollte ein Marketer jetzt lernen?</h3><p>Briefen und Beurteilen. Knapp ist die Fähigkeit, Arbeit so präzise zu spezifizieren, dass ein Agent oder ein Junior sie ausführen kann, und das Ergebnis dann gegen Marke und Strategie zu bewerten. Toolnamen wechseln quartalsweise; Spezifizieren-und-Beurteilen bleibt übertragbar.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T16:47:18.791Z",
+  "createdAt": "2026-09-12T04:52:39.139Z",
+  "_status": "published",
+  "sections": []
+}

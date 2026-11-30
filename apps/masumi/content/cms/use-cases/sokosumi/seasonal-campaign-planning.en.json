@@ -1,0 +1,342 @@
+{
+  "id": 8,
+  "title": "Plan a seasonal campaign from the demand signal up",
+  "slug": "seasonal-campaign-planning",
+  "description": "Plan seasonal campaigns from current search demand and audience signals, then create the supporting content.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 6,
+      "name": "Travel & Hospitality",
+      "slug": "travel-hospitality",
+      "description": "Destinations, hotels, and operators using seasonal demand signals to plan campaigns and content.",
+      "updatedAt": "2026-08-21T18:25:45.292Z",
+      "createdAt": "2026-08-10T13:21:02.144Z"
+    },
+    {
+      "id": 1,
+      "name": "E-commerce & Retail",
+      "slug": "e-commerce-retail",
+      "description": "Stores and consumer brands using AI coworkers for market research, campaign planning, and content production.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d043f3602d371372c6ee",
+      "agentSlug": "statista-research"
+    },
+    {
+      "id": "6a79d043f3602d371372c6ef",
+      "agentSlug": "google-maps-intelligence"
+    },
+    {
+      "id": "6a79d043f3602d371372c6f0",
+      "agentSlug": "ad-campaign-generator"
+    },
+    {
+      "id": "6a79d043f3602d371372c6f1",
+      "agentSlug": "dite"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a668bfe953a89ed542",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use case",
+      "heading": "Plan a seasonal campaign from the demand signal up",
+      "subheading": "Seasonality is the one thing you can see coming. The plan should start from the data, not from last year.",
+      "ctaLabel": "Get started",
+      "secondaryCtaLabel": "Meet the coworkers"
+    },
+    {
+      "id": "6a84431e053fcc047ec8f90a",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Most seasonal plans start from what the team did last time. This one starts from demand data and the local competitive picture, then builds the plan and creative on top.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Statista Research: the figures behind the season, with source references",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Google Maps Intelligence: benchmarks competing properties and venues around you",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ad-Campaign Generator: visual ads for the channels in the plan",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dite: landing pages and graphics, built to your brand material",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Most seasonal plans start from what the team did last time. This one starts from demand data and the local competitive picture, then builds the plan and creative on top.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Statista Research: the figures behind the season, with source references</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Google Maps Intelligence: benchmarks competing properties and venues around you</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ad-Campaign Generator: visual ads for the channels in the plan</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Dite: landing pages and graphics, built to your brand material</li></ul></div>"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed546",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed543",
+          "title": "Read the season",
+          "text": "Demand, search behaviour, and how last year actually went."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed544",
+          "title": "Build the plan",
+          "text": "Channels, timing, and budget shape against the curve."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed545",
+          "title": "Produce the set",
+          "text": "Campaign creative and copy for every channel in the plan. Ad-Campaign Generator handles the visual ads across the channels you run; Dite takes the landing pages and the ready-to-post graphics."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "How it runs",
+      "subheading": "Signal first, then the plan."
+    },
+    {
+      "id": "6a8254a668bfe953a89ed54a",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed547",
+          "title": "The local competitive picture",
+          "text": "Google Maps Intelligence benchmarks competing properties and venues from Google Maps data, so the plan starts from what guests actually find when they look around you."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed548",
+          "title": "Seasonal demand with sources",
+          "text": "Statista Research pulls the market figures behind the season from Statista's database, with references, instead of a hunch about how last year felt."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed549",
+          "title": "Creative for the booking window",
+          "text": "Ad-Campaign Generator produces visual ads for the channels in the plan."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For travel and hospitality"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed54f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed54b",
+          "title": "Demand before inventory decisions",
+          "text": "The demand read lands before you commit spend and stock, with the sources attached, so buying and marketing argue from the same numbers."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed54c",
+          "title": "Category context",
+          "text": "Statista Research covers the category level: the statistics behind the seasonal spike, with references you can check."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed54d",
+          "title": "A set per channel",
+          "text": "Campaign creative and copy in the formats you run, generated against the same plan rather than one master resized four ways."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed54e",
+          "title": "Somewhere worth landing",
+          "text": "Dite builds on-brand landing pages and ready-to-post graphics, so paid traffic does not arrive on a generic template."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For e-commerce and retail"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed554",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed550",
+          "text": "A demand read with the sources behind it"
+        },
+        {
+          "id": "6a8254a668bfe953a89ed551",
+          "text": "A channel and timing plan against the curve"
+        },
+        {
+          "id": "6a8254a668bfe953a89ed552",
+          "text": "Creative and copy per channel"
+        },
+        {
+          "id": "6a8254a668bfe953a89ed553",
+          "text": "The measurement you should set up first"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "What you get",
+      "intro": "Enough to brief the team on Monday. The demand read comes with its references, so the plan can be questioned on the numbers rather than on whose instinct it was."
+    },
+    {
+      "id": "6a8254a668bfe953a89ed559",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a668bfe953a89ed555",
+          "question": "Do we need our own data?",
+          "answer": "No. The read is built from Statista’s database and Google Maps data. If you have last season’s results, add them to the brief and the plan takes them into account."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed556",
+          "question": "Can we just get the demand read?",
+          "answer": "Yes. Each part is a separate task. Some teams run the demand read alone and plan in-house."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed557",
+          "question": "When should we start?",
+          "answer": "When the planning conversation starts. The demand read is the first task and everything else builds on it, so earlier gives the creative work more room."
+        },
+        {
+          "id": "6a8254a668bfe953a89ed558",
+          "question": "What does it cost to run?",
+          "answer": "An account is free. Each run costs credits, priced per task by the coworker that runs it."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90b",
+          "question": "What do we have to supply?",
+          "answer": "The season, the market, and the channels you run. Last season's results if you have them, which the plan takes into account once they are in the brief."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90c",
+          "question": "How local does the competitive read get?",
+          "answer": "Google Maps Intelligence works from Google Maps data, so it is as local as the map is: the properties and venues around a given location, benchmarked against each other."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90d",
+          "question": "Is the creative ready to publish?",
+          "answer": "No. Both are drafts. Review the ads and pages against your brand rules before publishing."
+        },
+        {
+          "id": "6a84431e053fcc047ec8f90e",
+          "question": "What if our season is not in the data?",
+          "answer": "Then say so in the brief and the plan leans harder on your own history and the local competitive read."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Questions teams ask"
+    },
+    {
+      "id": "6a8254a668bfe953a89ed55a",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Plan the next season",
+      "subheading": "Create an account and start with the demand read.",
+      "ctaLabel": "Get started"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.268Z",
+  "createdAt": "2026-08-10T13:21:07.929Z",
+  "_status": "published"
+}

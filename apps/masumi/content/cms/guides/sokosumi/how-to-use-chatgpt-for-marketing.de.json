@@ -1,0 +1,1063 @@
+{
+  "id": 4,
+  "title": "ChatGPT fürs Marketing: ein Ablauf für die Strategiearbeit",
+  "slug": "how-to-use-chatgpt-for-marketing",
+  "description": "Erstellen Sie mit ChatGPT ein belegtes Marketing-Briefing, entwickeln Sie daraus einen Kampagnenplan und prüfen Sie jede Aussage vor der Veröffentlichung.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 101,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "ChatGPT ist im Marketing dann hilfreich, wenn Sie eine klar begrenzte Entscheidung, zulässige Belege und das benötigte Ausgabeformat vorgeben. Nutzen Sie es als Arbeitssitzung für Recherche, Synthese und Entwürfe – nicht als Eigentümer der Strategie.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der folgende Ablauf beginnt mit dem Kampagnenbriefing und endet mit einem prüfbaren Plan. In einem eigenen Project bleiben Briefing, Quelldateien, Anweisungen und Folgegespräche zusammen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Setzen Sie ChatGPT dort ein, wo Iteration wichtiger ist als eine vermeintlich perfekte erste Antwort.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kundennotizen, Produktmaterial und Positionierung in ein strukturiertes Kampagnenbriefing überführen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mit Deep Research einen zitierten Markt- oder Kategorieüberblick erstellen, wenn aktuelle Webquellen nötig sind.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Aus einer freigegebenen Kernbotschaft mehrere Botschaftsrichtungen, Einwände und Kanalanpassungen entwickeln.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine bereinigte Tabelle mit Kampagnendaten untersuchen und Hypothesen für die menschliche Analyse formulieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie für die Kampagne ein eigenes Project an. Fügen Sie aktuelles Briefing, freigegebene Aussagen, Zielgruppenwissen, Tonalität und Kanalgrenzen hinzu.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie in den Project-Anweisungen Markt, Zielgruppe, Schreibweise, verbotene Aussagen, Freigabeverantwortung und Ausgabeformat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Trennen Sie Fakten und Hypothesen. Kennzeichnen Sie interne Belege mit Datum und Verantwortlichen; fehlende Informationen soll ChatGPT markieren statt ergänzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie für aktuelle Marktfragen Deep Research, prüfen Sie den vorgeschlagenen Rechercheplan und begrenzen oder ergänzen Sie die Quellen vor dem Start.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie zuerst eine einseitige Evidenzkarte erstellen: Problem, Auslöser, heutige Alternative, Beleg, Einwände und offene Fragen. Klären Sie kritische Lücken vor der Ideenphase.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Fordern Sie drei tatsächlich unterschiedliche strategische Richtungen. Jede braucht Zielgruppe, ein Versprechen, Begründung, Spannung und Kanalwirkung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wählen Sie die Richtung selbst. Lassen Sie ChatGPT sie anschließend gegen das Briefing prüfen und mögliche Fehlerursachen benennen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bauen Sie die gewählte Richtung zu einem Kampagnenplan mit Ergebnissen, Verantwortlichen, Abhängigkeiten, Freigaben und Messgrößen aus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie Kanaltexte erst nach der Planfreigabe. Jedes Asset muss auf das freigegebene Versprechen und den Beleg zurückführen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Speichern Sie das finale Briefing im tatsächlich verwalteten Teamsystem. Halten Sie fest, welche Aussagen noch Recht, Produkt oder Marke freigeben müssen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Arbeite als kritischer Kampagnenstratege. Nutze nur das angehängte Briefing und ausdrücklich freigegebene Quellen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zielgruppe: [konkreter Käufer]. Geschäftsziel: [Ziel]. Markt: [Land]. Benötigte Entscheidung: [Entscheidung].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Erstelle zuerst eine Evidenzkarte mit Fakten, Annahmen und fehlenden Belegen. Entwickle danach drei unterschiedliche Kampagnenrichtungen. Nenne jeweils menschliche Spannung, ein Versprechen, Beleg, Einwände, Kanalrolle und Hauptrisiko.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Erfinde keine Statistiken, Kundenzitate oder Produktfunktionen. Belege jede externe Tatsachenbehauptung. Schließe mit fünf Fragen, die das Team vor der Produktion beantworten muss.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie jede zitierte Quelle und prüfen Sie, ob sie die konkrete Aussage wirklich stützt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vergleichen Sie alle Produktangaben mit der aktuellen freigegebenen Produkt- oder Vertriebsinformation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Streichen Sie Richtungen, die sich nur sprachlich und nicht strategisch unterscheiden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Kanal-, Marken- und gegebenenfalls Rechtsverantwortliche das finale Briefing freigeben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie einen messbaren Test und eine Abbruchregel; eine Prognose ist noch kein Ergebnis.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein flüssig formulierter Plan kann strategisch schwach sein. Das Modell kennt nur den bereitgestellten Kontext, nicht vergessene Gespräche und Zwänge.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Laden Sie vertrauliche Kunden- oder Unternehmensdaten nur hoch, wenn Produkt, Tarif und Datenkontrollen intern freigegeben sind.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zitate aus Deep Research erhöhen die Nachvollziehbarkeit, beweisen aber weder Quellenqualität noch korrekte Interpretation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preis-, Rechts-, Gesundheits-, Finanz- und Vergleichsaussagen bleiben unter menschlicher Kontrolle.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verfügbarkeit und Nutzungslimits unterscheiden sich je Tarif; prüfen Sie die aktuelle Oberfläche, bevor Sie einen Teamprozess zusagen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "ChatGPT Projects",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10500283-deep-research",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Deep research in ChatGPT",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://openai.com/academy/marketing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OpenAI Academy for marketing",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu ChatGPT im Marketing",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Soll ChatGPT die gesamte Kampagne schreiben?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Nutzen Sie es zum Ordnen der Belege, Erkunden von Richtungen und Entwerfen von Assets. Ein Mensch wählt die Strategie, prüft Aussagen und gibt Veröffentlichungen frei.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Project oder normaler Chat?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nutzen Sie ein Project für laufende Kampagnen, weil Chats, Dateien und Anweisungen zusammenbleiben. Ein normaler Chat genügt für eine isolierte Aufgabe mit wenig Kontext.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wann ist Deep Research sinnvoll?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Für aktuelle Markt-, Wettbewerbs- oder Kategoriefragen mit Webbelegen und Zitaten. Nicht, wenn die Antwort ausschließlich aus freigegebenem internem Material kommen soll.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann ChatGPT Kampagnenerfolg vorhersagen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Es kann Hypothesen formulieren, aber eine Schätzung ist kein Beleg. Definieren Sie Test, Messfenster und Abbruchregel in Ihrem Analysesystem.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>ChatGPT ist im Marketing dann hilfreich, wenn Sie eine klar begrenzte Entscheidung, zulässige Belege und das benötigte Ausgabeformat vorgeben. Nutzen Sie es als Arbeitssitzung für Recherche, Synthese und Entwürfe – nicht als Eigentümer der Strategie.</p><p>Der folgende Ablauf beginnt mit dem Kampagnenbriefing und endet mit einem prüfbaren Plan. In einem eigenen Project bleiben Briefing, Quelldateien, Anweisungen und Folgegespräche zusammen.</p><h2>Wofür sich das Tool eignet</h2><p>Setzen Sie ChatGPT dort ein, wo Iteration wichtiger ist als eine vermeintlich perfekte erste Antwort.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Kundennotizen, Produktmaterial und Positionierung in ein strukturiertes Kampagnenbriefing überführen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Mit Deep Research einen zitierten Markt- oder Kategorieüberblick erstellen, wenn aktuelle Webquellen nötig sind.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Aus einer freigegebenen Kernbotschaft mehrere Botschaftsrichtungen, Einwände und Kanalanpassungen entwickeln.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eine bereinigte Tabelle mit Kampagnendaten untersuchen und Hypothesen für die menschliche Analyse formulieren.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Legen Sie für die Kampagne ein eigenes Project an. Fügen Sie aktuelles Briefing, freigegebene Aussagen, Zielgruppenwissen, Tonalität und Kanalgrenzen hinzu.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Definieren Sie in den Project-Anweisungen Markt, Zielgruppe, Schreibweise, verbotene Aussagen, Freigabeverantwortung und Ausgabeformat.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Trennen Sie Fakten und Hypothesen. Kennzeichnen Sie interne Belege mit Datum und Verantwortlichen; fehlende Informationen soll ChatGPT markieren statt ergänzen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Nutzen Sie für aktuelle Marktfragen Deep Research, prüfen Sie den vorgeschlagenen Rechercheplan und begrenzen oder ergänzen Sie die Quellen vor dem Start.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie zuerst eine einseitige Evidenzkarte erstellen: Problem, Auslöser, heutige Alternative, Beleg, Einwände und offene Fragen. Klären Sie kritische Lücken vor der Ideenphase.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Fordern Sie drei tatsächlich unterschiedliche strategische Richtungen. Jede braucht Zielgruppe, ein Versprechen, Begründung, Spannung und Kanalwirkung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Wählen Sie die Richtung selbst. Lassen Sie ChatGPT sie anschließend gegen das Briefing prüfen und mögliche Fehlerursachen benennen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Bauen Sie die gewählte Richtung zu einem Kampagnenplan mit Ergebnissen, Verantwortlichen, Abhängigkeiten, Freigaben und Messgrößen aus.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Erstellen Sie Kanaltexte erst nach der Planfreigabe. Jedes Asset muss auf das freigegebene Versprechen und den Beleg zurückführen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Speichern Sie das finale Briefing im tatsächlich verwalteten Teamsystem. Halten Sie fest, welche Aussagen noch Recht, Produkt oder Marke freigeben müssen.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Arbeite als kritischer Kampagnenstratege. Nutze nur das angehängte Briefing und ausdrücklich freigegebene Quellen.<br />Zielgruppe: [konkreter Käufer]. Geschäftsziel: [Ziel]. Markt: [Land]. Benötigte Entscheidung: [Entscheidung].<br />Erstelle zuerst eine Evidenzkarte mit Fakten, Annahmen und fehlenden Belegen. Entwickle danach drei unterschiedliche Kampagnenrichtungen. Nenne jeweils menschliche Spannung, ein Versprechen, Beleg, Einwände, Kanalrolle und Hauptrisiko.<br />Erfinde keine Statistiken, Kundenzitate oder Produktfunktionen. Belege jede externe Tatsachenbehauptung. Schließe mit fünf Fragen, die das Team vor der Produktion beantworten muss.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Öffnen Sie jede zitierte Quelle und prüfen Sie, ob sie die konkrete Aussage wirklich stützt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Vergleichen Sie alle Produktangaben mit der aktuellen freigegebenen Produkt- oder Vertriebsinformation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Streichen Sie Richtungen, die sich nur sprachlich und nicht strategisch unterscheiden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Lassen Sie Kanal-, Marken- und gegebenenfalls Rechtsverantwortliche das finale Briefing freigeben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Definieren Sie einen messbaren Test und eine Abbruchregel; eine Prognose ist noch kein Ergebnis.</li></ul><h2>Grenzen und Leitplanken</h2><p>Ein flüssig formulierter Plan kann strategisch schwach sein. Das Modell kennt nur den bereitgestellten Kontext, nicht vergessene Gespräche und Zwänge.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Laden Sie vertrauliche Kunden- oder Unternehmensdaten nur hoch, wenn Produkt, Tarif und Datenkontrollen intern freigegeben sind.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Zitate aus Deep Research erhöhen die Nachvollziehbarkeit, beweisen aber weder Quellenqualität noch korrekte Interpretation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Preis-, Rechts-, Gesundheits-, Finanz- und Vergleichsaussagen bleiben unter menschlicher Kontrolle.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Verfügbarkeit und Nutzungslimits unterscheiden sich je Tarif; prüfen Sie die aktuelle Oberfläche, bevor Sie einen Teamprozess zusagen.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Projects</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://help.openai.com/en/articles/10500283-deep-research\" rel=\"noopener noreferrer\" target=\"_blank\">Deep research in ChatGPT</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://openai.com/academy/marketing/\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI Academy for marketing</a></li></ul><h2>Häufige Fragen zu ChatGPT im Marketing</h2><h3>Soll ChatGPT die gesamte Kampagne schreiben?</h3><p>Nein. Nutzen Sie es zum Ordnen der Belege, Erkunden von Richtungen und Entwerfen von Assets. Ein Mensch wählt die Strategie, prüft Aussagen und gibt Veröffentlichungen frei.</p><h3>Project oder normaler Chat?</h3><p>Nutzen Sie ein Project für laufende Kampagnen, weil Chats, Dateien und Anweisungen zusammenbleiben. Ein normaler Chat genügt für eine isolierte Aufgabe mit wenig Kontext.</p><h3>Wann ist Deep Research sinnvoll?</h3><p>Für aktuelle Markt-, Wettbewerbs- oder Kategoriefragen mit Webbelegen und Zitaten. Nicht, wenn die Antwort ausschließlich aus freigegebenem internem Material kommen soll.</p><h3>Kann ChatGPT Kampagnenerfolg vorhersagen?</h3><p>Es kann Hypothesen formulieren, aber eine Schätzung ist kein Beleg. Definieren Sie Test, Messfenster und Abbruchregel in Ihrem Analysesystem.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:30.130Z",
+  "createdAt": "2026-08-26T00:09:36.301Z",
+  "_status": "published",
+  "sections": []
+}

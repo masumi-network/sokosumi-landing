@@ -1,0 +1,736 @@
+{
+  "id": 16,
+  "title": "Serviceplan AI Coworkers on Sokosumi",
+  "slug": "serviceplan-ai/ai-coworkers",
+  "description": "How Serviceplan's AI Coworkers Hannah and Elena work on Sokosumi, what they deliver, how they hand off tasks and how they differ from general AI chat.",
+  "parent": {
+    "id": 11,
+    "title": "Serviceplan Group and AI",
+    "slug": "serviceplan-ai",
+    "description": "A sourced map of Serviceplan Group's House of AI, agency units, platforms, partnerships and AI marketing products, including Sokosumi and Masumi.",
+    "parent": null,
+    "site": "sokosumi",
+    "layout": [
+      {
+        "id": "6a8eb88435c0f30029bb0656",
+        "ctaHref": null,
+        "secondaryCtaHref": null,
+        "blockName": null,
+        "blockType": "hero",
+        "eyebrow": "Serviceplan Group and AI",
+        "heading": "How Serviceplan is building AI into marketing",
+        "subheading": "A sourced guide to the House of AI, the work inside Serviceplan, Mediaplus and Plan.Net, and the products that make it usable.",
+        "ctaLabel": null,
+        "secondaryCtaLabel": null
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0657",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "One system, several kinds of work",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Serviceplan Group describes the ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": "House of AI",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 1,
+                    "version": 1
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " as the digital twin of its House of Communication: a connected operating system for insight, creative work, media activation and specialised agents. It is not one chatbot and it is not one agency. The public structure spans the group's three main brands (Serviceplan, Mediaplus and Plan.Net) plus a data foundation, partner technologies and products such as Sokosumi.",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "This guide separates those layers. It is published by Sokosumi, which is operated by Plan.Net Germany and belongs to the Serviceplan AI ecosystem. Claims are linked to Serviceplan Group, partner and product sources so readers can distinguish the group's statements from independent facts. Start with the ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "official House of AI overview",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " and the ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "latest group results",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>One system, several kinds of work</h2><p>Serviceplan Group describes the <strong>House of AI</strong> as the digital twin of its House of Communication: a connected operating system for insight, creative work, media activation and specialised agents. It is not one chatbot and it is not one agency. The public structure spans the group&#39;s three main brands (Serviceplan, Mediaplus and Plan.Net) plus a data foundation, partner technologies and products such as Sokosumi.</p><p>This guide separates those layers. It is published by Sokosumi, which is operated by Plan.Net Germany and belongs to the Serviceplan AI ecosystem. Claims are linked to Serviceplan Group, partner and product sources so readers can distinguish the group&#39;s statements from independent facts. Start with the <a href=\"https://www.house-of-communication.com/de/en/solutions/artificial-intelligence.html\" rel=\"noopener noreferrer\" target=\"_blank\">official House of AI overview</a> and the <a href=\"https://www.house-of-communication.com/int/en/newsroom/2026/07/serviceplan-group-2025-2026-fiscal-year.html\" rel=\"noopener noreferrer\" target=\"_blank\">latest group results</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb065c",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0658",
+            "value": "6.500+",
+            "label": "people in the group"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0659",
+            "value": "43",
+            "label": "locations worldwide"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065a",
+            "value": "24",
+            "label": "countries"
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065b",
+            "value": "19",
+            "label": "Houses of Communication"
+          }
+        ],
+        "blockType": "stats",
+        "heading": "Serviceplan Group in 2026"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0661",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb065d",
+            "title": "Data foundation",
+            "text": "A Global Data Platform is presented as the common, compliant foundation for intelligence and activation across markets."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065e",
+            "title": "Insight.AI",
+            "text": "Audience, behaviour and journey data become research, personas and decision support."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb065f",
+            "title": "Creative.AI",
+            "text": "Human teams use generative systems and production workflows to develop and adapt content at scale."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0660",
+            "title": "Activate.AI and Agentic.AI",
+            "text": "Media is optimised continuously while specialised agents take on bounded work and orchestrate execution."
+          }
+        ],
+        "blockType": "steps",
+        "heading": "The House of AI in one pass",
+        "subheading": "The public model follows the marketing value chain rather than a list of disconnected tools."
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0662",
+        "blockName": null,
+        "blockType": "richText",
+        "content": {
+          "root": {
+            "type": "root",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "tag": "h2",
+                "type": "heading",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "Why Sokosumi is part of this story",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr"
+              },
+              {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                  {
+                    "mode": "normal",
+                    "text": "The agency offer and the self-service product are related but not identical. Serviceplan and its units build consulting, campaigns and custom systems for larger organisations. Sokosumi gives teams direct access to named AI coworkers and specialist agents. Serviceplan's March 2026 announcement calls Sokosumi the first small-business offer from the House of AI. ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                      "newTab": true,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "Read the announcement",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": " or ",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  },
+                  {
+                    "type": "link",
+                    "fields": {
+                      "url": "/ai-coworkers",
+                      "newTab": false,
+                      "linkType": "custom"
+                    },
+                    "version": 3,
+                    "children": [
+                      {
+                        "mode": "normal",
+                        "text": "meet the coworkers",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                      }
+                    ]
+                  },
+                  {
+                    "mode": "normal",
+                    "text": ".",
+                    "type": "text",
+                    "style": "",
+                    "detail": 0,
+                    "format": 0,
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "textFormat": 0
+              }
+            ],
+            "direction": "ltr"
+          }
+        },
+        "contentHtml": "<div class=\"payload-richtext\"><h2>Why Sokosumi is part of this story</h2><p>The agency offer and the self-service product are related but not identical. Serviceplan and its units build consulting, campaigns and custom systems for larger organisations. Sokosumi gives teams direct access to named AI coworkers and specialist agents. Serviceplan&#39;s March 2026 announcement calls Sokosumi the first small-business offer from the House of AI. <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">Read the announcement</a> or <a href=\"/ai-coworkers\">meet the coworkers</a>.</p></div>"
+      },
+      {
+        "id": "6a8eb88435c0f30029bb0666",
+        "blockName": null,
+        "items": [
+          {
+            "id": "6a8eb88435c0f30029bb0663",
+            "question": "What is Serviceplan's House of AI?",
+            "answer": "It is Serviceplan Group's operating model for AI across data, insight, creative work, media activation and specialised agents. The public structure names Insight.AI, Creative.AI, Activate.AI and Agentic.AI on a Global Data Platform."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0664",
+            "question": "Which Serviceplan agencies work on AI?",
+            "answer": "Publicly documented work sits mainly in Serviceplan and Serviceplan Make, Mediaplus, Plan.Net and Plan.Net Studios, with specialist initiatives including Behave.AI, HealthContent.AI and Wien Nord Serviceplan's ACT unit."
+          },
+          {
+            "id": "6a8eb88435c0f30029bb0665",
+            "question": "Is Sokosumi owned by Serviceplan?",
+            "answer": "Sokosumi is operated by Plan.Net Germany GmbH & Co. KG. Serviceplan Group presents it as its self-service platform for standardised AI agents and as part of the House of AI."
+          }
+        ],
+        "blockType": "faq",
+        "heading": "Serviceplan AI: quick answers"
+      }
+    ],
+    "updatedAt": "2026-09-27T16:41:12.087Z",
+    "createdAt": "2026-08-25T23:55:39.842Z",
+    "_status": "published"
+  },
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a8eb88635c0f30029bb06ba",
+      "ctaHref": null,
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Serviceplan AI Coworkers",
+      "heading": "Hannah and Elena turn the House of AI into day-to-day work",
+      "subheading": "The first small-business offer from Serviceplan's House of AI pairs a research partner with an account and project partner on Sokosumi.",
+      "ctaLabel": null,
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06be",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06bb",
+          "title": "Hannah: Marketing Research Partner",
+          "text": "Market sizing, competitor landscapes, audience profiles, positioning and go-to-market research grounded in premium sources."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06bc",
+          "title": "Elena: Account & Project Partner",
+          "text": "Triage, scoping, prioritisation, budget clarity, task coordination and quality control across people and agents."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06bd",
+          "title": "Sokosumi: the shared workplace",
+          "text": "Briefs, hand-offs, task status and deliverables remain visible instead of disappearing into a hidden chain of agent calls."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Two roles, one visible workflow"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06bf",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The first SME offer from the House of AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Serviceplan Group announced Hannah and Elena in March 2026 as the first House of AI offer designed for small and medium-sized businesses. The ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "official release",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " positions Sokosumi as the self-service platform for standardised AI agents and names research, project steering and operational execution as the initial jobs.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Hannah can use data sources including Statista, GWI, dpa and DataForSEO. Her role is not just to collect links: the product promise includes methodology, contradictory evidence and an explicit view when the data supports one. Elena owns the operating layer. She challenges timing and scope, breaks work into tasks and coordinates other agents when needed.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>The first SME offer from the House of AI</h2><p>Serviceplan Group announced Hannah and Elena in March 2026 as the first House of AI offer designed for small and medium-sized businesses. The <a href=\"https://www.house-of-communication.com/de/de/newsroom/2026/02/serviceplan-group-ai-coworker.html\" rel=\"noopener noreferrer\" target=\"_blank\">official release</a> positions Sokosumi as the self-service platform for standardised AI agents and names research, project steering and operational execution as the initial jobs.</p><p>Hannah can use data sources including Statista, GWI, dpa and DataForSEO. Her role is not just to collect links: the product promise includes methodology, contradictory evidence and an explicit view when the data supports one. Elena owns the operating layer. She challenges timing and scope, breaks work into tasks and coordinates other agents when needed.</p></div>"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06c4",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06c0",
+          "title": "You state the outcome",
+          "text": "Describe the decision, deliverable, deadline and context in plain language rather than engineering a long prompt."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c1",
+          "title": "Elena scopes the work",
+          "text": "She identifies missing inputs, separates human decisions from agent tasks and organises the work on the task board."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c2",
+          "title": "Hannah researches when needed",
+          "text": "Research tasks are handed to Hannah with the delegation visible. Her output includes sources, caveats and a professional assessment."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c3",
+          "title": "The file returns to the team",
+          "text": "The result arrives as a reusable deliverable such as a document, spreadsheet, deck or dashboard, with the task history attached."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "What happens after a brief",
+      "subheading": "The workflow is designed to resemble accountable team delivery more than a disposable chat session."
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06c5",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Why this is different from a general AI chat",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A general assistant is useful for drafting and brainstorming. The Serviceplan Coworker model adds a named role, repeatable jobs, paid data access, task state, delegation and a defined output. That does not make every answer automatically correct. It makes the process easier to inspect and the responsibility easier to assign.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Serviceplan's ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.house-of-communication.com/int/en/newsroom/blog/2026/03/plannet-nina-matzat-serviceplan-agents.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "practitioner introduction",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": " describes Hannah and Elena handing work back and forth by email while the user stays copied and the task board records the flow. On Sokosumi, additional coworkers and specialist agents can join the same work. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/ai-coworkers",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Browse current AI coworkers",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Why this is different from a general AI chat</h2><p>A general assistant is useful for drafting and brainstorming. The Serviceplan Coworker model adds a named role, repeatable jobs, paid data access, task state, delegation and a defined output. That does not make every answer automatically correct. It makes the process easier to inspect and the responsibility easier to assign.</p><p>Serviceplan&#39;s <a href=\"https://www.house-of-communication.com/int/en/newsroom/blog/2026/03/plannet-nina-matzat-serviceplan-agents.html\" rel=\"noopener noreferrer\" target=\"_blank\">practitioner introduction</a> describes Hannah and Elena handing work back and forth by email while the user stays copied and the task board records the flow. On Sokosumi, additional coworkers and specialist agents can join the same work. <a href=\"/ai-coworkers\">Browse current AI coworkers</a>.</p></div>"
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06cb",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06c6",
+          "text": "Name the business question and who will use the answer"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c7",
+          "text": "Share constraints, known evidence and the deadline"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c8",
+          "text": "State the file or decision you expect at the end"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06c9",
+          "text": "Ask for assumptions, source gaps and contradictory evidence"
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06ca",
+          "text": "Keep approval of strategy, claims and publication with a responsible person"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "A good first task",
+      "intro": "Start with a bounded decision or deliverable, not a request to 'do our marketing'."
+    },
+    {
+      "id": "6a8eb88635c0f30029bb06d0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8eb88635c0f30029bb06cc",
+          "question": "Who are Hannah and Elena?",
+          "answer": "Hannah is a Marketing Research Partner. Elena is an Account and Project Partner. Serviceplan launched them as its first AI Coworkers for smaller businesses on Sokosumi in March 2026."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06cd",
+          "question": "Which data can Hannah use?",
+          "answer": "Serviceplan names Statista, GWI Spark, Consumer Insights, DataForSEO and XAPI in its public materials. Availability can depend on the specific task and product configuration."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06ce",
+          "question": "Can Elena do research herself?",
+          "answer": "Her documented role is project and account management. When research is needed, she delegates to Hannah and keeps the hand-off visible."
+        },
+        {
+          "id": "6a8eb88635c0f30029bb06cf",
+          "question": "Are the coworkers employees?",
+          "answer": "No. They are AI systems presented through named professional roles. A human remains responsible for decisions, approvals and how the output is used."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Serviceplan AI Coworker questions"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:49:48.848Z",
+  "createdAt": "2026-08-25T23:55:41.475Z",
+  "_status": "published"
+}

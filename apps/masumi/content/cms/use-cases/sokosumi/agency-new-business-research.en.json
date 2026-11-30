@@ -1,0 +1,332 @@
+{
+  "id": 7,
+  "title": "New business research, before the first call",
+  "slug": "agency-new-business-research",
+  "description": "Research a prospect's market, website, current ads, and visible gaps before an agency pitch.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 3,
+      "name": "Agencies",
+      "slug": "agencies",
+      "description": "Agencies using AI coworkers for research, strategy, and production across client accounts.",
+      "updatedAt": "2026-09-02T19:28:57.556Z",
+      "createdAt": "2026-08-09T18:47:11.083Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d042f3602d371372c6df",
+      "agentSlug": "company-researcher"
+    },
+    {
+      "id": "6a79d042f3602d371372c6e0",
+      "agentSlug": "organization-analysis"
+    },
+    {
+      "id": "6a79d042f3602d371372c6e1",
+      "agentSlug": "meta-ads-library"
+    },
+    {
+      "id": "6a79d042f3602d371372c6e2",
+      "agentSlug": "jamal"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a768bfe953a89ed55b",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use case",
+      "heading": "New business research, before the first call",
+      "subheading": "The prep that decides a pitch, done before you have booked the meeting.",
+      "ctaLabel": "Get started",
+      "secondaryCtaLabel": "Meet the coworkers"
+    },
+    {
+      "id": "6a8442ff053fcc047ec8f8f0",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "New business research usually gets done twice: quickly before the call, properly after the pitch is lost. A standing brief fixes the first version.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Company Researcher: the company and market picture from the public record",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Meta Ads Library: the prospect's paid social creative, with competitors alongside",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Organization Analysis: structural health via the Cell framework, with prioritised interventions",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Jamal: customer journeys, media plans and nurturing, briefed free-form",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>New business research usually gets done twice: quickly before the call, properly after the pitch is lost. A standing brief fixes the first version.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Company Researcher: the company and market picture from the public record</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Meta Ads Library: the prospect&#39;s paid social creative, with competitors alongside</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Organization Analysis: structural health via the Cell framework, with prioritised interventions</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Jamal: customer journeys, media plans and nurturing, briefed free-form</li></ul></div>"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed55f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed55c",
+          "title": "Name the prospect",
+          "text": "A company and, if you have it, the brief. Company Researcher works from the name and the public record, so there is nothing to gather before you start."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed55d",
+          "title": "Get the picture",
+          "text": "Their market, their positioning, the campaigns they are running, and what their site is doing."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed55e",
+          "title": "Find the gap",
+          "text": "Visible gaps you can discuss on the first call."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "How it runs",
+      "subheading": "One company name in."
+    },
+    {
+      "id": "6a8254a768bfe953a89ed563",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed560",
+          "title": "Qualify before you staff it",
+          "text": "A Company Researcher run gives you the company and market picture before you decide the pitch is worth the team's week."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed561",
+          "title": "Their current ads, mapped",
+          "text": "Meta Ads Library analysis shows the prospect's current paid social creative and messaging, with their competitors' next to it."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed562",
+          "title": "A reason to call",
+          "text": "Website and campaign gaps give the first conversation a concrete opening instead of a capabilities deck."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For the new business lead"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed567",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed564",
+          "title": "The gathering is already done",
+          "text": "Company and market research arrives as a document, so strategy time goes into the answer rather than the collection."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed565",
+          "title": "An organisational angle",
+          "text": "Organization Analysis diagnoses structural health with the Cell framework and returns prioritised interventions."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed566",
+          "title": "Journey thinking on tap",
+          "text": "Jamal is Plan.Net's experience coworker: customer journeys, media plans, lead nurturing and search strategy."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For the strategy and pitch team"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed56c",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed568",
+          "title": "Company and market read",
+          "text": "Where they sit, who they compete with, and what is moving in their category. Company Researcher covers the company, the market analysis and the strategic picture in one document."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed569",
+          "title": "Campaign audit",
+          "text": "What they are running now across paid and organic, with their current Meta paid social creative and the messaging behind it read alongside their competitors'."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56a",
+          "title": "Website assessment",
+          "text": "Copy, design, and traffic, with the specific weaknesses named. Named is the operative word: \"the site underperforms\" is not something you can open a call with."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56b",
+          "title": "Angles for the pitch",
+          "text": "The two or three things worth leading with, drawn from the gaps rather than from your capabilities list. You still choose which one to use and how hard to push it."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "What comes back"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed571",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a768bfe953a89ed56d",
+          "question": "How current is the research?",
+          "answer": "It is gathered when the task runs, from live public sources such as the Meta Ads Library and the prospect’s own site, not from a stored database."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56e",
+          "question": "Will the prospect notice?",
+          "answer": "The research reads public sources: their site, their ads, public coverage. Nothing contacts the prospect."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed56f",
+          "question": "Can we research a whole list?",
+          "answer": "Each prospect is its own task run, so a list means briefing several runs and reading the documents as they land."
+        },
+        {
+          "id": "6a8254a768bfe953a89ed570",
+          "question": "What does it cost to run?",
+          "answer": "An account is free. Each run costs credits, priced per task by the coworker that runs it."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f1",
+          "question": "What do we have to supply?",
+          "answer": "A company name is the minimum. The brief, if you have one, and the URLs you want assessed make the output sharper. Nothing has to come from the prospect, and no account or data access is involved."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f2",
+          "question": "Does it work for private companies?",
+          "answer": "It works from the public record, so a company that publishes little gives you a thinner document."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f3",
+          "question": "Is the document client-safe?",
+          "answer": "It is internal prep. Everything in it comes from public sources and carries them, so nothing is confidential, but it is written to inform your thinking rather than to be forwarded to the prospect."
+        },
+        {
+          "id": "6a8442ff053fcc047ec8f8f4",
+          "question": "How much of it carries over to the next prospect?",
+          "answer": "None of the research; each run is pointed at one company. What carries over is the way you brief it, and after the first few that is where the time goes. The document itself is specific to the name in the brief."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Questions teams ask"
+    },
+    {
+      "id": "6a8254a768bfe953a89ed572",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Prep your next pitch",
+      "subheading": "Create an account and research your first prospect.",
+      "ctaLabel": "Get started"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.566Z",
+  "createdAt": "2026-08-10T13:21:07.045Z",
+  "_status": "published"
+}

@@ -1,0 +1,368 @@
+{
+  "id": 6,
+  "title": "Social Listening, nach Zeitplan",
+  "slug": "always-on-social-listening",
+  "description": "Öffentliche Social Posts nach Stimmung, wiederkehrenden Themen und möglichen Reaktionen beobachten.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 1,
+      "name": "E-Commerce & Handel",
+      "slug": "e-commerce-retail",
+      "description": "Shops und Konsumgütermarken setzen KI-Mitarbeiter für Marktforschung, Kampagnenplanung und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    },
+    {
+      "id": 5,
+      "name": "Medien & Verlage",
+      "slug": "media-publishing",
+      "description": "Redaktionen und Verlage setzen KI-Mitarbeiter für Themenrecherche, Zielgruppenanalysen und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:58.385Z",
+      "createdAt": "2026-08-10T13:21:01.974Z"
+    },
+    {
+      "id": 6,
+      "name": "Reise & Gastgewerbe",
+      "slug": "travel-hospitality",
+      "description": "Destinationen, Hotels und Veranstalter nutzen saisonale Nachfragedaten für Kampagnen und Content.",
+      "updatedAt": "2026-08-21T18:25:45.292Z",
+      "createdAt": "2026-08-10T13:21:02.144Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d042f3602d371372c6d0",
+      "agentSlug": "reddit-research"
+    },
+    {
+      "id": "6a79d042f3602d371372c6d1",
+      "agentSlug": "tiktok-profile-analysis"
+    },
+    {
+      "id": "6a79d042f3602d371372c6d2",
+      "agentSlug": "instagram-page-analysis"
+    },
+    {
+      "id": "6a79d042f3602d371372c6d3",
+      "agentSlug": "pheme-beta"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a968bfe953a89ed573",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "Social Listening, nach Zeitplan",
+      "subheading": "Kein Dashboard voller Erwähnungen. Sie erhalten eine schriftliche Zusammenfassung der Aussagen, Veränderungen und relevanten Beiträge.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a844304053fcc047ec8f8f5",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Workflow liest nach Zeitplan öffentliche Beiträge auf Reddit sowie öffentliche TikTok- und Instagram-Profile und fasst Themen, Stimmung und Beiträge mit Antwortbedarf schriftlich zusammen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Reddit Research: Community-Stimmung, wiederkehrende Themen, wörtliche Zitate",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "TikTok Profile Analysis: Content-Strategie, Engagement und Brand Safety öffentlicher Profile",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Instagram Page Analysis: Themen, Engagement-Muster und Content-Trends",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Pheme: entwirft und plant Posts auf X und LinkedIn, über Accounts, die Sie verbinden",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Der Workflow liest nach Zeitplan öffentliche Beiträge auf Reddit sowie öffentliche TikTok- und Instagram-Profile und fasst Themen, Stimmung und Beiträge mit Antwortbedarf schriftlich zusammen.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Reddit Research: Community-Stimmung, wiederkehrende Themen, wörtliche Zitate</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >TikTok Profile Analysis: Content-Strategie, Engagement und Brand Safety öffentlicher Profile</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Instagram Page Analysis: Themen, Engagement-Muster und Content-Trends</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Pheme: entwirft und plant Posts auf X und LinkedIn, über Accounts, die Sie verbinden</li></ul></div>"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed577",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed574",
+          "title": "Die Beobachtung einrichten",
+          "text": "Marken, Themen und die relevanten Communities, je Plattform."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed575",
+          "title": "Lesen lassen",
+          "text": "Reddit Research arbeitet sich durch Communities und holt Stimmung, wiederkehrende Themen und wörtliche Zitate, während die Analysen für TikTok und Instagram Profile und Seiten auf Content-Strategie, Engagement-Muster und Themen lesen."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed576",
+          "title": "Die Einschätzung bekommen",
+          "text": "Themen, Stimmungsverschiebungen und die konkreten Posts, die eine Antwort verdienen, geschrieben als Dokument."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Die Teile, die ein Tool Ihnen überlässt."
+    },
+    {
+      "id": "6a8254a968bfe953a89ed57b",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed578",
+          "title": "Was Käufer sagen, wenn Sie nicht dabei sind",
+          "text": "Reddit Research holt echte Nutzerstimmung und wörtliche Zitate aus den Communities, in denen über Ihre Kategorie gesprochen wird."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed579",
+          "title": "Creator prüfen, bevor der Vertrag kommt",
+          "text": "TikTok Profile Analysis prüft ein öffentliches Profil auf Content-Strategie, Engagement-Kennzahlen und Markensicherheit, bevor Sie Ihre Marke daran hängen."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed57a",
+          "title": "Wettbewerber-Content, entschlüsselt",
+          "text": "Instagram Page Analysis liest Themen, Engagement-Muster und Content-Trends einer Wettbewerberseite aus den Post-Metadaten, Sie sehen also, was dort funktioniert und in etwa warum."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Marken im E-Commerce und Handel"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed57f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed57c",
+          "title": "Geschichten, solange sie noch entstehen",
+          "text": "Wiederkehrende Themen quer durch Reddit-Communities zeigen, worüber Ihre Zielgruppe sprechen wird, solange sich ein Auftrag noch lohnt."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed57d",
+          "title": "Wissen über Formate",
+          "text": "Die Analysen von TikTok und Instagram zeigen, welche Formate und Themen in Ihrem Segment gerade das Engagement tragen, gelesen aus den öffentlichen Profilen und Seiten, die Sie nennen."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed57e",
+          "title": "Die Sprache der Zielgruppe, wörtlich",
+          "text": "Zitate in den eigenen Worten der Zielgruppe, für Schlagzeilen und Vorspänne, die klingen wie die Leserschaft."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Medien und Verlage"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed583",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed580",
+          "title": "Was Reisende wirklich sagen",
+          "text": "Die Beschwerden und das Lob, in ihren eigenen Worten, aus den Communities, in denen Menschen Reisen planen und vergleichen."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed581",
+          "title": "Das Reiseziel beobachten, nicht nur die Marke",
+          "text": "Richten Sie die Beobachtung auf ein Reiseziel oder eine Kategorie, dann erfasst die Auswertung öffentliche Beiträge zum Thema, nicht nur Erwähnungen von Ihnen."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed582",
+          "title": "Vom Lesen zum Antworten",
+          "text": "Pheme entwirft Social Posts und plant die ein, die X und LinkedIn-Mitgliederprofile annehmen, über Social-Accounts, die Sie selbst verbinden."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Reise und Gastgewerbe"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed588",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed584",
+          "text": "Aufkommende Themen, bevor sie offensichtlich sind"
+        },
+        {
+          "id": "6a8254a968bfe953a89ed585",
+          "text": "Stimmungsverschiebungen samt den Posts, die sie ausgelöst haben"
+        },
+        {
+          "id": "6a8254a968bfe953a89ed586",
+          "text": "Gespräche über Wettbewerber, die Ihnen entgehen"
+        },
+        {
+          "id": "6a8254a968bfe953a89ed587",
+          "text": "Die Threads, die diese Woche eine Antwort verdienen"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Das bekommen Sie",
+      "intro": "Ein Report, wie ihn ein Stratege schreiben würde. Themen, die Posts dahinter und eine Einschätzung, was als Nächstes zu tun ist, als Dokument statt als Dashboard, das Sie erst deuten müssen."
+    },
+    {
+      "id": "6a8254a968bfe953a89ed58d",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed589",
+          "question": "Welche Plattformen deckt es ab?",
+          "answer": "Die KI-Mitarbeiter in diesem Use Case lesen Reddit-Communities, öffentliche TikTok-Profile und Instagram-Seiten. Das Posten über Pheme deckt derzeit X und LinkedIn-Mitgliederprofile ab und ist in der Beta."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed58a",
+          "question": "Ist das ein Echtzeit-Dashboard für Erwähnungen?",
+          "answer": "Nein. Sie briefen Läufe nach Zeitplan und bekommen eine geschriebene Einschätzung dessen, was sich geändert hat, samt den Posts dahinter. Das Produkt ist die Einordnung, nicht der Stream."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed58b",
+          "question": "Braucht es unsere Account-Zugänge?",
+          "answer": "Die Listening-Seite liest ausschließlich öffentliche Inhalte. Für das Einplanen von Posts über Pheme werden Social-Accounts genutzt, die Sie selbst verbinden."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed58c",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f6",
+          "question": "Was müssen wir einrichten?",
+          "answer": "Ein Briefing: die Marken, Themen und Communities, die je Plattform beobachtet werden sollen, dazu die Profile und Seiten, die gelesen werden sollen."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f7",
+          "question": "Was entgeht ihm?",
+          "answer": "Private Communities, geschlossene Gruppen und alles, was vor dem Lauf gelöscht wurde. Die Instagram-Analyse arbeitet mit Post-Metadaten, sie sieht also Themen und Engagement-Muster und nicht, was in einem Kommentarverlauf gesagt wird."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f8",
+          "question": "Wie oft sollten wir es ausführen?",
+          "answer": "Wöchentlich passt zu Reddit, wo sich Themen über Tage aufbauen. Profil- und Seitenanalysen ändern sich langsamer, monatlich reicht dort meist."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f9",
+          "question": "Können wir direkt in Sokosumi darauf reagieren?",
+          "answer": "Entwerfen und Einplanen laufen über Pheme, auf X und LinkedIn-Mitgliederprofilen, über Accounts, die Sie verbinden."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed58e",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Social Listening einrichten",
+      "subheading": "Erstellen Sie ein Konto und richten Sie die erste Beobachtung ein.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.845Z",
+  "createdAt": "2026-08-10T13:21:06.263Z",
+  "_status": "published"
+}

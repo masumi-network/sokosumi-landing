@@ -1,0 +1,1044 @@
+{
+  "id": 5,
+  "title": "ChatGPT für Sales Outreach nutzen",
+  "slug": "how-to-use-chatgpt-for-sales-outreach",
+  "description": "Recherchieren Sie Accounts, verbinden Sie Belege mit einem relevanten Ansatz und entwerfen Sie prüfbare Nachrichten ohne erfundene Personalisierung.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 102,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Gute Ansprache ist spezifisch, weil die Belege spezifisch sind – nicht weil eine KI einen Vornamen einsetzt. ChatGPT kann freigegebene Account-Fakten in eine knappe Hypothese überführen; verantwortlich für Relevanz, Richtigkeit und zulässige Kontaktaufnahme bleibt der Absender.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Arbeiten Sie zunächst Account für Account. Skalieren Sie erst, wenn klar ist, welche Felder verlässlich sind und welche Aussagen geprüft werden müssen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bereitgestellte Account-Notizen und öffentliche Quellen in einer kurzen Evidenztabelle zusammenfassen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein verifiziertes Geschäftssignal mit einem plausiblen Problem verbinden, das Ihr Angebot löst.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kurze Einstiege und Follow-ups unter festen Wort- und Aussagegrenzen entwerfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine CSV mit Outreach-Ergebnissen auf Muster prüfen, ohne Quelldaten zu verändern.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie Zielkunden, Ausschlusskriterien, zulässige Quellen, Regionen und Kontaktregeln mit Sales Operations und Rechtsverantwortlichen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie je Account ein Briefing mit URL, Datum, exaktem Fakt, möglicher Bedeutung und Konfidenz. Eine Modellannahme ist kein verifizierter Fakt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Hinterlegen Sie freigegebene Produktversprechen und Belege sowie Aussagen, die das Modell nie machen darf.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wählen Sie eine einfache Handlungsaufforderung. Die Nachricht soll eine Antwort verdienen und nicht immer sofort einen Demo-Termin erzwingen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie ChatGPT das Account-Briefing in verifizierte Signale, Interpretationen und fehlende Informationen trennen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wählen Sie ein aktuelles Signal mit direktem Bezug zum Angebot. Streichen Sie private Nebensachen und allgemeines Lob.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erzeugen Sie drei Hypothesen zur operativen Folge des Signals. Ein Vertriebsmitarbeiter wählt oder verwirft sie.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entwerfen Sie eine E-Mail aus belegtem Einstieg, Problemhypothese, einem Nachweis und einer Frage. Halten Sie sie kurz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie zwei Follow-ups mit neuem Nutzen statt Wiederholungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Protokollieren Sie finale Nachricht, Quelle und Ergebnis, damit das Team aus qualifizierten Antworten lernt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Entwirf aus dem folgenden Account-Briefing eine B2B-Outreach-E-Mail. Nutze ausschließlich als verifiziert markierte Fakten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Rolle: [Rolle]. Angebot: [Angebot]. Freigegebener Beleg: [Beleg]. Handlungsaufforderung: [Frage]. Maximal 90 Wörter.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Struktur: verifiziertes Signal, klar als Hypothese markierte Geschäftsauswirkung, relevanter Beleg, eine einfache Frage.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Erfinde keine Initiativen, Technologien, Budgets, Zitate, Beziehungen oder persönlichen Details. Reicht die Evidenz nicht, antworte NICHT GENUG EVIDENZ und nenne die Lücken.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie die Originalquelle unmittelbar vor dem Versand und prüfen Sie Unternehmen, Ereignis und Aktualität.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Formulieren Sie die Schlussfolgerung als Hypothese und nicht als vermeintliches Insiderwissen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Kontakt, Sperrliste, Rechtsgrundlage und lokale Vorgaben im Versandsystem.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entfernen Sie übertriebenes Lob, vorgetäuschte Vertrautheit, unbelegte Zahlen und Vergleiche.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Messen Sie qualifizierte Antworten und Termine statt nur Öffnungen oder Antwortmenge.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "ChatGPT erteilt keine Kontaktgenehmigung und kennt die Aktualität Ihrer CRM-Daten nicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Laden Sie personenbezogene Daten oder vertrauliche CRM-Exporte nur mit freigegebener Datenverarbeitung und Zugriffskontrolle hoch.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Webrecherche kann Tochterfirmen, Namensgleiche und alte Rollen verwechseln; prüfen Sie die Identität manuell.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Anreicherung, Versandlimits, Opt-outs und Sperrlisten gehören in deterministische Systeme, nicht in einen Prompt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ein personalisierter Satz macht irrelevante Ansprache nicht nützlich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "ChatGPT Projects",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/10500283-deep-research",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Deep research in ChatGPT",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Data analysis with ChatGPT",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu ChatGPT für Outreach",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann ChatGPT E-Mail-Adressen von Interessenten finden?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieser Ablauf nutzt ChatGPT nicht als Kontaktdatenquelle. Verwenden Sie einen freigegebenen Anbieter und prüfen Sie Erlaubnis, Sperrstatus und Identität im Sales-System.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie viel Personalisierung genügt?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein verifiziertes, relevantes Geschäftssignal ist meist nützlicher als mehrere persönliche Details. Verbinden Sie es ehrlich mit einer Problemhypothese.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann ich Nachrichten in großen Mengen erstellen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erst wenn eine kleine geprüfte Stichprobe Eingaben und Leitplanken bestätigt. Hochwertige Accounts und riskante Aussagen brauchen menschliche Prüfung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Kennzahlen zählen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erfassen Sie positive qualifizierte Antworten, Termine, Opportunities, Abmeldungen und Beschwerden je Signal und Version.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Gute Ansprache ist spezifisch, weil die Belege spezifisch sind – nicht weil eine KI einen Vornamen einsetzt. ChatGPT kann freigegebene Account-Fakten in eine knappe Hypothese überführen; verantwortlich für Relevanz, Richtigkeit und zulässige Kontaktaufnahme bleibt der Absender.</p><p>Arbeiten Sie zunächst Account für Account. Skalieren Sie erst, wenn klar ist, welche Felder verlässlich sind und welche Aussagen geprüft werden müssen.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Bereitgestellte Account-Notizen und öffentliche Quellen in einer kurzen Evidenztabelle zusammenfassen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Ein verifiziertes Geschäftssignal mit einem plausiblen Problem verbinden, das Ihr Angebot löst.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Kurze Einstiege und Follow-ups unter festen Wort- und Aussagegrenzen entwerfen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eine CSV mit Outreach-Ergebnissen auf Muster prüfen, ohne Quelldaten zu verändern.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Definieren Sie Zielkunden, Ausschlusskriterien, zulässige Quellen, Regionen und Kontaktregeln mit Sales Operations und Rechtsverantwortlichen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Erstellen Sie je Account ein Briefing mit URL, Datum, exaktem Fakt, möglicher Bedeutung und Konfidenz. Eine Modellannahme ist kein verifizierter Fakt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Hinterlegen Sie freigegebene Produktversprechen und Belege sowie Aussagen, die das Modell nie machen darf.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Wählen Sie eine einfache Handlungsaufforderung. Die Nachricht soll eine Antwort verdienen und nicht immer sofort einen Demo-Termin erzwingen.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie ChatGPT das Account-Briefing in verifizierte Signale, Interpretationen und fehlende Informationen trennen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Wählen Sie ein aktuelles Signal mit direktem Bezug zum Angebot. Streichen Sie private Nebensachen und allgemeines Lob.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Erzeugen Sie drei Hypothesen zur operativen Folge des Signals. Ein Vertriebsmitarbeiter wählt oder verwirft sie.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Entwerfen Sie eine E-Mail aus belegtem Einstieg, Problemhypothese, einem Nachweis und einer Frage. Halten Sie sie kurz.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Erstellen Sie zwei Follow-ups mit neuem Nutzen statt Wiederholungen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Protokollieren Sie finale Nachricht, Quelle und Ergebnis, damit das Team aus qualifizierten Antworten lernt.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Entwirf aus dem folgenden Account-Briefing eine B2B-Outreach-E-Mail. Nutze ausschließlich als verifiziert markierte Fakten.<br />Rolle: [Rolle]. Angebot: [Angebot]. Freigegebener Beleg: [Beleg]. Handlungsaufforderung: [Frage]. Maximal 90 Wörter.<br />Struktur: verifiziertes Signal, klar als Hypothese markierte Geschäftsauswirkung, relevanter Beleg, eine einfache Frage.<br />Erfinde keine Initiativen, Technologien, Budgets, Zitate, Beziehungen oder persönlichen Details. Reicht die Evidenz nicht, antworte NICHT GENUG EVIDENZ und nenne die Lücken.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Öffnen Sie die Originalquelle unmittelbar vor dem Versand und prüfen Sie Unternehmen, Ereignis und Aktualität.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Formulieren Sie die Schlussfolgerung als Hypothese und nicht als vermeintliches Insiderwissen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Prüfen Sie Kontakt, Sperrliste, Rechtsgrundlage und lokale Vorgaben im Versandsystem.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Entfernen Sie übertriebenes Lob, vorgetäuschte Vertrautheit, unbelegte Zahlen und Vergleiche.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Messen Sie qualifizierte Antworten und Termine statt nur Öffnungen oder Antwortmenge.</li></ul><h2>Grenzen und Leitplanken</h2><p>ChatGPT erteilt keine Kontaktgenehmigung und kennt die Aktualität Ihrer CRM-Daten nicht.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Laden Sie personenbezogene Daten oder vertrauliche CRM-Exporte nur mit freigegebener Datenverarbeitung und Zugriffskontrolle hoch.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Webrecherche kann Tochterfirmen, Namensgleiche und alte Rollen verwechseln; prüfen Sie die Identität manuell.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Anreicherung, Versandlimits, Opt-outs und Sperrlisten gehören in deterministische Systeme, nicht in einen Prompt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Ein personalisierter Satz macht irrelevante Ansprache nicht nützlich.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Projects</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://help.openai.com/en/articles/10500283-deep-research\" rel=\"noopener noreferrer\" target=\"_blank\">Deep research in ChatGPT</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">Data analysis with ChatGPT</a></li></ul><h2>Häufige Fragen zu ChatGPT für Outreach</h2><h3>Kann ChatGPT E-Mail-Adressen von Interessenten finden?</h3><p>Dieser Ablauf nutzt ChatGPT nicht als Kontaktdatenquelle. Verwenden Sie einen freigegebenen Anbieter und prüfen Sie Erlaubnis, Sperrstatus und Identität im Sales-System.</p><h3>Wie viel Personalisierung genügt?</h3><p>Ein verifiziertes, relevantes Geschäftssignal ist meist nützlicher als mehrere persönliche Details. Verbinden Sie es ehrlich mit einer Problemhypothese.</p><h3>Kann ich Nachrichten in großen Mengen erstellen?</h3><p>Erst wenn eine kleine geprüfte Stichprobe Eingaben und Leitplanken bestätigt. Hochwertige Accounts und riskante Aussagen brauchen menschliche Prüfung.</p><h3>Welche Kennzahlen zählen?</h3><p>Erfassen Sie positive qualifizierte Antworten, Termine, Opportunities, Abmeldungen und Beschwerden je Signal und Version.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:30.377Z",
+  "createdAt": "2026-08-26T00:09:36.544Z",
+  "_status": "published",
+  "sections": []
+}

@@ -1,0 +1,1044 @@
+{
+  "id": 13,
+  "title": "Notion AI für Kampagnenplanung nutzen",
+  "slug": "how-to-use-notion-ai-for-campaign-planning",
+  "description": "Überführen Sie freigegebenes Workspace-Wissen in Kampagnendatenbank, Entscheidungslog und Recherchebriefing mit klarer Quellenverantwortung.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 114,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Notion AI arbeitet neben Projektplänen, Seiten und Datenbanken und kann vorhandenes Wissen in ein Kampagnenbetriebssystem überführen. Der Nutzen ist nicht ein weiterer Strategietext, sondern die Verbindung von Ergebnissen, Belegen und Entscheidungen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bereinigen Sie den Workspace vor der Suche. Widersprüchliche Seiten und aufgegebene Pläne erscheinen sonst neben freigegebenem Wissen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Antworten in Workspace und freigegebenen verbundenen Apps mit Quellenhinweisen finden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine Kampagnendatenbank mit Verantwortlichen, Daten, Kanälen und Freigaben bauen oder bearbeiten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mit Research Mode Workspace-, App- und Webkontext zu einem Bericht verbinden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entscheidungsprotokoll und Meeting-Nachbereitung mit Quellenlinks erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie eine Kampagnenzentrale mit freigegebenem Briefing, Claims, Zielgruppenbelegen, Asset-Datenbank und Entscheidungslog.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Archivieren oder markieren Sie ersetzte Seiten und benennen Sie Verantwortliche für aktive Quellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verbinden Sie nur nötige Apps, prüfen Sie deren Zugriffe und begrenzen Sie die Suche für sensible Arbeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie die Datenbankfelder vorab: Ergebnis, Kanal, Zielgruppe, verantwortlich, Termin, Status, Freigabe, Quelle und Abhängigkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Finden Sie mit Enterprise Search frühere Entscheidungen und Quellseiten. Öffnen Sie Zitate und wählen Sie aktuelles Material.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Notion AI die Kampagnendatenbank mit festem Schema erstellen oder verfeinern. Prüfen Sie jeden Datensatz.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie Research Mode für eine begrenzte Planungsfrage und trennen Sie interne Evidenz, externe Evidenz und Schluss.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Überführen Sie freigegebene Folgen in Ergebnisse und Abhängigkeiten; echte Verantwortliche und Termine setzen Sie selbst.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Dokumentieren Sie Entscheidungen mit Begründung, Quelle, Verantwortlichem und Prüfdatum.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Nutzen Sie Views für Produktion, Freigaben und Risiken; der verbindliche Status bleibt in Properties.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erstelle ausschließlich aus freigegebenen Seiten unter [Kampagnenzentrale] eine Kampagnendatenbank mit den definierten Properties.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Verknüpfe je Ergebnis Quellbriefing, Zielgruppenbeleg und freigegebene Aussage. Nutze unassigned statt Verantwortliche oder Daten zu erfinden.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Liste Widersprüche und fehlende Freigaben vor der Erstellung. Nutze keine archivierten Seiten oder Webquellen ohne Zustimmung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Gib danach eine Prüftabelle für fehlende Quelle, Verantwortung, Termin, Abhängigkeit und Freigabe aus.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie zitierte Workspace- und Connector-Quellen und bestätigen Sie Aktualität und Teamzugriff.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie alle erzeugten Properties, Formeln und Relationen vor der Nutzung von Views.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie sicher, dass kein archivierter Plan zur aktuellen Aufgabe wurde.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Halten Sie Verantwortung, Termin und Freigabe als explizite Properties mit menschlicher Zuständigkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie den Connector-Scope und entfernen Sie nicht mehr benötigten Zugriff.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Notion weist darauf hin, KI-Antworten auf Richtigkeit zu prüfen. Modellwahl und Suchscope beeinflussen zudem Workspace-, App- oder Webkontext.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verfügbarkeit hängt vom aktuellen Tarif ab; prüfen Sie den Zugang aller Beteiligten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Quellenhinweise machen Antworten nachvollziehbar, aber alte Seiten nicht verbindlich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ersetzen Sie den Datenbankstatus für Termine, Verantwortliche oder Freigaben nicht durch Fließtext.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verbundene Apps erhöhen Kontext und Bedeutung sauberer Berechtigungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.notion.com/help/notion-ai-faqs",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "What is Notion AI?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.notion.com/help/enterprise-search",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Enterprise Search in Notion",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.notion.com/help/guides/find-answers-and-generate-reports-with-enterprise-search",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Find answers and generate reports",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Notion AI für Kampagnenplanung",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann Notion AI eine Kampagnendatenbank bauen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Notion dokumentiert einen Agenten für Seiten und Datenbanken sowie KI-Datenbankfunktionen. Prüfen Sie Properties, Relationen und Einträge.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann es verbundene Tools durchsuchen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Enterprise Search kann freigegebene Connectoren wie Slack, Google Drive oder Jira nutzen, abhängig von Tarif, Einrichtung und Rechten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was bleibt menschliche Aufgabe?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Strategie, Verantwortliche, Termine, Freigaben, sensible Zugriffe und finale Interpretation.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie vermeide ich alten Workspace-Kontext?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Archivieren Sie ersetzte Seiten, kennzeichnen Sie aktuelle Quellen, ordnen Sie Verantwortliche zu und begrenzen Sie die Suche.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Notion AI arbeitet neben Projektplänen, Seiten und Datenbanken und kann vorhandenes Wissen in ein Kampagnenbetriebssystem überführen. Der Nutzen ist nicht ein weiterer Strategietext, sondern die Verbindung von Ergebnissen, Belegen und Entscheidungen.</p><p>Bereinigen Sie den Workspace vor der Suche. Widersprüchliche Seiten und aufgegebene Pläne erscheinen sonst neben freigegebenem Wissen.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Antworten in Workspace und freigegebenen verbundenen Apps mit Quellenhinweisen finden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Eine Kampagnendatenbank mit Verantwortlichen, Daten, Kanälen und Freigaben bauen oder bearbeiten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Mit Research Mode Workspace-, App- und Webkontext zu einem Bericht verbinden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Entscheidungsprotokoll und Meeting-Nachbereitung mit Quellenlinks erstellen.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Erstellen Sie eine Kampagnenzentrale mit freigegebenem Briefing, Claims, Zielgruppenbelegen, Asset-Datenbank und Entscheidungslog.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Archivieren oder markieren Sie ersetzte Seiten und benennen Sie Verantwortliche für aktive Quellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Verbinden Sie nur nötige Apps, prüfen Sie deren Zugriffe und begrenzen Sie die Suche für sensible Arbeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Definieren Sie die Datenbankfelder vorab: Ergebnis, Kanal, Zielgruppe, verantwortlich, Termin, Status, Freigabe, Quelle und Abhängigkeit.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Finden Sie mit Enterprise Search frühere Entscheidungen und Quellseiten. Öffnen Sie Zitate und wählen Sie aktuelles Material.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Lassen Sie Notion AI die Kampagnendatenbank mit festem Schema erstellen oder verfeinern. Prüfen Sie jeden Datensatz.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Nutzen Sie Research Mode für eine begrenzte Planungsfrage und trennen Sie interne Evidenz, externe Evidenz und Schluss.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Überführen Sie freigegebene Folgen in Ergebnisse und Abhängigkeiten; echte Verantwortliche und Termine setzen Sie selbst.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Dokumentieren Sie Entscheidungen mit Begründung, Quelle, Verantwortlichem und Prüfdatum.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Nutzen Sie Views für Produktion, Freigaben und Risiken; der verbindliche Status bleibt in Properties.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Erstelle ausschließlich aus freigegebenen Seiten unter [Kampagnenzentrale] eine Kampagnendatenbank mit den definierten Properties.<br />Verknüpfe je Ergebnis Quellbriefing, Zielgruppenbeleg und freigegebene Aussage. Nutze unassigned statt Verantwortliche oder Daten zu erfinden.<br />Liste Widersprüche und fehlende Freigaben vor der Erstellung. Nutze keine archivierten Seiten oder Webquellen ohne Zustimmung.<br />Gib danach eine Prüftabelle für fehlende Quelle, Verantwortung, Termin, Abhängigkeit und Freigabe aus.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Öffnen Sie zitierte Workspace- und Connector-Quellen und bestätigen Sie Aktualität und Teamzugriff.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Prüfen Sie alle erzeugten Properties, Formeln und Relationen vor der Nutzung von Views.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Stellen Sie sicher, dass kein archivierter Plan zur aktuellen Aufgabe wurde.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Halten Sie Verantwortung, Termin und Freigabe als explizite Properties mit menschlicher Zuständigkeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Prüfen Sie den Connector-Scope und entfernen Sie nicht mehr benötigten Zugriff.</li></ul><h2>Grenzen und Leitplanken</h2><p>Notion weist darauf hin, KI-Antworten auf Richtigkeit zu prüfen. Modellwahl und Suchscope beeinflussen zudem Workspace-, App- oder Webkontext.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Verfügbarkeit hängt vom aktuellen Tarif ab; prüfen Sie den Zugang aller Beteiligten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Quellenhinweise machen Antworten nachvollziehbar, aber alte Seiten nicht verbindlich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ersetzen Sie den Datenbankstatus für Termine, Verantwortliche oder Freigaben nicht durch Fließtext.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Verbundene Apps erhöhen Kontext und Bedeutung sauberer Berechtigungen.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.notion.com/help/notion-ai-faqs\" rel=\"noopener noreferrer\" target=\"_blank\">What is Notion AI?</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.notion.com/help/enterprise-search\" rel=\"noopener noreferrer\" target=\"_blank\">Enterprise Search in Notion</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.notion.com/help/guides/find-answers-and-generate-reports-with-enterprise-search\" rel=\"noopener noreferrer\" target=\"_blank\">Find answers and generate reports</a></li></ul><h2>Häufige Fragen zu Notion AI für Kampagnenplanung</h2><h3>Kann Notion AI eine Kampagnendatenbank bauen?</h3><p>Notion dokumentiert einen Agenten für Seiten und Datenbanken sowie KI-Datenbankfunktionen. Prüfen Sie Properties, Relationen und Einträge.</p><h3>Kann es verbundene Tools durchsuchen?</h3><p>Enterprise Search kann freigegebene Connectoren wie Slack, Google Drive oder Jira nutzen, abhängig von Tarif, Einrichtung und Rechten.</p><h3>Was bleibt menschliche Aufgabe?</h3><p>Strategie, Verantwortliche, Termine, Freigaben, sensible Zugriffe und finale Interpretation.</p><h3>Wie vermeide ich alten Workspace-Kontext?</h3><p>Archivieren Sie ersetzte Seiten, kennzeichnen Sie aktuelle Quellen, ordnen Sie Verantwortliche zu und begrenzen Sie die Suche.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:32.143Z",
+  "createdAt": "2026-08-26T00:09:38.423Z",
+  "_status": "published",
+  "sections": []
+}

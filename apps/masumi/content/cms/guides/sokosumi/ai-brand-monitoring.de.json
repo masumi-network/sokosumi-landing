@@ -1,0 +1,1237 @@
+{
+  "id": 18,
+  "title": "KI-Markenmonitoring: was Google und Bing auswerten",
+  "slug": "ai-brand-monitoring",
+  "description": "Google und Microsoft veröffentlichen beide Daten zur Sichtbarkeit in KI-Antworten, messen aber Unterschiedliches. Was in den Berichten steht, was in keinem steht, und wie eine belastbare Baseline entsteht.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 201,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Klassisches Medienmonitoring zählt Erwähnungen. KI-Antwortmaschinen zeigen meist keine Erwähnungen, sondern ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Zitationen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ": einen Link auf die eigene Seite als Quelle. Bevor ein Tool gekauft oder ein Ziel gesetzt wird, lohnt der Blick darauf, welche Zahlen die Plattformen selbst herausgeben. Mehr First-Party-Evidenz gibt es nicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Genau zwei Plattformen veröffentlichen überhaupt etwas. Sie sind sich uneinig, was zählenswert ist, und aus dieser Lücke entsteht der Großteil der Verwirrung um „Share of Voice in KI“.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gesichert ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Alles Folgende stammt aus der Dokumentation der Plattformen, nicht aus Anbieter-Benchmarks.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google berichtet ausschließlich Impressionen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Der Bericht zur Leistung generativer KI zählt, wie oft Links auf die eigene Seite in einer generativen KI-Funktion der Google Suche gezeigt wurden, und zwar über AI Overviews und AI Mode hinweg. Er lässt sich nach Seiten, Ländern, Daten und Geräten aufschlüsseln.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Query-Daten gibt es dort nicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Keine Klicks, keine CTR, keine Position, keine Suchanfragen. Traffic aus KI-Funktionen läuft im normalen Leistungsbericht unter dem Suchtyp „Web“ mit und wird nicht separat ausgewiesen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Er sollte inzwischen da sein.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Laut Google wurde der Bericht am 31. August 2026 für alle Websites weltweit freigeschaltet; die Hilfeseite warnt aber weiterhin, dass manche Properties ihn noch nicht haben. Ein leerer Bericht ist also kein Beleg für fehlende Sichtbarkeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Microsoft berichtet Zitationen und eine Share-Metrik.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AI Performance in den Bing Webmaster Tools deckt Copilot, KI-Zusammenfassungen in Bing und ausgewählte Partnerintegrationen ab: Total Citations, Average Cited Pages und Zitationen auf Seitenebene.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "„Grounding Queries“ sind keine Nutzer-Prompts.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Microsoft definiert sie als die Phrasen, mit denen die KI Inhalte abgerufen hat. Sie bilden die Retrieval-Ebene ab, nicht die Eingabe eines Menschen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Citation Share kommt Share of Voice am nächsten:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " der Anteil der Zitationen der eigenen Seite an allen Zitationen zur selben Grounding Query. Microsoft stellt ausdrücklich klar, dass es sich um eine beobachtende Kennzahl handelt, nicht um ein Ranking oder eine Wettbewerbstabelle, und dass keine Wettbewerber-Domains offengelegt werden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das Opt-out ist eng umrissen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Googles Steuerung betrifft AI Overviews, AI Mode und generative KI in Discover. Wer aussteigt, verliert Impressionen und Traffic dieser Flächen, beeinflusst damit aber kein Ranking an anderer Stelle und auch kein KI-Training.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So läuft die Arbeit",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ziel ist eine Baseline, die im Review standhält, statt einer Kennzahl ohne Quelle.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Beide Berichte aktivieren, bevor sie gebraucht werden. Keiner liefert Daten rückwirkend.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google-Impressionen pro Seite erfassen, nicht pro Marke. Mehr Dimensionen gibt Google nicht her.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bing Total Citations und, wo verfügbar, Citation Share je Grounding Query erfassen und klar als Zitationen benennen, nie als Erwähnungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Beide Quellen getrennt halten. Sie zählen unterschiedliche Ereignisse auf unterschiedlichen Flächen; ein zusammengerechneter „KI-Sichtbarkeitswert“ zerstört genau die Eigenschaft, die sie brauchbar macht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Was die Plattformen nicht berichten, etwa ob ein Modell die Marke im Fließtext nennt und wie es sie beschreibt, über eine eigene Prompt-Stichprobe erheben: fester Prompt-Satz, festes Datum, genannte Modellversion, als Stichprobe gekennzeichnet.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Diese Stichprobe monatlich mit denselben Prompts wiederholen. Ein wechselnder Prompt-Satz erzeugt eine Zahl ohne Aussage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie sich das messen lässt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nur Kennzahlen wählen, für die sich eine Quelle benennen lässt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Impressionen aus KI-Funktionen je Seite und Monat aus der Search Console. Der Verlauf zählt mehr als der Absolutwert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Total Citations und Average Cited Pages aus den Bing Webmaster Tools.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Citation Share je Grounding Query, gelesen als Beobachtung zu dieser Query, nicht als Wettbewerbsposition.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ergebnisse der eigenen Prompt-Stichprobe, versioniert nach Modell und Datum, mit ausgewiesener Stichprobengröße.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Assistierte Effekte: Suchvolumen auf die Marke und Direct Traffic, denn dort zeigt sich Sichtbarkeit ohne Klick am ehesten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo Teams hier falsch abbiegen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zitationen als „Erwähnungen“ berichten. Keine der Plattformen misst, ob ein Modell den Markennamen im Antworttext nennt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine gekaufte „Wettbewerbs-Share-of-Voice in LLM-Antworten“ für Plattformdaten halten. Microsoft legt keine Wettbewerber-Domains offen, Google gibt auf Query-Ebene gar nichts heraus. Eine solche Zahl stammt also aus dem Prompt-Sampling eines Anbieters.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Einen leeren Google-Bericht als Null-Sichtbarkeit lesen; Google warnt selbst, dass manche Properties den Bericht noch nicht haben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Grounding Queries als Such-Keywords behandeln und Content danach briefen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Crawler blockieren, ohne zu prüfen, welche Fläche das jeweilige Token überhaupt steuert.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/webmasters/answer/16984139",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Bericht zur Leistung generativer KI (Suche) — Google Search Console-Hilfe",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://support.google.com/webmasters/answer/16908024",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Steuerung für generative KI in der Suche — Google Search Console-Hilfe",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "New AI Visibility Insights in Bing Webmaster Tools: Intents, Topics, Citation Share",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Introducing AI Performance in Bing Webmaster Tools (Public Preview)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://developers.google.com/search/docs/appearance/ai-features",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI-Funktionen und deine Website — Google Search Central",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Weiterlesen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer Engine Optimization (AEO): was Google dazu schreibt",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/ai-media-relations",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI in der Medienarbeit: was Redaktionen untersagen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/ai-crisis-communications",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI in der Krisenkommunikation: die verbindlichen Regeln",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "KI-Markenmonitoring: häufige Fragen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sehe ich, welche Prompts zu einer Nennung geführt haben?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bei Google nicht, denn der Bericht hat keine Query-Dimension. Bing zeigt Grounding Queries, das sind aber die Abrufphrasen der KI, nicht die Nutzereingabe. Alles darüber hinaus stammt aus eigener Stichprobenerhebung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Gibt es eine offizielle Share-of-Voice-Kennzahl?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nur Microsofts Citation Share, und das ist der Anteil an Zitationen zu einer Grounding Query, nicht am Traffic und nicht an Markenerwähnungen. Microsoft bezeichnet sie ausdrücklich als beobachtend.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Liefern OpenAI oder Perplexity Sichtbarkeitsdaten für Publisher?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In deren eigener Dokumentation ließ sich nichts dergleichen bestätigen. Zahlen zur Sichtbarkeit in ChatGPT oder Perplexity sind bis auf Weiteres Drittanbieter-Stichproben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sollten wir KI-Funktionen zum Schutz der Marke abschalten?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Googles Steuerung entfernt die Inhalte aus AI Overviews, AI Mode und generativer KI in Discover, und damit verlieren Sie auch die Impressionen und den Traffic dieser Flächen. Rankings an anderer Stelle und das KI-Training bleiben unberührt. Es ist eine Distributions-, keine Sicherheitsentscheidung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Klassisches Medienmonitoring zählt Erwähnungen. KI-Antwortmaschinen zeigen meist keine Erwähnungen, sondern <strong>Zitationen</strong>: einen Link auf die eigene Seite als Quelle. Bevor ein Tool gekauft oder ein Ziel gesetzt wird, lohnt der Blick darauf, welche Zahlen die Plattformen selbst herausgeben. Mehr First-Party-Evidenz gibt es nicht.</p><p>Genau zwei Plattformen veröffentlichen überhaupt etwas. Sie sind sich uneinig, was zählenswert ist, und aus dieser Lücke entsteht der Großteil der Verwirrung um „Share of Voice in KI“.</p><h2>Was gesichert ist</h2><p>Alles Folgende stammt aus der Dokumentation der Plattformen, nicht aus Anbieter-Benchmarks.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Google berichtet ausschließlich Impressionen.</strong> Der Bericht zur Leistung generativer KI zählt, wie oft Links auf die eigene Seite in einer generativen KI-Funktion der Google Suche gezeigt wurden, und zwar über AI Overviews und AI Mode hinweg. Er lässt sich nach Seiten, Ländern, Daten und Geräten aufschlüsseln.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Query-Daten gibt es dort nicht.</strong> Keine Klicks, keine CTR, keine Position, keine Suchanfragen. Traffic aus KI-Funktionen läuft im normalen Leistungsbericht unter dem Suchtyp „Web“ mit und wird nicht separat ausgewiesen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Er sollte inzwischen da sein.</strong> Laut Google wurde der Bericht am 31. August 2026 für alle Websites weltweit freigeschaltet; die Hilfeseite warnt aber weiterhin, dass manche Properties ihn noch nicht haben. Ein leerer Bericht ist also kein Beleg für fehlende Sichtbarkeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Microsoft berichtet Zitationen und eine Share-Metrik.</strong> AI Performance in den Bing Webmaster Tools deckt Copilot, KI-Zusammenfassungen in Bing und ausgewählte Partnerintegrationen ab: Total Citations, Average Cited Pages und Zitationen auf Seitenebene.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>„Grounding Queries“ sind keine Nutzer-Prompts.</strong> Microsoft definiert sie als die Phrasen, mit denen die KI Inhalte abgerufen hat. Sie bilden die Retrieval-Ebene ab, nicht die Eingabe eines Menschen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Citation Share kommt Share of Voice am nächsten:</strong> der Anteil der Zitationen der eigenen Seite an allen Zitationen zur selben Grounding Query. Microsoft stellt ausdrücklich klar, dass es sich um eine beobachtende Kennzahl handelt, nicht um ein Ranking oder eine Wettbewerbstabelle, und dass keine Wettbewerber-Domains offengelegt werden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Das Opt-out ist eng umrissen.</strong> Googles Steuerung betrifft AI Overviews, AI Mode und generative KI in Discover. Wer aussteigt, verliert Impressionen und Traffic dieser Flächen, beeinflusst damit aber kein Ranking an anderer Stelle und auch kein KI-Training.</li></ul><h2>So läuft die Arbeit</h2><p>Ziel ist eine Baseline, die im Review standhält, statt einer Kennzahl ohne Quelle.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Beide Berichte aktivieren, bevor sie gebraucht werden. Keiner liefert Daten rückwirkend.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Google-Impressionen pro Seite erfassen, nicht pro Marke. Mehr Dimensionen gibt Google nicht her.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Bing Total Citations und, wo verfügbar, Citation Share je Grounding Query erfassen und klar als Zitationen benennen, nie als Erwähnungen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Beide Quellen getrennt halten. Sie zählen unterschiedliche Ereignisse auf unterschiedlichen Flächen; ein zusammengerechneter „KI-Sichtbarkeitswert“ zerstört genau die Eigenschaft, die sie brauchbar macht.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Was die Plattformen nicht berichten, etwa ob ein Modell die Marke im Fließtext nennt und wie es sie beschreibt, über eine eigene Prompt-Stichprobe erheben: fester Prompt-Satz, festes Datum, genannte Modellversion, als Stichprobe gekennzeichnet.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Diese Stichprobe monatlich mit denselben Prompts wiederholen. Ein wechselnder Prompt-Satz erzeugt eine Zahl ohne Aussage.</li></ol><h2>Wie sich das messen lässt</h2><p>Nur Kennzahlen wählen, für die sich eine Quelle benennen lässt.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Impressionen aus KI-Funktionen je Seite und Monat aus der Search Console. Der Verlauf zählt mehr als der Absolutwert.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Total Citations und Average Cited Pages aus den Bing Webmaster Tools.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Citation Share je Grounding Query, gelesen als Beobachtung zu dieser Query, nicht als Wettbewerbsposition.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Ergebnisse der eigenen Prompt-Stichprobe, versioniert nach Modell und Datum, mit ausgewiesener Stichprobengröße.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Assistierte Effekte: Suchvolumen auf die Marke und Direct Traffic, denn dort zeigt sich Sichtbarkeit ohne Klick am ehesten.</li></ul><h2>Wo Teams hier falsch abbiegen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Zitationen als „Erwähnungen“ berichten. Keine der Plattformen misst, ob ein Modell den Markennamen im Antworttext nennt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Eine gekaufte „Wettbewerbs-Share-of-Voice in LLM-Antworten“ für Plattformdaten halten. Microsoft legt keine Wettbewerber-Domains offen, Google gibt auf Query-Ebene gar nichts heraus. Eine solche Zahl stammt also aus dem Prompt-Sampling eines Anbieters.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Einen leeren Google-Bericht als Null-Sichtbarkeit lesen; Google warnt selbst, dass manche Properties den Bericht noch nicht haben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Grounding Queries als Such-Keywords behandeln und Content danach briefen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Crawler blockieren, ohne zu prüfen, welche Fläche das jeweilige Token überhaupt steuert.</li></ul><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://support.google.com/webmasters/answer/16984139\" rel=\"noopener noreferrer\" target=\"_blank\">Bericht zur Leistung generativer KI (Suche) — Google Search Console-Hilfe</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://support.google.com/webmasters/answer/16908024\" rel=\"noopener noreferrer\" target=\"_blank\">Steuerung für generative KI in der Suche — Google Search Console-Hilfe</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare\" rel=\"noopener noreferrer\" target=\"_blank\">New AI Visibility Insights in Bing Webmaster Tools: Intents, Topics, Citation Share</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview\" rel=\"noopener noreferrer\" target=\"_blank\">Introducing AI Performance in Bing Webmaster Tools (Public Preview)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener noreferrer\" target=\"_blank\">KI-Funktionen und deine Website — Google Search Central</a></li></ul><h2>Weiterlesen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/de/guides/answer-engine-optimization\">Answer Engine Optimization (AEO): was Google dazu schreibt</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/de/guides/ai-media-relations\">KI in der Medienarbeit: was Redaktionen untersagen</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/de/guides/ai-crisis-communications\">KI in der Krisenkommunikation: die verbindlichen Regeln</a></li></ul><h2>KI-Markenmonitoring: häufige Fragen</h2><h3>Sehe ich, welche Prompts zu einer Nennung geführt haben?</h3><p>Bei Google nicht, denn der Bericht hat keine Query-Dimension. Bing zeigt Grounding Queries, das sind aber die Abrufphrasen der KI, nicht die Nutzereingabe. Alles darüber hinaus stammt aus eigener Stichprobenerhebung.</p><h3>Gibt es eine offizielle Share-of-Voice-Kennzahl?</h3><p>Nur Microsofts Citation Share, und das ist der Anteil an Zitationen zu einer Grounding Query, nicht am Traffic und nicht an Markenerwähnungen. Microsoft bezeichnet sie ausdrücklich als beobachtend.</p><h3>Liefern OpenAI oder Perplexity Sichtbarkeitsdaten für Publisher?</h3><p>In deren eigener Dokumentation ließ sich nichts dergleichen bestätigen. Zahlen zur Sichtbarkeit in ChatGPT oder Perplexity sind bis auf Weiteres Drittanbieter-Stichproben.</p><h3>Sollten wir KI-Funktionen zum Schutz der Marke abschalten?</h3><p>Googles Steuerung entfernt die Inhalte aus AI Overviews, AI Mode und generativer KI in Discover, und damit verlieren Sie auch die Impressionen und den Traffic dieser Flächen. Rankings an anderer Stelle und das KI-Training bleiben unberührt. Es ist eine Distributions-, keine Sicherheitsentscheidung.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:03.607Z",
+  "createdAt": "2026-08-26T19:00:18.436Z",
+  "_status": "published",
+  "sections": []
+}

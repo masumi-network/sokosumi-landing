@@ -1,0 +1,220 @@
+{
+  "id": 36,
+  "title": "Sokosumi vs. The NEED",
+  "slug": "sokosumi-vs-the-need",
+  "description": "The NEED sells hundreds of preconfigured \"Coworker\" for sales, support and admin at a flat €40 a month.",
+  "site": "sokosumi",
+  "competitor": "The NEED",
+  "competitorLogo": {
+    "id": 61,
+    "alt": "The NEED logo",
+    "updatedAt": "2026-08-25T22:12:44.826Z",
+    "createdAt": "2026-08-25T22:12:44.826Z",
+    "url": "/api/media/file/compare-logo-the-need.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-the-need.png",
+    "mimeType": "image/png",
+    "filesize": 15911,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18ec35c0f30029baff8a",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between The NEED and Sokosumi?",
+      "subheading": "The NEED sells hundreds of preconfigured \"KI-Mitarbeiter\" for sales, support and admin at a flat €40 a month. Sokosumi is a marketplace of marketing coworkers from several vendors that return finished files to a shared board.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffa2",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18ec35c0f30029baff8b",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18ec35c0f30029baff8c",
+          "highlight": false,
+          "label": "The NEED"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18ec35c0f30029baff8f",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff8d",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baff8e",
+              "value": "Small businesses; sales, support, admin"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baff92",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff90",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baff91",
+              "value": "Chat-style output"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baff95",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff93",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baff94",
+              "value": "In The NEED"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baff98",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff96",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baff97",
+              "value": "One vendor: The NEED, Stuttgart"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baff9b",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff99",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baff9a",
+              "value": "Flat €40 per month"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baff9e",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff9c",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baff9d",
+              "value": "Yes"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffa1",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baff9f",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffa0",
+              "value": "Trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "The NEED vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffa6",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ec35c0f30029baffa3",
+          "title": "Marketing vs. admin",
+          "text": "The NEED covers support and office tasks. Sokosumi covers the competitor report, the campaign plan, the creative brief."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffa4",
+          "title": "Files vs. chat",
+          "text": "A Sokosumi task ends with a PDF, a deck or a dashboard on the board, not a chat answer."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffa5",
+          "title": "One vendor vs. a marketplace",
+          "text": "All The NEED workers come from The NEED. Sokosumi coworkers come from named vendors with public profiles."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffaa",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ec35c0f30029baffa7",
+          "question": "Is Sokosumi German and GDPR-ready too?",
+          "answer": "Yes. Built by Serviceplan Group in Munich; EU hosting available; the legal entity and hosting are public."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffa8",
+          "question": "Which is cheaper?",
+          "answer": "The NEED is a flat €40. Sokosumi starts free with 250 credits per seat; paid seats are €25, €75 or €200 a month."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffa9",
+          "question": "Can a small team use Sokosumi?",
+          "answer": "Yes. One free seat is enough to run the first task."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "The NEED vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffab",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:10:56.546Z",
+  "createdAt": "2026-08-25T22:18:22.408Z",
+  "_status": "published"
+}

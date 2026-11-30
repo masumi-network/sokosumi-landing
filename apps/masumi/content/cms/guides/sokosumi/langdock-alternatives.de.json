@@ -1,0 +1,1529 @@
+{
+  "id": 26,
+  "title": "Langdock-Alternativen: 6 Optionen für Unternehmen",
+  "slug": "langdock-alternatives",
+  "description": "Was Langdock kostet (Stand September 2026), für wen es passt und sechs Alternativen für Unternehmen in der EU, mit Preis und Hosting laut Anbieter.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 212,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langdock ist eine KI-Arbeitsumgebung aus Berlin: Alle Mitarbeitenden chatten mit mehreren Modellen und bauen eigene Agenten, gehostet in der EU. Wer nach einer Alternative sucht, will meist eines von zwei Dingen wissen: Gibt es eine günstigere oder passendere Arbeitsumgebung, oder braucht das Team etwas anderes als ein Chatfenster? Diese Seite beantwortet beides, mit Preisen und Hosting so, wie die Anbieter sie selbst angeben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was Langdock ist und was es kostet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Langdock GmbH sitzt in Berlin. Das Produkt verbindet Chat, eigene Agenten und Workflows und nutzt Modelle mehrerer Anbieter. Langdock gibt an, DSGVO-konform und in der EU gehostet zu sein, ist nach ISO 27001 und SOC 2 Type II zertifiziert und lässt sich als Managed-, Cloud- oder On-Premises-Variante betreiben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langdock-Preise, Stand September 2026, zzgl. MwSt.:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Business:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " 29 € pro Standard-Seat und Monat bei monatlicher Zahlung (23,20 € bei jährlicher) oder 119 € pro Business-Max-Seat mit fünffacher Nutzung (99 € bei jährlicher Zahlung). Bis 1.000 Nutzer. Chat und Agenten enthalten die Modellnutzung ohne nutzungsabhängige Kosten, innerhalb von 5-Stunden- und Wochenlimits.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Enterprise:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Preis auf Anfrage, für 1.000 und mehr Nutzer. Ein eigenes Deployment ist möglich.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Testphase:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " 7 Tage ohne Kreditkarte, mit 5 € Modell-Credits.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Workflows:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Das Starter-Paket mit 2.500 Durchläufen im Monat ist enthalten. Das größere Paket kostet 539 € im Monat pro Workspace für 40.000 Durchläufe. Die Modellnutzung in Workflows rechnet Langdock separat zu API-Preisen ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Governance:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " bis 1. Januar 2027 kostenlos, danach 3,50 € pro Nutzer und Monat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Für wen Langdock passt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langdock passt zu Unternehmen, die allen Mitarbeitenden einen gemeinsamen, EU-gehosteten Ort für KI-Chats geben wollen und Mitarbeitende haben, die Agenten erstellen und pflegen. Für ein Marketingteam, das fertige Arbeit zurückbekommen will, ohne eigene Agenten zu bauen und zu pflegen, passt es weniger.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langdock-Erfahrungen: öffentliche Bewertungszahlen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Auf G2 hat Langdock 8 Bewertungen mit durchschnittlich 5 von 5 Sternen. OMR Reviews führt für Langdock noch keine Bewertungen. Beides haben wir im September 2026 geprüft. Das sind Zählungen, kein Produkttest, und acht Bewertungen reichen nicht, um typische Erfahrungen zu beschreiben. Prüfen Sie in der Testphase, ob Langdock zu Ihrem Bedarf passt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sechs Alternativen für Unternehmen in der EU",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Preise sind Einstiegspreise, Stand September 2026. Beim Hosting steht, was der Anbieter selbst angibt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "1. nele.ai",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine deutsche KI-Plattform für Unternehmen von der GAL Digital GmbH aus Hungen. Sie bietet Chat mit Modellen von OpenAI, Microsoft Azure und Anthropic sowie Add-ins für Word und Excel. Das ist ein Credit-Volumen, kein Preis pro Seat: Das Unternehmen kauft ein monatliches Kontingent, von 1.000 Credits für 10 € (netto) bis 750.000 Credits für 3.750 €. Laut nele.ai laufen alle Daten und Anwendungskomponenten auf Servern in der EU. Passt zu Unternehmen, die die Nutzung zentral abrechnen wollen statt pro Seat.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "2. Microsoft 365 Copilot",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Copilot arbeitet in Word, Excel, PowerPoint, Outlook und Teams und greift auf Ihre E-Mails, Dateien und Meetings zu. Microsoft nennt das Produkt inzwischen Microsoft Copilot. Copilot Business kostet in Deutschland ab 15,60 € pro Nutzer und Monat bei Jahresbindung (Aktionspreis bis 31. Dezember 2026, regulär 18,20 €); die Enterprise-Version kostet 26,00 € pro Nutzer und Monat bei jährlicher Abrechnung. Beide setzen eine berechtigende Microsoft-365-Lizenz voraus. Für Kunden in der EU gilt Copilot laut Microsoft als Dienst innerhalb der EU Data Boundary, mit einer Ausnahme: Anthropic-Modelle in Copilot sind derzeit davon ausgenommen. Passt zu Unternehmen, die ohnehin mit Microsoft 365 arbeiten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "3. ChatGPT Business und Enterprise",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeitsumgebung von OpenAI für Unternehmen, mit Anbindung an Google Workspace, Microsoft 365, Slack und GitHub. Ein Business-Standard-Seat kostet 20 $ pro Nutzer und Monat bei jährlicher Zahlung oder 25 $ bei monatlicher, für Teams mit 2 bis 200 Personen; Premium-Seats kosten mehr, Enterprise gibt es auf Anfrage. OpenAI führt regionale Datenspeicherung für ChatGPT Business schrittweise ein. Sie ist noch nicht für alle Kunden verfügbar. Die gewählte Region betrifft die primäre Speicherung, nicht die Verarbeitung. Sicherheits- und Missbrauchsdaten sowie vorübergehende Kopien von Prompts und Antworten bleiben in den USA. Für Enterprise und Edu gelten eigene Bedingungen. Passt zu Teams, denen die Modelle und Funktionen von OpenAI am wichtigsten sind.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "4. Dust",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine Plattform, auf der Teams KI-Agenten auf Basis ihres Unternehmenswissens bauen, mit Anbindung an Slack, Notion, Google Drive, Salesforce und weitere Tools. Pro kostet 24 € pro Seat und Monat bei jährlicher Zahlung oder 30 € monatlich; dazu gibt es eine kostenlose Stufe mit einmalig 500 Credits und einen Enterprise-Plan auf Anfrage. Dust bietet Datenresidenz in den USA und in der EU. Passt zu Teams, die Agenten bauen wollen, die mit ihren eigenen Dokumenten und Tools arbeiten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "5. Mistral Vibe (früher Le Chat)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Assistent von Mistral für Einzelne und Teams, mit Recherche, Dokumentarbeit, Programmierung und Anbindung an E-Mail, Kalender und Slack. Der Team-Plan kostet 24,99 $ pro Nutzer und Monat, mindestens 50 $ im Monat; Enterprise auf Anfrage. Laut Mistral werden Daten standardmäßig in der EU gehostet, in den USA nur, wenn Sie ausdrücklich den US-API-Endpunkt nutzen. Je nach Funktion können Daten vorübergehend an Orte außerhalb der EU übertragen werden, die Mistral in seiner ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "https://trust.mistral.ai/subprocessors",
+                "newTab": true,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Liste der Unterauftragsverarbeiter",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " nennt; Enterprise-Kunden können einige dieser Funktionen abschalten. Passt zu Unternehmen, die einen europäischen Modellanbieter wollen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "6. Sokosumi",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sokosumi ist keine Chat-Arbeitsumgebung und ersetzt Langdock nicht. Es ist ein Marktplatz, auf dem Marketingteams benannte ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "KI-Mitarbeiter",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " briefen, die namentlich genannte Anbieter bauen und betreiben. Zurück kommt eine fertige Datei auf einem gemeinsamen Task-Board: ein ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/competitor-monitoring",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wettbewerbsreport",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ", ein ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/seo-and-ai-visibility",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Audit zu SEO und KI-Sichtbarkeit",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ", ein Kampagnenplan. Abgerechnet wird pro Seat mit monatlichen Credits: Free mit 250 Credits, dann Starter 25 €, Standard 75 € und Pro 200 € pro Seat. Jede Aufgabe zeigt ihren Credit-Preis, bevor sie startet. Das Hosting hängt vom KI-Mitarbeiter ab; jedes Profil nennt Modelle und Hosting, soweit der Anbieter sie angibt. Prüfen Sie Sokosumi für wiederkehrende Marketingrecherche und Reports. Vergleichen Sie die zusätzlichen Seat- und Aufgabenkosten mit Ihrem Bedarf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Alternative passt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn die Frage lautet „Welche Chat-Umgebung für das ganze Unternehmen?“, vergleichen Sie Langdock, nele.ai, Copilot, ChatGPT Enterprise, Dust und Mistral nach Hosting und danach, wie Sie zahlen wollen: pro Seat oder über einen gemeinsamen Credit-Pool. Wenn die Frage lautet „Wer übernimmt Recherche und Reporting im Marketing?“, ist das ein anderer Einkauf. Dazu passen ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/compare/sokosumi-vs-langdock",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "der Vergleich Sokosumi und Langdock",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " und die ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/pricing",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Preise",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://langdock.com/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Langdock: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.langdock.com/imprint",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Langdock: Impressum (Langdock GmbH, Berlin)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.g2.com/products/langdock/reviews",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Langdock-Bewertungen auf G2",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://omr.com/de/reviews/product/langdock",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Langdock auf OMR Reviews",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.nele.ai/de/ki-preise",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "nele.ai: Preise und Hosting",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.microsoft.com/de-de/microsoft-365-copilot/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Microsoft 365 Copilot: Preise Business (Deutschland)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.microsoft.com/de-de/microsoft-365-copilot/enterprise",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Microsoft 365 Copilot: Preise Enterprise (Deutschland)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Microsoft: Datenschutz und EU Data Boundary bei Copilot",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://openai.com/business/pricing/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "ChatGPT Business: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OpenAI: Speicherort der Inhalte bei ChatGPT Business",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "OpenAI: Datenresidenz für ChatGPT Enterprise und Edu",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 12,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://dust.tt/home/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Dust: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 13,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://mistral.ai/pricing",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Mistral: Preise (Vibe, früher Le Chat)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 14,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Mistral: Wo Daten gespeichert werden",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 15,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://trust.mistral.ai/subprocessors",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Mistral: Unterauftragsverarbeiter (Trust Center)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 16,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/pricing",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Sokosumi: Preise",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langdock-Alternativen: häufige Fragen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was kostet Langdock?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Stand September 2026 kostet Business 29 € pro Standard-Seat und Monat bei monatlicher Zahlung oder 23,20 € bei jährlicher, ein Business-Max-Seat 119 € oder 99 €, jeweils zzgl. MwSt. Enterprise für 1.000 und mehr Nutzer gibt es auf Anfrage. Chat und Agenten haben keine nutzungsabhängigen Kosten. Workflows enthalten 2.500 Durchläufe im Monat; die Modellnutzung in Workflows und über die API wird zu API-Preisen abgerechnet. Die Testphase dauert 7 Tage und braucht keine Kreditkarte.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo hostet Langdock die Daten?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Langdock gibt an, DSGVO-konform und in der EU gehostet zu sein. Dazu gibt es Managed-, Cloud- und On-Premises-Varianten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Langdock-Alternative hostet in Deutschland oder der EU?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "nele.ai betreibt laut eigener Angabe alle Komponenten auf EU-Servern. Mistral hostet standardmäßig in der EU, mit vorübergehenden Übertragungen bei manchen Funktionen. Dust bietet EU-Datenresidenz. OpenAI bietet europäische Datenresidenz für neue Enterprise-Workspaces und führt regionale Speicherung für Business schrittweise ein, ohne die Verarbeitung und ohne die in den USA gespeicherten Kopien für die Missbrauchsüberwachung. Microsoft führt Copilot für EU-Kunden als Dienst der EU Data Boundary, derzeit ohne die Anthropic-Modelle.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ist Sokosumi eine Langdock-Alternative?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nur für einen Teil der Arbeit. Sokosumi gibt nicht allen Mitarbeitenden ein Chatfenster, sondern dem Marketingteam KI-Mitarbeiter, die fertige Reports, Pläne und Dashboards liefern. Prüfen Sie Sokosumi für wiederkehrende Marketingrecherche und Reports. Vergleichen Sie die zusätzlichen Seat- und Aufgabenkosten mit Ihrem Bedarf.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Welche Langdock-Erfahrungen sind öffentlich belegt?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bisher wenige. Im September 2026 zeigte G2 8 Bewertungen mit durchschnittlich 5 von 5 Sternen, OMR Reviews noch keine. Das sind Zählungen, kein Produkttest, und zu wenige für ein Urteil über typische Erfahrungen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Langdock ist eine KI-Arbeitsumgebung aus Berlin: Alle Mitarbeitenden chatten mit mehreren Modellen und bauen eigene Agenten, gehostet in der EU. Wer nach einer Alternative sucht, will meist eines von zwei Dingen wissen: Gibt es eine günstigere oder passendere Arbeitsumgebung, oder braucht das Team etwas anderes als ein Chatfenster? Diese Seite beantwortet beides, mit Preisen und Hosting so, wie die Anbieter sie selbst angeben.</p><h2>Was Langdock ist und was es kostet</h2><p>Die Langdock GmbH sitzt in Berlin. Das Produkt verbindet Chat, eigene Agenten und Workflows und nutzt Modelle mehrerer Anbieter. Langdock gibt an, DSGVO-konform und in der EU gehostet zu sein, ist nach ISO 27001 und SOC 2 Type II zertifiziert und lässt sich als Managed-, Cloud- oder On-Premises-Variante betreiben.</p><p>Langdock-Preise, Stand September 2026, zzgl. MwSt.:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Business:</strong> 29 € pro Standard-Seat und Monat bei monatlicher Zahlung (23,20 € bei jährlicher) oder 119 € pro Business-Max-Seat mit fünffacher Nutzung (99 € bei jährlicher Zahlung). Bis 1.000 Nutzer. Chat und Agenten enthalten die Modellnutzung ohne nutzungsabhängige Kosten, innerhalb von 5-Stunden- und Wochenlimits.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Enterprise:</strong> Preis auf Anfrage, für 1.000 und mehr Nutzer. Ein eigenes Deployment ist möglich.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Testphase:</strong> 7 Tage ohne Kreditkarte, mit 5 € Modell-Credits.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Workflows:</strong> Das Starter-Paket mit 2.500 Durchläufen im Monat ist enthalten. Das größere Paket kostet 539 € im Monat pro Workspace für 40.000 Durchläufe. Die Modellnutzung in Workflows rechnet Langdock separat zu API-Preisen ab.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Governance:</strong> bis 1. Januar 2027 kostenlos, danach 3,50 € pro Nutzer und Monat.</li></ul><h2>Für wen Langdock passt</h2><p>Langdock passt zu Unternehmen, die allen Mitarbeitenden einen gemeinsamen, EU-gehosteten Ort für KI-Chats geben wollen und Mitarbeitende haben, die Agenten erstellen und pflegen. Für ein Marketingteam, das fertige Arbeit zurückbekommen will, ohne eigene Agenten zu bauen und zu pflegen, passt es weniger.</p><h2>Langdock-Erfahrungen: öffentliche Bewertungszahlen</h2><p>Auf G2 hat Langdock 8 Bewertungen mit durchschnittlich 5 von 5 Sternen. OMR Reviews führt für Langdock noch keine Bewertungen. Beides haben wir im September 2026 geprüft. Das sind Zählungen, kein Produkttest, und acht Bewertungen reichen nicht, um typische Erfahrungen zu beschreiben. Prüfen Sie in der Testphase, ob Langdock zu Ihrem Bedarf passt.</p><h2>Sechs Alternativen für Unternehmen in der EU</h2><p>Die Preise sind Einstiegspreise, Stand September 2026. Beim Hosting steht, was der Anbieter selbst angibt.</p><h3>1. nele.ai</h3><p>Eine deutsche KI-Plattform für Unternehmen von der GAL Digital GmbH aus Hungen. Sie bietet Chat mit Modellen von OpenAI, Microsoft Azure und Anthropic sowie Add-ins für Word und Excel. Das ist ein Credit-Volumen, kein Preis pro Seat: Das Unternehmen kauft ein monatliches Kontingent, von 1.000 Credits für 10 € (netto) bis 750.000 Credits für 3.750 €. Laut nele.ai laufen alle Daten und Anwendungskomponenten auf Servern in der EU. Passt zu Unternehmen, die die Nutzung zentral abrechnen wollen statt pro Seat.</p><h3>2. Microsoft 365 Copilot</h3><p>Copilot arbeitet in Word, Excel, PowerPoint, Outlook und Teams und greift auf Ihre E-Mails, Dateien und Meetings zu. Microsoft nennt das Produkt inzwischen Microsoft Copilot. Copilot Business kostet in Deutschland ab 15,60 € pro Nutzer und Monat bei Jahresbindung (Aktionspreis bis 31. Dezember 2026, regulär 18,20 €); die Enterprise-Version kostet 26,00 € pro Nutzer und Monat bei jährlicher Abrechnung. Beide setzen eine berechtigende Microsoft-365-Lizenz voraus. Für Kunden in der EU gilt Copilot laut Microsoft als Dienst innerhalb der EU Data Boundary, mit einer Ausnahme: Anthropic-Modelle in Copilot sind derzeit davon ausgenommen. Passt zu Unternehmen, die ohnehin mit Microsoft 365 arbeiten.</p><h3>3. ChatGPT Business und Enterprise</h3><p>Die Arbeitsumgebung von OpenAI für Unternehmen, mit Anbindung an Google Workspace, Microsoft 365, Slack und GitHub. Ein Business-Standard-Seat kostet 20 $ pro Nutzer und Monat bei jährlicher Zahlung oder 25 $ bei monatlicher, für Teams mit 2 bis 200 Personen; Premium-Seats kosten mehr, Enterprise gibt es auf Anfrage. OpenAI führt regionale Datenspeicherung für ChatGPT Business schrittweise ein. Sie ist noch nicht für alle Kunden verfügbar. Die gewählte Region betrifft die primäre Speicherung, nicht die Verarbeitung. Sicherheits- und Missbrauchsdaten sowie vorübergehende Kopien von Prompts und Antworten bleiben in den USA. Für Enterprise und Edu gelten eigene Bedingungen. Passt zu Teams, denen die Modelle und Funktionen von OpenAI am wichtigsten sind.</p><h3>4. Dust</h3><p>Eine Plattform, auf der Teams KI-Agenten auf Basis ihres Unternehmenswissens bauen, mit Anbindung an Slack, Notion, Google Drive, Salesforce und weitere Tools. Pro kostet 24 € pro Seat und Monat bei jährlicher Zahlung oder 30 € monatlich; dazu gibt es eine kostenlose Stufe mit einmalig 500 Credits und einen Enterprise-Plan auf Anfrage. Dust bietet Datenresidenz in den USA und in der EU. Passt zu Teams, die Agenten bauen wollen, die mit ihren eigenen Dokumenten und Tools arbeiten.</p><h3>5. Mistral Vibe (früher Le Chat)</h3><p>Der Assistent von Mistral für Einzelne und Teams, mit Recherche, Dokumentarbeit, Programmierung und Anbindung an E-Mail, Kalender und Slack. Der Team-Plan kostet 24,99 $ pro Nutzer und Monat, mindestens 50 $ im Monat; Enterprise auf Anfrage. Laut Mistral werden Daten standardmäßig in der EU gehostet, in den USA nur, wenn Sie ausdrücklich den US-API-Endpunkt nutzen. Je nach Funktion können Daten vorübergehend an Orte außerhalb der EU übertragen werden, die Mistral in seiner <a href=\"https://trust.mistral.ai/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">Liste der Unterauftragsverarbeiter</a> nennt; Enterprise-Kunden können einige dieser Funktionen abschalten. Passt zu Unternehmen, die einen europäischen Modellanbieter wollen.</p><h3>6. Sokosumi</h3><p>Sokosumi ist keine Chat-Arbeitsumgebung und ersetzt Langdock nicht. Es ist ein Marktplatz, auf dem Marketingteams benannte <a href=\"/ai-coworkers\">KI-Mitarbeiter</a> briefen, die namentlich genannte Anbieter bauen und betreiben. Zurück kommt eine fertige Datei auf einem gemeinsamen Task-Board: ein <a href=\"/use-cases/competitor-monitoring\">Wettbewerbsreport</a>, ein <a href=\"/use-cases/seo-and-ai-visibility\">Audit zu SEO und KI-Sichtbarkeit</a>, ein Kampagnenplan. Abgerechnet wird pro Seat mit monatlichen Credits: Free mit 250 Credits, dann Starter 25 €, Standard 75 € und Pro 200 € pro Seat. Jede Aufgabe zeigt ihren Credit-Preis, bevor sie startet. Das Hosting hängt vom KI-Mitarbeiter ab; jedes Profil nennt Modelle und Hosting, soweit der Anbieter sie angibt. Prüfen Sie Sokosumi für wiederkehrende Marketingrecherche und Reports. Vergleichen Sie die zusätzlichen Seat- und Aufgabenkosten mit Ihrem Bedarf.</p><h2>Welche Alternative passt</h2><p>Wenn die Frage lautet „Welche Chat-Umgebung für das ganze Unternehmen?“, vergleichen Sie Langdock, nele.ai, Copilot, ChatGPT Enterprise, Dust und Mistral nach Hosting und danach, wie Sie zahlen wollen: pro Seat oder über einen gemeinsamen Credit-Pool. Wenn die Frage lautet „Wer übernimmt Recherche und Reporting im Marketing?“, ist das ein anderer Einkauf. Dazu passen <a href=\"/compare/sokosumi-vs-langdock\">der Vergleich Sokosumi und Langdock</a> und die <a href=\"/pricing\">Preise</a>.</p><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://langdock.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Langdock: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.langdock.com/imprint\" rel=\"noopener noreferrer\" target=\"_blank\">Langdock: Impressum (Langdock GmbH, Berlin)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.g2.com/products/langdock/reviews\" rel=\"noopener noreferrer\" target=\"_blank\">Langdock-Bewertungen auf G2</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://omr.com/de/reviews/product/langdock\" rel=\"noopener noreferrer\" target=\"_blank\">Langdock auf OMR Reviews</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://www.nele.ai/de/ki-preise\" rel=\"noopener noreferrer\" target=\"_blank\">nele.ai: Preise und Hosting</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.microsoft.com/de-de/microsoft-365-copilot/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft 365 Copilot: Preise Business (Deutschland)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><a href=\"https://www.microsoft.com/de-de/microsoft-365-copilot/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft 365 Copilot: Preise Enterprise (Deutschland)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft: Datenschutz und EU Data Boundary bei Copilot</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><a href=\"https://openai.com/business/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Business: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><a href=\"https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI: Speicherort der Inhalte bei ChatGPT Business</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><a href=\"https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI: Datenresidenz für ChatGPT Enterprise und Edu</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"12\"\n        ><a href=\"https://dust.tt/home/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Dust: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"13\"\n        ><a href=\"https://mistral.ai/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral: Preise (Vibe, früher Le Chat)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"14\"\n        ><a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral: Wo Daten gespeichert werden</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"15\"\n        ><a href=\"https://trust.mistral.ai/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral: Unterauftragsverarbeiter (Trust Center)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"16\"\n        ><a href=\"/pricing\">Sokosumi: Preise</a></li></ul><h2>Langdock-Alternativen: häufige Fragen</h2><h3>Was kostet Langdock?</h3><p>Stand September 2026 kostet Business 29 € pro Standard-Seat und Monat bei monatlicher Zahlung oder 23,20 € bei jährlicher, ein Business-Max-Seat 119 € oder 99 €, jeweils zzgl. MwSt. Enterprise für 1.000 und mehr Nutzer gibt es auf Anfrage. Chat und Agenten haben keine nutzungsabhängigen Kosten. Workflows enthalten 2.500 Durchläufe im Monat; die Modellnutzung in Workflows und über die API wird zu API-Preisen abgerechnet. Die Testphase dauert 7 Tage und braucht keine Kreditkarte.</p><h3>Wo hostet Langdock die Daten?</h3><p>Langdock gibt an, DSGVO-konform und in der EU gehostet zu sein. Dazu gibt es Managed-, Cloud- und On-Premises-Varianten.</p><h3>Welche Langdock-Alternative hostet in Deutschland oder der EU?</h3><p>nele.ai betreibt laut eigener Angabe alle Komponenten auf EU-Servern. Mistral hostet standardmäßig in der EU, mit vorübergehenden Übertragungen bei manchen Funktionen. Dust bietet EU-Datenresidenz. OpenAI bietet europäische Datenresidenz für neue Enterprise-Workspaces und führt regionale Speicherung für Business schrittweise ein, ohne die Verarbeitung und ohne die in den USA gespeicherten Kopien für die Missbrauchsüberwachung. Microsoft führt Copilot für EU-Kunden als Dienst der EU Data Boundary, derzeit ohne die Anthropic-Modelle.</p><h3>Ist Sokosumi eine Langdock-Alternative?</h3><p>Nur für einen Teil der Arbeit. Sokosumi gibt nicht allen Mitarbeitenden ein Chatfenster, sondern dem Marketingteam KI-Mitarbeiter, die fertige Reports, Pläne und Dashboards liefern. Prüfen Sie Sokosumi für wiederkehrende Marketingrecherche und Reports. Vergleichen Sie die zusätzlichen Seat- und Aufgabenkosten mit Ihrem Bedarf.</p><h3>Welche Langdock-Erfahrungen sind öffentlich belegt?</h3><p>Bisher wenige. Im September 2026 zeigte G2 8 Bewertungen mit durchschnittlich 5 von 5 Sternen, OMR Reviews noch keine. Das sind Zählungen, kein Produkttest, und zu wenige für ein Urteil über typische Erfahrungen.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:05.380Z",
+  "createdAt": "2026-09-27T02:53:28.773Z",
+  "_status": "published",
+  "sections": []
+}

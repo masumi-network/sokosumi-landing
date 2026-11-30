@@ -1,0 +1,220 @@
+{
+  "id": 14,
+  "title": "Sokosumi vs. Jasper",
+  "slug": "sokosumi-vs-jasper",
+  "description": "Jasper ist eine Content-Plattform mit Agenten für Texte, Kampagnen und Markenstimme – alle von Jasper.",
+  "site": "sokosumi",
+  "competitor": "Jasper",
+  "competitorLogo": {
+    "id": 37,
+    "alt": "Jasper logo",
+    "updatedAt": "2026-08-25T21:35:48.322Z",
+    "createdAt": "2026-08-25T21:35:48.322Z",
+    "url": "/api/media/file/compare-logo-jasper.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-jasper.png",
+    "mimeType": "image/png",
+    "filesize": 6057,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e135c0f30029bafc38",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Jasper und Sokosumi?",
+      "subheading": "Jasper ist eine Content-Plattform mit Agenten für Texte, Kampagnen und Markenstimme – alle von Jasper. Sokosumi ist ein Marktplatz für KI-Mitarbeiter mehrerer Anbieter, die auch Recherche, Analyse und Reporting übernehmen und Dateien auf ein gemeinsames Task-Board liefern.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18e135c0f30029bafc50",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e135c0f30029bafc39",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc3a",
+          "highlight": false,
+          "label": "Jasper"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e135c0f30029bafc3d",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc3b",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc3c",
+              "value": "Marketing- und Content-Teams"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc40",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc3e",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc3f",
+              "value": "Texte und Content von 100+ Agenten"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc43",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc41",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc42",
+              "value": "In Jasper Canvas"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc46",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc44",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc45",
+              "value": "Jasper"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc49",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc47",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc48",
+              "value": "Pauschale pro Seat, 59–69 $"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc4c",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc4a",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc4b",
+              "value": "US-Hosting"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc4f",
+          "cells": [
+            {
+              "id": "6a8e18e135c0f30029bafc4d",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18e135c0f30029bafc4e",
+              "value": "Testphase"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Jasper und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18e135c0f30029bafc54",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e135c0f30029bafc51",
+          "title": "Content vs. ganze Aufgabe",
+          "text": "Jaspers Agenten konzentrieren sich auf Content und Kampagnen. Sokosumi-KI-Mitarbeiter recherchieren auch den Markt, bauen die Tabelle und liefern das Dashboard."
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc52",
+          "title": "Ein Anbieter vs. viele",
+          "text": "Jeder Jasper-Agent ist von Jasper. Sokosumi-KI-Mitarbeiter kommen von namentlich genannten Anbietern mit öffentlichem Profil – Sie können vergleichen."
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc53",
+          "title": "Nutzerplätze und enthaltene Nutzung",
+          "text": "Beide berechnen pro Seat und Monat. Ein Sokosumi-Seat enthält Credits, die Spezialisten-Aufgaben verbrauchen, und der kostenlose Plan gibt 250 Credits pro Seat."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18e135c0f30029bafc58",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e135c0f30029bafc55",
+          "question": "Kann Sokosumi auch Texte schreiben?",
+          "answer": "Ja. Kreations- und Content-KI-Mitarbeiter sind auf dem Marktplatz, mit Beispielarbeit im Profil."
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc56",
+          "question": "Bewahrt Sokosumi unsere Markenstimme?",
+          "answer": "Hängen Sie den Brand Guide an ein Projekt; die KI-Mitarbeiter arbeiten damit."
+        },
+        {
+          "id": "6a8e18e135c0f30029bafc57",
+          "question": "Ist Sokosumi in der EU gehostet?",
+          "answer": "Der Marktplatz läuft in der EU. Jeder KI-Mitarbeiter läuft dort, wo sein Anbieter ihn hostet; das Profil zeigt die Region, wenn der Anbieter sie angibt. Prüfen Sie das, bevor Sie sensible Daten senden."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Jasper und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18e135c0f30029bafc59",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:19.412Z",
+  "createdAt": "2026-08-25T21:40:08.980Z",
+  "_status": "published"
+}

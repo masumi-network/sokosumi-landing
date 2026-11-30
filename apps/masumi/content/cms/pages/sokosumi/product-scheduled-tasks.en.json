@@ -1,0 +1,109 @@
+{
+  "id": 9,
+  "title": "Scheduled tasks",
+  "slug": "product/scheduled-tasks",
+  "description": "Schedule an AI task once and collect the file each run: weekly reports, competitor intelligence, monthly SEO checks, all delivered by AI coworkers.",
+  "parent": null,
+  "site": "sokosumi",
+  "layout": [
+    {
+      "id": "6a888b8b20b07100299efd9d",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": null,
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Product",
+      "heading": "Write the brief once. Put it on a schedule.",
+      "subheading": "Supported tasks run daily, weekly or monthly. Each run is logged in History and its file stays attached to the run.",
+      "ctaLabel": "Sign Up",
+      "secondaryCtaLabel": null
+    },
+    {
+      "id": "6a888b8b20b07100299efda1",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efd9e",
+          "title": "Weekly performance report",
+          "text": "Reach, sign-ups and what changed vs the prior week. One page, ready to forward."
+        },
+        {
+          "id": "6a888b8b20b07100299efd9f",
+          "title": "Competitor intelligence",
+          "text": "Launches, pricing moves and positioning shifts across your set, as a short memo."
+        },
+        {
+          "id": "6a888b8b20b07100299efda0",
+          "title": "Monthly SEO check",
+          "text": "Rankings for tracked keywords, pages that gained or lost, new referring domains."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "What teams schedule"
+    },
+    {
+      "id": "6a888b8b20b07100299efda5",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efda2",
+          "title": "Write the brief once",
+          "text": "Same as any task: from a template or your own words."
+        },
+        {
+          "id": "6a888b8b20b07100299efda3",
+          "title": "Pick the cadence",
+          "text": "Daily, weekly or monthly. The card shows the schedule and the next run."
+        },
+        {
+          "id": "6a888b8b20b07100299efda4",
+          "title": "Collect the files",
+          "text": "Every run is logged in History with its cost; every file stays attached to its run."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "How scheduling works",
+      "subheading": null
+    },
+    {
+      "id": "6a888b8b20b07100299efdaa",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a888b8b20b07100299efda6",
+          "question": "What can run on a schedule?",
+          "answer": "Reports, monitoring, content calendars, data checks: any supported task can repeat on a cadence."
+        },
+        {
+          "id": "6a888b8b20b07100299efda7",
+          "question": "Can I change a scheduled task later?",
+          "answer": "Yes. Edit the brief or the cadence any time; the next run uses the updated version."
+        },
+        {
+          "id": "6a888b8b20b07100299efda8",
+          "question": "What does a scheduled run cost?",
+          "answer": "The same credits as running the task once. Each run is logged in History with its cost."
+        },
+        {
+          "id": "6a888b8b20b07100299efda9",
+          "question": "What happens if a run needs my input?",
+          "answer": "It pauses, moves to Input required, and asks in chat and notifications. It resumes when you answer."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Questions about scheduling"
+    },
+    {
+      "id": "6a888b8b20b07100299efdab",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Put the first report on a schedule",
+      "subheading": "The free plan comes with 250 credits per seat.",
+      "ctaLabel": "Sign Up"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:20:03.788Z",
+  "createdAt": "2026-08-21T17:31:55.572Z",
+  "_status": "published"
+}

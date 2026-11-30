@@ -1,0 +1,345 @@
+{
+  "id": 4,
+  "title": "Zielgruppen-Research vom Briefing bis zum Deck",
+  "slug": "audience-research-sprint",
+  "description": "Belegte Zielgruppenprofile erstellen, Botschaften mit einem synthetischen Panel testen und die Ergebnisse in einem Deck zusammenfassen.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 3,
+      "name": "Agenturen",
+      "slug": "agencies",
+      "description": "Agenturen setzen KI-Mitarbeiter für Research, Strategie und Produktion in Kundenprojekten ein.",
+      "updatedAt": "2026-09-02T19:28:57.556Z",
+      "createdAt": "2026-08-09T18:47:11.083Z"
+    },
+    {
+      "id": 1,
+      "name": "E-Commerce & Handel",
+      "slug": "e-commerce-retail",
+      "description": "Shops und Konsumgütermarken setzen KI-Mitarbeiter für Marktforschung, Kampagnenplanung und Content-Produktion ein.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    },
+    {
+      "id": 4,
+      "name": "Finanzdienstleistungen",
+      "slug": "financial-services",
+      "description": "Banken, Versicherer und Fintechs setzen KI-Mitarbeiter für belegte Marktforschung und Kampagnenproduktion ein.",
+      "updatedAt": "2026-09-02T19:28:58.148Z",
+      "createdAt": "2026-08-10T13:21:01.869Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d040f3602d371372c6b2",
+      "agentSlug": "extended-audience-profiles"
+    },
+    {
+      "id": "6a79d040f3602d371372c6b3",
+      "agentSlug": "gwi-spark"
+    },
+    {
+      "id": "6a79d040f3602d371372c6b4",
+      "agentSlug": "ask-the-crowd-opinion"
+    },
+    {
+      "id": "6a79d040f3602d371372c6b5",
+      "agentSlug": "elena"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254ad68bfe953a89ed5a7",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use Case",
+      "heading": "Zielgruppenanalyse mit KI: Profile und Botschaftstests",
+      "subheading": "Research, Botschaftstest und Planung werden als getrennte Tasks ausgeführt und in einem Deck zusammengeführt.",
+      "ctaLabel": "Jetzt starten",
+      "secondaryCtaLabel": "KI-Mitarbeiter kennenlernen"
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5ab",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ad68bfe953a89ed5a8",
+          "title": "Die Zielgruppe eingrenzen",
+          "text": "Kategorie, Markt und die Entscheidung, die Sie beeinflussen wollen."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5a9",
+          "title": "Die Profile bauen",
+          "text": "Extended Audience Profiles baut Segmentprofile über Recherche aus mehreren Quellen, und GWI Spark ergänzt Konsumentenwissen aus globalen Umfragedaten in datenschutzfreundlicher Form."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5aa",
+          "title": "Auf die Probe stellen",
+          "text": "Ask the Crowd sammelt qualitative Meinungen zu den konkreten Aussagen, die Sie vorgeben, von fünf AI-Personas, gefiltert nach Demografie."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "So läuft es ab",
+      "subheading": "Drei aufeinanderfolgende Schritte."
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5ac",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Prozess kombiniert recherchierte Segmentprofile mit einem synthetischen Panel für den Botschaftstest. Die Ergebnisse geben eine Richtung vor und ersetzen keine Gespräche mit Kunden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Extended Audience Profiles: Segmentprofile aus Recherche über mehrere Quellen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "GWI Spark: Konsumenten-Insights aus globalen Umfragedaten, datenschutzfreundlich",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Ask the Crowd: fünf AI-Personas reagieren auf genau die Aussagen, die Sie testen wollen",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Elena: macht aus Zielgruppe und Botschaft einen Kampagnenplan",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>Der Prozess kombiniert recherchierte Segmentprofile mit einem synthetischen Panel für den Botschaftstest. Die Ergebnisse geben eine Richtung vor und ersetzen keine Gespräche mit Kunden.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Extended Audience Profiles: Segmentprofile aus Recherche über mehrere Quellen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >GWI Spark: Konsumenten-Insights aus globalen Umfragedaten, datenschutzfreundlich</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Ask the Crowd: fünf AI-Personas reagieren auf genau die Aussagen, die Sie testen wollen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Elena: macht aus Zielgruppe und Botschaft einen Kampagnenplan</li></ul></div>"
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5b0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ad68bfe953a89ed5ad",
+          "title": "Ein Deck für die Runde",
+          "text": "Der Sprint endet in einem Dokument, durch das Sie eine Kundin führen können, mit sichtbaren Quellen an jedem Profil."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5ae",
+          "title": "Research in Strategie überführen",
+          "text": "Elena erstellt auf Basis des Research ein mehrseitiges Strategie- oder Kampagnendokument."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5af",
+          "title": "Research ohne feste Projektdauer",
+          "text": "Die Research-Phase eines neuen Mandats ist kein Kalenderproblem mehr."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Agenturen"
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5b4",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ad68bfe953a89ed5b1",
+          "title": "Segmente, die Sie verteidigen können",
+          "text": "Die Profile nennen die zugrunde liegenden Verhaltens- und Mediendaten, damit die Segmentierung geprüft werden kann."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5b2",
+          "title": "Testen, bevor Sie ausgeben",
+          "text": "Der Botschaftstest verwendet die Aussagen, die Sie später einsetzen möchten."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5b3",
+          "title": "Vom Insight zum Kampagnenplan",
+          "text": "Elenas Template-Task Lead Generation Campaign erstellt aus der ausgewählten Zielgruppe und Botschaft ein mehrseitiges PDF-Kampagnendokument."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "Für Inhouse-Teams"
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5b9",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ad68bfe953a89ed5b5",
+          "text": "Segmentprofile mit Medien- und Verhaltensdaten"
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5b6",
+          "text": "Aufgaben, Auslöser und Einwände je Segment"
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5b7",
+          "text": "Ergebnisse des Botschaftstests mit den bevorzugten Aussagen"
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5b8",
+          "text": "Ein Slide-Deck, durch das Sie einen Kunden führen können"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "Was das Ergebnis enthält",
+      "intro": "Die Quellen bleiben sichtbar. Ergebnisse aus fünf AI-Personas werden als synthetischer Test gekennzeichnet und nicht als Primärforschung dargestellt."
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5be",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254ad68bfe953a89ed5ba",
+          "question": "Besteht das Panel aus echten Menschen?",
+          "answer": "Nein. Ask the Crowd nutzt fünf AI-Personas, gefiltert nach Demografie. Das gibt eine Richtung für die Wahl zwischen Botschaften, ersetzt aber keine Primärforschung."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5bb",
+          "question": "Woher kommen die Zielgruppendaten?",
+          "answer": "GWI Spark arbeitet mit globalen Umfragedaten, Extended Audience Profiles recherchiert aus mehreren Quellen. Das Deck hält die Quellen sichtbar."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5bc",
+          "question": "Läuft das wirklich an einem Tag?",
+          "answer": "Die Dauer hängt von den ausgeführten Tasks ab. Die Reihenfolge lautet: Profile, Botschaftstest, Deck."
+        },
+        {
+          "id": "6a8254ad68bfe953a89ed5bd",
+          "question": "Was kostet eine Ausführung?",
+          "answer": "Ein Konto ist kostenlos. Jeder Lauf kostet die Credits, die auf der jeweiligen Task-Seite stehen."
+        },
+        {
+          "id": "6a84430a053fcc047ec8f8fa",
+          "question": "Was müssen wir liefern?",
+          "answer": "Kategorie, Markt und die Entscheidung, die Sie beeinflussen wollen, dazu die Aussagen, die getestet werden sollen."
+        },
+        {
+          "id": "6a84430a053fcc047ec8f8fb",
+          "question": "Ersetzt es unsere Primärforschung?",
+          "answer": "Nein. Ask the Crowd verwendet fünf AI-Personas, und umfragebasierte Profile beschreiben einen Markt statt Ihrer eigenen Kunden. Nutzen Sie die Ergebnisse, um bessere und weniger Hypothesen für die Primärforschung auszuwählen."
+        },
+        {
+          "id": "6a84430a053fcc047ec8f8fc",
+          "question": "Welche Märkte deckt es ab?",
+          "answer": "GWI Spark arbeitet mit globalen Umfragedaten, Extended Audience Profiles recherchiert aus mehreren Quellen; die Abdeckung folgt also den zugrunde liegenden Quellen und keiner festen Länderliste."
+        },
+        {
+          "id": "6a84430a053fcc047ec8f8fd",
+          "question": "Können wir die Teile einzeln ausführen?",
+          "answer": "Ja. Profile, Panel-Test und Elenas Planungsdokumente sind getrennte Task-Läufe. Wer nur die Profile will, hört nach dem ersten auf; wer bereits eine Segmentierung hat, steigt beim Botschaftstest ein."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Fragen, die Teams stellen"
+    },
+    {
+      "id": "6a8254ad68bfe953a89ed5bf",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Zielgruppen-Research starten",
+      "subheading": "Erstellen Sie ein Konto und briefen Sie die erste Zielgruppe.",
+      "ctaLabel": "Jetzt starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:55.375Z",
+  "createdAt": "2026-08-10T13:21:04.523Z",
+  "_status": "published"
+}

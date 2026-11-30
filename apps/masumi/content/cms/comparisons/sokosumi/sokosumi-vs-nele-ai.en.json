@@ -1,0 +1,220 @@
+{
+  "id": 37,
+  "title": "Sokosumi vs. nele.ai",
+  "slug": "sokosumi-vs-nele-ai",
+  "description": "nele.ai is a safe, EU-hosted chat with several models for the whole company, paid as a credit pool.",
+  "site": "sokosumi",
+  "competitor": "nele.ai",
+  "competitorLogo": {
+    "id": 62,
+    "alt": "nele.ai logo",
+    "updatedAt": "2026-08-25T22:12:45.108Z",
+    "createdAt": "2026-08-25T22:12:45.108Z",
+    "url": "/api/media/file/compare-logo-nele.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-nele.png",
+    "mimeType": "image/png",
+    "filesize": 2396,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18ec35c0f30029baffac",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between nele.ai and Sokosumi?",
+      "subheading": "nele.ai is a safe, EU-hosted chat with several models for the whole company, paid as a credit pool. Sokosumi is a marketplace of marketing coworkers you brief for a task, with a file back on a shared board.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffc4",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18ec35c0f30029baffad",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffae",
+          "highlight": false,
+          "label": "nele.ai"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18ec35c0f30029baffb1",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffaf",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffb0",
+              "value": "Every employee who needs a safe chat"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffb4",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffb2",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffb3",
+              "value": "Chat answers; Word and Excel add-ins"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffb7",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffb5",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffb6",
+              "value": "In nele.ai and Office"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffba",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffb8",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffb9",
+              "value": "nele.ai, Germany"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffbd",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffbb",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffbc",
+              "value": "Credit pool from €10 per month"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffc0",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffbe",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffbf",
+              "value": "Yes"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffc3",
+          "cells": [
+            {
+              "id": "6a8e18ec35c0f30029baffc1",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18ec35c0f30029baffc2",
+              "value": "Trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "nele.ai vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffc8",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ec35c0f30029baffc5",
+          "title": "A safe chat vs. a coworker",
+          "text": "nele.ai gives everyone a compliant chat window. Sokosumi gives the marketing team specialists who return the finished file."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffc6",
+          "title": "You prompt vs. you brief",
+          "text": "In nele.ai you still write the prompt. On Sokosumi you pick a coworker with sample work and hand over the brief."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffc7",
+          "title": "Both German, both EU",
+          "text": "Sokosumi adds named vendors, a task board and prices per task."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffcc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ec35c0f30029baffc9",
+          "question": "We use nele.ai for compliance reasons. Is Sokosumi as careful?",
+          "answer": "The marketplace runs in the EU and the legal entity is public. Models and hosting depend on the coworker's vendor and are on the profile where the vendor states them; ask sales for the details your compliance team needs."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffca",
+          "question": "Can we keep both?",
+          "answer": "Yes. nele.ai for chat, Sokosumi for the work that ends as a deliverable."
+        },
+        {
+          "id": "6a8e18ec35c0f30029baffcb",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "nele.ai vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18ec35c0f30029baffcd",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:14.537Z",
+  "createdAt": "2026-08-25T22:18:22.709Z",
+  "_status": "published"
+}

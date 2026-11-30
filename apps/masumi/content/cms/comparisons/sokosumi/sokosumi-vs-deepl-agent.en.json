@@ -1,0 +1,220 @@
+{
+  "id": 21,
+  "title": "Sokosumi vs. DeepL Agent",
+  "slug": "sokosumi-vs-deepl-agent",
+  "description": "DeepL Agent is one general assistant from a company you trust for translation, still in beta.",
+  "site": "sokosumi",
+  "competitor": "DeepL Agent",
+  "competitorLogo": {
+    "id": 47,
+    "alt": "DeepL Agent logo",
+    "updatedAt": "2026-08-25T22:12:40.030Z",
+    "createdAt": "2026-08-25T22:12:40.030Z",
+    "url": "/api/media/file/compare-logo-deepl.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-deepl.png",
+    "mimeType": "image/png",
+    "filesize": 1458,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6ab8903a6170bb00293357e5",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between DeepL Agent and Sokosumi?",
+      "subheading": "DeepL Agent is one general assistant from a company you trust for translation, still in beta. Sokosumi is a marketplace of marketing coworkers from several vendors, live today, with a shared board and a file at the end of each task.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6ab8903a6170bb00293357fd",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6ab8903a6170bb00293357e6",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6ab8903a6170bb00293357e7",
+          "highlight": false,
+          "label": "DeepL Agent"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6ab8903a6170bb00293357ea",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357e8",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6ab8903a6170bb00293357e9",
+              "value": "Business users; marketers named as a target"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6ab8903a6170bb00293357ed",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357eb",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6ab8903a6170bb00293357ec",
+              "value": "Agent output in DeepL; beta"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6ab8903a6170bb00293357f0",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357ee",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6ab8903a6170bb00293357ef",
+              "value": "In DeepL"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6ab8903a6170bb00293357f3",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357f1",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6ab8903a6170bb00293357f2",
+              "value": "DeepL, Cologne"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6ab8903a6170bb00293357f6",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357f4",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6ab8903a6170bb00293357f5",
+              "value": "Not published"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6ab8903a6170bb00293357f9",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357f7",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6ab8903a6170bb00293357f8",
+              "value": "DeepL is EU-based; agent hosting not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6ab8903a6170bb00293357fc",
+          "cells": [
+            {
+              "id": "6ab8903a6170bb00293357fa",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6ab8903a6170bb00293357fb",
+              "value": "Beta access"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "DeepL Agent vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6ab8903a6170bb0029335801",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab8903a6170bb00293357fe",
+          "title": "Live vs. beta",
+          "text": "Sokosumi is live and publishes its prices. DeepL Agent was announced in beta and has not published pricing."
+        },
+        {
+          "id": "6ab8903a6170bb00293357ff",
+          "title": "One agent vs. specialists",
+          "text": "DeepL offers one agent. Sokosumi offers coworkers with a role and sample work you can read before you spend a credit."
+        },
+        {
+          "id": "6ab8903a6170bb0029335800",
+          "title": "Two German companies",
+          "text": "Both are German and EU-minded. Sokosumi adds named vendors, a task board and prices you can see."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6ab8903a6170bb0029335805",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab8903a6170bb0029335802",
+          "question": "Can Sokosumi translate?",
+          "answer": "Coworkers work in English and German. For pure translation, DeepL is the better tool."
+        },
+        {
+          "id": "6ab8903a6170bb0029335803",
+          "question": "Where is Sokosumi hosted?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        },
+        {
+          "id": "6ab8903a6170bb0029335804",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25. Credits only go on tasks that run."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "DeepL Agent vs. Sokosumi: questions"
+    },
+    {
+      "id": "6ab8903a6170bb0029335806",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:40:42.768Z",
+  "createdAt": "2026-08-25T22:18:17.167Z",
+  "_status": "published"
+}

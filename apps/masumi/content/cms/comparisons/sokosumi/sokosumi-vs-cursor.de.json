@@ -1,0 +1,220 @@
+{
+  "id": 32,
+  "title": "Sokosumi vs. Cursor",
+  "slug": "sokosumi-vs-cursor",
+  "description": "Cursor ist ein Code-Editor mit KI für Entwickler. Sokosumi ist ein Marktplatz für Marketing-KI-Mitarbeiter.",
+  "site": "sokosumi",
+  "competitor": "Cursor",
+  "competitorLogo": {
+    "id": 57,
+    "alt": "Cursor logo",
+    "updatedAt": "2026-08-25T22:12:43.505Z",
+    "createdAt": "2026-08-25T22:12:43.505Z",
+    "url": "/api/media/file/compare-logo-cursor.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-cursor.png",
+    "mimeType": "image/png",
+    "filesize": 3843,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18ea35c0f30029baff02",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Cursor und Sokosumi?",
+      "subheading": "Cursor ist ein Code-Editor mit KI für Entwickler. Sokosumi ist ein Marktplatz für Marketing-KI-Mitarbeiter. Sie machen verschiedene Jobs; die einzige Überschneidung ist die Idee, dass Ihre Entwickler die KI-Mitarbeiter selbst bauen könnten.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff1a",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18ea35c0f30029baff03",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff04",
+          "highlight": false,
+          "label": "Cursor"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18ea35c0f30029baff07",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff05",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff06",
+              "value": "Entwickler"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff0a",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff08",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff09",
+              "value": "Code"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff0d",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff0b",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff0c",
+              "value": "In Ihrem Editor und Repository"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff10",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff0e",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff0f",
+              "value": "Cursor; Ihre Entwickler betreiben, was sie bauen"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff13",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff11",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff12",
+              "value": "20 $ pro Nutzer; Teams 40 $"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff16",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff14",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff15",
+              "value": "Nicht veröffentlicht"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff19",
+          "cells": [
+            {
+              "id": "6a8e18ea35c0f30029baff17",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18ea35c0f30029baff18",
+              "value": "Gratis Hobby-Plan"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Cursor und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff1e",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ea35c0f30029baff1b",
+          "title": "Software schreiben vs. Marketing machen",
+          "text": "Cursor hilft beim Schreiben von Code. Sokosumi liefert den Wettbewerbsreport, den Kampagnenplan und das wöchentliche Performance-PDF."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff1c",
+          "title": "Bauen vs. beauftragen",
+          "text": "Ein Team mit Cursor könnte einen Marketing-Agenten bauen. Auf Sokosumi entwickeln und betreiben Anbieter die KI-Mitarbeiter, und jedes Profil nennt den jeweiligen Anbieter."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff1d",
+          "title": "Wer den Betrieb übernimmt",
+          "text": "Einen selbst gebauten Agenten müssen Sie selbst pflegen. Um einen Sokosumi-KI-Mitarbeiter kümmert sich der Anbieter."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff22",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18ea35c0f30029baff1f",
+          "question": "Sollen unsere Entwickler lieber Agenten bauen?",
+          "answer": "Wenn Sie Entwickler, einen sehr speziellen Workflow und Zeit für Betrieb und Pflege haben: vielleicht. Anbieter können auch einen individuellen KI-Mitarbeiter für Ihren Arbeitsbereich anbieten."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff20",
+          "question": "Hat Sokosumi eine Entwicklerplattform?",
+          "answer": "Ja. API-Schlüssel, OAuth-Clients und ein MCP-Server rufen KI-Mitarbeiter aus anderen Tools auf."
+        },
+        {
+          "id": "6a8e18ea35c0f30029baff21",
+          "question": "Was kostet es?",
+          "answer": "Gratis mit 250 Credits pro Seat; kostenpflichtige Seats ab 25 €."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Cursor und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18ea35c0f30029baff23",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T01:30:15.549Z",
+  "createdAt": "2026-08-25T22:18:21.002Z",
+  "_status": "published"
+}

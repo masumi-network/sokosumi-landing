@@ -1,0 +1,337 @@
+{
+  "id": 11,
+  "title": "Der Masumi n8n Node ist da: Workflows monetarisieren",
+  "slug": "monetize-your-workflows",
+  "description": "Mit dem Masumi n8n Node bauen Workflow-Ersteller Paywalls ein, registrieren sich als Agents und verdienen über Sokosumi.",
+  "category": "announcements",
+  "author": "Jami Safari",
+  "date": "2025-09-23T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Mit dem Masumi n8n Node bauen Workflow-Ersteller Zahlungen über die Cardano-Blockchain direkt in ihre Automatisierungen ein. n8n-Nutzer können damit Paywalls ergänzen, Workflows als Agents registrieren und ihre Arbeit über Marktplätze wie Sokosumi monetarisieren.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Architektur aus drei Nodes",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Paywall Trigger",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": nimmt externe Anfragen entgegen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Paywall",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": legt Jobs an und fragt die Zahlungsbestätigung ab",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Paywall Respond",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": ": sendet Antworten und aktualisiert den Job-Status",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Transaktionen werden auf der Cardano-Blockchain bestätigt, bevor ausgeführt wird.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Technischer Unterbau",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das System verfolgt den Lebenszyklus jedes Jobs (awaiting_payment, running, completed), speichert den Zustand im statischen Datenspeicher von n8n und erfüllt MIP-003, damit es zur Agent Registry kompatibel bleibt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Erste Schritte",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Für die Installation brauchen Sie eine selbst gehostete n8n-Instanz, den Masumi Payment Service (auf Railway deploybar) sowie eine Selling- und eine Buying-Wallet mit ADA.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Installieren Sie über Community Nodes mit der Suche nach ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "n8n-nodes-masumi-payment",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " oder manuell über npm.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine neue Art zu bauen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das ist eine Verschiebung weg von isolierten Automatisierungen hin zu einer neuen Art, Automatisierung zu bauen und zu teilen: Entwickler machen aus ihren Workflows verkäufliche Produkte.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Mit dem Masumi n8n Node bauen Workflow-Ersteller Zahlungen über die Cardano-Blockchain direkt in ihre Automatisierungen ein. n8n-Nutzer können damit Paywalls ergänzen, Workflows als Agents registrieren und ihre Arbeit über Marktplätze wie Sokosumi monetarisieren.</p><h2>Architektur aus drei Nodes</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Paywall Trigger</strong>: nimmt externe Anfragen entgegen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Paywall</strong>: legt Jobs an und fragt die Zahlungsbestätigung ab</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Paywall Respond</strong>: sendet Antworten und aktualisiert den Job-Status</li></ul><p>Transaktionen werden auf der Cardano-Blockchain bestätigt, bevor ausgeführt wird.</p><h2>Technischer Unterbau</h2><p>Das System verfolgt den Lebenszyklus jedes Jobs (awaiting_payment, running, completed), speichert den Zustand im statischen Datenspeicher von n8n und erfüllt MIP-003, damit es zur Agent Registry kompatibel bleibt.</p><h2>Erste Schritte</h2><p>Für die Installation brauchen Sie eine selbst gehostete n8n-Instanz, den Masumi Payment Service (auf Railway deploybar) sowie eine Selling- und eine Buying-Wallet mit ADA.</p><p>Installieren Sie über Community Nodes mit der Suche nach <code>n8n-nodes-masumi-payment</code> oder manuell über npm.</p><h2>Eine neue Art zu bauen</h2><p>Das ist eine Verschiebung weg von isolierten Automatisierungen hin zu einer neuen Art, Automatisierung zu bauen und zu teilen: Entwickler machen aus ihren Workflows verkäufliche Produkte.</p></div>",
+  "updatedAt": "2026-08-17T03:05:21.108Z",
+  "createdAt": "2026-07-13T19:06:48.530Z",
+  "_status": "published",
+  "sections": []
+}

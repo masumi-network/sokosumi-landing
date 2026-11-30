@@ -1,0 +1,1399 @@
+{
+  "id": 20,
+  "title": "KI in der Medienarbeit: was Redaktionsrichtlinien verbieten",
+  "slug": "ai-media-relations",
+  "description": "Redaktionen haben KI-Richtlinien veröffentlicht, die bestimmen, was man ihnen überhaupt schicken kann. Was AP, BBC und Guardian erlauben, was die PRSA an Offenlegung verlangt und wie Journalisten zu KI-Pitches stehen.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 203,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die meisten Ratgeber zu KI in der PR denken von der Senderseite. Verbindlich ist die Empfängerseite: Redaktionen haben redaktionelle KI-Richtlinien veröffentlicht, und diese entscheiden, ob Material überhaupt verwendbar ist. Ein Pitch, der daran scheitert, ist nicht schwach, sondern unbrauchbar.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die folgenden Regeln stammen aus veröffentlichten Richtlinien. Sie sind kürzer und konkreter, als die Debatte vermuten lässt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was gesichert ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Aus veröffentlichten Redaktionsrichtlinien, der Ethik-Leitlinie der PR-Branche und einer datierten Befragung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AP behandelt KI-Ausgaben als ungeprüftes Quellenmaterial.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Mitarbeitende dürfen vorsichtig experimentieren, erstellen damit aber keine publizierbaren Inhalte.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AP prüft auch eingehendes Material.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Redaktionen sollen sicherstellen, dass Zulieferungen frei von KI-generierten Inhalten sind, und bei jedem Zweifel an der Echtheit auf die Nutzung verzichten. Dieser Zweifelsmaßstab gilt für Ihre Assets.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Bildbearbeitung ist eine harte Grenze.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AP erlaubt es nicht, per generativer KI Elemente hinzuzufügen oder zu entfernen. Die BBC lässt bei Nachrichtenbildern nur einen behutsamen Beschnitt sowie kleine Helligkeits- und Kontrastanpassungen zu.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die BBC verlangt eine namentlich verantwortliche Redaktionsleitung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Jede redaktionelle Nutzung braucht eine verantwortliche Person, muss vorab vorgelegt werden und für das Publikum transparent sein. Synthetische Stimmen, die keine reale Person abbilden, sind klar offenzulegen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Das gilt auch für Zulieferer.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Produktionsfirmen müssen sich an die Richtlinie halten; geplante KI-Nutzung mit wesentlicher Wirkung gehört in den Beauftragungsprozess.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Der Guardian verlangt ausdrückliche Freigabe",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " durch eine leitende Redaktion, mit belegtem Nutzen und menschlicher Aufsicht. Das bezieht er ausdrücklich auch auf Marketing- und Kreativarbeit.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die Paris Charter setzt den Provenienz-Standard.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Inhalte, die ihre Authentizitätsanforderungen nicht erfüllen, gelten als potenziell irreführend und sind gründlich zu verifizieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Die PRSA erlaubt KI-entworfene Pressemitteilungen unter Bedingungen:",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " korrekt, von Menschen geprüft, im Einklang mit dem Ethikkodex. Transparenz ist zwingend, wenn eine Mitteilung KI-generierte Zitate oder Botschaften enthält oder ein Kunde oder eine Redaktion vollständig menschliche Autorschaft erwartet.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 9,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Pauschale Hinweise genügen nicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Ein allgemeiner Website-Hinweis ist laut PRSA für einzelne Inhalte nicht ausreichend.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 10,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Journalisten lehnen KI-Pitches mehrheitlich ab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Cisions State of the Media Report 2026 (1.899 Journalistinnen und Journalisten in 19 Märkten, erhoben Januar bis Februar 2026) nennt 53 % Ablehnung, begründet mit Genauigkeit und Personalisierung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 11,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vertrauliches gehört nicht in öffentliche Tools.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AP rät davon ab, vertrauliche Informationen in KI-Tools einzugeben; Nature untersagt das Teilen von Manuskripten und sensiblen Daten mit ungesicherten oder öffentlichen KI-Systemen. Für Gesperrtes gilt dasselbe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "So läuft die Arbeit",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine tragfähige Arbeitsteilung: KI für die Vorbereitung, Menschen für alles, was eine Redaktion erreicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "KI für die Schreibtischarbeit nutzen: Berichterstattung clustern, Fachdokumente für sich selbst zusammenfassen, interne Briefings entwerfen, Mitteilungen gegen das Message House prüfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Den Pitch selbst schreiben. Bei mehrheitlicher Ablehnung ist ein KI-geschriebener Pitch zuerst ein Zustellrisiko, dann eine Ethikfrage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Gesperrtes oder Vertrauliches nie in ein öffentliches Tool geben. Für sensible Kundenarbeit geschlossene Systeme verwenden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zu jedem Asset die Provenienz mitliefern: wer, wann, was verändert. Redaktionen wenden einen Zweifelsmaßstab an.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Keine Bilder für die redaktionelle Verbreitung generieren oder retuschieren. AP und BBC untersagen die Manipulation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Pro Inhalt offenlegen, nicht pro Unternehmen. KI-generierte Zitate immer kennzeichnen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vor dem Versand namentliche Freigabe durch einen Menschen einholen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie sich das messen lässt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zuerst messen, was ein Richtlinienverstoß beschädigen würde.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rücklaufquote auf Pitches, getrennt nach mit und ohne KI-Unterstützung, damit Sie eigene Belege statt Anbieterzahlen haben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ablehnungs- und Rückfragequote zu Assets als direkter Indikator für den Zweifelsmaßstab.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Offenlegungsquote: Anteil veröffentlichter Inhalte mit Einzelhinweis, wo KI wesentlich beigetragen hat.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zahl der Korrekturen und Richtigstellungen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eingesparte Vorbereitungszeit, getrennt von allem extern Versandten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo Teams hier falsch abbiegen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "KI-generierte oder -retuschierte Bilder für die redaktionelle Nutzung versenden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sich auf einen seitenweiten KI-Hinweis verlassen; laut PRSA für Einzelinhalte nicht ausreichend.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine gesperrte Mitteilung in einen öffentlichen Chatbot geben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "KI-generierte Zitate ohne Offenlegung und dokumentierte Zustimmung einer realen Person zuschreiben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Annehmen, KI-Pitches seien für Redaktionen neutral.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Schweigen einer Redaktion als Zustimmung lesen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://blog.ap.org/standards-around-generative-ai",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP — Standards around generative AI (15 Aug 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/use-of-artificial-intelligence/",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "BBC Editorial Guidelines — Guidance: The use of Artificial Intelligence",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Guardian's approach to generative AI",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://rsf.org/en/paris-charter-ai-and-journalism",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "RSF — Paris Charter on AI and Journalism (10 Nov 2023)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.prnewswire.com/news-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Cision — 2026 State of the Media Report announcement (n=1,899)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Weiterlesen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer Engine Optimization (AEO): was Google dazu schreibt",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI-Markenmonitoring: was Google und Bing auswerten",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/de/guides/ai-crisis-communications",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "KI in der Krisenkommunikation: die verbindlichen Regeln",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "KI in der Medienarbeit: häufige Fragen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dürfen wir Pressemitteilungen mit KI schreiben?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Laut PRSA ja, sofern der Inhalt korrekt, von Menschen geprüft und im Einklang mit dem Ethikkodex ist. Transparenz ist zwingend bei KI-generierten Zitaten oder Botschaften und dort, wo vollständig menschliche Autorschaft erwartet wird.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Stören sich Journalisten an KI-Pitches?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In Cisions Befragung von 1.899 Journalistinnen und Journalisten (2026) lehnten 53 % KI-generierte Pitches ab, mit Verweis auf Genauigkeit und Personalisierung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ist es unbedenklich, eine gesperrte Mitteilung in ChatGPT einzugeben?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. AP rät von vertraulichen Informationen in KI-Tools ab, Nature untersagt das Teilen sensibler Inhalte mit öffentlichen KI-Systemen. Geschlossene Systeme nutzen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Müssen wir KI-Nutzung kennzeichnen?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wo KI einen konkreten Inhalt wesentlich geprägt hat: ja, und zwar pro Inhalt. Ein pauschaler Website-Hinweis genügt laut PRSA nicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Die meisten Ratgeber zu KI in der PR denken von der Senderseite. Verbindlich ist die Empfängerseite: Redaktionen haben redaktionelle KI-Richtlinien veröffentlicht, und diese entscheiden, ob Material überhaupt verwendbar ist. Ein Pitch, der daran scheitert, ist nicht schwach, sondern unbrauchbar.</p><p>Die folgenden Regeln stammen aus veröffentlichten Richtlinien. Sie sind kürzer und konkreter, als die Debatte vermuten lässt.</p><h2>Was gesichert ist</h2><p>Aus veröffentlichten Redaktionsrichtlinien, der Ethik-Leitlinie der PR-Branche und einer datierten Befragung.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>AP behandelt KI-Ausgaben als ungeprüftes Quellenmaterial.</strong> Mitarbeitende dürfen vorsichtig experimentieren, erstellen damit aber keine publizierbaren Inhalte.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>AP prüft auch eingehendes Material.</strong> Redaktionen sollen sicherstellen, dass Zulieferungen frei von KI-generierten Inhalten sind, und bei jedem Zweifel an der Echtheit auf die Nutzung verzichten. Dieser Zweifelsmaßstab gilt für Ihre Assets.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Bildbearbeitung ist eine harte Grenze.</strong> AP erlaubt es nicht, per generativer KI Elemente hinzuzufügen oder zu entfernen. Die BBC lässt bei Nachrichtenbildern nur einen behutsamen Beschnitt sowie kleine Helligkeits- und Kontrastanpassungen zu.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Die BBC verlangt eine namentlich verantwortliche Redaktionsleitung.</strong> Jede redaktionelle Nutzung braucht eine verantwortliche Person, muss vorab vorgelegt werden und für das Publikum transparent sein. Synthetische Stimmen, die keine reale Person abbilden, sind klar offenzulegen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Das gilt auch für Zulieferer.</strong> Produktionsfirmen müssen sich an die Richtlinie halten; geplante KI-Nutzung mit wesentlicher Wirkung gehört in den Beauftragungsprozess.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Der Guardian verlangt ausdrückliche Freigabe</strong> durch eine leitende Redaktion, mit belegtem Nutzen und menschlicher Aufsicht. Das bezieht er ausdrücklich auch auf Marketing- und Kreativarbeit.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Die Paris Charter setzt den Provenienz-Standard.</strong> Inhalte, die ihre Authentizitätsanforderungen nicht erfüllen, gelten als potenziell irreführend und sind gründlich zu verifizieren.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>Die PRSA erlaubt KI-entworfene Pressemitteilungen unter Bedingungen:</strong> korrekt, von Menschen geprüft, im Einklang mit dem Ethikkodex. Transparenz ist zwingend, wenn eine Mitteilung KI-generierte Zitate oder Botschaften enthält oder ein Kunde oder eine Redaktion vollständig menschliche Autorschaft erwartet.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"9\"\n        ><strong>Pauschale Hinweise genügen nicht.</strong> Ein allgemeiner Website-Hinweis ist laut PRSA für einzelne Inhalte nicht ausreichend.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"10\"\n        ><strong>Journalisten lehnen KI-Pitches mehrheitlich ab.</strong> Cisions State of the Media Report 2026 (1.899 Journalistinnen und Journalisten in 19 Märkten, erhoben Januar bis Februar 2026) nennt 53 % Ablehnung, begründet mit Genauigkeit und Personalisierung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"11\"\n        ><strong>Vertrauliches gehört nicht in öffentliche Tools.</strong> AP rät davon ab, vertrauliche Informationen in KI-Tools einzugeben; Nature untersagt das Teilen von Manuskripten und sensiblen Daten mit ungesicherten oder öffentlichen KI-Systemen. Für Gesperrtes gilt dasselbe.</li></ul><h2>So läuft die Arbeit</h2><p>Eine tragfähige Arbeitsteilung: KI für die Vorbereitung, Menschen für alles, was eine Redaktion erreicht.</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >KI für die Schreibtischarbeit nutzen: Berichterstattung clustern, Fachdokumente für sich selbst zusammenfassen, interne Briefings entwerfen, Mitteilungen gegen das Message House prüfen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Den Pitch selbst schreiben. Bei mehrheitlicher Ablehnung ist ein KI-geschriebener Pitch zuerst ein Zustellrisiko, dann eine Ethikfrage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Gesperrtes oder Vertrauliches nie in ein öffentliches Tool geben. Für sensible Kundenarbeit geschlossene Systeme verwenden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Zu jedem Asset die Provenienz mitliefern: wer, wann, was verändert. Redaktionen wenden einen Zweifelsmaßstab an.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Keine Bilder für die redaktionelle Verbreitung generieren oder retuschieren. AP und BBC untersagen die Manipulation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Pro Inhalt offenlegen, nicht pro Unternehmen. KI-generierte Zitate immer kennzeichnen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        >Vor dem Versand namentliche Freigabe durch einen Menschen einholen.</li></ol><h2>Wie sich das messen lässt</h2><p>Zuerst messen, was ein Richtlinienverstoß beschädigen würde.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Rücklaufquote auf Pitches, getrennt nach mit und ohne KI-Unterstützung, damit Sie eigene Belege statt Anbieterzahlen haben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Ablehnungs- und Rückfragequote zu Assets als direkter Indikator für den Zweifelsmaßstab.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Offenlegungsquote: Anteil veröffentlichter Inhalte mit Einzelhinweis, wo KI wesentlich beigetragen hat.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Zahl der Korrekturen und Richtigstellungen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Eingesparte Vorbereitungszeit, getrennt von allem extern Versandten.</li></ul><h2>Wo Teams hier falsch abbiegen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >KI-generierte oder -retuschierte Bilder für die redaktionelle Nutzung versenden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Sich auf einen seitenweiten KI-Hinweis verlassen; laut PRSA für Einzelinhalte nicht ausreichend.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Eine gesperrte Mitteilung in einen öffentlichen Chatbot geben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >KI-generierte Zitate ohne Offenlegung und dokumentierte Zustimmung einer realen Person zuschreiben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Annehmen, KI-Pitches seien für Redaktionen neutral.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Schweigen einer Redaktion als Zustimmung lesen.</li></ul><h2>Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://blog.ap.org/standards-around-generative-ai\" rel=\"noopener noreferrer\" target=\"_blank\">AP — Standards around generative AI (15 Aug 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.bbc.co.uk/editorialguidelines/guidance/use-of-artificial-intelligence/\" rel=\"noopener noreferrer\" target=\"_blank\">BBC Editorial Guidelines — Guidance: The use of Artificial Intelligence</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.theguardian.com/help/insideguardian/2023/jun/16/the-guardians-approach-to-generative-ai\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian&#39;s approach to generative AI</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://rsf.org/en/paris-charter-ai-and-journalism\" rel=\"noopener noreferrer\" target=\"_blank\">RSF — Paris Charter on AI and Journalism (10 Nov 2023)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://www.prsa.org/docs/default-source/about/ethics/ethicaluseofai.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">PRSA — The Ethical Use of AI for Public Relations Practitioners, v2.0 (Oct 2025)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.prnewswire.com/news-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cision — 2026 State of the Media Report announcement (n=1,899)</a></li></ul><h2>Weiterlesen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/de/guides/answer-engine-optimization\">Answer Engine Optimization (AEO): was Google dazu schreibt</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/de/guides/ai-brand-monitoring\">KI-Markenmonitoring: was Google und Bing auswerten</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/de/guides/ai-crisis-communications\">KI in der Krisenkommunikation: die verbindlichen Regeln</a></li></ul><h2>KI in der Medienarbeit: häufige Fragen</h2><h3>Dürfen wir Pressemitteilungen mit KI schreiben?</h3><p>Laut PRSA ja, sofern der Inhalt korrekt, von Menschen geprüft und im Einklang mit dem Ethikkodex ist. Transparenz ist zwingend bei KI-generierten Zitaten oder Botschaften und dort, wo vollständig menschliche Autorschaft erwartet wird.</p><h3>Stören sich Journalisten an KI-Pitches?</h3><p>In Cisions Befragung von 1.899 Journalistinnen und Journalisten (2026) lehnten 53 % KI-generierte Pitches ab, mit Verweis auf Genauigkeit und Personalisierung.</p><h3>Ist es unbedenklich, eine gesperrte Mitteilung in ChatGPT einzugeben?</h3><p>Nein. AP rät von vertraulichen Informationen in KI-Tools ab, Nature untersagt das Teilen sensibler Inhalte mit öffentlichen KI-Systemen. Geschlossene Systeme nutzen.</p><h3>Müssen wir KI-Nutzung kennzeichnen?</h3><p>Wo KI einen konkreten Inhalt wesentlich geprägt hat: ja, und zwar pro Inhalt. Ein pauschaler Website-Hinweis genügt laut PRSA nicht.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:04.339Z",
+  "createdAt": "2026-08-26T19:00:18.967Z",
+  "_status": "published",
+  "sections": []
+}

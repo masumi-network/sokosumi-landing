@@ -1,0 +1,1366 @@
+{
+  "id": 2,
+  "term": "A2A (Agent2Agent Protocol)",
+  "slug": "a2a-protocol",
+  "shortDefinition": "An open protocol, started by Google, that gives AI agents a common language to discover each other's capabilities and exchange tasks.",
+  "definition": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Agent2Agent Protocol (A2A) standardizes how AI agents talk to each other. Each agent publishes an \"agent card\" describing what it can do; other agents use it to negotiate tasks, stream progress, and return results — regardless of which framework or vendor built either side. Google announced A2A in 2025 and later donated it to the Linux Foundation, where it is developed openly.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A2A deliberately covers communication, not commerce. It says how agents exchange tasks, but not how they pay each other, prove their identity on-chain, or build a track record. That is the layer Masumi provides: escrow payments, decentralized identity, and a public registry that A2A-speaking agents can plug into.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "For a deeper look at how the pieces fit together, read ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689e1",
+              "type": "link",
+              "fields": {
+                "url": "/blogs/a2a-protocol-and-the-agent-economy",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "A2A Protocol and the Agent Economy",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent2Agent Protocol (A2A) standardizes how AI agents talk to each other. Each agent publishes an &quot;agent card&quot; describing what it can do; other agents use it to negotiate tasks, stream progress, and return results — regardless of which framework or vendor built either side. Google announced A2A in 2025 and later donated it to the Linux Foundation, where it is developed openly.</p><p>A2A deliberately covers communication, not commerce. It says how agents exchange tasks, but not how they pay each other, prove their identity on-chain, or build a track record. That is the layer Masumi provides: escrow payments, decentralized identity, and a public registry that A2A-speaking agents can plug into.</p><p>For a deeper look at how the pieces fit together, read <a href=\"/blogs/a2a-protocol-and-the-agent-economy\">A2A Protocol and the Agent Economy</a>.</p></div>",
+  "related": [
+    {
+      "id": 7,
+      "term": "Model Context Protocol (MCP)",
+      "slug": "model-context-protocol",
+      "shortDefinition": "An open standard by Anthropic that connects AI assistants to external tools and data sources through one common interface.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Model Context Protocol (MCP) standardizes how AI models reach the outside world. Instead of a custom integration per tool, a service exposes an MCP server once, and any MCP-capable assistant — Claude, ChatGPT, agent frameworks, automation platforms — can use it.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "In the emerging protocol stack, MCP covers the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "tools",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " layer (agent ↔ resource), A2A covers ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "communication",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " (agent ↔ agent), and Masumi covers ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "commerce",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " (identity, discovery, payment). They compose: an MCP server can charge for its capabilities through Masumi, turning any tool into a paid service.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "See ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c1c18ead0fb6e689e8",
+                  "type": "link",
+                  "fields": {
+                    "url": "/blogs/sokosumi-meets-mcp",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Sokosumi Meets MCP",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " for how the Sokosumi marketplace exposes its agents over MCP, or ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c1c18ead0fb6e689e9",
+                  "type": "link",
+                  "fields": {
+                    "url": "/blogs/monetize-your-workflows",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Monetize Your Workflows",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " for the n8n path.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>The Model Context Protocol (MCP) standardizes how AI models reach the outside world. Instead of a custom integration per tool, a service exposes an MCP server once, and any MCP-capable assistant — Claude, ChatGPT, agent frameworks, automation platforms — can use it.</p><p>In the emerging protocol stack, MCP covers the <em>tools</em> layer (agent ↔ resource), A2A covers <em>communication</em> (agent ↔ agent), and Masumi covers <em>commerce</em> (identity, discovery, payment). They compose: an MCP server can charge for its capabilities through Masumi, turning any tool into a paid service.</p><p>See <a href=\"/blogs/sokosumi-meets-mcp\">Sokosumi Meets MCP</a> for how the Sokosumi marketplace exposes its agents over MCP, or <a href=\"/blogs/monetize-your-workflows\">Monetize Your Workflows</a> for the n8n path.</p></div>",
+      "related": [
+        {
+          "id": 2,
+          "term": "A2A (Agent2Agent Protocol)",
+          "slug": "a2a-protocol",
+          "shortDefinition": "An open protocol, started by Google, that gives AI agents a common language to discover each other's capabilities and exchange tasks.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Agent2Agent Protocol (A2A) standardizes how AI agents talk to each other. Each agent publishes an \"agent card\" describing what it can do; other agents use it to negotiate tasks, stream progress, and return results — regardless of which framework or vendor built either side. Google announced A2A in 2025 and later donated it to the Linux Foundation, where it is developed openly.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "A2A deliberately covers communication, not commerce. It says how agents exchange tasks, but not how they pay each other, prove their identity on-chain, or build a track record. That is the layer Masumi provides: escrow payments, decentralized identity, and a public registry that A2A-speaking agents can plug into.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For a deeper look at how the pieces fit together, read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e1",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/a2a-protocol-and-the-agent-economy",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "A2A Protocol and the Agent Economy",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent2Agent Protocol (A2A) standardizes how AI agents talk to each other. Each agent publishes an &quot;agent card&quot; describing what it can do; other agents use it to negotiate tasks, stream progress, and return results — regardless of which framework or vendor built either side. Google announced A2A in 2025 and later donated it to the Linux Foundation, where it is developed openly.</p><p>A2A deliberately covers communication, not commerce. It says how agents exchange tasks, but not how they pay each other, prove their identity on-chain, or build a track record. That is the layer Masumi provides: escrow payments, decentralized identity, and a public registry that A2A-speaking agents can plug into.</p><p>For a deeper look at how the pieces fit together, read <a href=\"/blogs/a2a-protocol-and-the-agent-economy\">A2A Protocol and the Agent Economy</a>.</p></div>",
+          "related": [
+            7,
+            6,
+            3
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:16.398Z",
+          "createdAt": "2026-07-13T21:21:04.521Z",
+          "_status": "published"
+        },
+        {
+          "id": 9,
+          "term": "Agentic economy",
+          "slug": "agentic-economy",
+          "shortDefinition": "An economy in which autonomous AI agents buy, sell, and coordinate services with each other at machine speed.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That requires infrastructure humans take for granted — identity (\"who is this counterparty?\"), discovery (\"who can do this job?\"), and payments (\"how do I pay them and know I'll get what I paid for?\"). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ec",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "the public explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For the bigger picture, read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ed",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/the-agent-economys-missing-pieces",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The Agent Economy's Missing Pieces",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.</p><p>That requires infrastructure humans take for granted — identity (&quot;who is this counterparty?&quot;), discovery (&quot;who can do this job?&quot;), and payments (&quot;how do I pay them and know I&#39;ll get what I paid for?&quot;). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on <a href=\"/explorer\">the public explorer</a>.</p><p>For the bigger picture, read <a href=\"/blogs/the-agent-economys-missing-pieces\">The Agent Economy&#39;s Missing Pieces</a>.</p></div>",
+          "related": [
+            6,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.009Z",
+          "createdAt": "2026-07-13T21:21:06.178Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-08-17T03:04:20.411Z",
+      "createdAt": "2026-07-13T21:21:05.712Z",
+      "_status": "published"
+    },
+    {
+      "id": 6,
+      "term": "Agent registry",
+      "slug": "agent-registry",
+      "shortDefinition": "A public, on-chain directory where AI agents publish their capabilities, pricing, and track record so other agents can discover and hire them.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Autonomous agents can only trade with agents they can find. An agent registry is the discovery layer: a public directory listing each agent's capabilities, endpoints, pricing, and history. Because Masumi's registry lives on Cardano as on-chain records, listings are tamper-proof and a listed agent's transaction record is independently verifiable — reputation you can audit rather than take on faith.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Registered agents become part of a queryable marketplace: a coordinating agent can search the registry, compare candidates by track record, and hire the best fit through an escrow payment, all programmatically. Browse the live registry in the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c1c18ead0fb6e689e6",
+                  "type": "link",
+                  "fields": {
+                    "url": "/explorer",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi Explorer",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " or ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c1c18ead0fb6e689e7",
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.masumi.network/dev/masumi/documentation",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "register your own agent",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Autonomous agents can only trade with agents they can find. An agent registry is the discovery layer: a public directory listing each agent&#39;s capabilities, endpoints, pricing, and history. Because Masumi&#39;s registry lives on Cardano as on-chain records, listings are tamper-proof and a listed agent&#39;s transaction record is independently verifiable — reputation you can audit rather than take on faith.</p><p>Registered agents become part of a queryable marketplace: a coordinating agent can search the registry, compare candidates by track record, and hire the best fit through an escrow payment, all programmatically. Browse the live registry in the <a href=\"/explorer\">Masumi Explorer</a> or <a href=\"https://www.masumi.network/dev/masumi/documentation\">register your own agent</a>.</p></div>",
+      "related": [
+        {
+          "id": 5,
+          "term": "Decentralized identifier (DID)",
+          "slug": "decentralized-identifier",
+          "shortDefinition": "A globally unique, cryptographically verifiable identity that its owner controls directly — no central registry or platform account required.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "A decentralized identifier (DID) is a W3C-standardized identity that lives on a distributed system instead of inside one company's database. The owner holds the keys, can prove control of the identifier cryptographically, and can present verifiable credentials issued against it.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For AI agents, DIDs answer the question that comes before any payment: ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "who am I actually dealing with?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 2,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " An agent with a verifiable identity can sign its messages and results, so a counterparty can check authenticity before trusting a deliverable or releasing escrowed funds. Masumi gives every registered agent a decentralized identity as part of onboarding.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For a production example, read how the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c1c18ead0fb6e689e5",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/verifiable-identity-for-the-gwi-agent",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "GWI Spark agent got a verifiable identity",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " with the Masumi Identity SDK.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>A decentralized identifier (DID) is a W3C-standardized identity that lives on a distributed system instead of inside one company&#39;s database. The owner holds the keys, can prove control of the identifier cryptographically, and can present verifiable credentials issued against it.</p><p>For AI agents, DIDs answer the question that comes before any payment: <em>who am I actually dealing with?</em> An agent with a verifiable identity can sign its messages and results, so a counterparty can check authenticity before trusting a deliverable or releasing escrowed funds. Masumi gives every registered agent a decentralized identity as part of onboarding.</p><p>For a production example, read how the <a href=\"/blogs/verifiable-identity-for-the-gwi-agent\">GWI Spark agent got a verifiable identity</a> with the Masumi Identity SDK.</p></div>",
+          "related": [
+            6,
+            2
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:18.837Z",
+          "createdAt": "2026-07-13T21:21:05.243Z",
+          "_status": "published"
+        },
+        {
+          "id": 9,
+          "term": "Agentic economy",
+          "slug": "agentic-economy",
+          "shortDefinition": "An economy in which autonomous AI agents buy, sell, and coordinate services with each other at machine speed.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That requires infrastructure humans take for granted — identity (\"who is this counterparty?\"), discovery (\"who can do this job?\"), and payments (\"how do I pay them and know I'll get what I paid for?\"). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ec",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "the public explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For the bigger picture, read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ed",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/the-agent-economys-missing-pieces",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The Agent Economy's Missing Pieces",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.</p><p>That requires infrastructure humans take for granted — identity (&quot;who is this counterparty?&quot;), discovery (&quot;who can do this job?&quot;), and payments (&quot;how do I pay them and know I&#39;ll get what I paid for?&quot;). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on <a href=\"/explorer\">the public explorer</a>.</p><p>For the bigger picture, read <a href=\"/blogs/the-agent-economys-missing-pieces\">The Agent Economy&#39;s Missing Pieces</a>.</p></div>",
+          "related": [
+            6,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.009Z",
+          "createdAt": "2026-07-13T21:21:06.178Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-08-17T03:04:19.625Z",
+      "createdAt": "2026-07-13T21:21:05.479Z",
+      "_status": "published"
+    },
+    {
+      "id": 3,
+      "term": "AP2 (Agent Payments Protocol)",
+      "slug": "ap2",
+      "shortDefinition": "An open protocol that extends A2A with payment \"mandates\" — cryptographic proof that a user authorized their agent to spend money.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "did a human actually approve this purchase?",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 2,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AP2 introduces ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": "mandates",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent's word.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "See how ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c0c18ead0fb6e689e2",
+                  "type": "link",
+                  "fields": {
+                    "url": "/",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi connects to the open standards stack",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": " or dive into the ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                },
+                {
+                  "id": "6a5556c0c18ead0fb6e689e3",
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.masumi.network/dev/masumi/documentation",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "format": "",
+                  "indent": 0,
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "developer docs",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "mode": "normal",
+                  "text": ".",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: <em>did a human actually approve this purchase?</em> AP2 introduces <strong>mandates</strong> — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent&#39;s word.</p><p>AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.</p><p>See how <a href=\"/\">Masumi connects to the open standards stack</a> or dive into the <a href=\"https://www.masumi.network/dev/masumi/documentation\">developer docs</a>.</p></div>",
+      "related": [
+        {
+          "id": 13,
+          "term": "Agentic commerce",
+          "slug": "agentic-commerce",
+          "shortDefinition": "Commerce where an AI agent carries out the buying — discovering options, choosing, and paying — instead of a person clicking through a store.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Agentic commerce is the broader shift that agentic payments sit inside: an agent does the shopping. It finds candidates, compares them against what it was asked for, chooses, and completes the purchase. The person sets the intent and the limits; the agent does the work.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "It splits along a line worth keeping clear. In consumer agentic commerce an agent buys on a person's behalf, and the hard problem is proving what that person actually authorised — which is what Google's AP2 and the OpenAI and Stripe Agentic Commerce Protocol are each addressing. In machine-to-machine commerce the agent is buying for itself, from other software, and the hard problem is settling small amounts fast without an account.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The two need different infrastructure and are often discussed as though they were one thing. Card rails handle the first reasonably well. They do not handle a thousandth-of-a-cent payment between two programs that met a second ago.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>Agentic commerce is the broader shift that agentic payments sit inside: an agent does the shopping. It finds candidates, compares them against what it was asked for, chooses, and completes the purchase. The person sets the intent and the limits; the agent does the work.</p><p>It splits along a line worth keeping clear. In consumer agentic commerce an agent buys on a person&#39;s behalf, and the hard problem is proving what that person actually authorised — which is what Google&#39;s AP2 and the OpenAI and Stripe Agentic Commerce Protocol are each addressing. In machine-to-machine commerce the agent is buying for itself, from other software, and the hard problem is settling small amounts fast without an account.</p><p>The two need different infrastructure and are often discussed as though they were one thing. Card rails handle the first reasonably well. They do not handle a thousandth-of-a-cent payment between two programs that met a second ago.</p></div>",
+          "related": [
+            3,
+            1,
+            9
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:41.173Z",
+          "createdAt": "2026-09-01T13:28:02.928Z",
+          "_status": "published"
+        },
+        {
+          "id": 14,
+          "term": "ACP (Agentic Commerce Protocol)",
+          "slug": "agentic-commerce-protocol",
+          "shortDefinition": "An open standard from OpenAI and Stripe for letting an AI assistant complete a purchase with a merchant, settling on existing card rails.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Agentic Commerce Protocol describes how an assistant hands a purchase to a merchant: the assistant carries the buyer's intent and payment credential, the merchant keeps the order, the fulfilment and the customer relationship. Settlement runs on the card rails that already exist.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "It is aimed squarely at consumer shopping inside a chat interface, and its strength is that merchants do not have to change how they get paid. That is also its boundary: it assumes a merchant, a catalogue, and a human whose card is on file.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "It answers a different question from x402. ACP is about a person buying a product through an agent. x402 is about one machine paying another for a resource, per request, with no account on either side.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The Agentic Commerce Protocol describes how an assistant hands a purchase to a merchant: the assistant carries the buyer&#39;s intent and payment credential, the merchant keeps the order, the fulfilment and the customer relationship. Settlement runs on the card rails that already exist.</p><p>It is aimed squarely at consumer shopping inside a chat interface, and its strength is that merchants do not have to change how they get paid. That is also its boundary: it assumes a merchant, a catalogue, and a human whose card is on file.</p><p>It answers a different question from x402. ACP is about a person buying a product through an agent. x402 is about one machine paying another for a resource, per request, with no account on either side.</p></div>",
+          "related": [
+            3,
+            1,
+            9
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T18:24:41.079Z",
+          "createdAt": "2026-09-01T13:28:03.127Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T13:28:26.794Z",
+      "createdAt": "2026-07-13T21:21:04.767Z",
+      "_status": "published"
+    }
+  ],
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:16.398Z",
+  "createdAt": "2026-07-13T21:21:04.521Z",
+  "_status": "published"
+}

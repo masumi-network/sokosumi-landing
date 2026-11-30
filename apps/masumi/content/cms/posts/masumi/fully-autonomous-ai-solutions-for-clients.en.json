@@ -1,0 +1,290 @@
+{
+  "id": 14,
+  "title": "Fully Autonomous AI Solutions for Clients",
+  "slug": "fully-autonomous-ai-solutions-for-clients",
+  "description": "Serviceplan Group launches Agentic Services through Plan.Net Group, bringing autonomous AI agents to marketing.",
+  "category": "press-releases",
+  "author": "Masumi Team",
+  "date": "2025-10-09T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan Group, Europe's largest independent agency network, has launched Agentic Services through Plan.Net Group. These autonomous AI agents handle marketing functions including research, content creation, insights, and design work traditionally performed by humans.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Agentic Workflows",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The service uses Agentic Workflows that break complex tasks into subtasks, allowing specialized AI agents to collaborate and self-improve iteratively. This is substantially more effective than single-stage AI systems.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Human-in-the-Loop",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The combination of AI-driven efficiency and human creativity is the future of the agency model, ensuring quality alongside speed and scalability.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Current Capabilities",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Competitive research and analysis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Content strategy development",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Design token creation",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Website data analysis for user insights",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Content supply chain automation",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "bullet",
+          "direction": null
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Market Position",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Serviceplan Group is the first agency group integrating autonomous AI agents into its service portfolio at this scale. The service aims to accelerate marketing processes while reducing costs compared to traditional methods.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Serviceplan Group, Europe&#39;s largest independent agency network, has launched Agentic Services through Plan.Net Group. These autonomous AI agents handle marketing functions including research, content creation, insights, and design work traditionally performed by humans.</p><h2>Agentic Workflows</h2><p>The service uses Agentic Workflows that break complex tasks into subtasks, allowing specialized AI agents to collaborate and self-improve iteratively. This is substantially more effective than single-stage AI systems.</p><h2>Human-in-the-Loop</h2><p>The combination of AI-driven efficiency and human creativity is the future of the agency model, ensuring quality alongside speed and scalability.</p><h2>Current Capabilities</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Competitive research and analysis</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Content strategy development</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Design token creation</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Website data analysis for user insights</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Content supply chain automation</li></ul><h2>Market Position</h2><p>Serviceplan Group is the first agency group integrating autonomous AI agents into its service portfolio at this scale. The service aims to accelerate marketing processes while reducing costs compared to traditional methods.</p></div>",
+  "updatedAt": "2026-08-17T03:05:19.621Z",
+  "createdAt": "2026-07-13T19:06:49.275Z",
+  "_status": "published",
+  "sections": []
+}

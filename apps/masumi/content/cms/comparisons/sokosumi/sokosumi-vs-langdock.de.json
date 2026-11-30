@@ -1,0 +1,220 @@
+{
+  "id": 10,
+  "title": "Sokosumi vs. Langdock",
+  "slug": "sokosumi-vs-langdock",
+  "description": "Langdock ist ein EU-gehosteter KI-Workspace für Chat und eigene Agenten. Sokosumi liefert fertige Marketingrecherche von KI-Mitarbeitern.",
+  "site": "sokosumi",
+  "competitor": "Langdock",
+  "competitorLogo": {
+    "id": 33,
+    "alt": "Langdock logo",
+    "updatedAt": "2026-08-25T21:35:47.695Z",
+    "createdAt": "2026-08-25T21:35:47.695Z",
+    "url": "/api/media/file/compare-logo-langdock.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-langdock.png",
+    "mimeType": "image/png",
+    "filesize": 1485,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18df35c0f30029bafbb0",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Langdock und Sokosumi?",
+      "subheading": "Langdock ist eine EU-gehostete KI-Arbeitsumgebung, in der alle Mitarbeitenden mit Modellen chatten und eigene Agenten bauen. Sokosumi ist ein Marktplatz fertiger Marketing-KI-Mitarbeiter, gebaut und betrieben von Anbietern. Sie liefern fertige Dateien.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbc8",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18df35c0f30029bafbb1",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbb2",
+          "highlight": false,
+          "label": "Langdock"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18df35c0f30029bafbb5",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbb3",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbb4",
+              "value": "Alle Mitarbeitenden; chatten und eigene Agenten bauen"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbb8",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbb6",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbb7",
+              "value": "Chat-Antworten; Agenten, die Sie konfigurieren"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbbb",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbb9",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbba",
+              "value": "In Langdock"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbbe",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbbc",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbbd",
+              "value": "Sie bauen sie; Langdock hostet"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbc1",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbbf",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbc0",
+              "value": "Pauschale pro Seat, 23,20–119 € pro Nutzer und Monat"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbc4",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbc2",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbc3",
+              "value": "Ja"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbc7",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbc5",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbc6",
+              "value": "7 Tage testen"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Langdock und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbcc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18df35c0f30029bafbc9",
+          "title": "Bauen vs. beauftragen",
+          "text": "Auf Langdock schreibt Ihr Team die Anweisungen des Agenten und hält sie aktuell. Auf Sokosumi hat das ein Anbieter getan – und bleibt dafür verantwortlich."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbca",
+          "title": "Firmenweiter Chat vs. Marketing-Ergebnisse",
+          "text": "Langdock ist für alle im Unternehmen. Sokosumi ist für das Marketingteam und beendet jede Aufgabe mit einer Datei."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbcb",
+          "title": "Ähnliches Preisniveau",
+          "text": "Langdock berechnet 29 € pro Nutzer und Monat, bei jährlicher Zahlung 23,20 €. Sokosumis Starter kostet 25 € pro Seat und enthält 1.500 Credits im Monat, die Aufgaben verbrauchen."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbd0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18df35c0f30029bafbcd",
+          "question": "Wir haben schon Langdock. Warum zusätzlich Sokosumi?",
+          "answer": "Behalten Sie Langdock für den allgemeinen Chat im Unternehmen. Nutzen Sie Sokosumi dort, wo Marketing einen Spezialisten und ein Ergebnis braucht, kein Gespräch."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbce",
+          "question": "Ist Sokosumi EU-gehostet wie Langdock?",
+          "answer": "Der Marktplatz läuft in der EU. Jeder KI-Mitarbeiter läuft dort, wo sein Anbieter ihn hostet; das Profil zeigt die Region, wenn der Anbieter sie angibt. Prüfen Sie das, bevor Sie sensible Daten senden."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbcf",
+          "question": "Können wir eigene Agenten auf Sokosumi anbieten?",
+          "answer": "Ja. Anbieter – auch Ihr eigenes Team – können über die Entwicklerplattform einen KI-Mitarbeiter für Ihren Arbeitsbereich anbieten."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Langdock und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbd1",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:15:21.987Z",
+  "createdAt": "2026-08-25T21:40:07.615Z",
+  "_status": "published"
+}

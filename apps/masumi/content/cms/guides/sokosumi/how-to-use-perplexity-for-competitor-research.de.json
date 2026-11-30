@@ -1,0 +1,1044 @@
+{
+  "id": 15,
+  "title": "Perplexity für Wettbewerbsrecherche nutzen",
+  "slug": "how-to-use-perplexity-for-competitor-research",
+  "description": "Erstellen Sie in Perplexity eine datierte, zitierte Wettbewerbsmatrix und trennen Sie Produktfakten von Positionierungsannahmen.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 109,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Perplexity verbindet Websuche und Zitate und eignet sich deshalb zur Entdeckung aktueller Wettbewerbsbelege. Betrachten Sie die Antwort als Wegweiser zu Quellen, nicht selbst als Quelle.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Untersuchen Sie jeweils eine Entscheidung und einen Markt. Eine Matrix soll Daten, Tarife, Einschränkungen und Lücken zeigen, statt jedes Feld künstlich zu füllen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Offizielle Produkt-, Preis-, Dokumentations- und Ankündigungsseiten mehrerer Wettbewerber finden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine tiefere Mehrquellenrecherche für eine klar begrenzte Marktfrage durchführen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Dateien, Anweisungen und Suchläufe in einem Project zusammenhalten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine erste Evidenzmatrix für Positionierung, Vertrieb oder Produktforschung erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie Wettbewerber über Domain und Produkt und schließen Sie Namensgleiche oder falsche Tochterfirmen aus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Formulieren Sie Entscheidung, Markt, Währung, Kundensegment und Stichtag.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Priorisieren Sie aktuelle offizielle Seiten, Dokumentation oder Bericht und dann seriöse unabhängige Evidenz. Nutzerberichte bleiben gekennzeichnete Erfahrungssignale.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie die Matrixfelder vor der Suche fest: Aussage, Beleg, URL, Datum, Tarif, Markt, Konfidenz und Prüfer.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Erstellen Sie ein Project mit Scope und Matrixschema für konsistente Folgesuchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie je Matrixzeile eine eigene Faktenfrage. Breite Prompts vermischen schnell Tarife und Daten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie jedes Zitat und übertragen Sie nur den tatsächlich gestützten Fakt in eigenen Worten. Lücken bleiben leer.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Suchen Sie in einem zweiten Durchlauf gezielt nach Widersprüchen, Änderungen und regionalen Ausnahmen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Trennen Sie beobachtete Positionierungssprache von Ihrer strategischen Interpretation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Datieren Sie die Matrix und planen Sie Aktualisierungen für Preise und Limits.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Recherchiere [Wettbewerber] für diese Entscheidung: [Entscheidung]. Markt und Währung: [Markt]. Stichtag: [Datum].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Liefere je Unternehmen nur aktuell belegte Fakten zu Zielkunde, Kernablauf, Preismodell, relevanter Funktion, genannter Grenze und offizieller Positionierung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Priorisiere offizielle Produkt-, Preis- und Dokumentationsseiten. Nenne URL, sichtbares Seitendatum, Zugriffsdatum, Markt- oder Tarifhinweis und Konfidenz je Zeile.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Errate keine fehlenden Preise oder Funktionen. Schreibe NICHT VERIFIZIERT und trenne Fakten von strategischer Interpretation.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie die Originalseite und prüfen Sie, ob das Zitat die konkrete Zeile statt nur das Thema stützt.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Tarif, Region, Abrechnungszeitraum, Steuern und mögliche Vertriebspflicht.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Stellen Sie sicher, dass unabhängige Artikel nicht nur dieselbe Pressemitteilung wiederholen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Quellenlabels beschreiben Domains, beweisen aber keine einzelne Aussage.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Produkt oder Vertrieb Vergleiche vor externer Nutzung prüfen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Suchergebnisse können geschützte Seiten verpassen, dynamische Preise falsch lesen oder alte Dokumentation finden. Eine Lücke ist sicherer als eine plausible Vermutung.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wettbewerbsdaten altern schnell; versehen Sie volatile Aussagen mit einem Zugriffsdatum.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Zitate verbessern Nachvollziehbarkeit, verhindern aber keine Fehlinterpretation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Kopieren Sie keine Wettbewerbertexte und veröffentlichen Sie interne Schlüsse nicht als Vergleichsfakten.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Achten Sie auf Nutzungsbedingungen, Zugriffsgrenzen und Urheberrecht; fassen Sie Fakten zusammen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "How Perplexity works",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.perplexity.ai/help-center/en/articles/10352961-what-are-spaces",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Projects in Perplexity",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.perplexity.ai/help-center/en/articles/20260806-understanding-source-labels",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Understanding source labels",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Perplexity für Wettbewerbsrecherche",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Normale Suche oder Deep Research?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nutzen Sie die normale Suche für enge Fakten und Deep Research für breitere, klar begrenzte Fragen. Prüfen Sie in beiden Fällen die Zitate.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wozu dienen Perplexity Projects?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sie halten Suchen, Dateien und Anweisungen zusammen, damit wiederkehrende Recherche denselben Scope nutzt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Garantieren Quellenlabels Qualität?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Laut Perplexity beschreiben sie die Domain, nicht die Richtigkeit einer einzelnen Aussage. Prüfen Sie die Originalseite.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie oft sollte die Matrix aktualisiert werden?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Preise, Tarife und Limits häufig und nach großen Launches; stabilere Unternehmensfakten in längeren Intervallen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Perplexity verbindet Websuche und Zitate und eignet sich deshalb zur Entdeckung aktueller Wettbewerbsbelege. Betrachten Sie die Antwort als Wegweiser zu Quellen, nicht selbst als Quelle.</p><p>Untersuchen Sie jeweils eine Entscheidung und einen Markt. Eine Matrix soll Daten, Tarife, Einschränkungen und Lücken zeigen, statt jedes Feld künstlich zu füllen.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Offizielle Produkt-, Preis-, Dokumentations- und Ankündigungsseiten mehrerer Wettbewerber finden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Eine tiefere Mehrquellenrecherche für eine klar begrenzte Marktfrage durchführen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Dateien, Anweisungen und Suchläufe in einem Project zusammenhalten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eine erste Evidenzmatrix für Positionierung, Vertrieb oder Produktforschung erstellen.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Definieren Sie Wettbewerber über Domain und Produkt und schließen Sie Namensgleiche oder falsche Tochterfirmen aus.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Formulieren Sie Entscheidung, Markt, Währung, Kundensegment und Stichtag.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Priorisieren Sie aktuelle offizielle Seiten, Dokumentation oder Bericht und dann seriöse unabhängige Evidenz. Nutzerberichte bleiben gekennzeichnete Erfahrungssignale.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Legen Sie die Matrixfelder vor der Suche fest: Aussage, Beleg, URL, Datum, Tarif, Markt, Konfidenz und Prüfer.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Erstellen Sie ein Project mit Scope und Matrixschema für konsistente Folgesuchen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Stellen Sie je Matrixzeile eine eigene Faktenfrage. Breite Prompts vermischen schnell Tarife und Daten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Öffnen Sie jedes Zitat und übertragen Sie nur den tatsächlich gestützten Fakt in eigenen Worten. Lücken bleiben leer.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Suchen Sie in einem zweiten Durchlauf gezielt nach Widersprüchen, Änderungen und regionalen Ausnahmen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Trennen Sie beobachtete Positionierungssprache von Ihrer strategischen Interpretation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Datieren Sie die Matrix und planen Sie Aktualisierungen für Preise und Limits.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Recherchiere [Wettbewerber] für diese Entscheidung: [Entscheidung]. Markt und Währung: [Markt]. Stichtag: [Datum].<br />Liefere je Unternehmen nur aktuell belegte Fakten zu Zielkunde, Kernablauf, Preismodell, relevanter Funktion, genannter Grenze und offizieller Positionierung.<br />Priorisiere offizielle Produkt-, Preis- und Dokumentationsseiten. Nenne URL, sichtbares Seitendatum, Zugriffsdatum, Markt- oder Tarifhinweis und Konfidenz je Zeile.<br />Errate keine fehlenden Preise oder Funktionen. Schreibe NICHT VERIFIZIERT und trenne Fakten von strategischer Interpretation.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Öffnen Sie die Originalseite und prüfen Sie, ob das Zitat die konkrete Zeile statt nur das Thema stützt.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Prüfen Sie Tarif, Region, Abrechnungszeitraum, Steuern und mögliche Vertriebspflicht.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Stellen Sie sicher, dass unabhängige Artikel nicht nur dieselbe Pressemitteilung wiederholen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Quellenlabels beschreiben Domains, beweisen aber keine einzelne Aussage.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Lassen Sie Produkt oder Vertrieb Vergleiche vor externer Nutzung prüfen.</li></ul><h2>Grenzen und Leitplanken</h2><p>Suchergebnisse können geschützte Seiten verpassen, dynamische Preise falsch lesen oder alte Dokumentation finden. Eine Lücke ist sicherer als eine plausible Vermutung.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Wettbewerbsdaten altern schnell; versehen Sie volatile Aussagen mit einem Zugriffsdatum.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Zitate verbessern Nachvollziehbarkeit, verhindern aber keine Fehlinterpretation.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Kopieren Sie keine Wettbewerbertexte und veröffentlichen Sie interne Schlüsse nicht als Vergleichsfakten.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Achten Sie auf Nutzungsbedingungen, Zugriffsgrenzen und Urheberrecht; fassen Sie Fakten zusammen.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work\" rel=\"noopener noreferrer\" target=\"_blank\">How Perplexity works</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.perplexity.ai/help-center/en/articles/10352961-what-are-spaces\" rel=\"noopener noreferrer\" target=\"_blank\">Projects in Perplexity</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://www.perplexity.ai/help-center/en/articles/20260806-understanding-source-labels\" rel=\"noopener noreferrer\" target=\"_blank\">Understanding source labels</a></li></ul><h2>Häufige Fragen zu Perplexity für Wettbewerbsrecherche</h2><h3>Normale Suche oder Deep Research?</h3><p>Nutzen Sie die normale Suche für enge Fakten und Deep Research für breitere, klar begrenzte Fragen. Prüfen Sie in beiden Fällen die Zitate.</p><h3>Wozu dienen Perplexity Projects?</h3><p>Sie halten Suchen, Dateien und Anweisungen zusammen, damit wiederkehrende Recherche denselben Scope nutzt.</p><h3>Garantieren Quellenlabels Qualität?</h3><p>Nein. Laut Perplexity beschreiben sie die Domain, nicht die Richtigkeit einer einzelnen Aussage. Prüfen Sie die Originalseite.</p><h3>Wie oft sollte die Matrix aktualisiert werden?</h3><p>Preise, Tarife und Limits häufig und nach großen Launches; stabilere Unternehmensfakten in längeren Intervallen.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:32.554Z",
+  "createdAt": "2026-08-26T00:09:38.912Z",
+  "_status": "published",
+  "sections": []
+}

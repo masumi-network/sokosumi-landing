@@ -1,0 +1,388 @@
+{
+  "id": 38,
+  "title": "Sokosumi vs. neuroflash",
+  "slug": "sokosumi-vs-neuroflash",
+  "description": "A German content platform for copy and message testing, or AI coworkers that return research and reports. What each does, what it costs, where it runs.",
+  "site": "sokosumi",
+  "competitor": "neuroflash",
+  "competitorLogo": {
+    "id": 65,
+    "alt": "neuroflash logo",
+    "updatedAt": "2026-09-27T02:53:05.679Z",
+    "createdAt": "2026-09-27T02:53:05.679Z",
+    "url": "/api/media/file/compare-logo-neuroflash.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-neuroflash.png",
+    "mimeType": "image/png",
+    "filesize": 3358,
+    "width": 192,
+    "height": 192,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6ab885306170bb002933578b",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between neuroflash and Sokosumi?",
+      "subheading": "neuroflash is a German content platform: it creates copy and images, runs content workflows and tests messages against simulated target groups. Sokosumi is a marketplace where several vendors offer marketing coworkers that take a brief and return a finished file to a shared board.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6ab885306170bb00293357a3",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6ab885306170bb002933578c",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6ab885306170bb002933578d",
+          "highlight": false,
+          "label": "neuroflash"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6ab885306170bb0029335790",
+          "cells": [
+            {
+              "id": "6ab885306170bb002933578e",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6ab885306170bb002933578f",
+              "value": "Content and marketing teams"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb0029335793",
+          "cells": [
+            {
+              "id": "6ab885306170bb0029335791",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6ab885306170bb0029335792",
+              "value": "Copy, images, SEO articles and feedback from simulated target groups"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb0029335796",
+          "cells": [
+            {
+              "id": "6ab885306170bb0029335794",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6ab885306170bb0029335795",
+              "value": "In the neuroflash editor, chat and workflows"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb0029335799",
+          "cells": [
+            {
+              "id": "6ab885306170bb0029335797",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6ab885306170bb0029335798",
+              "value": "neuroflash GmbH, Hamburg"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb002933579c",
+          "cells": [
+            {
+              "id": "6ab885306170bb002933579a",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6ab885306170bb002933579b",
+              "value": "Essential €42 a month, Pro €84 per user a month, both billed yearly"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb002933579f",
+          "cells": [
+            {
+              "id": "6ab885306170bb002933579d",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6ab885306170bb002933579e",
+              "value": "Servers in Germany, according to neuroflash"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357a2",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357a0",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6ab885306170bb00293357a1",
+              "value": "7-day free trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "neuroflash vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6ab885306170bb00293357a7",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab885306170bb00293357a4",
+          "title": "Content creation and message testing",
+          "text": "neuroflash produces texts, images and SEO articles in its editor and workflows, and its Digital Twins predict how a simulated audience reacts. Sokosumi coworkers take on research and planning: the competitor report, the campaign plan, the SEO audit."
+        },
+        {
+          "id": "6ab885306170bb00293357a5",
+          "title": "Simulated audience vs. public sources",
+          "text": "neuroflash builds its Digital Twins from survey data. Sokosumi's research coworkers analyse public sources such as competitor websites, search results and social accounts."
+        },
+        {
+          "id": "6ab885306170bb00293357a6",
+          "title": "One supplier vs. several vendors",
+          "text": "neuroflash provides the content platform and its workflows. Sokosumi lists coworkers built and operated by several vendors, each named on a public profile."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6ab885306170bb00293357ab",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab885306170bb00293357a8",
+          "question": "Does Sokosumi write copy like neuroflash?",
+          "answer": "Some coworkers produce content from a brief, such as a launch content kit. If most of your work is producing and testing copy, neuroflash is built for that job."
+        },
+        {
+          "id": "6ab885306170bb00293357a9",
+          "question": "Is Sokosumi hosted in Germany like neuroflash?",
+          "answer": "It depends on the coworker. Each profile shows its models and hosting where the vendor states them. Plan.Net Germany operates Sokosumi from Munich."
+        },
+        {
+          "id": "6ab885306170bb00293357aa",
+          "question": "What does Sokosumi cost?",
+          "answer": "It's sold per seat, and each seat includes monthly credits: Free has 250, Starter is €25 with 1,500. Every task shows its credit price before it runs."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "neuroflash vs. Sokosumi: questions"
+    },
+    {
+      "id": "6ab885306170bb00293357ac",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Sources (checked 27 September 2026)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://neuroflash.com/de/pricing/",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "neuroflash pricing, plans and hosting",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://neuroflash.com/",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "neuroflash product overview",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://neuroflash.com/de/impressum/",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "neuroflash imprint",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "/pricing",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Sokosumi pricing",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Sources (checked 27 September 2026)</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://neuroflash.com/de/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">neuroflash pricing, plans and hosting</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://neuroflash.com/\" rel=\"noopener noreferrer\" target=\"_blank\">neuroflash product overview</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://neuroflash.com/de/impressum/\" rel=\"noopener noreferrer\" target=\"_blank\">neuroflash imprint</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"/pricing\">Sokosumi pricing</a></li></ul></div>"
+    },
+    {
+      "id": "6ab885306170bb00293357ad",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:53:36.270Z",
+  "createdAt": "2026-09-27T02:53:36.064Z",
+  "_status": "published"
+}

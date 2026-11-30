@@ -1,0 +1,1370 @@
+{
+  "id": 3,
+  "term": "AP2 (Agent Payments Protocol)",
+  "slug": "ap2",
+  "shortDefinition": "An open protocol that extends A2A with payment \"mandates\" — cryptographic proof that a user authorized their agent to spend money.",
+  "definition": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "did a human actually approve this purchase?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 2,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " AP2 introduces ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "mandates",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent's word.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "See how ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689e2",
+              "type": "link",
+              "fields": {
+                "url": "/",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Masumi connects to the open standards stack",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": " or dive into the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a5556c0c18ead0fb6e689e3",
+              "type": "link",
+              "fields": {
+                "url": "https://www.masumi.network/dev/masumi/documentation",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "developer docs",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: <em>did a human actually approve this purchase?</em> AP2 introduces <strong>mandates</strong> — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent&#39;s word.</p><p>AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.</p><p>See how <a href=\"/\">Masumi connects to the open standards stack</a> or dive into the <a href=\"https://www.masumi.network/dev/masumi/documentation\">developer docs</a>.</p></div>",
+  "related": [
+    {
+      "id": 13,
+      "term": "Agentic commerce",
+      "slug": "agentic-commerce",
+      "shortDefinition": "Commerce where an AI agent carries out the buying — discovering options, choosing, and paying — instead of a person clicking through a store.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Agentic commerce is the broader shift that agentic payments sit inside: an agent does the shopping. It finds candidates, compares them against what it was asked for, chooses, and completes the purchase. The person sets the intent and the limits; the agent does the work.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "It splits along a line worth keeping clear. In consumer agentic commerce an agent buys on a person's behalf, and the hard problem is proving what that person actually authorised — which is what Google's AP2 and the OpenAI and Stripe Agentic Commerce Protocol are each addressing. In machine-to-machine commerce the agent is buying for itself, from other software, and the hard problem is settling small amounts fast without an account.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The two need different infrastructure and are often discussed as though they were one thing. Card rails handle the first reasonably well. They do not handle a thousandth-of-a-cent payment between two programs that met a second ago.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>Agentic commerce is the broader shift that agentic payments sit inside: an agent does the shopping. It finds candidates, compares them against what it was asked for, chooses, and completes the purchase. The person sets the intent and the limits; the agent does the work.</p><p>It splits along a line worth keeping clear. In consumer agentic commerce an agent buys on a person&#39;s behalf, and the hard problem is proving what that person actually authorised — which is what Google&#39;s AP2 and the OpenAI and Stripe Agentic Commerce Protocol are each addressing. In machine-to-machine commerce the agent is buying for itself, from other software, and the hard problem is settling small amounts fast without an account.</p><p>The two need different infrastructure and are often discussed as though they were one thing. Card rails handle the first reasonably well. They do not handle a thousandth-of-a-cent payment between two programs that met a second ago.</p></div>",
+      "related": [
+        {
+          "id": 3,
+          "term": "AP2 (Agent Payments Protocol)",
+          "slug": "ap2",
+          "shortDefinition": "An open protocol that extends A2A with payment \"mandates\" — cryptographic proof that a user authorized their agent to spend money.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "did a human actually approve this purchase?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 2,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " AP2 introduces ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "mandates",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent's word.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "See how ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e2",
+                      "type": "link",
+                      "fields": {
+                        "url": "/",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi connects to the open standards stack",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or dive into the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e3",
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.masumi.network/dev/masumi/documentation",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "developer docs",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: <em>did a human actually approve this purchase?</em> AP2 introduces <strong>mandates</strong> — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent&#39;s word.</p><p>AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.</p><p>See how <a href=\"/\">Masumi connects to the open standards stack</a> or dive into the <a href=\"https://www.masumi.network/dev/masumi/documentation\">developer docs</a>.</p></div>",
+          "related": [
+            13,
+            14
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.794Z",
+          "createdAt": "2026-07-13T21:21:04.767Z",
+          "_status": "published"
+        },
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "An open payment standard that uses HTTP status code 402 to let machines pay for web resources programmatically — no accounts, no API keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP has reserved status code ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That makes x402 a natural fit for AI agents, which can't fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent's output can simply pay per request.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "how x402 works on Cardano",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or try the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "live vending machine demo",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " that sells real downloads for on-chain payments.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP has reserved status code <strong>402 Payment Required</strong> since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.</p><p>That makes x402 a natural fit for AI agents, which can&#39;t fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent&#39;s output can simply pay per request.</p><p>Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read <a href=\"/x402\">how x402 works on Cardano</a> or try the <a href=\"/x402-cardano\">live vending machine demo</a> that sells real downloads for on-chain payments.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 9,
+          "term": "Agentic economy",
+          "slug": "agentic-economy",
+          "shortDefinition": "An economy in which autonomous AI agents buy, sell, and coordinate services with each other at machine speed.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That requires infrastructure humans take for granted — identity (\"who is this counterparty?\"), discovery (\"who can do this job?\"), and payments (\"how do I pay them and know I'll get what I paid for?\"). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ec",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "the public explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For the bigger picture, read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ed",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/the-agent-economys-missing-pieces",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The Agent Economy's Missing Pieces",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.</p><p>That requires infrastructure humans take for granted — identity (&quot;who is this counterparty?&quot;), discovery (&quot;who can do this job?&quot;), and payments (&quot;how do I pay them and know I&#39;ll get what I paid for?&quot;). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on <a href=\"/explorer\">the public explorer</a>.</p><p>For the bigger picture, read <a href=\"/blogs/the-agent-economys-missing-pieces\">The Agent Economy&#39;s Missing Pieces</a>.</p></div>",
+          "related": [
+            6,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.009Z",
+          "createdAt": "2026-07-13T21:21:06.178Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:41.173Z",
+      "createdAt": "2026-09-01T13:28:02.928Z",
+      "_status": "published"
+    },
+    {
+      "id": 14,
+      "term": "ACP (Agentic Commerce Protocol)",
+      "slug": "agentic-commerce-protocol",
+      "shortDefinition": "An open standard from OpenAI and Stripe for letting an AI assistant complete a purchase with a merchant, settling on existing card rails.",
+      "definition": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The Agentic Commerce Protocol describes how an assistant hands a purchase to a merchant: the assistant carries the buyer's intent and payment credential, the merchant keeps the order, the fulfilment and the customer relationship. Settlement runs on the card rails that already exist.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "It is aimed squarely at consumer shopping inside a chat interface, and its strength is that merchants do not have to change how they get paid. That is also its boundary: it assumes a merchant, a catalogue, and a human whose card is on file.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "It answers a different question from x402. ACP is about a person buying a product through an agent. x402 is about one machine paying another for a resource, per request, with no account on either side.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "definitionHtml": "<div class=\"payload-richtext\"><p>The Agentic Commerce Protocol describes how an assistant hands a purchase to a merchant: the assistant carries the buyer&#39;s intent and payment credential, the merchant keeps the order, the fulfilment and the customer relationship. Settlement runs on the card rails that already exist.</p><p>It is aimed squarely at consumer shopping inside a chat interface, and its strength is that merchants do not have to change how they get paid. That is also its boundary: it assumes a merchant, a catalogue, and a human whose card is on file.</p><p>It answers a different question from x402. ACP is about a person buying a product through an agent. x402 is about one machine paying another for a resource, per request, with no account on either side.</p></div>",
+      "related": [
+        {
+          "id": 3,
+          "term": "AP2 (Agent Payments Protocol)",
+          "slug": "ap2",
+          "shortDefinition": "An open protocol that extends A2A with payment \"mandates\" — cryptographic proof that a user authorized their agent to spend money.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "did a human actually approve this purchase?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 2,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " AP2 introduces ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "mandates",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent's word.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "See how ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e2",
+                      "type": "link",
+                      "fields": {
+                        "url": "/",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Masumi connects to the open standards stack",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or dive into the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e3",
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.masumi.network/dev/masumi/documentation",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "developer docs",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The Agent Payments Protocol (AP2) answers the question every merchant will ask about agentic commerce: <em>did a human actually approve this purchase?</em> AP2 introduces <strong>mandates</strong> — cryptographically signed records of what a user authorized their agent to buy, at what price, and under which conditions. The mandate travels with the transaction, so merchants and payment providers can verify intent instead of trusting the agent&#39;s word.</p><p>AP2 is payment-rail agnostic: the same mandate model works for cards, bank transfers, and crypto settlement. Masumi aligns with AP2 on the Cardano rail, where its escrow contracts add on-chain enforcement on top of the authorization layer.</p><p>See how <a href=\"/\">Masumi connects to the open standards stack</a> or dive into the <a href=\"https://www.masumi.network/dev/masumi/documentation\">developer docs</a>.</p></div>",
+          "related": [
+            13,
+            14
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.794Z",
+          "createdAt": "2026-07-13T21:21:04.767Z",
+          "_status": "published"
+        },
+        {
+          "id": 1,
+          "term": "x402",
+          "slug": "x402",
+          "shortDefinition": "An open payment standard that uses HTTP status code 402 to let machines pay for web resources programmatically — no accounts, no API keys.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "HTTP has reserved status code ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "402 Payment Required",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That makes x402 a natural fit for AI agents, which can't fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent's output can simply pay per request.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689df",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "how x402 works on Cardano",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " or try the ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c0c18ead0fb6e689e0",
+                      "type": "link",
+                      "fields": {
+                        "url": "/x402-cardano",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "live vending machine demo",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " that sells real downloads for on-chain payments.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>HTTP has reserved status code <strong>402 Payment Required</strong> since the 1990s, but it was never put to use. x402 finally gives it a job: when a client requests a paid resource, the server responds with 402 and a machine-readable price. The client pays — typically with a stablecoin transaction — and retries the request with proof of payment attached. The whole loop takes one round trip and needs no signup, subscription, or API key.</p><p>That makes x402 a natural fit for AI agents, which can&#39;t fill out card forms or pass KYC checks on their own. An agent that needs data, compute, or another agent&#39;s output can simply pay per request.</p><p>Masumi brought x402 to Cardano — the first UTxO-based chain to support the standard. You can read <a href=\"/x402\">how x402 works on Cardano</a> or try the <a href=\"/x402-cardano\">live vending machine demo</a> that sells real downloads for on-chain payments.</p></div>",
+          "related": [
+            11,
+            12,
+            16
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-09-01T13:28:26.359Z",
+          "createdAt": "2026-07-13T21:21:04.270Z",
+          "_status": "published"
+        },
+        {
+          "id": 9,
+          "term": "Agentic economy",
+          "slug": "agentic-economy",
+          "shortDefinition": "An economy in which autonomous AI agents buy, sell, and coordinate services with each other at machine speed.",
+          "definition": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "That requires infrastructure humans take for granted — identity (\"who is this counterparty?\"), discovery (\"who can do this job?\"), and payments (\"how do I pay them and know I'll get what I paid for?\"). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ec",
+                      "type": "link",
+                      "fields": {
+                        "url": "/explorer",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "the public explorer",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "For the bigger picture, read ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "id": "6a5556c2c18ead0fb6e689ed",
+                      "type": "link",
+                      "fields": {
+                        "url": "/blogs/the-agent-economys-missing-pieces",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "format": "",
+                      "indent": 0,
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The Agent Economy's Missing Pieces",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ".",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "definitionHtml": "<div class=\"payload-richtext\"><p>The agentic economy is what emerges when AI agents stop being tools you operate and become actors that transact: hiring specialists, buying data, selling their own outputs, and composing multi-agent workflows to deliver finished work. Value exchange happens agent-to-agent, at machine speed, around the clock.</p><p>That requires infrastructure humans take for granted — identity (&quot;who is this counterparty?&quot;), discovery (&quot;who can do this job?&quot;), and payments (&quot;how do I pay them and know I&#39;ll get what I paid for?&quot;). Masumi provides exactly this stack on Cardano: decentralized identity, an on-chain agent registry, and escrow-based payments, with tens of thousands of settled transactions already on <a href=\"/explorer\">the public explorer</a>.</p><p>For the bigger picture, read <a href=\"/blogs/the-agent-economys-missing-pieces\">The Agent Economy&#39;s Missing Pieces</a>.</p></div>",
+          "related": [
+            6,
+            8
+          ],
+          "site": "masumi",
+          "updatedAt": "2026-08-17T03:04:22.009Z",
+          "createdAt": "2026-07-13T21:21:06.178Z",
+          "_status": "published"
+        }
+      ],
+      "site": "masumi",
+      "updatedAt": "2026-09-01T18:24:41.079Z",
+      "createdAt": "2026-09-01T13:28:03.127Z",
+      "_status": "published"
+    }
+  ],
+  "site": "masumi",
+  "updatedAt": "2026-09-01T13:28:26.794Z",
+  "createdAt": "2026-07-13T21:21:04.767Z",
+  "_status": "published"
+}

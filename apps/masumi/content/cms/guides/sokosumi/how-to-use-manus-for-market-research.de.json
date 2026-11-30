@@ -1,0 +1,1044 @@
+{
+  "id": 10,
+  "title": "Manus für Marktforschungs-Ergebnisse nutzen",
+  "slug": "how-to-use-manus-for-market-research",
+  "description": "Begrenzen Sie die Marktfrage, nutzen Sie Manus für parallele Recherche und Analyse und prüfen Sie Belege vor Bericht, Präsentation oder Dashboard.",
+  "site": "sokosumi",
+  "category": "workflows",
+  "order": 113,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Manus Agent Mode kann komplexe Aufgaben planen und Dateien wie Berichte, Präsentationen oder Webausgaben erzeugen. Wide Research teilt geeignete Arbeit in parallele Teilaufgaben. Deshalb ist ein präziser Rahmen entscheidend: Parallelität vervielfacht auch Unklarheit.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Beginnen Sie mit Entscheidung und Evidenzstandard, nicht mit der Folienzahl. Das Ausgabeformat folgt erst nach Prüfung von Quellenregister und Schlüssen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wofür sich das Tool eignet",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mehrere Marktsegmente, Regionen oder Wettbewerber unabhängig untersuchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Einen bereitgestellten Datensatz mit belegtem Marktkontext und visueller Analyse verbinden.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Einen ersten Bericht, eine Präsentation oder ein Dashboard zur Expertenprüfung erstellen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Eine wiederholbare Recherchemethodik als Projektablauf dokumentieren.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Arbeit vor dem Prompt vorbereiten",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie Entscheidung, Publikum, Geografie, Zeitraum, Kategoriegrenzen und leicht verwechselte Begriffe.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legen Sie Quellenhierarchie und Ausschlüsse fest. Unternehmensfakten brauchen Primärquellen, Marktwerte nachvollziehbare Methodik.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Definieren Sie die Felder im Quellenregister: Aussage, URL, Herausgeber, Datum, Zugriff, Geografie, Methode und Einschränkung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Setzen Sie eine Kreditgrenze und Zwischenprüfungen, da Agent Mode und Wide Research Credits verbrauchen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein praxistauglicher Ablauf",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Lassen Sie Scope, Annahmen und vorgeschlagene Teilaufgaben wiederholen. Korrigieren Sie Überschneidungen vor der Ausführung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Verlangen Sie von jeder Teilaufgabe dasselbe Evidenzschema und die Trennung von Fakt und Schluss.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entfernen Sie doppelte Quellen und verfolgen Sie wiederholte Marktwerte zur frühesten verfügbaren Methodik.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Laden Sie nur dokumentierte Datensätze hoch und fordern Sie die Analyse vor der visuellen Gestaltung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie Quellenregister und Schlüsse vor Bericht, Präsentation oder Dashboard.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Exportieren Sie mit Methodik, Quellenanhang, Datenstand und Verantwortlichem.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "number",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Prompt zum Anpassen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "quote",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Recherchiere diese Marktentscheidung: [Entscheidung]. Publikum: [Zielgruppe]. Geografie: [Markt]. Zeitraum: [Daten]. Kategoriedefinition: [Definition].",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Falls parallele Recherche passt, schlage zuerst überschneidungsfreie Teilaufgaben vor. Jede liefert dasselbe Quellenregister und trennt Quellenfakt von Schluss.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Priorisiere Primärquellen und Originalstudien. Übernimm keine Marktgröße ohne Methodik, Scope, Währung und Prognosedatum. Markiere Lücken.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Erstelle nach Evidenzprüfung [Bericht/Präsentation/Dashboard] mit Schluss, Gegenbelegen, Einschränkungen, Methode und Quellenanhang.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das Ergebnis vor der Nutzung prüfen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Prüfen Sie, ob Teilaufgaben unabhängige Evidenz oder dieselbe syndizierte Quelle nutzen.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Öffnen Sie wesentliche Zitate und verifizieren Sie Zahl, Zeitraum, Einheit, Geografie und Methodik.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Rechnen Sie Schlüsselsummen und Diagramme aus den Daten nach.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Vermeiden Sie visuell vorgetäuschte Präzision über die Evidenz hinaus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Entfernen Sie unbelegte Empfehlungen und ordnen Sie jeder Entscheidung einen Experten zu.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Grenzen und Leitplanken",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine polierte Datei kann schwache Recherche verdecken. Entscheidend ist die Belegkette, nicht die visuelle Vollständigkeit.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Wide-Research-Verfügbarkeit und Credits hängen von Tarif und Aufgabe ab; prüfen Sie das Live-Konto.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Parallele Teilaufgaben brauchen exklusive Scopes, sonst entsteht doppelte Information.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Agent Mode kann breiter handeln als Chat; prüfen Sie Rechte und Ausgaben.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Diagramme und Präsentationen brauchen Daten-, Barrierefreiheits-, Marken- und Claim-Prüfung.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Offizielle Quellen",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.manus.im/en/articles/11960169-what-is-wide-research",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Manus Wide Research",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://help.manus.im/en/articles/11711128-what-are-the-differences-between-chat-mode-and-agent-mode",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Manus Agent mode",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://manus.im/docs/features/data-visualization",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Manus data analysis and visualization",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Häufige Fragen zu Manus für Marktforschung",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was ist Wide Research?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Manus beschreibt eine Bezahlfunktion, die geeignete komplexe Arbeit automatisch in parallele Teilaufgaben zerlegen kann. Verfügbarkeit und Credits können sich ändern.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Soll ich sofort eine Präsentation anfordern?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Nein. Geben Sie zuerst Scope, Quellenregister und Schlüsse frei und erzeugen Sie dann die Präsentation aus geprüftem Material.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Kann Manus hochgeladene Daten analysieren?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Dokumentation beschreibt Analyse und Visualisierung strukturierter Dateien in Berichten, Slides, Dashboards oder Webseiten. Prüfen Sie Berechnungen unabhängig.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wie kontrolliere ich Recherchekosten?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Setzen Sie Scope, Prüfpunkte und Kreditgrenze vor der Agent-Arbeit fest und entfernen Sie unnötige Teilaufgaben.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Manus Agent Mode kann komplexe Aufgaben planen und Dateien wie Berichte, Präsentationen oder Webausgaben erzeugen. Wide Research teilt geeignete Arbeit in parallele Teilaufgaben. Deshalb ist ein präziser Rahmen entscheidend: Parallelität vervielfacht auch Unklarheit.</p><p>Beginnen Sie mit Entscheidung und Evidenzstandard, nicht mit der Folienzahl. Das Ausgabeformat folgt erst nach Prüfung von Quellenregister und Schlüssen.</p><h2>Wofür sich das Tool eignet</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Mehrere Marktsegmente, Regionen oder Wettbewerber unabhängig untersuchen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Einen bereitgestellten Datensatz mit belegtem Marktkontext und visueller Analyse verbinden.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Einen ersten Bericht, eine Präsentation oder ein Dashboard zur Expertenprüfung erstellen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Eine wiederholbare Recherchemethodik als Projektablauf dokumentieren.</li></ul><h2>Die Arbeit vor dem Prompt vorbereiten</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Definieren Sie Entscheidung, Publikum, Geografie, Zeitraum, Kategoriegrenzen und leicht verwechselte Begriffe.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Legen Sie Quellenhierarchie und Ausschlüsse fest. Unternehmensfakten brauchen Primärquellen, Marktwerte nachvollziehbare Methodik.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Definieren Sie die Felder im Quellenregister: Aussage, URL, Herausgeber, Datum, Zugriff, Geografie, Methode und Einschränkung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Setzen Sie eine Kreditgrenze und Zwischenprüfungen, da Agent Mode und Wide Research Credits verbrauchen.</li></ol><h2>Ein praxistauglicher Ablauf</h2><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Lassen Sie Scope, Annahmen und vorgeschlagene Teilaufgaben wiederholen. Korrigieren Sie Überschneidungen vor der Ausführung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Verlangen Sie von jeder Teilaufgabe dasselbe Evidenzschema und die Trennung von Fakt und Schluss.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Entfernen Sie doppelte Quellen und verfolgen Sie wiederholte Marktwerte zur frühesten verfügbaren Methodik.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Laden Sie nur dokumentierte Datensätze hoch und fordern Sie die Analyse vor der visuellen Gestaltung.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Prüfen Sie Quellenregister und Schlüsse vor Bericht, Präsentation oder Dashboard.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        >Exportieren Sie mit Methodik, Quellenanhang, Datenstand und Verantwortlichem.</li></ol><h2>Prompt zum Anpassen</h2><blockquote>Recherchiere diese Marktentscheidung: [Entscheidung]. Publikum: [Zielgruppe]. Geografie: [Markt]. Zeitraum: [Daten]. Kategoriedefinition: [Definition].<br />Falls parallele Recherche passt, schlage zuerst überschneidungsfreie Teilaufgaben vor. Jede liefert dasselbe Quellenregister und trennt Quellenfakt von Schluss.<br />Priorisiere Primärquellen und Originalstudien. Übernimm keine Marktgröße ohne Methodik, Scope, Währung und Prognosedatum. Markiere Lücken.<br />Erstelle nach Evidenzprüfung [Bericht/Präsentation/Dashboard] mit Schluss, Gegenbelegen, Einschränkungen, Methode und Quellenanhang.</blockquote><h2>Das Ergebnis vor der Nutzung prüfen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Prüfen Sie, ob Teilaufgaben unabhängige Evidenz oder dieselbe syndizierte Quelle nutzen.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Öffnen Sie wesentliche Zitate und verifizieren Sie Zahl, Zeitraum, Einheit, Geografie und Methodik.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Rechnen Sie Schlüsselsummen und Diagramme aus den Daten nach.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Vermeiden Sie visuell vorgetäuschte Präzision über die Evidenz hinaus.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        >Entfernen Sie unbelegte Empfehlungen und ordnen Sie jeder Entscheidung einen Experten zu.</li></ul><h2>Grenzen und Leitplanken</h2><p>Eine polierte Datei kann schwache Recherche verdecken. Entscheidend ist die Belegkette, nicht die visuelle Vollständigkeit.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Wide-Research-Verfügbarkeit und Credits hängen von Tarif und Aufgabe ab; prüfen Sie das Live-Konto.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Parallele Teilaufgaben brauchen exklusive Scopes, sonst entsteht doppelte Information.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Agent Mode kann breiter handeln als Chat; prüfen Sie Rechte und Ausgaben.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Diagramme und Präsentationen brauchen Daten-, Barrierefreiheits-, Marken- und Claim-Prüfung.</li></ul><h2>Offizielle Quellen</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://help.manus.im/en/articles/11960169-what-is-wide-research\" rel=\"noopener noreferrer\" target=\"_blank\">Manus Wide Research</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://help.manus.im/en/articles/11711128-what-are-the-differences-between-chat-mode-and-agent-mode\" rel=\"noopener noreferrer\" target=\"_blank\">Manus Agent mode</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://manus.im/docs/features/data-visualization\" rel=\"noopener noreferrer\" target=\"_blank\">Manus data analysis and visualization</a></li></ul><h2>Häufige Fragen zu Manus für Marktforschung</h2><h3>Was ist Wide Research?</h3><p>Manus beschreibt eine Bezahlfunktion, die geeignete komplexe Arbeit automatisch in parallele Teilaufgaben zerlegen kann. Verfügbarkeit und Credits können sich ändern.</p><h3>Soll ich sofort eine Präsentation anfordern?</h3><p>Nein. Geben Sie zuerst Scope, Quellenregister und Schlüsse frei und erzeugen Sie dann die Präsentation aus geprüftem Material.</p><h3>Kann Manus hochgeladene Daten analysieren?</h3><p>Die Dokumentation beschreibt Analyse und Visualisierung strukturierter Dateien in Berichten, Slides, Dashboards oder Webseiten. Prüfen Sie Berechnungen unabhängig.</p><h3>Wie kontrolliere ich Recherchekosten?</h3><p>Setzen Sie Scope, Prüfpunkte und Kreditgrenze vor der Agent-Arbeit fest und entfernen Sie unnötige Teilaufgaben.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T02:53:31.506Z",
+  "createdAt": "2026-08-26T00:09:37.756Z",
+  "_status": "published",
+  "sections": []
+}

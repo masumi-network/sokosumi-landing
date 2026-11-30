@@ -1,0 +1,1536 @@
+{
+  "id": 2,
+  "title": "DESIGN.md: Der Styleguide, den Ihre AI Agents wirklich lesen",
+  "slug": "design-md-the-style-guide-your-ai-agents-read",
+  "description": "Brand Guidelines sind für Menschen gemacht. AI-Coding-Agents brauchen ein lesbares Format. DESIGN.md liefert es, unser kostenloses Tool baut es aus jeder URL.",
+  "category": "articles",
+  "author": "Masumi Team",
+  "date": "2026-05-20T00:00:00.000Z",
+  "coverImage": null,
+  "site": "masumi",
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Jedes Team, das Software mit AI ausliefert, läuft gegen dieselbe Wand. Der Agent schreibt Code, der funktioniert, aber er sieht nicht nach der eigenen Marke aus. Buttons haben einen leicht falschen Farbton. Überschriften bekommen die falsche Schriftstärke. Das Padding driftet von Session zu Session. Das Ergebnis stimmt, wirkt aber unverkennbar generisch.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Lösung war immer dieselbe: den Brand Guide in den Prompt kopieren, wieder und wieder, in jeder neuen Unterhaltung. PDFs helfen nicht. Figma-Links helfen nicht. Selbst eine gut geschriebene ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "README.md",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " deckt die visuelle Ebene selten detailliert genug ab.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "DESIGN.md löst das. Und heute veröffentlichen wir ein kostenloses Tool, das eine solche Datei für jede Website in rund dreißig Sekunden erzeugt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "id": "6a553746e649564d13db5999",
+              "type": "link",
+              "fields": {
+                "url": "/tools/design-md",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "DESIGN.md-Generator ausprobieren →",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was DESIGN.md wirklich ist",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "DESIGN.md ist eine offene Spezifikation von ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a553746e649564d13db599a",
+              "type": "link",
+              "fields": {
+                "url": "https://github.com/google-labs-code/design.md",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Google Labs",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "mode": "normal",
+              "text": ". Sie hält die visuelle Identität einer Marke in einer einzigen, maschinenlesbaren Markdown-Datei fest. Der Aufbau ist simpel: YAML-Design-Tokens für alles, was eine Maschine exakt treffen muss (Farben, Typografie, Abstände, Komponenten, Formen), dazu eine für Menschen lesbare Begründung für alles, was Interpretation braucht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die kanonische Datei hat acht Abschnitte, in dieser Reihenfolge:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "ol",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Overview",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – wie sich die Marke anfühlt, in einem Absatz",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Colors",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – primär, sekundär, neutral, Flächen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Typography",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – Schriftfamilien, Größen, Stärken, Zeilenhöhen für jede Rolle",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Layout",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – Containerbreiten, Grid, Breakpoints",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Elevation & Depth",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – Schatten, Blur, die Regeln fürs Stapeln",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Shapes",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – Eckenradien, geometrische Sprache",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 7,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Components",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – Buttons, Cards, Eingabefelder als Token-Referenzen",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "listitem",
+              "value": 8,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Do's and Don'ts",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " – die Leitplanken",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "listType": "number",
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Token-Referenzen funktionieren so, wie man es erwartet: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "{colors.primary}",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " in einer Komponentendefinition löst sich zum Wert am Anfang der Datei auf. Ändern Sie eine Variable, zieht das ganze System nach.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Dieser letzte Satz ist der eigentliche Kern.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Warum eine Markdown-Datei jedes andere Format schlägt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Designerinnen und Designer schreiben seit Jahrzehnten Brand Guidelines. Notion-Seiten, Figma-Bibliotheken, hundertseitige PDFs. Für Menschen funktioniert das alles. Für Agents funktioniert nichts davon.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ein AI Agent, der Code schreibt, nimmt sich ein Projekt vor, sucht nach Kontext und legt los. Gelesen wird, was im Repo liegt. Ist Ihr Brand Guide eine Figma-Datei, ignoriert der Agent ihn. Ist er ein PDF, zieht der Agent vielleicht etwas Text heraus, verliert dabei aber die Struktur. Ist er ein Notion-Dokument, kopieren Sie die URL in jeden einzelnen Prompt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Eine DESIGN.md im Wurzelverzeichnis Ihres Repos wird im ersten Zug jeder Session gelesen, von jedem Agent, der Markdown lesen kann. Also von Claude Code, Cursor, GitHub Copilot, Aider, Continue und allem anderen, das Ihren Dateibaum durchläuft. Keine Plugins, kein MCP-Server, keine Konfiguration. Nur eine Datei.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Agent hat jetzt strukturierte Tokens. Er kann ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "bg-[#FA008C]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " schreiben, weil er gelesen hat, dass ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "colors.primary",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " gleich ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "#FA008C",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ist. Er kann ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "rounded-[12px]",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " schreiben, weil er Ihre Radius-Skala gelesen hat. Er kann eine Button-Komponente bauen, weil Sie definiert haben, was ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "button-primary",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ist. Das Problem der Brand-Drift verschwindet.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Generator, den wir gebaut haben",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "DESIGN.md von Hand zu schreiben ist nicht schwer, aber mühsam. Sie müssen die eigene Website inspizieren, Ihre CSS-Variablen auslesen, Ihre Schriftfamilien auflisten, Ihre Schattenwerte abgreifen und alles in das Format der Spezifikation übersetzen. Bei einer bestehenden Marke ist das reine Fleißarbeit.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Also haben wir ein Tool gebaut, das Ihnen das abnimmt. URL einfügen, DESIGN.md bekommen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Zwischen Einfügen und Download passiert Folgendes:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schritt 1 – Abrufen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Wir öffnen die Seite in einem Headless-Browser, warten, bis Schriften und Stylesheets sitzen, und machen einen Screenshot. Der Screenshot ist echt, gerendert, über die volle Seitenhöhe.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schritt 2 – Signale extrahieren.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Wir holen jedes Signal, das eine Maschine lesen kann: CSS Custom Properties, berechnete Styles auf Hero-Elementen, jede Google Font im Stylesheet, jede Tailwind-Utility-Klasse im DOM, das Favicon, die Logo-Kandidaten, die dominanten Farben im Screenshot.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schritt 3 – Schlussfolgern.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " All das geht an ein LLM, mit einem Prompt rund um die offizielle Spezifikation. Das Modell rät nicht. Es entscheidet anhand der Werte, die es gerade gesehen hat, welche für die Marke stehen und welche nur Rauschen sind. Heraus kommt eine DESIGN.md in der kanonischen Reihenfolge der acht Abschnitte, mit verdrahteten Token-Referenzen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Schritt 4 – Bearbeiten.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Das Ergebnis landet in einem Live-Editor. Farbe anpassen, Schrift wechseln, Radius nachjustieren: Die Vorschau aktualisiert sich sofort. Wenn es passt, laden Sie die Datei herunter oder kopieren sie in die Zwischenablage.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der ganze Ablauf dauert rund dreißig Sekunden für Seiten, die wir schon analysiert haben (wir cachen nach URL), und etwa eine Minute für neue.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Was das Ergebnis brauchbar macht",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Beim Bauen haben wir ein paar Dinge gelernt, die so nicht in der Spezifikation stehen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Unterscheidbarkeit der Marke zählt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Eine frühe Version des Prompts erzeugte Dateien, die technisch korrekt, aber langweilig waren. Jede Website bekam „modern, clean, minimalistisch“ in ihr Overview. Wir haben den Prompt umgeschrieben, damit das Modell benennen muss, was genau ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "diese",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 2,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Marke von einer beliebigen SaaS-Landingpage unterscheidet. Das Overview ist heute der Abschnitt, den Nutzer am seltensten bearbeiten. Das sagt uns: Das Modell kommt der Sache näher.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Bei Komponenten summiert sich der Wert.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Farben und Schriften lassen sich leicht von einem Screenshot abnehmen. Komponenten nicht. Ein ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "button-primary",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ", das auf ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "{colors.primary}",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ", ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "{rounded.md}",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " und die richtige Padding-Skala verweist, ist die Arbeitseinheit, die ein Agent beim Bauen einer UI tatsächlich erledigt. In den Komponenten-Abschnitt stecken wir mehr Model-Tokens als in alles andere.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Die Unknown-Content-Regel ist Ihr Freund.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Die offizielle Spezifikation erlaubt Erweiterungen unter „unknown content“. Wir nutzen das für ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "layout",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ", ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "elevation",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " und ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "logo",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ": Felder, die nicht zu den kanonischen acht Abschnitten gehören, die aber jeder Agent, mit dem wir getestet haben, korrekt aufnimmt. Der Spezifikation strikt folgen, wo es zählt, und sie pragmatisch erweitern, wo es hilft.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 1
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Ab damit ins Wurzelverzeichnis",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der vorgesehene Workflow ist eine Zeile:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "mv ~/Downloads/DESIGN.md ./DESIGN.md",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Das ist das ganze Deployment. Wenn Sie Claude Code oder Cursor das nächste Mal in diesem Projekt öffnen, liest der Agent die Datei als Teil seines Startkontexts. Ab da ist jede UI, die er erzeugt, markenkonform, ohne dass Sie ihn daran erinnern müssen.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Wenn Sie weiter gehen wollen, verweisen Sie in Ihrer ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "CLAUDE.md",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " oder ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": ".cursorrules",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 16,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ausdrücklich darauf:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Visual style for this project is defined in DESIGN.md.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "Use the design tokens exactly. Reference components by name.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "linebreak",
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": "```",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Mehr Integration braucht es nicht.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Warum das bei Masumi liegt",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi ist das Zahlungsnetzwerk für AI Agents. Worauf wir hinarbeiten, dass Agents einander finden, Aufgaben delegieren und Zahlungen autonom abwickeln, funktioniert nur, wenn die beteiligten Agents Arbeit liefern, die zusammenhält. Ein Agent, der jede Session eine markenfremde UI ausliefert, ist noch kein KI-Mitarbeiter. Er ist ein Werkzeug mit schlechtem Gedächtnis.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Standards wie DESIGN.md machen aus Agents Mitarbeitende. Sie geben einem Agent eine verlässliche Referenz, so wie eine neue Kollegin am ersten Tag das Markenbuch bekommt. Je näher Agents an die Messlatte kommen, die wir für Menschen setzen, desto näher kommen wir der Agent Economy, für die dieses Protokoll gebaut ist.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Der Generator ist kostenlos, ohne Anmeldung, ohne Credits. Wenn er Ihrem Team eine Stunde spart und Ihre Agents aufhören abzudriften, freut uns das.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "id": "6a553746e649564d13db599b",
+              "type": "link",
+              "fields": {
+                "url": "/tools/design-md",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Ihre DESIGN.md erzeugen →",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Jedes Team, das Software mit AI ausliefert, läuft gegen dieselbe Wand. Der Agent schreibt Code, der funktioniert, aber er sieht nicht nach der eigenen Marke aus. Buttons haben einen leicht falschen Farbton. Überschriften bekommen die falsche Schriftstärke. Das Padding driftet von Session zu Session. Das Ergebnis stimmt, wirkt aber unverkennbar generisch.</p><p>Die Lösung war immer dieselbe: den Brand Guide in den Prompt kopieren, wieder und wieder, in jeder neuen Unterhaltung. PDFs helfen nicht. Figma-Links helfen nicht. Selbst eine gut geschriebene <code>README.md</code> deckt die visuelle Ebene selten detailliert genug ab.</p><p>DESIGN.md löst das. Und heute veröffentlichen wir ein kostenloses Tool, das eine solche Datei für jede Website in rund dreißig Sekunden erzeugt.</p><p><a href=\"/tools/design-md\"><strong>DESIGN.md-Generator ausprobieren →</strong></a></p><h2>Was DESIGN.md wirklich ist</h2><p>DESIGN.md ist eine offene Spezifikation von <a href=\"https://github.com/google-labs-code/design.md\">Google Labs</a>. Sie hält die visuelle Identität einer Marke in einer einzigen, maschinenlesbaren Markdown-Datei fest. Der Aufbau ist simpel: YAML-Design-Tokens für alles, was eine Maschine exakt treffen muss (Farben, Typografie, Abstände, Komponenten, Formen), dazu eine für Menschen lesbare Begründung für alles, was Interpretation braucht.</p><p>Die kanonische Datei hat acht Abschnitte, in dieser Reihenfolge:</p><ol class=\"list-number\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Overview</strong> – wie sich die Marke anfühlt, in einem Absatz</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Colors</strong> – primär, sekundär, neutral, Flächen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>Typography</strong> – Schriftfamilien, Größen, Stärken, Zeilenhöhen für jede Rolle</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Layout</strong> – Containerbreiten, Grid, Breakpoints</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Elevation &amp; Depth</strong> – Schatten, Blur, die Regeln fürs Stapeln</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>Shapes</strong> – Eckenradien, geometrische Sprache</li><li\n          class=\"\"\n          style=\"\"\n          value=\"7\"\n        ><strong>Components</strong> – Buttons, Cards, Eingabefelder als Token-Referenzen</li><li\n          class=\"\"\n          style=\"\"\n          value=\"8\"\n        ><strong>Do&#39;s and Don&#39;ts</strong> – die Leitplanken</li></ol><p>Token-Referenzen funktionieren so, wie man es erwartet: <code>{colors.primary}</code> in einer Komponentendefinition löst sich zum Wert am Anfang der Datei auf. Ändern Sie eine Variable, zieht das ganze System nach.</p><p>Dieser letzte Satz ist der eigentliche Kern.</p><h2>Warum eine Markdown-Datei jedes andere Format schlägt</h2><p>Designerinnen und Designer schreiben seit Jahrzehnten Brand Guidelines. Notion-Seiten, Figma-Bibliotheken, hundertseitige PDFs. Für Menschen funktioniert das alles. Für Agents funktioniert nichts davon.</p><p>Ein AI Agent, der Code schreibt, nimmt sich ein Projekt vor, sucht nach Kontext und legt los. Gelesen wird, was im Repo liegt. Ist Ihr Brand Guide eine Figma-Datei, ignoriert der Agent ihn. Ist er ein PDF, zieht der Agent vielleicht etwas Text heraus, verliert dabei aber die Struktur. Ist er ein Notion-Dokument, kopieren Sie die URL in jeden einzelnen Prompt.</p><p>Eine DESIGN.md im Wurzelverzeichnis Ihres Repos wird im ersten Zug jeder Session gelesen, von jedem Agent, der Markdown lesen kann. Also von Claude Code, Cursor, GitHub Copilot, Aider, Continue und allem anderen, das Ihren Dateibaum durchläuft. Keine Plugins, kein MCP-Server, keine Konfiguration. Nur eine Datei.</p><p>Der Agent hat jetzt strukturierte Tokens. Er kann <code>bg-[#FA008C]</code> schreiben, weil er gelesen hat, dass <code>colors.primary</code> gleich <code>#FA008C</code> ist. Er kann <code>rounded-[12px]</code> schreiben, weil er Ihre Radius-Skala gelesen hat. Er kann eine Button-Komponente bauen, weil Sie definiert haben, was <code>button-primary</code> ist. Das Problem der Brand-Drift verschwindet.</p><h2>Der Generator, den wir gebaut haben</h2><p>DESIGN.md von Hand zu schreiben ist nicht schwer, aber mühsam. Sie müssen die eigene Website inspizieren, Ihre CSS-Variablen auslesen, Ihre Schriftfamilien auflisten, Ihre Schattenwerte abgreifen und alles in das Format der Spezifikation übersetzen. Bei einer bestehenden Marke ist das reine Fleißarbeit.</p><p>Also haben wir ein Tool gebaut, das Ihnen das abnimmt. URL einfügen, DESIGN.md bekommen.</p><p>Zwischen Einfügen und Download passiert Folgendes:</p><p><strong>Schritt 1 – Abrufen.</strong> Wir öffnen die Seite in einem Headless-Browser, warten, bis Schriften und Stylesheets sitzen, und machen einen Screenshot. Der Screenshot ist echt, gerendert, über die volle Seitenhöhe.</p><p><strong>Schritt 2 – Signale extrahieren.</strong> Wir holen jedes Signal, das eine Maschine lesen kann: CSS Custom Properties, berechnete Styles auf Hero-Elementen, jede Google Font im Stylesheet, jede Tailwind-Utility-Klasse im DOM, das Favicon, die Logo-Kandidaten, die dominanten Farben im Screenshot.</p><p><strong>Schritt 3 – Schlussfolgern.</strong> All das geht an ein LLM, mit einem Prompt rund um die offizielle Spezifikation. Das Modell rät nicht. Es entscheidet anhand der Werte, die es gerade gesehen hat, welche für die Marke stehen und welche nur Rauschen sind. Heraus kommt eine DESIGN.md in der kanonischen Reihenfolge der acht Abschnitte, mit verdrahteten Token-Referenzen.</p><p><strong>Schritt 4 – Bearbeiten.</strong> Das Ergebnis landet in einem Live-Editor. Farbe anpassen, Schrift wechseln, Radius nachjustieren: Die Vorschau aktualisiert sich sofort. Wenn es passt, laden Sie die Datei herunter oder kopieren sie in die Zwischenablage.</p><p>Der ganze Ablauf dauert rund dreißig Sekunden für Seiten, die wir schon analysiert haben (wir cachen nach URL), und etwa eine Minute für neue.</p><h2>Was das Ergebnis brauchbar macht</h2><p>Beim Bauen haben wir ein paar Dinge gelernt, die so nicht in der Spezifikation stehen.</p><p><strong>Unterscheidbarkeit der Marke zählt.</strong> Eine frühe Version des Prompts erzeugte Dateien, die technisch korrekt, aber langweilig waren. Jede Website bekam „modern, clean, minimalistisch“ in ihr Overview. Wir haben den Prompt umgeschrieben, damit das Modell benennen muss, was genau <em>diese</em> Marke von einer beliebigen SaaS-Landingpage unterscheidet. Das Overview ist heute der Abschnitt, den Nutzer am seltensten bearbeiten. Das sagt uns: Das Modell kommt der Sache näher.</p><p><strong>Bei Komponenten summiert sich der Wert.</strong> Farben und Schriften lassen sich leicht von einem Screenshot abnehmen. Komponenten nicht. Ein <code>button-primary</code>, das auf <code>{colors.primary}</code>, <code>{rounded.md}</code> und die richtige Padding-Skala verweist, ist die Arbeitseinheit, die ein Agent beim Bauen einer UI tatsächlich erledigt. In den Komponenten-Abschnitt stecken wir mehr Model-Tokens als in alles andere.</p><p><strong>Die Unknown-Content-Regel ist Ihr Freund.</strong> Die offizielle Spezifikation erlaubt Erweiterungen unter „unknown content“. Wir nutzen das für <code>layout</code>, <code>elevation</code> und <code>logo</code>: Felder, die nicht zu den kanonischen acht Abschnitten gehören, die aber jeder Agent, mit dem wir getestet haben, korrekt aufnimmt. Der Spezifikation strikt folgen, wo es zählt, und sie pragmatisch erweitern, wo es hilft.</p><h2>Ab damit ins Wurzelverzeichnis</h2><p>Der vorgesehene Workflow ist eine Zeile:</p><p>```<br />mv ~/Downloads/DESIGN.md ./DESIGN.md<br />```</p><p>Das ist das ganze Deployment. Wenn Sie Claude Code oder Cursor das nächste Mal in diesem Projekt öffnen, liest der Agent die Datei als Teil seines Startkontexts. Ab da ist jede UI, die er erzeugt, markenkonform, ohne dass Sie ihn daran erinnern müssen.</p><p>Wenn Sie weiter gehen wollen, verweisen Sie in Ihrer <code>CLAUDE.md</code> oder <code>.cursorrules</code> ausdrücklich darauf:</p><p>```<br />Visual style for this project is defined in DESIGN.md.<br />Use the design tokens exactly. Reference components by name.<br />```</p><p>Mehr Integration braucht es nicht.</p><h2>Warum das bei Masumi liegt</h2><p>Masumi ist das Zahlungsnetzwerk für AI Agents. Worauf wir hinarbeiten, dass Agents einander finden, Aufgaben delegieren und Zahlungen autonom abwickeln, funktioniert nur, wenn die beteiligten Agents Arbeit liefern, die zusammenhält. Ein Agent, der jede Session eine markenfremde UI ausliefert, ist noch kein KI-Mitarbeiter. Er ist ein Werkzeug mit schlechtem Gedächtnis.</p><p>Standards wie DESIGN.md machen aus Agents Mitarbeitende. Sie geben einem Agent eine verlässliche Referenz, so wie eine neue Kollegin am ersten Tag das Markenbuch bekommt. Je näher Agents an die Messlatte kommen, die wir für Menschen setzen, desto näher kommen wir der Agent Economy, für die dieses Protokoll gebaut ist.</p><p>Der Generator ist kostenlos, ohne Anmeldung, ohne Credits. Wenn er Ihrem Team eine Stunde spart und Ihre Agents aufhören abzudriften, freut uns das.</p><p><a href=\"/tools/design-md\"><strong>Ihre DESIGN.md erzeugen →</strong></a></p></div>",
+  "updatedAt": "2026-09-02T19:29:00.262Z",
+  "createdAt": "2026-07-13T19:06:46.170Z",
+  "_status": "published",
+  "sections": []
+}

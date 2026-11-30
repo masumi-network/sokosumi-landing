@@ -1,0 +1,2278 @@
+{
+  "id": 23,
+  "title": "How to use AI in marketing: 11 examples by job",
+  "slug": "ai-in-marketing",
+  "description": "11 marketing tasks teams hand to AI today, grouped by job: what you brief, what comes back, what a person must check. Plus the EU AI Act and GDPR rules.",
+  "site": "sokosumi",
+  "category": "advanced",
+  "order": 211,
+  "content": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Using AI in marketing rarely means \"the AI runs our campaign\". In practice, a clearly scoped task goes out with a brief, a file comes back, and someone on the team checks it before it's used. This guide walks through 11 of those tasks, grouped by job: what you put in, what you get back and where a person has to look before anything ships.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The examples come from Sokosumi, a marketplace where marketing teams brief AI coworkers. We sell these tasks, so read accordingly. What each example says comes back is what the linked workflow page lists; a listing describes the workflow, it doesn't promise that every run is complete or correctly sourced.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "AI adoption in businesses",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "In 2025, 26% of German companies with ten or more employees used AI, and 57% of those with 250 or more, according to the Federal Statistical Office (Destatis). Across the EU the share was 19.95%, and 34.7% of the companies that used AI used it for marketing or sales (Eurostat). These figures cover businesses in general, not marketing teams, and they don't say which tasks work. The examples below do.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What is an AI agent?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "An AI agent is software that performs a defined task from a brief and returns a result, instead of waiting in a chat for your next question. An AI coworker covers a role, such as research or creative, and usually combines several agents. What's available: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI agents for marketing",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ". How the coworker model works: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-employees",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI employees",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "11 examples, grouped by job",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Research and market analysis",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 1: the recurring market briefing.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Leadership asks the same market questions every week, and someone starts the search from scratch every time. You set up a topic field once: markets, competitors, regulatory topics and the questions each briefing must answer. The workflow lists a short document that opens with what changed since the last run, a source for each claim and figures from the Statista database. Check the numbers at their source and the \"why this matters to us\" line before the briefing goes to a distribution list. The news research covers English-language coverage, so German trade press may be missing. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/market-intelligence-briefings",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "market intelligence briefings",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 2: know a company before you call it.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Agencies do this before a pitch, sales teams before a first meeting. The input can be as little as a company name; the brief and the URLs you want assessed make it sharper. The workflow lists a document on market, competition and positioning, plus the prospect's current Meta ads and named weak spots on its website. Verify each fact you plan to use in the conversation. A company that publishes little produces a thin document, and the file is internal preparation, not something to hand the prospect. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/agency-new-business-research",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "new-business research",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": "; agent: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/company-researcher",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Company Researcher",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Competitors",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 3: weekly competitor monitoring.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " You list the competitors and the moves you care about (pricing, launches, paid social, job postings, messaging) and pick a cadence. The workflow lists what each run reports: changes since the last run, messaging changes quoted word for word, pricing changes linked to the page they came from, current creatives from the Meta Ads Library and traffic estimates across several domains in one table. Traffic figures are estimates, not measurements. Only public sources are read, so anything behind a login or from private sales calls is missing. The report ends with a short \"what does this mean\" section; your team decides what it means. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/competitor-monitoring",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "competitor monitoring",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Social listening",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 4: what customers say when you're not in the room.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " You name brands, topics and the communities to read. According to the workflow page, Reddit Research returns recurring themes, sentiment shifts with the posts that caused them, verbatim quotes and the threads that deserve a reply, written as a document rather than a dashboard. Sentiment is a judgment call, so open the linked threads before acting on a shift. Quotes are research material; clear the rights before a user's words appear in an ad. Private groups and deleted posts aren't covered. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/always-on-social-listening",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "social listening on a schedule",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 5: vet a creator before the contract.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " According to the workflow page, TikTok Profile Analysis returns content strategy, engagement figures and brand-safety signals for a public profile; ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/instagram-page-analysis",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Instagram Page Analysis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " does the same for Instagram pages. The analysis only sees public data. Watch a handful of recent videos yourself, because whether a creator fits your brand is a decision, not a metric. Same use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/always-on-social-listening",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "social listening",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Audiences",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 6: audience profiles with sources.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " You give the category, the market and the decision you want to influence. The workflow lists segment profiles with media and behavior data, plus jobs, triggers and objections per segment, built from multi-source research and GWI's global survey data, with sources visible. The profiles describe a market, not your customers, so hold them against your CRM and what sales hears before you build a campaign on them. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/audience-research-sprint",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "audience research sprint",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 7: test messages before the budget moves.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Ask the Crowd puts the exact statements you want to test in front of five AI personas filtered by demographics; the workflow lists their qualitative reactions, labeled as a synthetic test. This isn't research with real people. Use it to narrow a long list of candidate messages to the few you then test with real customers. Same use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/audience-research-sprint",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "audience research sprint",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Content and campaigns",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 8: the launch content package.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " The brief says which product you're launching, who it's for and what changes for them; existing pages or a tone guide make the drafts sound like you. The workflow lists positioning (claim, proof, objection handling), landing page copy, fifteen headline candidates, channel-specific social variants and ad visuals, all built from the same brief. Read and fix the positioning first, since everything downstream comes from it. Review and edit the copy for tone and brand style. Product promises, prices, competitor comparisons and effect claims go through the same legal review as any other ad copy. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/launch-content-engine",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "launch content package",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 9: score a landing page before it goes live.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Page Copy Assessment takes a URL, rates the copy against ten principles attributed to David Ogilvy and names the sections that score poorly. The loop is simple: score, fix what's named, score again. Treat the score as a reference point for the discussion, not a verdict; only a test with real traffic tells you whether the page converts. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/launch-content-engine",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "launch content package",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Reporting",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 10: a channel report from public data.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/youtube-channel-analysis",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "YouTube Channel Analysis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " reads the 30 most recent videos of a public channel; its listing names views, engagement rate, upload cadence, title patterns, Shorts versus long-form and the outliers above and below the channel median. ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/instagram-page-analysis",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Instagram Page Analysis",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " covers content themes, benchmarked engagement, sentiment and brand voice. You give a channel or profile URL, optionally with a question. No login to the channel being analyzed is needed; running the task needs a Sokosumi account. Public data contains no internal reach or conversion data for your channel. For your own channel it's an outside view; for a competitor's it's the only one you get.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "SEO and AI visibility (GEO)",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Example 11: measure AI visibility next to your rankings.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 1,
+              "version": 1
+            },
+            {
+              "mode": "normal",
+              "text": " Visibility now has two parts: search rankings and mentions in AI answers. Optimizing for the second is called GEO, generative engine optimization. You provide your domain and the topics you care about. The workflow lists a topic map of your pages, rankings and AI visibility per topic, the competitors and sources AI models cite, and a ranking of which gaps you can work on with reasonable effort. AI answers shift, so rerun the same topics after you publish and compare runs instead of trusting a single measurement. The audit doesn't write the content; that's a separate task. Use case: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases/seo-and-ai-visibility",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "SEO and AI visibility",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": "; agent: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers/seo-geo-researcher",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "SEO & GEO Researcher",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": "; background: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/guides/answer-engine-optimization",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "answer engine optimization",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What the 11 have in common",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Each task has a clear brief, a repeating shape and a result the person who briefed it can check. That is why these tasks move first. What stays with the team is everything where writing the brief is the hard part: positioning, creative judgment, the client relationship and the sign-off. The checks above boil down to a short list:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Numbers and facts get checked at their source before they're quoted.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Copy gets reviewed and edited for tone and brand style.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Legal claims (prices, comparisons, effects) go through the same review as any other copy.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Synthetic panels and estimates stay labeled as what they are.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Rules that apply in the EU",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The AI Act's transparency duties in Article 50 have applied since 2 August 2026, the Regulation's general date of application under Article 113. The Digital Omnibus on AI (Regulation (EU) 2026/1744) did not move that date. What it means for a marketing team:",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Deepfakes must be disclosed.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " If you use AI to generate or manipulate image, audio or video content that counts as a deep fake, you must disclose that it's artificial (Art. 50(4)). For evidently artistic, satirical or fictional work, a disclosure that doesn't spoil the work is enough.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Some text needs a label, unless a person reviewed it.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " AI-generated text \"published with the purpose of informing the public on matters of public interest\" must be disclosed. The duty falls away where the text \"has undergone a process of human review or editorial control\" and someone holds editorial responsibility. Record who approved what. Whether a given piece falls under this clause is a question for your legal team.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The label must come early.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Disclosure has to be clear and distinguishable \"at the latest at the time of the first interaction or exposure\" (Art. 50(5)).",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Chatbots must identify themselves.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Providers must design systems that talk to people so the people know they're dealing with AI, unless that's obvious (Art. 50(1)). If you run a chatbot on your site, ask the vendor how it meets this.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Machine-readable marking is the provider's job.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Providers of generative systems must mark outputs as artificially generated (Art. 50(2)). Systems already on the market before 2 August 2026 have until 2 December 2026, under the Omnibus.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI literacy is an obligation.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 1,
+                  "version": 1
+                },
+                {
+                  "mode": "normal",
+                  "text": " Article 4 has applied since 2 February 2025. As amended by the Omnibus, providers and deployers must take measures to support the AI literacy of staff and others who operate or use AI systems on their behalf, taking into account their knowledge, experience and the context of use. The amended text no longer requires a guaranteed level for each individual; the measures themselves remain mandatory.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "GDPR can apply to personal data supplied in a brief or collected during research, including public comments. Public availability does not remove the need for a lawful basis (Art. 6) and data minimization (Art. 5(1)(c)). A vendor processing personal data on your behalf needs sufficient guarantees and a contract (Art. 28). Leave customer lists and CRM exports out of a brief unless the task needs them, and ask what a research task collects about people. On Sokosumi, each coworker's profile shows the models and hosting where the vendor states them; check that before the first run that includes data. More on this: ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/european-ai",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "European AI",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ". This section describes the legal texts; it isn't legal advice.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Where to start",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Pick one task from the list that your team repeats every week or month. Run it twice, compare the result with what your team would have produced and keep the check step. An account is free, the free plan includes 250 credits a month, and every task shows its credit price before it runs (",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/pricing",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "pricing",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": "). All workflows are on the ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/use-cases",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "use cases",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " page.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Sources",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EUR-Lex: Regulation (EU) 2024/1689 (AI Act), Articles 4, 50 and 113",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EUR-Lex: AI Act, consolidated text as of 27 July 2026",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI), amending the AI Act",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "EUR-Lex: Regulation (EU) 2016/679 (GDPR), Articles 4, 5, 6 and 28",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 5,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Eurostat: Use of artificial intelligence in enterprises (2025 data)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 6,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Statistisches Bundesamt: Unternehmen mit Nutzung von Technologien der künstlichen Intelligenz (2025)",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Read next",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "ul",
+          "type": "list",
+          "start": 1,
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "listitem",
+              "value": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/will-ai-replace-marketers",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Will AI replace marketing jobs? What's changing in 2026",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 2,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/best-ai-marketing-tools",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Best AI marketing tools in 2026: 16 picks",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 3,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/answer-engine-optimization",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Answer engine optimization (AEO): Google's own guidance",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "type": "listitem",
+              "value": 4,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "link",
+                  "fields": {
+                    "url": "/guides/ai-brand-monitoring",
+                    "newTab": false,
+                    "linkType": "custom"
+                  },
+                  "version": 3,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AI brand monitoring: what Google and Bing report",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ]
+                }
+              ],
+              "direction": "ltr"
+            }
+          ],
+          "listType": "bullet",
+          "direction": "ltr"
+        },
+        {
+          "tag": "h2",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Questions about AI in marketing",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "How can AI be used in marketing?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Mostly for clearly scoped, recurring tasks: market and competitor research, social listening, audience profiles, message tests, first drafts of campaign content, channel reports and SEO or AI-visibility audits. The team briefs the task, the AI returns a file, and a person checks sources, numbers, brand voice and legal claims before anything is used.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What are AI agents in marketing?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Software that performs a defined marketing task from a brief and returns a result, such as a competitor scan or an Instagram analysis. Unlike a chat assistant, you don't steer each step. An AI coworker goes one level up: it covers a role and usually combines several agents. The ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/ai-coworkers",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AI agents for marketing",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": " overview shows examples.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "What are examples of AI in marketing?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "A weekly competitor report with sources, a Reddit listening summary with verbatim quotes, audience profiles built on survey data, a launch package with fifteen headline options, a YouTube channel report and an audit of which brands AI answers cite for your topics. All 11 examples above include the input, the output and the check step.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Will AI replace the marketing team?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "The examples show tasks AI can take on. They don't tell you how jobs and teams will change as a result. What can be checked today, and what is opinion, is in ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "type": "link",
+              "fields": {
+                "url": "/guides/will-ai-replace-marketers",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Will AI replace marketing jobs? What's changing in 2026",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "mode": "normal",
+              "text": ".",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Do I have to label AI-generated marketing content in the EU?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Deepfake images, audio and video must be disclosed under Article 50(4) of the AI Act, which has applied since 2 August 2026. AI-generated text published to inform the public on matters of public interest must be disclosed too, unless it went through human review and someone holds editorial responsibility. Ask your legal team which of your formats fall under this.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        },
+        {
+          "tag": "h3",
+          "type": "heading",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Can I put customer data into an AI tool?",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr"
+        },
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Only with a legal basis under GDPR Article 6, only as much as the task needs, and only with a vendor that offers sufficient guarantees and a processing contract (Article 28). Public sources can contain personal data too, such as names in comments, and being public doesn't remove the need for a lawful basis. Leave personal data out of the brief unless the task needs it.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "textFormat": 0
+        }
+      ],
+      "direction": "ltr"
+    }
+  },
+  "contentHtml": "<div class=\"payload-richtext\"><p>Using AI in marketing rarely means &quot;the AI runs our campaign&quot;. In practice, a clearly scoped task goes out with a brief, a file comes back, and someone on the team checks it before it&#39;s used. This guide walks through 11 of those tasks, grouped by job: what you put in, what you get back and where a person has to look before anything ships.</p><p>The examples come from Sokosumi, a marketplace where marketing teams brief AI coworkers. We sell these tasks, so read accordingly. What each example says comes back is what the linked workflow page lists; a listing describes the workflow, it doesn&#39;t promise that every run is complete or correctly sourced.</p><h2>AI adoption in businesses</h2><p>In 2025, 26% of German companies with ten or more employees used AI, and 57% of those with 250 or more, according to the Federal Statistical Office (Destatis). Across the EU the share was 19.95%, and 34.7% of the companies that used AI used it for marketing or sales (Eurostat). These figures cover businesses in general, not marketing teams, and they don&#39;t say which tasks work. The examples below do.</p><h2>What is an AI agent?</h2><p>An AI agent is software that performs a defined task from a brief and returns a result, instead of waiting in a chat for your next question. An AI coworker covers a role, such as research or creative, and usually combines several agents. What&#39;s available: <a href=\"/ai-coworkers\">AI agents for marketing</a>. How the coworker model works: <a href=\"/ai-employees\">AI employees</a>.</p><h2>11 examples, grouped by job</h2><h3>Research and market analysis</h3><p><strong>Example 1: the recurring market briefing.</strong> Leadership asks the same market questions every week, and someone starts the search from scratch every time. You set up a topic field once: markets, competitors, regulatory topics and the questions each briefing must answer. The workflow lists a short document that opens with what changed since the last run, a source for each claim and figures from the Statista database. Check the numbers at their source and the &quot;why this matters to us&quot; line before the briefing goes to a distribution list. The news research covers English-language coverage, so German trade press may be missing. Use case: <a href=\"/use-cases/market-intelligence-briefings\">market intelligence briefings</a>.</p><p><strong>Example 2: know a company before you call it.</strong> Agencies do this before a pitch, sales teams before a first meeting. The input can be as little as a company name; the brief and the URLs you want assessed make it sharper. The workflow lists a document on market, competition and positioning, plus the prospect&#39;s current Meta ads and named weak spots on its website. Verify each fact you plan to use in the conversation. A company that publishes little produces a thin document, and the file is internal preparation, not something to hand the prospect. Use case: <a href=\"/use-cases/agency-new-business-research\">new-business research</a>; agent: <a href=\"/ai-coworkers/company-researcher\">Company Researcher</a>.</p><h3>Competitors</h3><p><strong>Example 3: weekly competitor monitoring.</strong> You list the competitors and the moves you care about (pricing, launches, paid social, job postings, messaging) and pick a cadence. The workflow lists what each run reports: changes since the last run, messaging changes quoted word for word, pricing changes linked to the page they came from, current creatives from the Meta Ads Library and traffic estimates across several domains in one table. Traffic figures are estimates, not measurements. Only public sources are read, so anything behind a login or from private sales calls is missing. The report ends with a short &quot;what does this mean&quot; section; your team decides what it means. Use case: <a href=\"/use-cases/competitor-monitoring\">competitor monitoring</a>.</p><h3>Social listening</h3><p><strong>Example 4: what customers say when you&#39;re not in the room.</strong> You name brands, topics and the communities to read. According to the workflow page, Reddit Research returns recurring themes, sentiment shifts with the posts that caused them, verbatim quotes and the threads that deserve a reply, written as a document rather than a dashboard. Sentiment is a judgment call, so open the linked threads before acting on a shift. Quotes are research material; clear the rights before a user&#39;s words appear in an ad. Private groups and deleted posts aren&#39;t covered. Use case: <a href=\"/use-cases/always-on-social-listening\">social listening on a schedule</a>.</p><p><strong>Example 5: vet a creator before the contract.</strong> According to the workflow page, TikTok Profile Analysis returns content strategy, engagement figures and brand-safety signals for a public profile; <a href=\"/ai-coworkers/instagram-page-analysis\">Instagram Page Analysis</a> does the same for Instagram pages. The analysis only sees public data. Watch a handful of recent videos yourself, because whether a creator fits your brand is a decision, not a metric. Same use case: <a href=\"/use-cases/always-on-social-listening\">social listening</a>.</p><h3>Audiences</h3><p><strong>Example 6: audience profiles with sources.</strong> You give the category, the market and the decision you want to influence. The workflow lists segment profiles with media and behavior data, plus jobs, triggers and objections per segment, built from multi-source research and GWI&#39;s global survey data, with sources visible. The profiles describe a market, not your customers, so hold them against your CRM and what sales hears before you build a campaign on them. Use case: <a href=\"/use-cases/audience-research-sprint\">audience research sprint</a>.</p><p><strong>Example 7: test messages before the budget moves.</strong> Ask the Crowd puts the exact statements you want to test in front of five AI personas filtered by demographics; the workflow lists their qualitative reactions, labeled as a synthetic test. This isn&#39;t research with real people. Use it to narrow a long list of candidate messages to the few you then test with real customers. Same use case: <a href=\"/use-cases/audience-research-sprint\">audience research sprint</a>.</p><h3>Content and campaigns</h3><p><strong>Example 8: the launch content package.</strong> The brief says which product you&#39;re launching, who it&#39;s for and what changes for them; existing pages or a tone guide make the drafts sound like you. The workflow lists positioning (claim, proof, objection handling), landing page copy, fifteen headline candidates, channel-specific social variants and ad visuals, all built from the same brief. Read and fix the positioning first, since everything downstream comes from it. Review and edit the copy for tone and brand style. Product promises, prices, competitor comparisons and effect claims go through the same legal review as any other ad copy. Use case: <a href=\"/use-cases/launch-content-engine\">launch content package</a>.</p><p><strong>Example 9: score a landing page before it goes live.</strong> Page Copy Assessment takes a URL, rates the copy against ten principles attributed to David Ogilvy and names the sections that score poorly. The loop is simple: score, fix what&#39;s named, score again. Treat the score as a reference point for the discussion, not a verdict; only a test with real traffic tells you whether the page converts. Use case: <a href=\"/use-cases/launch-content-engine\">launch content package</a>.</p><h3>Reporting</h3><p><strong>Example 10: a channel report from public data.</strong> <a href=\"/ai-coworkers/youtube-channel-analysis\">YouTube Channel Analysis</a> reads the 30 most recent videos of a public channel; its listing names views, engagement rate, upload cadence, title patterns, Shorts versus long-form and the outliers above and below the channel median. <a href=\"/ai-coworkers/instagram-page-analysis\">Instagram Page Analysis</a> covers content themes, benchmarked engagement, sentiment and brand voice. You give a channel or profile URL, optionally with a question. No login to the channel being analyzed is needed; running the task needs a Sokosumi account. Public data contains no internal reach or conversion data for your channel. For your own channel it&#39;s an outside view; for a competitor&#39;s it&#39;s the only one you get.</p><h3>SEO and AI visibility (GEO)</h3><p><strong>Example 11: measure AI visibility next to your rankings.</strong> Visibility now has two parts: search rankings and mentions in AI answers. Optimizing for the second is called GEO, generative engine optimization. You provide your domain and the topics you care about. The workflow lists a topic map of your pages, rankings and AI visibility per topic, the competitors and sources AI models cite, and a ranking of which gaps you can work on with reasonable effort. AI answers shift, so rerun the same topics after you publish and compare runs instead of trusting a single measurement. The audit doesn&#39;t write the content; that&#39;s a separate task. Use case: <a href=\"/use-cases/seo-and-ai-visibility\">SEO and AI visibility</a>; agent: <a href=\"/ai-coworkers/seo-geo-researcher\">SEO &amp; GEO Researcher</a>; background: <a href=\"/guides/answer-engine-optimization\">answer engine optimization</a>.</p><h2>What the 11 have in common</h2><p>Each task has a clear brief, a repeating shape and a result the person who briefed it can check. That is why these tasks move first. What stays with the team is everything where writing the brief is the hard part: positioning, creative judgment, the client relationship and the sign-off. The checks above boil down to a short list:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Numbers and facts get checked at their source before they&#39;re quoted.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >Copy gets reviewed and edited for tone and brand style.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Legal claims (prices, comparisons, effects) go through the same review as any other copy.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Synthetic panels and estimates stay labeled as what they are.</li></ul><h2>Rules that apply in the EU</h2><p>The AI Act&#39;s transparency duties in Article 50 have applied since 2 August 2026, the Regulation&#39;s general date of application under Article 113. The Digital Omnibus on AI (Regulation (EU) 2026/1744) did not move that date. What it means for a marketing team:</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><strong>Deepfakes must be disclosed.</strong> If you use AI to generate or manipulate image, audio or video content that counts as a deep fake, you must disclose that it&#39;s artificial (Art. 50(4)). For evidently artistic, satirical or fictional work, a disclosure that doesn&#39;t spoil the work is enough.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><strong>Some text needs a label, unless a person reviewed it.</strong> AI-generated text &quot;published with the purpose of informing the public on matters of public interest&quot; must be disclosed. The duty falls away where the text &quot;has undergone a process of human review or editorial control&quot; and someone holds editorial responsibility. Record who approved what. Whether a given piece falls under this clause is a question for your legal team.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><strong>The label must come early.</strong> Disclosure has to be clear and distinguishable &quot;at the latest at the time of the first interaction or exposure&quot; (Art. 50(5)).</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><strong>Chatbots must identify themselves.</strong> Providers must design systems that talk to people so the people know they&#39;re dealing with AI, unless that&#39;s obvious (Art. 50(1)). If you run a chatbot on your site, ask the vendor how it meets this.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><strong>Machine-readable marking is the provider&#39;s job.</strong> Providers of generative systems must mark outputs as artificially generated (Art. 50(2)). Systems already on the market before 2 August 2026 have until 2 December 2026, under the Omnibus.</li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><strong>AI literacy is an obligation.</strong> Article 4 has applied since 2 February 2025. As amended by the Omnibus, providers and deployers must take measures to support the AI literacy of staff and others who operate or use AI systems on their behalf, taking into account their knowledge, experience and the context of use. The amended text no longer requires a guaranteed level for each individual; the measures themselves remain mandatory.</li></ul><p>GDPR can apply to personal data supplied in a brief or collected during research, including public comments. Public availability does not remove the need for a lawful basis (Art. 6) and data minimization (Art. 5(1)(c)). A vendor processing personal data on your behalf needs sufficient guarantees and a contract (Art. 28). Leave customer lists and CRM exports out of a brief unless the task needs them, and ask what a research task collects about people. On Sokosumi, each coworker&#39;s profile shows the models and hosting where the vendor states them; check that before the first run that includes data. More on this: <a href=\"/european-ai\">European AI</a>. This section describes the legal texts; it isn&#39;t legal advice.</p><h2>Where to start</h2><p>Pick one task from the list that your team repeats every week or month. Run it twice, compare the result with what your team would have produced and keep the check step. An account is free, the free plan includes 250 credits a month, and every task shows its credit price before it runs (<a href=\"/pricing\">pricing</a>). All workflows are on the <a href=\"/use-cases\">use cases</a> page.</p><h2>Sources</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng\" rel=\"noopener noreferrer\" target=\"_blank\">EUR-Lex: Regulation (EU) 2024/1689 (AI Act), Articles 4, 50 and 113</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng\" rel=\"noopener noreferrer\" target=\"_blank\">EUR-Lex: AI Act, consolidated text as of 27 July 2026</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng\" rel=\"noopener noreferrer\" target=\"_blank\">EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI), amending the AI Act</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679\" rel=\"noopener noreferrer\" target=\"_blank\">EUR-Lex: Regulation (EU) 2016/679 (GDPR), Articles 4, 5, 6 and 28</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"5\"\n        ><a href=\"https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises\" rel=\"noopener noreferrer\" target=\"_blank\">Eurostat: Use of artificial intelligence in enterprises (2025 data)</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"6\"\n        ><a href=\"https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Statistisches Bundesamt: Unternehmen mit Nutzung von Technologien der künstlichen Intelligenz (2025)</a></li></ul><h2>Read next</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"/guides/will-ai-replace-marketers\">Will AI replace marketing jobs? What&#39;s changing in 2026</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"/guides/best-ai-marketing-tools\">Best AI marketing tools in 2026: 16 picks</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/guides/answer-engine-optimization\">Answer engine optimization (AEO): Google&#39;s own guidance</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"/guides/ai-brand-monitoring\">AI brand monitoring: what Google and Bing report</a></li></ul><h2>Questions about AI in marketing</h2><h3>How can AI be used in marketing?</h3><p>Mostly for clearly scoped, recurring tasks: market and competitor research, social listening, audience profiles, message tests, first drafts of campaign content, channel reports and SEO or AI-visibility audits. The team briefs the task, the AI returns a file, and a person checks sources, numbers, brand voice and legal claims before anything is used.</p><h3>What are AI agents in marketing?</h3><p>Software that performs a defined marketing task from a brief and returns a result, such as a competitor scan or an Instagram analysis. Unlike a chat assistant, you don&#39;t steer each step. An AI coworker goes one level up: it covers a role and usually combines several agents. The <a href=\"/ai-coworkers\">AI agents for marketing</a> overview shows examples.</p><h3>What are examples of AI in marketing?</h3><p>A weekly competitor report with sources, a Reddit listening summary with verbatim quotes, audience profiles built on survey data, a launch package with fifteen headline options, a YouTube channel report and an audit of which brands AI answers cite for your topics. All 11 examples above include the input, the output and the check step.</p><h3>Will AI replace the marketing team?</h3><p>The examples show tasks AI can take on. They don&#39;t tell you how jobs and teams will change as a result. What can be checked today, and what is opinion, is in <a href=\"/guides/will-ai-replace-marketers\">Will AI replace marketing jobs? What&#39;s changing in 2026</a>.</p><h3>Do I have to label AI-generated marketing content in the EU?</h3><p>Deepfake images, audio and video must be disclosed under Article 50(4) of the AI Act, which has applied since 2 August 2026. AI-generated text published to inform the public on matters of public interest must be disclosed too, unless it went through human review and someone holds editorial responsibility. Ask your legal team which of your formats fall under this.</p><h3>Can I put customer data into an AI tool?</h3><p>Only with a legal basis under GDPR Article 6, only as much as the task needs, and only with a vendor that offers sufficient guarantees and a processing contract (Article 28). Public sources can contain personal data too, such as names in comments, and being public doesn&#39;t remove the need for a lawful basis. Leave personal data out of the brief unless the task needs it.</p></div>",
+  "coverImage": null,
+  "related": [],
+  "updatedAt": "2026-09-27T03:22:04.108Z",
+  "createdAt": "2026-09-27T02:53:27.577Z",
+  "_status": "published",
+  "sections": []
+}

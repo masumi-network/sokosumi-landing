@@ -1,0 +1,41 @@
+{
+  "id": 2,
+  "question": "Wie funktioniert der Generator?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "URL einfügen. Wir rufen die Seite ab, ziehen ein strukturiertes Signal heraus (CSS-Variablen, Tailwind-Klassen, Google Fonts, Hero-Selektoren, Logo-Kandidaten) und schicken es durch ein AI-Modell, das daraus eine markentypische DESIGN.md erzeugt.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>URL einfügen. Wir rufen die Seite ab, ziehen ein strukturiertes Signal heraus (CSS-Variablen, Tailwind-Klassen, Google Fonts, Hero-Selektoren, Logo-Kandidaten) und schicken es durch ein AI-Modell, das daraus eine markentypische DESIGN.md erzeugt.</p></div>",
+  "page": "design-md",
+  "order": 2,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:23.918Z",
+  "createdAt": "2026-07-13T19:06:50.399Z"
+}

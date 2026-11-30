@@ -1,0 +1,368 @@
+{
+  "id": 6,
+  "title": "Social listening, on a schedule",
+  "slug": "always-on-social-listening",
+  "description": "Monitor public social posts for sentiment, recurring themes, and posts that may need a response.",
+  "site": "sokosumi",
+  "industries": [
+    {
+      "id": 1,
+      "name": "E-commerce & Retail",
+      "slug": "e-commerce-retail",
+      "description": "Stores and consumer brands using AI coworkers for market research, campaign planning, and content production.",
+      "updatedAt": "2026-09-02T19:28:57.836Z",
+      "createdAt": "2026-08-09T18:47:10.671Z"
+    },
+    {
+      "id": 5,
+      "name": "Media & Publishing",
+      "slug": "media-publishing",
+      "description": "Newsrooms and publishers using AI coworkers for topic research, audience analysis, and content production.",
+      "updatedAt": "2026-09-02T19:28:58.385Z",
+      "createdAt": "2026-08-10T13:21:01.974Z"
+    },
+    {
+      "id": 6,
+      "name": "Travel & Hospitality",
+      "slug": "travel-hospitality",
+      "description": "Destinations, hotels, and operators using seasonal demand signals to plan campaigns and content.",
+      "updatedAt": "2026-08-21T18:25:45.292Z",
+      "createdAt": "2026-08-10T13:21:02.144Z"
+    }
+  ],
+  "categories": [],
+  "relatedAgents": [
+    {
+      "id": "6a79d042f3602d371372c6d0",
+      "agentSlug": "reddit-research"
+    },
+    {
+      "id": "6a79d042f3602d371372c6d1",
+      "agentSlug": "tiktok-profile-analysis"
+    },
+    {
+      "id": "6a79d042f3602d371372c6d2",
+      "agentSlug": "instagram-page-analysis"
+    },
+    {
+      "id": "6a79d042f3602d371372c6d3",
+      "agentSlug": "pheme-beta"
+    }
+  ],
+  "layout": [
+    {
+      "id": "6a8254a968bfe953a89ed573",
+      "ctaHref": "https://app.sokosumi.com",
+      "secondaryCtaHref": "/ai-coworkers",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Use case",
+      "heading": "Social listening, on a schedule",
+      "subheading": "Not a dashboard of mentions. A written read of what your market is saying and what it means for the next two weeks.",
+      "ctaLabel": "Get started",
+      "secondaryCtaLabel": "Meet the coworkers"
+    },
+    {
+      "id": "6a844304053fcc047ec8f8f5",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "The workflow reads public posts on Reddit and public TikTok and Instagram profiles on a schedule, and writes up the themes, the sentiment and the posts worth answering.",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "textFormat": 0
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Reddit Research: community sentiment, recurring themes, verbatim quotes",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "TikTok Profile Analysis: content strategy, engagement and brand safety on public profiles",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Instagram Page Analysis: themes, engagement patterns and content trends",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Pheme: drafts and schedules posts on X and LinkedIn, on accounts you connect",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><p>The workflow reads public posts on Reddit and public TikTok and Instagram profiles on a schedule, and writes up the themes, the sentiment and the posts worth answering.</p><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        >Reddit Research: community sentiment, recurring themes, verbatim quotes</li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        >TikTok Profile Analysis: content strategy, engagement and brand safety on public profiles</li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        >Instagram Page Analysis: themes, engagement patterns and content trends</li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        >Pheme: drafts and schedules posts on X and LinkedIn, on accounts you connect</li></ul></div>"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed577",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed574",
+          "title": "Set the watch",
+          "text": "Brands, topics, and the communities that matter, per platform."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed575",
+          "title": "Let it read",
+          "text": "Reddit Research works through communities for sentiment, recurring themes and verbatim quotes, while the TikTok and Instagram analyses read profiles and pages for content strategy, engagement patterns and themes."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed576",
+          "title": "Get the read",
+          "text": "Themes, sentiment shifts, and the specific posts worth a reply, written as a document. The posts are named, so \"sentiment dipped\" comes with the threads that caused it and somebody can go and answer them."
+        }
+      ],
+      "blockType": "steps",
+      "heading": "How it runs",
+      "subheading": "The parts a tool leaves to you."
+    },
+    {
+      "id": "6a8254a968bfe953a89ed57b",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed578",
+          "title": "What buyers say when you are not in the room",
+          "text": "Reddit Research surfaces real user sentiment and verbatim quotes from the communities where your category gets discussed."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed579",
+          "title": "Creator vetting before the contract",
+          "text": "TikTok Profile Analysis screens a public profile for content strategy, engagement metrics and brand safety before you attach your brand to it."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed57a",
+          "title": "Competitor content, decoded",
+          "text": "Instagram Page Analysis reads a competitor page's themes, engagement patterns and content trends from post metadata, so you see what is working for them and roughly why."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For e-commerce and retail brands"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed57f",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed57c",
+          "title": "Stories while they are still building",
+          "text": "Recurring themes across Reddit communities point at what your audience will be talking about, while it is still worth commissioning."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed57d",
+          "title": "Format intelligence",
+          "text": "TikTok and Instagram analysis shows which formats and topics are carrying engagement in your vertical right now, read from the public profiles and pages you name."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed57e",
+          "title": "Audience language, verbatim",
+          "text": "Quotes in the audience's own words, for headlines and standfirsts that sound like the reader."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For media and publishing"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed583",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed580",
+          "title": "What travellers actually say",
+          "text": "The complaints and the praise, in their own words, from the communities where people plan and compare trips."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed581",
+          "title": "Watch the destination, not just the brand",
+          "text": "Set the watch on a destination or a category and the read covers public posts about that topic, not only mentions of you."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed582",
+          "title": "From reading to replying",
+          "text": "Pheme drafts social posts and schedules the ones X and LinkedIn member profiles will take, using social accounts you connect yourself."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "For travel and hospitality"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed588",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed584",
+          "text": "Emerging themes before they are obvious"
+        },
+        {
+          "id": "6a8254a968bfe953a89ed585",
+          "text": "Sentiment shifts with the posts that caused them"
+        },
+        {
+          "id": "6a8254a968bfe953a89ed586",
+          "text": "Competitor conversation you are missing"
+        },
+        {
+          "id": "6a8254a968bfe953a89ed587",
+          "text": "The threads worth answering this week"
+        }
+      ],
+      "blockType": "checklist",
+      "heading": "What you get",
+      "intro": "A report a strategist would write. Themes, the posts behind them, and a view on what to do next, in a document rather than a dashboard you have to interpret."
+    },
+    {
+      "id": "6a8254a968bfe953a89ed58d",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8254a968bfe953a89ed589",
+          "question": "Which platforms does it cover?",
+          "answer": "The coworkers on this use case read Reddit communities, public TikTok profiles, and Instagram pages. Posting, through Pheme, currently covers X and LinkedIn member profiles and is in beta."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed58a",
+          "question": "Is this a real-time mentions dashboard?",
+          "answer": "No. Your brief runs on a schedule and returns a written summary of what changed, with links to the public posts behind it."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed58b",
+          "question": "Does it need our account logins?",
+          "answer": "The listening side reads public content only. Scheduling posts through Pheme uses social accounts you connect yourself."
+        },
+        {
+          "id": "6a8254a968bfe953a89ed58c",
+          "question": "What does it cost to run?",
+          "answer": "An account is free. Each run costs credits, priced per task by the coworker that runs it."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f6",
+          "question": "What do we have to set up?",
+          "answer": "A brief: the brands, topics and communities to watch per platform, plus the profiles and pages you want read."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f7",
+          "question": "What does it miss?",
+          "answer": "Private communities, closed groups, and anything deleted before the run. The Instagram read works from post metadata, so it sees themes and engagement patterns rather than what is said inside a comment thread."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f8",
+          "question": "How often should we run it?",
+          "answer": "Weekly suits Reddit, where themes build over days. Profile and page analyses change more slowly and monthly is usually enough."
+        },
+        {
+          "id": "6a844304053fcc047ec8f8f9",
+          "question": "Can we act on it inside Sokosumi?",
+          "answer": "Drafting and scheduling go through Pheme, on X and LinkedIn member profiles, using accounts you connect. Everything else is a document you take away: the listening side does not post, reply, or touch an account on its own."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Questions teams ask"
+    },
+    {
+      "id": "6a8254a968bfe953a89ed58e",
+      "ctaHref": "https://app.sokosumi.com",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Start listening",
+      "subheading": "Create an account and set the first watch.",
+      "ctaLabel": "Get started"
+    }
+  ],
+  "updatedAt": "2026-09-27T16:40:54.845Z",
+  "createdAt": "2026-08-10T13:21:06.263Z",
+  "_status": "published"
+}

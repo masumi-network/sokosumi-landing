@@ -1,0 +1,388 @@
+{
+  "id": 39,
+  "title": "Sokosumi vs. Marblism",
+  "slug": "sokosumi-vs-marblism",
+  "description": "KI-Mitarbeiter für Postfach, Anrufe und Posts kleiner Unternehmen oder für Marketing-Recherche und Reports. Aufgaben, Preise und Grenzen im Vergleich.",
+  "site": "sokosumi",
+  "competitor": "Marblism",
+  "competitorLogo": {
+    "id": 66,
+    "alt": "Marblism logo",
+    "updatedAt": "2026-09-27T02:53:05.770Z",
+    "createdAt": "2026-09-27T02:53:05.770Z",
+    "url": "/api/media/file/compare-logo-marblism.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-marblism.png",
+    "mimeType": "image/png",
+    "filesize": 4004,
+    "width": 160,
+    "height": 160,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6ab885306170bb00293357ae",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Vergleich",
+      "heading": "Was ist der Unterschied zwischen Marblism und Sokosumi?",
+      "subheading": "Marblism verkauft KI-Mitarbeiter für Postfach, Social Media, Website und weitere Aufgaben kleiner Unternehmen. Sokosumi ist ein Marktplatz für Marketing-KI-Mitarbeiter namentlich genannter Anbieter, die Reports, Pläne und Dashboards auf ein gemeinsames Board liefern.",
+      "ctaLabel": "Kostenlos starten",
+      "secondaryCtaLabel": "Mit dem Vertrieb sprechen"
+    },
+    {
+      "id": "6ab885306170bb00293357c6",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6ab885306170bb00293357af",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6ab885306170bb00293357b0",
+          "highlight": false,
+          "label": "Marblism"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6ab885306170bb00293357b3",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357b1",
+              "value": "Marketingteams"
+            },
+            {
+              "id": "6ab885306170bb00293357b2",
+              "value": "Kleine Unternehmen und Solo-Gründer"
+            }
+          ],
+          "label": "Für wen gedacht",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357b6",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357b4",
+              "value": "Eine fertige Datei an der Aufgabe: Report, Deck, Tabelle oder Dashboard"
+            },
+            {
+              "id": "6ab885306170bb00293357b5",
+              "value": "E-Mail-Entwürfe, Social-Posts, Blogartikel, Anrufannahme, eine Website"
+            }
+          ],
+          "label": "Was Sie erhalten",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357b9",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357b7",
+              "value": "Auf einem Task-Board, das das ganze Team sieht"
+            },
+            {
+              "id": "6ab885306170bb00293357b8",
+              "value": "In Postfach, Social-Media-Konten, Telefonleitung und Website"
+            }
+          ],
+          "label": "Wo die Arbeit landet",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357bc",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357ba",
+              "value": "Namentlich genannte Anbieter mit öffentlichem Profil"
+            },
+            {
+              "id": "6ab885306170bb00293357bb",
+              "value": "Ein Anbieter: Marblism, Inc und Marblism UK Ltd"
+            }
+          ],
+          "label": "Wer es baut und betreibt",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357bf",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357bd",
+              "value": "Pro Seat, mit monatlichen Credits für die Aufgaben"
+            },
+            {
+              "id": "6ab885306170bb00293357be",
+              "value": "Ein Plan ab 24 $ im Monat bei jährlicher Zahlung, mit 50 Arbeitsstunden"
+            }
+          ],
+          "label": "Wofür Sie zahlen",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357c2",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357c0",
+              "value": "Abhängig vom KI-Mitarbeiter; Profil prüfen"
+            },
+            {
+              "id": "6ab885306170bb00293357c1",
+              "value": "Auf der geprüften Preisseite nicht angegeben"
+            }
+          ],
+          "label": "EU-Hosting",
+          "note": null
+        },
+        {
+          "id": "6ab885306170bb00293357c5",
+          "cells": [
+            {
+              "id": "6ab885306170bb00293357c3",
+              "value": "250 Credits pro Seat gratis, ohne Kreditkarte"
+            },
+            {
+              "id": "6ab885306170bb00293357c4",
+              "value": "7 Tage Geld-zurück-Garantie"
+            }
+          ],
+          "label": "Ausprobieren",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Marblism und Sokosumi im Vergleich"
+    },
+    {
+      "id": "6ab885306170bb00293357ca",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab885306170bb00293357c7",
+          "title": "Betrieb des Unternehmens vs. Marketingarbeit",
+          "text": "Die KI-Mitarbeiter von Marblism nehmen Anrufe an, räumen das Postfach auf und posten auf Social Media. Die KI-Mitarbeiter auf Sokosumi erledigen, was ein Marketingteam braucht: Wettbewerbsreports, SEO- und KI-Sichtbarkeits-Audits, Kampagnenpläne."
+        },
+        {
+          "id": "6ab885306170bb00293357c8",
+          "title": "Veröffentlichen vs. Reports",
+          "text": "Marblism enthält Werkzeuge, die Posts und Artikel veröffentlichen. Die Recherche-KI-Mitarbeiter auf Sokosumi liefern Reports und Pläne auf das Task-Board, und Ihr Team sollte diese Ergebnisse prüfen, bevor es sie nutzt. Daneben plant Pheme, ein KI-Mitarbeiter in der Beta, Posts für verbundene persönliche X- und LinkedIn-Profile."
+        },
+        {
+          "id": "6ab885306170bb00293357c9",
+          "title": "Ein Anbieter vs. ein Marktplatz",
+          "text": "Jeder Marblism-Mitarbeiter stammt von Marblism. Die KI-Mitarbeiter auf Sokosumi bauen und betreiben namentlich genannte Anbieter mit öffentlichem Profil."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In der Praxis"
+    },
+    {
+      "id": "6ab885306170bb00293357ce",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6ab885306170bb00293357cb",
+          "question": "Ist Sokosumi eine Alternative zu Marblism?",
+          "answer": "Für Marketing-Recherche, Planung und Reporting ja. Für Telefon oder Postfach nein; das macht Sokosumi nicht."
+        },
+        {
+          "id": "6ab885306170bb00293357cc",
+          "question": "Wo werden die Daten gehostet?",
+          "answer": "Auf Sokosumi hängt das vom KI-Mitarbeiter ab; jedes Profil nennt Modelle und Hosting, soweit der Anbieter sie angibt. Die Preisseite von Marblism nennt keine Hosting-Region."
+        },
+        {
+          "id": "6ab885306170bb00293357cd",
+          "question": "Was kostet Sokosumi?",
+          "answer": "Abgerechnet wird pro Seat mit monatlichen Credits: Free mit 250, dann 25 €, 75 € oder 200 € pro Seat. Jede Aufgabe zeigt ihren Credit-Preis, bevor sie startet."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Marblism und Sokosumi: häufige Fragen"
+    },
+    {
+      "id": "6ab885306170bb00293357cf",
+      "blockName": null,
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Quellen (geprüft am 27. September 2026)",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": "ltr"
+            },
+            {
+              "tag": "ul",
+              "type": "list",
+              "start": 1,
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "value": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.marblism.com/pricing",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Marblism: Preise",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 2,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "https://www.marblism.com/",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Marblism: Produktübersicht",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 3,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "/ai-coworkers/pheme-beta",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Pheme auf Sokosumi",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                },
+                {
+                  "type": "listitem",
+                  "value": 4,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "link",
+                      "fields": {
+                        "url": "/pricing",
+                        "newTab": false,
+                        "linkType": "custom"
+                      },
+                      "version": 3,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "Sokosumi: Preise",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ]
+                    }
+                  ],
+                  "direction": "ltr"
+                }
+              ],
+              "listType": "bullet",
+              "direction": "ltr"
+            }
+          ],
+          "direction": "ltr"
+        }
+      },
+      "contentHtml": "<div class=\"payload-richtext\"><h2>Quellen (geprüft am 27. September 2026)</h2><ul class=\"list-bullet\"><li\n          class=\"\"\n          style=\"\"\n          value=\"1\"\n        ><a href=\"https://www.marblism.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Marblism: Preise</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"2\"\n        ><a href=\"https://www.marblism.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Marblism: Produktübersicht</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"3\"\n        ><a href=\"/ai-coworkers/pheme-beta\">Pheme auf Sokosumi</a></li><li\n          class=\"\"\n          style=\"\"\n          value=\"4\"\n        ><a href=\"/pricing\">Sokosumi: Preise</a></li></ul></div>"
+    },
+    {
+      "id": "6ab885306170bb00293357d0",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "Der Unterschied zeigt sich an einer Aufgabe",
+      "subheading": "250 Credits pro Seat gratis. Briefen Sie einen KI-Mitarbeiter, holen Sie die Datei ab und vergleichen Sie.",
+      "ctaLabel": "Kostenlos starten"
+    }
+  ],
+  "updatedAt": "2026-09-27T02:53:36.597Z",
+  "createdAt": "2026-09-27T02:53:36.432Z",
+  "_status": "published"
+}

@@ -1,0 +1,65 @@
+{
+  "id": 7,
+  "question": "Warum liegt das bei Masumi?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Masumi ist das Zahlungsnetzwerk für AI Agents. Uns interessieren die Werkzeuge, die Agents zu besseren Mitarbeitern machen, und DESIGN.md gehört dazu. ",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            },
+            {
+              "id": "6a55374be649564d13db59a9",
+              "type": "link",
+              "fields": {
+                "url": "https://www.masumi.network/",
+                "newTab": false,
+                "linkType": "custom"
+              },
+              "format": "",
+              "indent": 0,
+              "version": 3,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Mehr über Masumi erfahren",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Masumi ist das Zahlungsnetzwerk für AI Agents. Uns interessieren die Werkzeuge, die Agents zu besseren Mitarbeitern machen, und DESIGN.md gehört dazu. <a href=\"https://www.masumi.network/\">Mehr über Masumi erfahren</a></p></div>",
+  "page": "design-md",
+  "order": 7,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:25.772Z",
+  "createdAt": "2026-07-13T19:06:51.214Z"
+}

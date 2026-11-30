@@ -1,0 +1,41 @@
+{
+  "id": 2,
+  "question": "How does the generator work?",
+  "answer": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Paste a URL. We fetch the page, extract a structured signal (CSS variables, Tailwind classes, Google Fonts, hero selectors, logo candidates), then run it through an AI model that produces a brand-distinctive DESIGN.md.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "answerHtml": "<div class=\"payload-richtext\"><p>Paste a URL. We fetch the page, extract a structured signal (CSS variables, Tailwind classes, Google Fonts, hero selectors, logo candidates), then run it through an AI model that produces a brand-distinctive DESIGN.md.</p></div>",
+  "page": "design-md",
+  "order": 2,
+  "site": "masumi",
+  "updatedAt": "2026-08-17T03:04:23.918Z",
+  "createdAt": "2026-07-13T19:06:50.399Z"
+}

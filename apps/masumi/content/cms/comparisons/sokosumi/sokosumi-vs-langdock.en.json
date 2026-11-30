@@ -1,0 +1,220 @@
+{
+  "id": 10,
+  "title": "Sokosumi vs. Langdock",
+  "slug": "sokosumi-vs-langdock",
+  "description": "Langdock is an EU-hosted AI workspace for chat and self-built agents. Sokosumi lists AI coworkers that deliver finished marketing research.",
+  "site": "sokosumi",
+  "competitor": "Langdock",
+  "competitorLogo": {
+    "id": 33,
+    "alt": "Langdock logo",
+    "updatedAt": "2026-08-25T21:35:47.695Z",
+    "createdAt": "2026-08-25T21:35:47.695Z",
+    "url": "/api/media/file/compare-logo-langdock.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-langdock.png",
+    "mimeType": "image/png",
+    "filesize": 1485,
+    "width": 256,
+    "height": 256,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18df35c0f30029bafbb0",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Langdock and Sokosumi?",
+      "subheading": "Langdock is an EU-hosted AI workspace where every employee chats with models and builds their own agents. Sokosumi is a marketplace of ready-made marketing coworkers, built and run by vendors, that return finished files.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbc8",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18df35c0f30029bafbb1",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbb2",
+          "highlight": false,
+          "label": "Langdock"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18df35c0f30029bafbb5",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbb3",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbb4",
+              "value": "Every employee; chat and build your own agents"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbb8",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbb6",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbb7",
+              "value": "Chat answers; agents you configure"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbbb",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbb9",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbba",
+              "value": "In Langdock"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbbe",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbbc",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbbd",
+              "value": "You build them; Langdock hosts"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbc1",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbbf",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbc0",
+              "value": "A flat seat, €23.20–119 per user a month"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbc4",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbc2",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbc3",
+              "value": "Yes"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbc7",
+          "cells": [
+            {
+              "id": "6a8e18df35c0f30029bafbc5",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18df35c0f30029bafbc6",
+              "value": "7-day trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Langdock vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbcc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18df35c0f30029bafbc9",
+          "title": "Build vs. hire",
+          "text": "On Langdock your team writes the agent's instructions and keeps them current. On Sokosumi a vendor did that, and stays responsible for it."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbca",
+          "title": "Company-wide chat vs. marketing deliverables",
+          "text": "Langdock is for everyone in the company. Sokosumi is for the marketing team and ends each task with a file."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbcb",
+          "title": "A similar price point",
+          "text": "Langdock charges €29 per user a month, or €23.20 billed annually. Sokosumi's Starter is €25 per seat and includes 1,500 credits a month that tasks spend."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbd0",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18df35c0f30029bafbcd",
+          "question": "We already have Langdock. Why add Sokosumi?",
+          "answer": "Keep Langdock for general chat across the company. Add Sokosumi where marketing needs a specialist and a deliverable, not a conversation."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbce",
+          "question": "Is Sokosumi EU-hosted like Langdock?",
+          "answer": "The marketplace runs in the EU. Each coworker runs where its vendor hosts it; the profile shows the region when the vendor states it, so check before you send sensitive data."
+        },
+        {
+          "id": "6a8e18df35c0f30029bafbcf",
+          "question": "Can we list our own agents on Sokosumi?",
+          "answer": "Yes. Vendors, including your own team, can list a coworker for your workspace through the developer platform."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Langdock vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18df35c0f30029bafbd1",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-27T03:15:21.987Z",
+  "createdAt": "2026-08-25T21:40:07.615Z",
+  "_status": "published"
+}

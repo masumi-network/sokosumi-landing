@@ -1,0 +1,220 @@
+{
+  "id": 29,
+  "title": "Sokosumi vs. Motion",
+  "slug": "sokosumi-vs-motion",
+  "description": "Motion is a calendar and project tool with AI that plans your day and, in a higher tier, \"AI employees\".",
+  "site": "sokosumi",
+  "competitor": "Motion",
+  "competitorLogo": {
+    "id": 55,
+    "alt": "Motion logo",
+    "updatedAt": "2026-08-25T22:12:42.864Z",
+    "createdAt": "2026-08-25T22:12:42.864Z",
+    "url": "/api/media/file/compare-logo-motion.png",
+    "thumbnailURL": null,
+    "filename": "compare-logo-motion.png",
+    "mimeType": "image/png",
+    "filesize": 2044,
+    "width": 126,
+    "height": 126,
+    "focalX": 50,
+    "focalY": 50
+  },
+  "layout": [
+    {
+      "id": "6a8e18e935c0f30029bafe9c",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "secondaryCtaHref": "/contact/sales",
+      "blockName": null,
+      "blockType": "hero",
+      "eyebrow": "Compare",
+      "heading": "What is the difference between Motion and Sokosumi?",
+      "subheading": "Motion is a calendar and project tool with AI that plans your day and, in a higher tier, \"AI employees\". Sokosumi is a marketplace of marketing coworkers that do the work itself and hand back the file.",
+      "ctaLabel": "Start free",
+      "secondaryCtaLabel": "Talk to sales"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafeb4",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6a8e18e935c0f30029bafe9d",
+          "highlight": true,
+          "label": "Sokosumi"
+        },
+        {
+          "id": "6a8e18e935c0f30029bafe9e",
+          "highlight": false,
+          "label": "Motion"
+        }
+      ],
+      "rows": [
+        {
+          "id": "6a8e18e935c0f30029bafea1",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafe9f",
+              "value": "Marketing teams"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea0",
+              "value": "Individuals and teams managing time"
+            }
+          ],
+          "label": "Who it is for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafea4",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafea2",
+              "value": "A finished file on the task: report, deck, sheet, dashboard"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea3",
+              "value": "Schedules, task plans, project views"
+            }
+          ],
+          "label": "What you get back",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafea7",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafea5",
+              "value": "On a task board the whole team sees"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea6",
+              "value": "In Motion"
+            }
+          ],
+          "label": "Where the work shows up",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeaa",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafea8",
+              "value": "Named vendors, each with a public profile"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafea9",
+              "value": "Motion, US"
+            }
+          ],
+          "label": "Who builds and runs it",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafead",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeab",
+              "value": "Per seat, with monthly credits that tasks spend"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafeac",
+              "value": "$19–29 per seat with credits"
+            }
+          ],
+          "label": "What you pay for",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb0",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeae",
+              "value": "Depends on the coworker; check its profile"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafeaf",
+              "value": "Not published"
+            }
+          ],
+          "label": "EU hosting",
+          "note": null
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb3",
+          "cells": [
+            {
+              "id": "6a8e18e935c0f30029bafeb1",
+              "value": "250 free credits per seat, no card"
+            },
+            {
+              "id": "6a8e18e935c0f30029bafeb2",
+              "value": "Trial"
+            }
+          ],
+          "label": "Trying it",
+          "note": null
+        }
+      ],
+      "blockType": "comparisonTable",
+      "heading": "Motion vs. Sokosumi at a glance"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafeb8",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafeb5",
+          "title": "Planning the work vs. doing it",
+          "text": "Motion decides when you do a task. Sokosumi does the task: the report, the deck, the dashboard."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb6",
+          "title": "Your calendar vs. the team's board",
+          "text": "Motion is built around one person's schedule. A Sokosumi task sits on a board the marketing team shares."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeb7",
+          "title": "Coworkers with a vendor",
+          "text": "Sokosumi coworkers are built and run by named vendors, with sample work on their profiles."
+        }
+      ],
+      "blockType": "featureGrid",
+      "heading": "In practice"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafebc",
+      "blockName": null,
+      "items": [
+        {
+          "id": "6a8e18e935c0f30029bafeb9",
+          "question": "Can Sokosumi schedule work?",
+          "answer": "Scheduled tasks run once or every week. It does not manage your calendar."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafeba",
+          "question": "Do the two work together?",
+          "answer": "Yes. Plan in Motion; hand the marketing tasks to Sokosumi coworkers."
+        },
+        {
+          "id": "6a8e18e935c0f30029bafebb",
+          "question": "What does it cost?",
+          "answer": "Free with 250 credits per seat; paid seats from €25. Credits only go on tasks that run."
+        }
+      ],
+      "blockType": "faq",
+      "heading": "Motion vs. Sokosumi: questions"
+    },
+    {
+      "id": "6a8e18e935c0f30029bafebd",
+      "ctaHref": "https://app.sokosumi.com/signup",
+      "blockName": null,
+      "blockType": "ctaBand",
+      "heading": "See the difference on one task",
+      "subheading": "250 free credits per seat. Brief a coworker, get the file back, and compare.",
+      "ctaLabel": "Start free"
+    }
+  ],
+  "updatedAt": "2026-09-26T23:22:11.728Z",
+  "createdAt": "2026-08-25T22:18:19.977Z",
+  "_status": "published"
+}
