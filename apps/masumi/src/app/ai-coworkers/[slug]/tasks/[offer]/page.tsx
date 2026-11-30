@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getCoworker, getOffer, getOffers, SIGNUP } from "@/lib/coworkers";
+import { getCoworker, getOffer, getOffers, isDelisted, SIGNUP } from "@/lib/coworkers";
 
 export function generateStaticParams() {
   return getOffers().map((o) => ({ slug: o.agentSlug, offer: o.slug }));
@@ -24,6 +24,7 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
   const { slug, offer } = await params;
   const c = getCoworker(slug);
   const o = c && getOffer(slug, offer);
+  if (!c && isDelisted(slug)) permanentRedirect("/ai-coworkers");
   if (!c || !o) notFound();
   const outputs = (o.outputs ?? []).filter((x) => x.url || x.text);
   return (

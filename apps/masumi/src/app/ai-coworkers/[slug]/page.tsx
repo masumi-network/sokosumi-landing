@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { Header, Footer } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getCoworker, getCoworkers, getOffers, vendorOf, SIGNUP } from "@/lib/coworkers";
+import { getCoworker, getCoworkers, getOffers, isDelisted, vendorOf, SIGNUP } from "@/lib/coworkers";
 
 export function generateStaticParams() {
   return getCoworkers().map((c) => ({ slug: c.slug }));
@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function CoworkerPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const c = getCoworker(slug);
+  if (!c && isDelisted(slug)) permanentRedirect("/ai-coworkers");
   if (!c) notFound();
   const vendor = vendorOf(c);
   const offers = getOffers(c.slug);

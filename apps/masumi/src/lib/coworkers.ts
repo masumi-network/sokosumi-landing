@@ -41,9 +41,12 @@ export type Offer = {
 
 export const SIGNUP = "https://app.sokosumi.com/signup";
 
+const allCoworkers = (): Coworker[] => queryFiles<Coworker>("/coworkers?limit=500&sort=order").docs;
 export function getCoworkers(): Coworker[] {
-  return queryFiles<Coworker>("/coworkers?limit=500&sort=order").docs.filter((c) => c.active !== false);
+  return allCoworkers().filter((c) => c.active !== false);
 }
+/** True for a slug that existed but was delisted; callers send it to the hub instead of a 404. */
+export const isDelisted = (slug: string): boolean => allCoworkers().some((c) => c.slug === slug && c.active === false);
 export const getCoworker = (slug: string): Coworker | undefined => getCoworkers().find((c) => c.slug === slug);
 export const vendorOf = (c: Coworker): Vendor | null => (c.vendor && typeof c.vendor === "object" ? c.vendor : null);
 
