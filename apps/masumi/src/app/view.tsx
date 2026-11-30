@@ -35,12 +35,12 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
     mini: (
       <div className="pillar-mini flex flex-col gap-1.5 mt-4">
         <div className="flex items-center gap-2">
-          <div className="w-5 h-5 rounded-full bg-[#460A23] flex items-center justify-center text-white text-[8px] font-medium">A</div>
-          <div className="flex-1 h-[1px] bg-black/10 relative"><div className="payment-dot absolute right-0 top-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-[#FA008C]" /></div>
-          <div className="w-5 h-5 rounded-full bg-[#FA008C] flex items-center justify-center text-white text-[8px] font-medium">B</div>
+          <div className="w-5 h-5 rounded-full bg-[#460A23] flex items-center justify-center text-white text-(--text-xs) font-medium">A</div>
+          <div className="flex-1 h-[1px] bg-black/10 relative"><div className="btn btn--primary w-1.5 h-1.5" /></div>
+          <div className="btn btn--primary w-5 h-5 flex items-center justify-center">B</div>
         </div>
-        <div className="bg-[#FA008C]/10 px-2.5 py-1.5 flex items-center justify-between">
-          <span className="text-[9px] text-[#FA008C] font-medium">+2.5 USD</span>
+        <div className="bg-(--color-fill) px-2.5 py-1.5 flex items-center justify-between">
+          <span className="text-(--text-xs) text-(--color-ink) font-medium">+2.5 USD</span>
           <svg width="10" height="10" viewBox="0 0 10 10" fill="#FA008C"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
         </div>
       </div>
@@ -58,14 +58,14 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L4 6v5c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
           </div>
           <div>
-            <p className="text-[9px] font-medium text-black leading-none">{st("HOME1")}</p>
-            <p className="text-[8px] text-[#460A23]">{st("HOME2")}</p>
+            <p className="text-(--text-xs) font-medium text-(--color-ink) leading-none">{st("HOME1")}</p>
+            <p className="text-(--text-xs) text-[#460A23]">{st("HOME2")}</p>
           </div>
         </div>
         <div className="flex gap-1">
           {[1,2,3,4,5].map(i => <div key={i} className="flex-1 h-[3px] rounded-full bg-[#460A23]" style={{ opacity: i <= 4 ? 1 : 0.2 }} />)}
         </div>
-        <span className="text-[8px] text-[#999]">{st("HOME3")}</span>
+        <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME3")}</span>
       </div>
     ),
   },
@@ -81,13 +81,13 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
           { t: "14:32:18", a: "Generate report", s: true },
           { t: "14:33:02", a: "Delegate task", s: true },
         ].map((l, i) => (
-          <div key={i} className="flex items-center gap-2 text-[8px]">
-            <span className="text-[#bbb] w-[46px]">{l.t}</span>
-            <span className="text-black flex-1 truncate">{l.a}</span>
-            <div className="w-1.5 h-1.5 rounded-full bg-[#FA008C]" />
+          <div key={i} className="flex items-center gap-2 text-(--text-xs)">
+            <span className="text-(--color-ink-3) w-[46px]">{l.t}</span>
+            <span className="text-(--color-ink) flex-1 truncate">{l.a}</span>
+            <div className="btn btn--primary w-1.5 h-1.5" />
           </div>
         ))}
-        <div className="mt-1 text-[8px] text-[#bbb]">{st("HOME4")}</div>
+        <div className="mt-1 text-(--text-xs) text-(--color-ink-3)">{st("HOME4")}</div>
       </div>
     ),
   },
@@ -105,11 +105,11 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
         ].map(a => (
           <div key={a.n} className="flex items-center justify-between">
             <div className="flex items-center gap-1.5">
-              <div className="w-4 h-4 rounded-full flex items-center justify-center text-white text-[7px] font-medium" style={{ backgroundColor: a.c }}>{a.n[0]}</div>
-              <span className="text-[9px] text-black">{a.n}</span>
+              <div className="w-4 h-4 rounded-full flex items-center justify-center text-white text-(--text-xs) font-medium" style={{ backgroundColor: a.c }}>{a.n[0]}</div>
+              <span className="text-(--text-xs) text-(--color-ink)">{a.n}</span>
               <svg width="8" height="8" viewBox="0 0 10 10" fill="#FA008C"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
             </div>
-            <span className="text-[8px] text-[#bbb]">{a.t}</span>
+            <span className="text-(--text-xs) text-(--color-ink-3)">{a.t}</span>
           </div>
         ))}
       </div>
@@ -124,62 +124,62 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
     description:
       st("HOME59"),
     badge: (
-      <div className="audit-badge flex items-center gap-2 mt-6 bg-[#F5F5F5] border border-black/[0.04] rounded-full px-4 py-2 w-fit">
+      <div className="audit-badge flex items-center gap-2 mt-6 bg-(--color-fill) shadow-(--shadow-panel) rounded-full px-4 py-2 w-fit">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FA008C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L4 6v5c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
-        <span className="text-[13px] text-[#666]">{st("HOME5")}</span>
+        <span className="text-(--text-sm) text-(--color-ink-3)">{st("HOME5")}</span>
         <img src="/images/txpipe.svg" alt={st("HOME6")} width={60} height={16} className="h-[16px] w-auto" />
-        <span className="text-[13px] font-medium text-black">{st("HOME6")}</span>
+        <span className="text-(--text-sm) font-medium text-(--color-ink)">{st("HOME6")}</span>
       </div>
     ),
     visual: (
-      <div className="bg-[#F5F5F5] p-5 h-full flex items-center justify-center">
+      <div className="bg-(--color-fill) p-5 h-full flex items-center justify-center">
         <div className="flex flex-col gap-4 w-full max-w-[340px]">
           <div className="flex items-center justify-between w-full">
             <div className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-full bg-[#460A23] flex items-center justify-center text-white text-[11px] font-medium">A</div>
+              <div className="w-9 h-9 rounded-full bg-[#460A23] flex items-center justify-center text-white text-(--text-xs) font-medium">A</div>
               <div>
-                <span className="text-[11px] text-black font-medium block leading-tight">{st("HOME7")}</span>
-                <span className="text-[9px] text-[#999]">{st("HOME8")}</span>
+                <span className="text-(--text-xs) text-(--color-ink) font-medium block leading-tight">{st("HOME7")}</span>
+                <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME8")}</span>
               </div>
             </div>
             <div className="flex items-center gap-2">
               <div className="text-right">
-                <span className="text-[11px] text-black font-medium block leading-tight">{st("HOME9")}</span>
-                <span className="text-[9px] text-[#999]">{st("HOME10")}</span>
+                <span className="text-(--text-xs) text-(--color-ink) font-medium block leading-tight">{st("HOME9")}</span>
+                <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME10")}</span>
               </div>
-              <div className="w-9 h-9 rounded-full bg-[#FA008C] flex items-center justify-center text-white text-[11px] font-medium">B</div>
+              <div className="btn btn--primary w-9 h-9 flex items-center justify-center">B</div>
             </div>
           </div>
-          <div className="feature-visual-item bg-white border border-black/5 p-3 w-full">
+          <div className="feature-visual-item bg-white shadow-(--shadow-panel) p-3 w-full rounded-(--radius-xl)">
             <div className="flex items-center gap-2 mb-2">
               <div className="w-4 h-4 rounded-full bg-[#460A23]/10 flex items-center justify-center">
-                <span className="text-[8px] font-bold text-[#460A23]">1</span>
+                <span className="text-(--text-xs) font-bold text-[#460A23]">1</span>
               </div>
-              <span className="text-[10px] text-[#999]">{st("HOME11")}</span>
+              <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME11")}</span>
             </div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-1.5">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF6400" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                <span className="text-[12px] font-medium text-black">{st("HOME12")}</span>
+                <span className="text-(--text-xs) font-medium text-(--color-ink)">{st("HOME12")}</span>
               </div>
-              <span className="status-badge text-[10px] text-[#FF6400] font-medium bg-[#FF6400]/10 px-2 py-0.5 rounded-full">{st("HOME13")}</span>
+              <span className="status-badge text-(--text-xs) text-[#FF6400] font-medium bg-[#FF6400]/10 px-2 py-0.5 rounded-full">{st("HOME13")}</span>
             </div>
           </div>
-          <div className="feature-visual-item bg-white border border-black/5 p-3 w-full">
+          <div className="feature-visual-item bg-white shadow-(--shadow-panel) p-3 w-full rounded-(--radius-xl)">
             <div className="flex items-center gap-2 mb-2">
-              <div className="w-4 h-4 rounded-full bg-[#FA008C]/10 flex items-center justify-center">
-                <span className="text-[8px] font-bold text-[#FA008C]">2</span>
+              <div className="btn btn--primary w-4 h-4 flex items-center justify-center">
+                <span className="text-(--text-xs) font-bold text-(--color-ink)">2</span>
               </div>
-              <span className="text-[10px] text-[#999]">{st("HOME14")}</span>
+              <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME14")}</span>
             </div>
             <div className="flex items-center justify-between">
-              <span className="text-[12px] font-medium text-black">{st("HOME15")}</span>
-              <span className="status-badge text-[10px] text-[#FA008C] font-medium bg-[#FA008C]/10 px-2 py-0.5 rounded-full">{st("HOME16")}</span>
+              <span className="text-(--text-xs) font-medium text-(--color-ink)">{st("HOME15")}</span>
+              <span className="btn btn--primary">{st("HOME16")}</span>
             </div>
           </div>
           <div className="flex items-center gap-3">
             <div className="flex-1 h-[1px] bg-black/[0.06]" />
-            <span className="text-[10px] text-[#bbb] font-medium">{st("HOME17")}</span>
+            <span className="text-(--text-xs) text-(--color-ink-3) font-medium">{st("HOME17")}</span>
             <div className="flex-1 h-[1px] bg-black/[0.06]" />
           </div>
           <div className="feature-visual-item bg-white border border-dashed border-[#FA140A]/20 p-3 w-full">
@@ -187,14 +187,14 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
               <div className="w-4 h-4 rounded-full bg-[#FA140A]/10 flex items-center justify-center">
                 <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="#FA140A" strokeWidth="3" strokeLinecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
               </div>
-              <span className="text-[10px] text-[#999]">{st("HOME18")}</span>
+              <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME18")}</span>
             </div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-1.5">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FA140A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><line x1="8" y1="16" x2="8" y2="16.01"/></svg>
-                <span className="text-[12px] font-medium text-black">{st("HOME12")}</span>
+                <span className="text-(--text-xs) font-medium text-(--color-ink)">{st("HOME12")}</span>
               </div>
-              <span className="text-[10px] text-[#FA140A] font-medium bg-[#FA140A]/10 px-2 py-0.5 rounded-full">{st("HOME19")}</span>
+              <span className="text-(--text-xs) text-[#FA140A] font-medium bg-[#FA140A]/10 px-2 py-0.5 rounded-full">{st("HOME19")}</span>
             </div>
           </div>
         </div>
@@ -207,10 +207,10 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
     description:
       st("HOME61"),
     visual: (
-      <div className="bg-[#F5F5F5] p-5 h-full">
+      <div className="bg-(--color-fill) p-5 h-full">
         <div className="flex items-center justify-between mb-4">
-          <span className="text-[11px] font-medium text-[#666]">{st("HOME20")}</span>
-          <span className="text-[10px] text-[#aaa]">{st("HOME21")}</span>
+          <span className="text-(--text-xs) font-medium text-(--color-ink-3)">{st("HOME20")}</span>
+          <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME21")}</span>
         </div>
         <div className="flex flex-col gap-2">
           {[
@@ -220,22 +220,22 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
             { name: st("HOME65"), type: "Coworker", verified: true, txns: "567", color: "#FF6ED2" },
             { name: st("HOME66"), type: "Task Agent", verified: true, txns: "1,891", color: "#FF51FF" },
           ].map((agent) => (
-            <div key={agent.name} className="registry-row bg-white px-3 py-2.5 border border-black/[0.03] flex items-center justify-between">
+            <div key={agent.name} className="registry-row bg-white px-3 py-2.5 shadow-(--shadow-panel) flex items-center justify-between rounded-(--radius-xl)">
               <div className="flex items-center gap-2.5">
-                <div className="w-7 h-7 rounded-full flex items-center justify-center text-white text-[10px] font-medium" style={{ backgroundColor: agent.color }}>
+                <div className="w-7 h-7 rounded-full flex items-center justify-center text-white text-(--text-xs) font-medium" style={{ backgroundColor: agent.color }}>
                   {agent.name[0]}
                 </div>
                 <div>
                   <div className="flex items-center gap-1.5">
-                    <span className="text-[11px] font-medium text-black">{agent.name}</span>
+                    <span className="text-(--text-xs) font-medium text-(--color-ink)">{agent.name}</span>
                     {agent.verified && (
                       <svg width="10" height="10" viewBox="0 0 10 10" fill="#FA008C"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
                     )}
                   </div>
-                  <span className="text-[9px] text-[#999]">{agent.type}</span>
+                  <span className="text-(--text-xs) text-(--color-ink-3)">{agent.type}</span>
                 </div>
               </div>
-              <span className="text-[10px] text-[#999]">{agent.txns} txns</span>
+              <span className="text-(--text-xs) text-(--color-ink-3)">{agent.txns} txns</span>
             </div>
           ))}
         </div>
@@ -248,10 +248,10 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
     description:
       st("HOME69"),
     visual: (
-      <div className="bg-[#F5F5F5] p-5 h-full">
+      <div className="bg-(--color-fill) p-5 h-full">
         <div className="flex items-center justify-between mb-4">
-          <span className="text-[11px] font-medium text-[#666]">{st("HOME22")}</span>
-          <span className="text-[10px] text-[#aaa]">{st("HOME4")}</span>
+          <span className="text-(--text-xs) font-medium text-(--color-ink-3)">{st("HOME22")}</span>
+          <span className="text-(--text-xs) text-(--color-ink-3)">{st("HOME4")}</span>
         </div>
         <div className="flex flex-col gap-2">
           {[
@@ -260,21 +260,21 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
             { step: "3", agent: "Agent C", hash: "b14c...8e37", status: "disputed" },
             { step: "4", agent: "Agent D", hash: "71e0...5a29", status: "verified" },
           ].map((log, i) => (
-            <div key={i} className="log-entry bg-white px-3 py-2 border border-black/[0.03]">
+            <div key={i} className="log-entry bg-white px-3 py-2 shadow-(--shadow-panel) rounded-(--radius-xl)">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <span className="text-[9px] text-[#bbb] font-mono w-3">#{log.step}</span>
-                  <span className="text-[10px] font-medium text-black">{log.agent}</span>
-                  <span className="text-[9px] text-[#999] font-mono">{log.hash}</span>
+                  <span className="text-(--text-xs) text-(--color-ink-3) font-mono w-3">#{log.step}</span>
+                  <span className="text-(--text-xs) font-medium text-(--color-ink)">{log.agent}</span>
+                  <span className="text-(--text-xs) text-(--color-ink-3) font-mono">{log.hash}</span>
                 </div>
-                <span className={`text-[9px] px-1.5 py-0.5 rounded-full ${
+                <span className={` text-(--text-xs) px-1.5 py-0.5 rounded-full ${
                   log.status === "disputed" ? "bg-[#460A23]/10 text-[#460A23]" : "bg-[#FA008C]/10 text-[#FA008C]"
                 }`}>{log.status}</span>
               </div>
             </div>
           ))}
         </div>
-        <p className="text-[9px] text-[#aaa] mt-3 leading-[1.4]">{st("HOME23")}</p>
+        <p className="text-(--text-xs) text-(--color-ink-3) mt-3 leading-[1.4]">{st("HOME23")}</p>
       </div>
     ),
   },
@@ -358,10 +358,10 @@ export async function HomeView({ locale }: { locale: Locale }) {
                 {st("HOME24")} <strong>{st("HOME25")}</strong>
               </span>
             </Link>
-            <h1 className="text-[40px] md:text-[64px] font-normal tracking-[-1.28px] leading-[1.15] text-black max-w-[700px] px-6">
+            <h1 className="max-w-[700px] px-6">
               {st("HOME26")}
             </h1>
-            <p className="mt-8 text-[16px] md:text-[20px] text-[#5b5b5b] max-w-[560px] leading-[1.31] px-6">
+            <p className="mt-8 text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] leading-[1.31] px-6">
               {st("HOME27")}
             </p>
             <div className="mt-6 mb-6 px-6 w-full">
@@ -381,25 +381,25 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
         {/* Pillars */}
         <section className="pt-24 relative">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12 relative">
+          <div className="wrap relative">
             <FadeIn>
-              <h2 className="text-[28px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.31] text-black text-center max-w-[700px] mx-auto mb-16">
+              <h2 className="text-center max-w-[700px] mx-auto mb-16">
                 {st("HOME28")}
               </h2>
             </FadeIn>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
               {pillarsFor(st).map((p, i) => (
                 <FadeIn key={p.title} delay={i * 100}>
-                  <div className="pillar-card bg-white border border-black/[0.04] p-6 flex flex-col justify-between hover:border-black/10 group h-full">
+                  <div className="pillar-card bg-white shadow-(--shadow-panel) p-6 flex flex-col justify-between group h-full rounded-(--radius-xl)">
                     <div>
                       <div className="flex items-center justify-between mb-5">
-                        <span className="text-[11px] font-mono tracking-wide" style={{ color: p.accent }}>{p.num}</span>
+                        <span className="text-(--text-xs) font-mono tracking-wide" style={{ color: p.accent }}>{p.num}</span>
                         <div className="w-2 h-2 rounded-full" style={{ backgroundColor: p.accent, opacity: 0.5 }} />
                       </div>
-                      <h3 className="text-[17px] font-medium text-black leading-snug mb-2">{p.title}</h3>
-                      <p className="text-[13px] text-[#919191] leading-[1.5]">{p.description}</p>
+                      <h3 className="mb-2">{p.title}</h3>
+                      <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5]">{p.description}</p>
                     </div>
-                    <div className="border-t border-black/[0.04] pt-3 mt-5">
+                    <div className="border-t border-(--color-rule) pt-3 mt-5">
                       {p.mini}
                     </div>
                   </div>
@@ -411,23 +411,23 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
         {/* Features */}
         <section className="pt-24 relative">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12 relative">
+          <div className="wrap relative">
             <FadeIn>
-              <h2 className="text-[28px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.31] text-black text-center max-w-[700px] mx-auto mb-16">
+              <h2 className="text-center max-w-[700px] mx-auto mb-16">
                 {st("HOME29")}
               </h2>
             </FadeIn>
             <div className="flex flex-col gap-4">
               {featuresFor(st).map((feature, i) => (
                 <FadeIn key={feature.label} delay={i * 100}>
-                  <div className="feature-card bg-white border border-black/[0.04] overflow-hidden hover:border-black/10">
-                    <div className={`flex flex-col ${i % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"} gap-0`}>
+                  <div className="feature-card bg-white shadow-(--shadow-panel) overflow-hidden rounded-(--radius-xl)">
+                    <div className={` flex flex-col ${i % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"} gap-0 `}>
                       <div className="flex-1 p-8 md:p-12 lg:p-16 flex flex-col justify-center">
-                        <p className="text-[13px] text-[#919191] mb-3">{feature.label}</p>
-                        <h3 className="text-[24px] md:text-[30px] font-normal tracking-[-0.3px] leading-[1.41] text-black">
+                        <p className="text-(--text-sm) text-(--color-ink-3) mb-3">{feature.label}</p>
+                        <h3 className="">
                           {feature.title}
                         </h3>
-                        <p className="mt-4 text-[16px] text-[#5b5b5b] leading-[1.5] max-w-[450px]">
+                        <p className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.5] max-w-[450px]">
                           {feature.description}
                         </p>
                         {feature.badge && feature.badge}
@@ -445,21 +445,21 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
         {/* Agent Earnings */}
         <section className="pt-24 relative">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <div className="wrap">
             <FadeIn>
               <div className="bg-black p-8 md:p-12 lg:p-16">
                 <div className="flex flex-col lg:flex-row lg:items-start gap-10 lg:gap-16">
                   <div className="lg:w-[420px] shrink-0">
-                    <p className="text-[13px] text-[#FA008C] font-medium mb-3">{st("HOME30")}</p>
-                    <h2 className="text-[28px] md:text-[36px] font-normal tracking-[-0.4px] leading-[1.2] text-white">
+                    <p className="text-(--text-sm) text-(--color-ink) font-medium mb-3">{st("HOME30")}</p>
+                    <h2 className="text-white">
                       {st("HOME31")}
                     </h2>
-                    <p className="mt-4 text-[15px] text-[#666] leading-[1.5]">
+                    <p className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.5]">
                       {st("HOME32")}
                     </p>
                     <a
                       href="/dev"
-                      className="inline-flex items-center justify-center bg-white text-black text-[14px] font-normal px-6 py-2.5 rounded-full hover:bg-white/90 transition-colors mt-6"
+                      className="inline-flex items-center justify-center bg-white text-(--color-ink) text-(--text-sm) font-normal px-6 py-2.5 rounded-full hover:bg-white/90 transition-colors mt-6"
                     >
                       {st("HOME33")}
                     </a>
@@ -477,15 +477,15 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
         {/* Connects to your stack */}
         <section className="pt-24 relative">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12 relative">
+          <div className="wrap relative">
             <FadeIn>
               <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-start">
                 {/* Left: heading */}
                 <div className="lg:w-[320px] flex-shrink-0 lg:sticky lg:top-24">
-                  <h2 className="text-[28px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black">
+                  <h2 className="">
                     {st("HOME34")}
                   </h2>
-                  <p className="mt-4 text-[16px] text-[#919191] leading-[1.5]">
+                  <p className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.5]">
                     {st("HOME35")}
                   </p>
                 </div>
@@ -503,12 +503,12 @@ export async function HomeView({ locale }: { locale: Locale }) {
                           className="w-8 h-8 object-contain flex-shrink-0"
                         />
                         <div>
-                          <span className="text-[14px] font-medium text-black block leading-tight">{item.name}</span>
+                          <span className="text-(--text-sm) font-medium text-(--color-ink) block leading-tight">{item.name}</span>
                           {"isStandard" in item && item.href && (
                             <a
                               href={item.href}
                               {...(item.href.startsWith("/") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
-                              className="text-[11px] text-[#FA008C]"
+                              className="text-(--text-xs) text-(--color-ink)"
                             >
                               {st("FRAG_LEARNMORE")} {item.name} →
                             </a>
@@ -525,7 +525,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
         {/* Sokosumi banner */}
         <section className="pt-24">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <div className="wrap">
             <FadeIn>
               <a
                 href="https://sokosumi.com"
@@ -542,18 +542,18 @@ export async function HomeView({ locale }: { locale: Locale }) {
                     </svg>
                   </div>
                   <div className="flex-1">
-                    <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#6400FF] mb-2">
+                    <div className="text-(--text-sm) font-medium text-[#6400FF] mb-2">
                       {st("HOME36")}
                     </div>
-                    <h3 className="text-[20px] md:text-[24px] font-normal tracking-[-0.4px] text-black leading-snug">
+                    <h3 className="">
                       {st("HOME37")}
                     </h3>
-                    <p className="mt-2 text-[15px] text-[#919191] leading-[1.5] max-w-[560px]">
+                    <p className="mt-2 text-(--text-sm) text-(--color-ink-3) leading-[1.5] max-w-[560px]">
                       {st("HOME38")}
                     </p>
                   </div>
                   <div className="flex-shrink-0">
-                    <span className="inline-flex items-center gap-2 bg-[#6400FF] text-white text-[14px] font-normal px-6 py-2.5 rounded-full group-hover:bg-[#5200d0] transition-colors">
+                    <span className="inline-flex items-center gap-2 bg-[#6400FF] text-white text-(--text-sm) font-normal px-6 py-2.5 rounded-full group-hover:bg-[#5200d0] transition-colors">
                       {st("HOME39")}
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="transition-transform group-hover:translate-x-0.5">
                         <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -568,22 +568,22 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
         {/* CTA */}
         <section className="pt-24">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <div className="wrap">
             <FadeIn>
               <div className="bg-black overflow-hidden">
                 <div className="flex flex-col lg:flex-row">
                   {/* Left: copy + buttons */}
                   <div className="flex-1 p-10 md:p-14 lg:p-16 flex flex-col justify-center">
-                    <h2 className="text-[28px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-white max-w-[420px]">
+                    <h2 className="text-white max-w-[420px]">
                       {st("HOME40")}
                     </h2>
-                    <p className="mt-4 text-[16px] text-[#666] max-w-[360px] leading-[1.5]">
+                    <p className="mt-4 text-(--text-sm) text-(--color-ink-3) max-w-[360px] leading-[1.5]">
                       {st("HOME41")}
                     </p>
                     <div className="mt-8 flex items-center gap-4">
                       <a
                         href="/dev"
-                        className="bg-white text-black text-[14px] font-normal px-6 py-2.5 rounded-full hover:bg-white/90 transition-colors flex-shrink-0"
+                        className="bg-white text-(--color-ink) text-(--text-sm) font-normal px-6 py-2.5 rounded-full hover:bg-white/90 transition-colors flex-shrink-0"
                       >
                         {st("HOME42")}
                       </a>
@@ -591,7 +591,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
                         href="https://discord.com/invite/aj4QfnTS92"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-white/50 text-[14px] md:text-[16px] font-normal px-4 py-3 hover:text-white transition-colors flex-shrink-0"
+                        className="text-white/50 text-(--text-sm) font-normal px-4 py-3 hover:text-white transition-colors flex-shrink-0"
                       >
                         {st("HOME43")}
                       </Link>
@@ -600,60 +600,60 @@ export async function HomeView({ locale }: { locale: Locale }) {
 
                   {/* Right: code preview */}
                   <div className="flex-1 p-6 md:p-10 lg:p-12 lg:pl-0">
-                    <div className="bg-[#0a0a0a] border border-white/[0.06] p-6 font-mono text-[13px] leading-[1.8] h-full">
+                    <div className="bg-(--color-black) border border-white/[0.06] p-6 font-mono text-(--text-sm) leading-[1.8] h-full">
                       <div className="flex items-center gap-2 mb-5">
                         <div className="w-2.5 h-2.5 rounded-full bg-white/10" />
                         <div className="w-2.5 h-2.5 rounded-full bg-white/10" />
                         <div className="w-2.5 h-2.5 rounded-full bg-white/10" />
                       </div>
-                      <p className="code-line text-[#666]">
-                        <span className="text-[#888]">$</span>{" "}
+                      <p className="code-line text-(--color-ink-3)">
+                        <span className="text-(--color-ink-3)">$</span>{" "}
                         <span className="text-white">{st("HOME44")}</span>{" "}
-                        <span className="text-[#FA008C]">@masumi/sdk</span>
+                        <span className="text-(--color-ink)">@masumi/sdk</span>
                       </p>
-                      <p className="code-line text-[#333] mt-4 mb-1">{st("CODE_REGISTER")}</p>
+                      <p className="code-line text-(--color-ink-3) mt-4 mb-1">{st("CODE_REGISTER")}</p>
                       <p className="code-line">
-                        <span className="text-[#FA008C]">import</span>{" "}
+                        <span className="text-(--color-ink)">import</span>{" "}
                         <span className="text-white">{"{ MasumiAgent }"}</span>{" "}
-                        <span className="text-[#FA008C]">from</span>{" "}
-                        <span className="text-[#888]">&apos;@masumi/sdk&apos;</span>
+                        <span className="text-(--color-ink)">from</span>{" "}
+                        <span className="text-(--color-ink-3)">&apos;@masumi/sdk&apos;</span>
                       </p>
                       <p className="code-line mt-3">
-                        <span className="text-[#FA008C]">const</span>{" "}
+                        <span className="text-(--color-ink)">const</span>{" "}
                         <span className="text-white">agent</span>{" "}
-                        <span className="text-[#666]">=</span>{" "}
-                        <span className="text-[#FA008C]">new</span>{" "}
+                        <span className="text-(--color-ink-3)">=</span>{" "}
+                        <span className="text-(--color-ink)">new</span>{" "}
                         <span className="text-white">{st("HOME45")}</span>
-                        <span className="text-[#888]">{"({"}</span>
+                        <span className="text-(--color-ink-3)">{"({"}</span>
                       </p>
                       <p className="code-line pl-4">
                         <span className="text-white">name</span>
-                        <span className="text-[#666]">:</span>{" "}
-                        <span className="text-[#888]">&apos;my-agent&apos;</span>
-                        <span className="text-[#666]">,</span>
+                        <span className="text-(--color-ink-3)">:</span>{" "}
+                        <span className="text-(--color-ink-3)">&apos;my-agent&apos;</span>
+                        <span className="text-(--color-ink-3)">,</span>
                       </p>
                       <p className="code-line pl-4">
                         <span className="text-white">capabilities</span>
-                        <span className="text-[#666]">:</span>{" "}
-                        <span className="text-[#888]">[&apos;research&apos;]</span>
-                        <span className="text-[#666]">,</span>
+                        <span className="text-(--color-ink-3)">:</span>{" "}
+                        <span className="text-(--color-ink-3)">[&apos;research&apos;]</span>
+                        <span className="text-(--color-ink-3)">,</span>
                       </p>
                       <p className="code-line pl-4">
                         <span className="text-white">price</span>
-                        <span className="text-[#666]">:</span>{" "}
-                        <span className="text-[#888]">&apos;2.0 USD&apos;</span>
+                        <span className="text-(--color-ink-3)">:</span>{" "}
+                        <span className="text-(--color-ink-3)">&apos;2.0 USD&apos;</span>
                       </p>
                       <p className="code-line">
-                        <span className="text-[#888]">{"})"}</span>
+                        <span className="text-(--color-ink-3)">{"})"}</span>
                       </p>
                       <p className="code-line mt-3">
-                        <span className="text-[#FA008C]">await</span>{" "}
+                        <span className="text-(--color-ink)">await</span>{" "}
                         <span className="text-white">agent</span>
-                        <span className="text-[#666]">.</span>
+                        <span className="text-(--color-ink-3)">.</span>
                         <span className="text-white">register</span>
-                        <span className="text-[#888]">()</span>
+                        <span className="text-(--color-ink-3)">()</span>
                       </p>
-                      <p className="code-line mt-1 text-[#333]">{st("CODE_DONE")} <span className="code-cursor"></span></p>
+                      <p className="code-line mt-1 text-(--color-ink-3)">{st("CODE_DONE")} <span className="code-cursor"></span></p>
                     </div>
                   </div>
                 </div>

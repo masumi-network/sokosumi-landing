@@ -122,14 +122,14 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
     <div ref={containerRef}>
       <div className="flex items-end justify-between mb-3">
         <div>
-          <h3 className={`text-[14px] font-medium ${dark ? "text-white" : "text-black"}`}>{st("TIDE1")}</h3>
-          <p className={`text-[12px] mt-0.5 ${dark ? "text-white/40" : "text-[#999]"}`}>{st("TIDE2")}</p>
+          <h3 className={`  ${dark ? "text-white" : "text-black"}`}>{st("TIDE1")}</h3>
+          <p className={` text-(--text-xs) mt-0.5 ${dark ? "text-white/40" : "text-[#999]"}`}>{st("TIDE2")}</p>
         </div>
         <div className="text-right">
-          <span className={`text-[28px] md:text-[36px] font-normal tracking-[-1px] leading-none ${dark ? "text-white" : "text-black"}`}>
+          <span className={` text-(--text-heading) font-normal tracking-[-1px] leading-none ${dark ? "text-white" : "text-black"}`}>
             {formatUsdm(total)}
           </span>
-          <span className={`text-[14px] ml-1.5 ${dark ? "text-white/40" : "text-[#999]"}`}>USD</span>
+          <span className={` text-(--text-sm) ml-1.5 ${dark ? "text-white/40" : "text-[#999]"}`}>USD</span>
         </div>
       </div>
 
@@ -228,7 +228,7 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
         {/* Hover tooltip */}
         {hovered && (
           <div
-            className="absolute top-0 bg-black text-white text-[11px] px-2.5 py-1.5 rounded pointer-events-none z-10 whitespace-nowrap"
+            className="absolute top-0 bg-black text-white text-(--text-xs) px-2.5 py-1.5 rounded pointer-events-none z-10 whitespace-nowrap"
             style={{
               left: Math.min(Math.max(mouseX, 0), (containerRef.current?.offsetWidth ?? 300) - 180),
               transform: "translateY(-4px)",

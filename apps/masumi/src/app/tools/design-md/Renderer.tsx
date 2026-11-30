@@ -85,22 +85,22 @@ export default function Renderer({ system }: { system: DesignSystem }) {
 
 function SpecFooter() {
   return (
-    <footer className="pt-10 mt-4 border-t border-black/[0.06]">
-      <p className="text-[12px] text-[#999] leading-[1.6]">
+    <footer className="pt-10 mt-4 border-t border-(--color-rule)">
+      <p className="text-(--text-xs) text-(--color-ink-3) leading-[1.6]">
         Output follows the canonical{" "}
         <a
           href="https://github.com/google-labs-code/design.md"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline underline-offset-2 hover:text-black"
+          className="underline underline-offset-2 hover:opacity-70"
         >
           DESIGN.md
         </a>{" "}
         section order (Overview → Colors → Typography → Layout → Elevation →
         Shapes → Components → Do&apos;s and Don&apos;ts). Fields like{" "}
-        <code className="font-mono text-[11px]">elevation</code>,{" "}
-        <code className="font-mono text-[11px]">layout</code>, and{" "}
-        <code className="font-mono text-[11px]">logo</code> are non-standard
+        <code className="font-mono text-(--text-xs)">elevation</code>,{" "}
+        <code className="font-mono text-(--text-xs)">layout</code>, and{" "}
+        <code className="font-mono text-(--text-xs)">logo</code> are non-standard
         extensions, accepted under the spec&apos;s &quot;unknown content&quot;
         rule for forward-compatibility.
       </p>
@@ -129,7 +129,7 @@ function BrandHero({
   const logoSrc = logo && (onPrimary === "#ffffff" ? (logo.srcDark ?? logo.src) : logo.src);
 
   return (
-    <header className="relative overflow-hidden border border-black/[0.06]">
+    <header className="relative overflow-hidden shadow-(--shadow-panel) rounded-(--radius-xl)">
       <div
         className="px-8 py-16 md:px-14 md:py-24"
         style={{ background: primary ?? "#0a0a0a", color: onPrimary }}
@@ -149,20 +149,20 @@ function BrandHero({
           </div>
         )}
         <p
-          className="text-[12px] uppercase tracking-[0.2em] mb-6 opacity-70"
+          className="text-(--text-sm) mb-6 opacity-70"
           style={{ fontFamily: fontStack }}
         >
           Design system
         </p>
         <h1
-          className="text-[36px] sm:text-[48px] md:text-[88px] leading-[0.95] tracking-[-0.04em] break-words"
+          className="break-words"
           style={{ fontFamily: fontStack, fontWeight: 600 }}
         >
           {name ?? "Untitled"}
         </h1>
         {description && (
           <p
-            className="mt-6 max-w-[560px] text-[16px] md:text-[20px] leading-[1.4] opacity-80"
+            className="mt-6 max-w-[560px] text-(--text-sm) md:text-(--text-lead) leading-[1.4] opacity-80"
             style={{ fontFamily: fontStack }}
           >
             {description}
@@ -183,11 +183,11 @@ function SectionTitle({
   return (
     <div className="mb-10">
       {eyebrow && (
-        <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] mb-3">
+        <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
           {eyebrow}
         </p>
       )}
-      <h2 className="text-[24px] md:text-[32px] font-normal tracking-[-0.4px] text-black">
+      <h2 className="">
         {children}
       </h2>
     </div>
@@ -223,7 +223,7 @@ function ColorsSection({
       <div className="flex flex-col gap-10">
         {groups.map((group) => (
           <div key={group.label}>
-            <p className="text-[12px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">
+            <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
               {group.label}
               <span className="text-[#ccc] ml-2 normal-case tracking-normal font-sans">
                 {group.tokens.length} tokens
@@ -240,7 +240,7 @@ function ColorsSection({
 
       {usageNote && (
         <div
-          className="mt-10 text-[15px] text-[#5b5b5b] leading-[1.65] max-w-[680px]"
+          className="mt-10 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px]"
           dangerouslySetInnerHTML={{ __html: renderInlineMarkdown(usageNote) }}
         />
       )}
@@ -326,7 +326,7 @@ function OverviewSection({
     <section>
       <SectionTitle eyebrow="The brand">Overview</SectionTitle>
       <div
-        className="text-[18px] md:text-[20px] text-[#222] leading-[1.5] max-w-[680px]"
+        className="text-(--text-lead) text-[#222] leading-[1.5] max-w-[680px]"
         dangerouslySetInnerHTML={{ __html: renderInlineMarkdown(section.body) }}
       />
     </section>
@@ -369,18 +369,18 @@ function RuleColumn({
   const accent = variant === "do" ? "#0a8a3a" : "#B8422E";
   const symbol = variant === "do" ? "+" : "−";
   return (
-    <div className="border border-black/[0.06] p-7">
+    <div className="shadow-(--shadow-panel) p-7 rounded-(--radius-xl)">
       <p
-        className="text-[12px] uppercase tracking-[0.18em] mb-5"
+        className="text-(--text-sm) mb-5"
         style={{ color: accent }}
       >
         {title}
       </p>
       <ul className="flex flex-col gap-4">
         {items.map((item, i) => (
-          <li key={i} className="flex gap-3 text-[15px] text-black leading-[1.5]">
+          <li key={i} className="flex gap-3 text-(--text-sm) text-(--color-ink) leading-[1.5]">
             <span
-              className="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-[12px] font-medium mt-[2px]"
+              className="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-(--text-xs) font-medium mt-[2px]"
               style={{ background: accent + "1f", color: accent }}
             >
               {symbol}
@@ -435,8 +435,8 @@ function ElevationSection({
               style={{ boxShadow: value }}
             />
             <div>
-              <p className="text-[13px] font-medium text-black">{name}</p>
-              <p className="text-[11px] text-[#999] font-mono break-words mt-1">
+              <p className="text-(--text-sm) font-medium text-(--color-ink)">{name}</p>
+              <p className="text-(--text-xs) text-(--color-ink-3) font-mono break-words mt-1">
                 {value}
               </p>
             </div>
@@ -444,7 +444,7 @@ function ElevationSection({
         ))}
       </div>
       {notes && (
-        <p className="mt-8 text-[15px] text-[#5b5b5b] leading-[1.65] max-w-[640px]">
+        <p className="mt-8 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[640px]">
           {notes}
         </p>
       )}
@@ -469,18 +469,18 @@ function LayoutSection({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-10">
           {layout?.containerMaxWidth && (
             <div>
-              <p className="text-[12px] text-[#999] uppercase tracking-[0.15em] mb-4">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
                 Container
               </p>
               <div className="relative h-[120px] bg-black/[0.03] rounded-[6px] overflow-hidden">
                 <div
-                  className="absolute top-0 bottom-0 left-1/2 -translate-x-1/2 bg-black/[0.08] border-l border-r border-black/10"
+                  className="absolute top-0 bottom-0 left-1/2 -translate-x-1/2 bg-black/[0.08] border-l border-r border-(--color-rule)"
                   style={{
                     width: `min(100%, ${layout.containerMaxWidth})`,
                   }}
                 />
               </div>
-              <p className="mt-3 text-[13px] text-black">
+              <p className="mt-3 text-(--text-sm) text-(--color-ink)">
                 Max width:{" "}
                 <span className="font-mono">{layout.containerMaxWidth}</span>
               </p>
@@ -488,7 +488,7 @@ function LayoutSection({
           )}
           {layout?.gridColumns && (
             <div>
-              <p className="text-[12px] text-[#999] uppercase tracking-[0.15em] mb-4">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
                 Grid
               </p>
               <div
@@ -501,7 +501,7 @@ function LayoutSection({
                   <div key={i} className="bg-black/[0.06] rounded-[2px]" />
                 ))}
               </div>
-              <p className="mt-3 text-[13px] text-black">
+              <p className="mt-3 text-(--text-sm) text-(--color-ink)">
                 {layout.gridColumns}-column grid
               </p>
             </div>
@@ -510,14 +510,14 @@ function LayoutSection({
       )}
       {spacing && Object.keys(spacing).length > 0 && (
         <div>
-          <p className="text-[12px] text-[#999] uppercase tracking-[0.15em] mb-5">
+          <p className="text-(--text-sm) text-(--color-ink-3) mb-5">
             Spacing scale
           </p>
           <SpacingBars spacing={spacing} />
         </div>
       )}
       {notes && (
-        <p className="mt-8 text-[15px] text-[#5b5b5b] leading-[1.65] max-w-[640px]">
+        <p className="mt-8 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[640px]">
           {notes}
         </p>
       )}
@@ -543,14 +543,14 @@ function ShapesSection({
               style={{ borderRadius: value }}
             />
             <div>
-              <p className="text-[13px] text-black">{name}</p>
-              <p className="text-[11px] text-[#999]">{value}</p>
+              <p className="text-(--text-sm) text-(--color-ink)">{name}</p>
+              <p className="text-(--text-xs) text-(--color-ink-3)">{value}</p>
             </div>
           </div>
         ))}
       </div>
       {notes && (
-        <p className="mt-8 text-[15px] text-[#5b5b5b] leading-[1.65] max-w-[640px]">
+        <p className="mt-8 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[640px]">
           {notes}
         </p>
       )}
@@ -575,15 +575,15 @@ function ColorTile({
     return (
       <div className="flex flex-col gap-1.5">
         <div
-          className="aspect-[5/3] rounded-[6px] border border-black/[0.06]"
+          className="aspect-[5/3] rounded-[6px] shadow-(--shadow-panel)"
           style={{ background: hex }}
           title={`${name} — ${hex.toUpperCase()}`}
         />
         <div className="min-w-0">
-          <p className="text-[11px] text-black truncate" title={name}>
+          <p className="text-(--text-xs) text-(--color-ink) truncate" title={name}>
             {name}
           </p>
-          <p className="text-[10px] text-[#999] font-mono">
+          <p className="text-(--text-xs) text-(--color-ink-3) font-mono">
             {hex.toUpperCase()}
           </p>
         </div>
@@ -594,20 +594,20 @@ function ColorTile({
   const heightClass = size === "hero" ? "min-h-[200px]" : "min-h-[140px]";
   return (
     <div
-      className={`flex flex-col justify-between p-6 rounded-[8px] ${heightClass}`}
+      className={` flex flex-col justify-between p-6 rounded-[8px] ${heightClass}`}
       style={{ background: hex, color: onColor }}
     >
       <p
-        className="text-[11px] uppercase tracking-[0.18em] opacity-70"
+        className="text-(--text-sm) opacity-70"
         style={{ fontFeatureSettings: '"tnum"' }}
       >
         {name}
       </p>
       <div>
-        <p className="text-[18px] md:text-[22px] font-medium tracking-[-0.02em]">
+        <p className="text-(--text-lead) font-medium tracking-[-0.02em]">
           {hex.toUpperCase()}
         </p>
-        <p className="text-[11px] opacity-60 mt-1">
+        <p className="text-(--text-xs) opacity-60 mt-1">
           {onWhite ? `${onWhite.toFixed(2)} on white` : ""}
           {onWhite && onBlack ? " · " : ""}
           {onBlack ? `${onBlack.toFixed(2)} on black` : ""}
@@ -641,21 +641,21 @@ function TypographySection({
           return (
             <div
               key={name}
-              className={`grid grid-cols-1 md:grid-cols-[200px_1fr] gap-4 md:gap-12 py-8 ${i > 0 ? "border-t border-black/[0.06]" : ""}`}
+              className={` grid grid-cols-1 md:grid-cols-[200px_1fr] gap-4 md:gap-12 py-8 ${i > 0 ? "border-t border-black/[0.06]" : ""}`}
             >
               <div>
-                <p className="text-[12px] font-medium text-black">{name}</p>
-                <p className="text-[12px] text-[#999] mt-1">
+                <p className="text-(--text-xs) font-medium text-(--color-ink)">{name}</p>
+                <p className="text-(--text-xs) text-(--color-ink-3) mt-1">
                   {t.fontFamily ?? "—"}
                 </p>
-                <p className="text-[11px] text-[#bbb] mt-1">
+                <p className="text-(--text-xs) text-(--color-ink-3) mt-1">
                   {t.fontSize ?? ""}
                   {t.fontWeight ? ` · ${t.fontWeight}` : ""}
                   {t.lineHeight ? ` · LH ${t.lineHeight}` : ""}
                 </p>
               </div>
               <p
-                className="text-black"
+                className="text-(--color-ink)"
                 style={{
                   fontFamily: fontStack,
                   fontSize: t.fontSize,
@@ -671,7 +671,7 @@ function TypographySection({
         })}
       </div>
       {notes && (
-        <p className="mt-8 text-[15px] text-[#5b5b5b] leading-[1.65] max-w-[640px]">
+        <p className="mt-8 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[640px]">
           {notes}
         </p>
       )}
@@ -695,15 +695,15 @@ function SpacingBars({
         const pct = (numeric / max) * 100;
         return (
           <div key={name} className="flex items-center gap-4">
-            <p className="w-[40px] text-[13px] text-black font-medium">
+            <p className="w-[40px] text-(--text-sm) text-(--color-ink) font-medium">
               {name}
             </p>
-            <p className="w-[60px] text-[11px] text-[#999]">
+            <p className="w-[60px] text-(--text-xs) text-(--color-ink-3)">
               {typeof value === "number" ? `${value}px` : value}
             </p>
-            <div className="flex-1 h-2 bg-black/[0.04] rounded-full overflow-hidden">
+            <div className="btn btn--dark flex-1 h-2">
               <div
-                className="h-full bg-black rounded-full"
+                className="btn btn--dark h-full"
                 style={{ width: `${Math.max(pct, 2)}%` }}
               />
             </div>
@@ -740,7 +740,7 @@ function ComponentsSection({
       </div>
       {notes && (
         <div
-          className="mt-8 text-[15px] text-[#5b5b5b] leading-[1.65] max-w-[680px]"
+          className="mt-8 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px]"
           dangerouslySetInnerHTML={{ __html: renderInlineMarkdown(notes) }}
         />
       )}
@@ -807,7 +807,7 @@ function ComponentCard({
   ];
 
   return (
-    <div className="border border-black/[0.06] bg-white">
+    <div className="shadow-(--shadow-panel) bg-white rounded-(--radius-xl)">
       <div
         className="min-h-[160px] p-6 md:p-8 flex flex-wrap items-center justify-center gap-4"
         style={{ background: "#fafafa" }}
@@ -823,7 +823,7 @@ function ComponentCard({
               className="flex flex-col items-center gap-2"
             >
               <span
-                className="inline-flex items-center justify-center text-[14px] font-medium"
+                className="inline-flex items-center justify-center text-(--text-sm) font-medium"
                 style={{
                   background: bg ?? "#000",
                   color: fg ?? "#fff",
@@ -836,7 +836,7 @@ function ComponentCard({
                 {previewLabel}
               </span>
               {i > 0 && (
-                <span className="text-[10px] text-[#999] uppercase tracking-[0.15em] font-mono">
+                <span className="text-(--text-sm) text-(--color-ink-3)">
                   {s.label}
                 </span>
               )}
@@ -847,7 +847,7 @@ function ComponentCard({
               className="flex flex-col items-center gap-2"
             >
               <div
-                className="w-[140px] h-[64px] flex items-center justify-center text-[13px]"
+                className="w-[140px] h-[64px] flex items-center justify-center text-(--text-sm)"
                 style={{
                   background: bg ?? "#eee",
                   color: fg ?? "#000",
@@ -858,7 +858,7 @@ function ComponentCard({
                 {previewLabel}
               </div>
               {i > 0 && (
-                <span className="text-[10px] text-[#999] uppercase tracking-[0.15em] font-mono">
+                <span className="text-(--text-sm) text-(--color-ink-3)">
                   {s.label}
                 </span>
               )}
@@ -866,17 +866,17 @@ function ComponentCard({
           );
         })}
       </div>
-      <div className="px-5 py-4 border-t border-black/[0.06]">
-        <p className="text-[13px] font-medium text-black mb-2">{name}</p>
-        <ul className="text-[11px] text-[#777] flex flex-col gap-0.5 font-mono">
+      <div className="px-5 py-4 border-t border-(--color-rule)">
+        <p className="text-(--text-sm) font-medium text-(--color-ink) mb-2">{name}</p>
+        <ul className="text-(--text-xs) text-(--color-ink-3) flex flex-col gap-0.5 font-mono">
           {Object.entries(tokens).map(([k, v]) => (
             <li key={k}>
-              <span className="text-[#bbb]">{k}:</span> {String(v)}
+              <span className="text-(--color-ink-3)">{k}:</span> {String(v)}
             </li>
           ))}
         </ul>
         {variants.length > 0 && (
-          <p className="mt-2 text-[10px] text-[#999] uppercase tracking-[0.15em] font-mono">
+          <p className="mt-2 text-(--text-sm) text-(--color-ink-3)">
             {variants.length} state{variants.length > 1 ? "s" : ""}:{" "}
             {variants.map((v) => v.name.split("-").slice(-1)[0]).join(", ")}
           </p>

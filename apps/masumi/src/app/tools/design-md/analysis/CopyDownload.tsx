@@ -22,10 +22,10 @@ export function CopyDownload({ text, filename }: { text: string; filename: strin
   };
   return (
     <div className="flex gap-2">
-      <button type="button" onClick={copy} className="inline-flex items-center text-[13px] font-medium border border-black/15 text-black px-4 py-2 rounded-full hover:border-black/40">
+      <button type="button" onClick={copy} className="btn btn--quiet inline-flex items-center">
         {copied ? "Copied" : "Copy"}
       </button>
-      <button type="button" onClick={download} className="inline-flex items-center text-[13px] font-medium bg-black text-white px-4 py-2 rounded-full">
+      <button type="button" onClick={download} className="btn btn--dark inline-flex items-center">
         Download
       </button>
     </div>

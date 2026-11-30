@@ -104,10 +104,10 @@ function Sparkline({
 function Stat({ value, label }: { value: React.ReactNode; label: string }) {
   return (
     <div className="flex flex-col gap-1">
-      <span className="text-[24px] md:text-[28px] font-normal tracking-[-0.4px] text-black leading-none tabular-nums">
+      <span className="text-(--text-lead) md:text-(--text-heading) font-normal tracking-[-0.4px] text-(--color-ink) leading-none tabular-nums">
         {value}
       </span>
-      <span className="text-[11px] text-[#999] uppercase tracking-[0.04em]">
+      <span className="text-(--text-sm) text-(--color-ink-3)">
         {label}
       </span>
     </div>
@@ -120,7 +120,7 @@ function CommitRow({ commit }: { commit: Commit }) {
       href={commit.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-start gap-3 py-2.5 px-3 border border-transparent hover:border-black/[0.08] hover:bg-black/[0.01] transition-colors group"
+      className="flex items-start gap-3 py-2.5 px-3 border border-transparent hover:bg-black/[0.01] transition-colors group"
     >
       {commit.author.avatarUrl ? (
         <Image
@@ -132,23 +132,23 @@ function CommitRow({ commit }: { commit: Commit }) {
           unoptimized
         />
       ) : (
-        <div className="w-5 h-5 rounded-full bg-black/[0.05] shrink-0 mt-0.5 flex items-center justify-center text-[9px] text-[#999]">
+        <div className="btn btn--dark w-5 h-5 shrink-0 mt-0.5 flex items-center justify-center">
           {commit.author.name.slice(0, 1).toUpperCase()}
         </div>
       )}
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2 flex-wrap">
-          <span className="text-[12px] text-[#999] shrink-0">
+          <span className="text-(--text-xs) text-(--color-ink-3) shrink-0">
             {commit.repo.name}
           </span>
-          <span className="font-mono text-[11px] text-[#bbb] shrink-0">
+          <span className="font-mono text-(--text-xs) text-(--color-ink-3) shrink-0">
             {commit.shortSha}
           </span>
         </div>
-        <div className="text-[13px] text-black leading-snug mt-0.5 line-clamp-2">
+        <div className="text-(--text-sm) text-(--color-ink) leading-snug mt-0.5 line-clamp-2">
           {commit.message}
         </div>
-        <div className="text-[11px] text-[#bbb] mt-0.5">
+        <div className="text-(--text-xs) text-(--color-ink-3) mt-0.5">
           {commit.author.login ?? commit.author.name} · {timeAgo(commit.date)}
         </div>
       </div>
@@ -163,23 +163,23 @@ function RepoActivityRow({ repo, max }: { repo: RepoListing; max: number }) {
       href={repo.htmlUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center gap-4 py-2 px-3 border border-transparent hover:border-black/[0.08] hover:bg-black/[0.01] transition-colors group"
+      className="flex items-center gap-4 py-2 px-3 border border-transparent hover:bg-black/[0.01] transition-colors group"
     >
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
-          <span className="text-[13px] text-black truncate">{repo.name}</span>
+          <span className="text-(--text-sm) text-(--color-ink) truncate">{repo.name}</span>
           {repo.language && (
-            <span className="text-[11px] text-[#bbb] shrink-0">{repo.language}</span>
+            <span className="text-(--text-xs) text-(--color-ink-3) shrink-0">{repo.language}</span>
           )}
         </div>
-        <div className="mt-1 h-1 bg-black/[0.04] rounded-full overflow-hidden">
+        <div className="btn btn--dark mt-1 h-1">
           <div
             className="h-full bg-black/60 group-hover:bg-black transition-colors"
             style={{ width: `${widthPct}%` }}
           />
         </div>
       </div>
-      <span className="text-[13px] text-black tabular-nums w-12 text-right shrink-0">
+      <span className="text-(--text-sm) text-(--color-ink) tabular-nums w-12 text-right shrink-0">
         {repo.commits28d}
       </span>
     </a>
@@ -192,24 +192,24 @@ function RepoCard({ repo }: { repo: RepoListing }) {
       href={repo.htmlUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex flex-col gap-1.5 p-3 border border-black/[0.06] hover:border-black/[0.16] hover:bg-black/[0.01] transition-colors group"
+      className="flex flex-col gap-1.5 p-3 shadow-(--shadow-panel) hover:bg-black/[0.01] transition-colors group rounded-(--radius-xl)"
     >
       <div className="flex items-start justify-between gap-2">
-        <span className="text-[13px] font-medium text-black leading-tight break-all">
+        <span className="text-(--text-sm) font-medium text-(--color-ink) leading-tight break-all">
           {repo.name}
         </span>
         {repo.commits28d > 0 && (
-          <span className="text-[11px] text-[#999] tabular-nums shrink-0 mt-0.5">
+          <span className="text-(--text-xs) text-(--color-ink-3) tabular-nums shrink-0 mt-0.5">
             {repo.commits28d} · 28d
           </span>
         )}
       </div>
       {repo.description && (
-        <p className="text-[11px] text-[#999] leading-[1.4] line-clamp-2">
+        <p className="text-(--text-xs) text-(--color-ink-3) leading-[1.4] line-clamp-2">
           {repo.description}
         </p>
       )}
-      <div className="flex items-center gap-2 mt-auto pt-1 text-[11px] text-[#bbb]">
+      <div className="flex items-center gap-2 mt-auto pt-1 text-(--text-xs) text-(--color-ink-3)">
         {repo.language && <span>{repo.language}</span>}
         {repo.language && repo.stars > 0 && <span>·</span>}
         {repo.stars > 0 && (
@@ -229,7 +229,7 @@ function RepoCard({ repo }: { repo: RepoListing }) {
 function SkeletonRow() {
   return (
     <div className="flex items-start gap-3 py-2.5 px-3">
-      <div className="w-5 h-5 rounded-full bg-black/[0.04] shrink-0 mt-0.5 animate-pulse" />
+      <div className="btn btn--dark w-5 h-5 shrink-0 mt-0.5" />
       <div className="flex-1 space-y-1.5">
         <div className="h-3 w-32 bg-black/[0.04] rounded animate-pulse" />
         <div className="h-3 w-3/4 bg-black/[0.03] rounded animate-pulse" />
@@ -295,10 +295,10 @@ export default function GitHubCommitFeed() {
     <section className="w-full">
       <div className="flex items-baseline justify-between flex-wrap gap-2 mb-6">
         <div>
-          <h2 className="text-[20px] md:text-[24px] font-normal tracking-[-0.3px] text-black">
+          <h2 className="">
             GitHub Activity
           </h2>
-          <p className="text-[13px] text-[#919191] mt-1">
+          <p className="text-(--text-sm) text-(--color-ink-3) mt-1">
             Latest commits across the{" "}
             <a
               href="https://github.com/orgs/masumi-network/repositories"
@@ -312,7 +312,7 @@ export default function GitHubCommitFeed() {
           </p>
         </div>
         {data && (
-          <span className="text-[11px] text-[#bbb]">
+          <span className="text-(--text-xs) text-(--color-ink-3)">
             Updated {timeAgo(data.updatedAt)}
           </span>
         )}
@@ -320,7 +320,7 @@ export default function GitHubCommitFeed() {
 
       {/* Stats panel */}
       {data && (
-        <div className="border border-black/[0.06] p-5 mb-6">
+        <div className="shadow-(--shadow-panel) p-5 mb-6 rounded-(--radius-xl)">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             <Stat
               value={data.stats.totalCommits.toLocaleString()}
@@ -338,7 +338,7 @@ export default function GitHubCommitFeed() {
             />
             <div className="flex flex-col gap-1">
               <Sparkline data={data.stats.weeklyTotals} width={140} height={32} />
-              <span className="text-[11px] text-[#999] uppercase tracking-[0.04em]">
+              <span className="text-(--text-sm) text-(--color-ink-3)">
                 Last {data.stats.sparklineWeeks} weeks
               </span>
             </div>
@@ -346,8 +346,8 @@ export default function GitHubCommitFeed() {
 
           {/* Most active repos */}
           {data.stats.topRepos.length > 0 && (
-            <div className="mt-6 pt-5 border-t border-black/[0.05]">
-              <h3 className="text-[11px] text-[#999] uppercase tracking-[0.04em] mb-2">
+            <div className="mt-6 pt-5 border-t border-(--color-rule)">
+              <h3 className="text-(--text-sm) text-(--color-ink-3) mb-2">
                 Most active repos · last {data.stats.headlineDays} days
               </h3>
               <div className="flex flex-col">
@@ -364,7 +364,7 @@ export default function GitHubCommitFeed() {
       {data && data.allRepos.length > 0 && (
         <div className="mb-8">
           <div className="flex items-center justify-between flex-wrap gap-2 mb-3">
-            <h3 className="text-[13px] text-[#666]">
+            <h3 className="text-(--color-ink-3)">
               All repos · {data.allRepos.length}
             </h3>
             <div className="flex gap-1">
@@ -416,7 +416,7 @@ export default function GitHubCommitFeed() {
       <div className="flex flex-col gap-1">
         {data ? (
           data.commits.length === 0 ? (
-            <div className="py-8 text-center text-[13px] text-[#bbb]">
+            <div className="py-8 text-center text-(--text-sm) text-(--color-ink-3)">
               No commits found
             </div>
           ) : (

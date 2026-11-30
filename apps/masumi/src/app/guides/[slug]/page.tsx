@@ -51,18 +51,18 @@ export default async function GuidePage({
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[720px] mx-auto px-4 md:px-8">
+        <div className="wrap max-w-[45rem]">
           <FadeIn>
             <Breadcrumbs
               items={[{ label: "Guides", href: "/guides" }, { label: guide.title }]}
             />
-            <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mt-12 mb-4">
+            <p className="text-(--text-sm) text-(--color-ink-3) mt-12 mb-4">
               {GUIDE_CATEGORY_LABELS[guide.category] ?? guide.category}
             </p>
-            <h1 className="text-[32px] md:text-[44px] font-normal tracking-[-0.8px] leading-[1.15] text-black mb-4">
+            <h1 className="mb-4">
               {guide.title}
             </h1>
-            <p className="text-[17px] text-[#5b5b5b] leading-[1.6] mb-12">
+            <p className="text-(--text-lead) text-(--color-ink-3) leading-[1.6] mb-12">
               {guide.description}
             </p>
           </FadeIn>
@@ -76,8 +76,8 @@ export default async function GuidePage({
 
           {related.length > 0 && (
             <FadeIn delay={120}>
-              <div className="mt-14 pt-8 border-t border-black/[0.06]">
-                <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-4">
+              <div className="mt-14 pt-8 border-t border-(--color-rule)">
+                <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
                   Related guides
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -85,7 +85,7 @@ export default async function GuidePage({
                     <Link
                       key={r.slug}
                       href={`/guides/${r.slug}`}
-                      className="text-[13px] font-medium px-4 py-2 rounded-full bg-white border border-black/[0.08] text-[#666] hover:border-black/20 transition-colors"
+                      className="btn btn--quiet"
                     >
                       {r.title}
                     </Link>

@@ -7,7 +7,7 @@ export function LandingPage({ page }: { page: LandingPageKey }) {
   return (
     <>
       <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js")' }} />
-      <div className={`landing landing--${page}${page === "network" ? " page-network" : ""}`} dangerouslySetInnerHTML={{ __html: body }} />
+      <div className={` landing landing-- ${page}${page === "network" ? " page-network" : ""}`} dangerouslySetInnerHTML={{ __html: body }} />
       <Script src="/landing/main.js" strategy="afterInteractive" />
     </>
   );

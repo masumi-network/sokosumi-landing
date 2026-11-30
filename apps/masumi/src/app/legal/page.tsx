@@ -12,14 +12,14 @@ export default function LegalIndexPage() {
   return (
     <>
       <main className="pt-[140px] pb-24">
-        <div className="max-w-[720px] mx-auto px-4 md:px-8">
-          <h1 className="text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-12">Legal</h1>
-          <ul className="flex flex-col divide-y divide-black/[0.06]">
+        <div className="wrap max-w-[45rem]">
+          <h1 className="mb-12">Legal</h1>
+          <ul className="flex flex-col divide-y divide-(--color-rule)">
             {getLegalDocs().map((d) => (
               <li key={d.slug}>
-                <Link href={`/legal/${d.slug}`} className="flex items-baseline justify-between gap-6 py-4 text-[16px] text-black hover:text-[#FA008C]">
+                <Link href={`/legal/${d.slug}`} className="flex items-baseline justify-between gap-6 py-4 text-(--text-sm) text-(--color-ink) hover:opacity-70">
                   <span>{d.title}</span>
-                  <span className="text-[12px] text-[#999]">{d.words.toLocaleString("en-US")} words</span>
+                  <span className="text-(--text-xs) text-(--color-ink-3)">{d.words.toLocaleString("en-US")} words</span>
                 </Link>
               </li>
             ))}

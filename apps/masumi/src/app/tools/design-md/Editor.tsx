@@ -19,7 +19,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
   };
 
   return (
-    <div className="flex flex-col gap-8 p-6 bg-[#fafafa] border border-black/[0.06] rounded-[8px] lg:sticky lg:top-6">
+    <div className="flex flex-col gap-8 p-6 bg-(--color-fill) shadow-(--shadow-panel) rounded-[8px] lg:sticky lg:top-6">
       <div>
         <Label>Name</Label>
         <Input
@@ -43,10 +43,10 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
             {Object.entries(fm.colors).map(([name, hex]) => (
               <div key={name} className="flex items-center gap-2">
                 <div
-                  className="w-6 h-6 rounded border border-black/[0.08]"
+                  className="w-6 h-6 rounded shadow-(--shadow-panel)"
                   style={{ background: hex }}
                 />
-                <span className="text-[12px] text-[#999] w-[80px]">{name}</span>
+                <span className="text-(--text-xs) text-(--color-ink-3) w-[80px]">{name}</span>
                 <input
                   type="color"
                   value={hex.length === 7 ? hex : "#000000"}
@@ -81,7 +81,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
           <div className="flex flex-col gap-2">
             {Object.entries(fm.typography).map(([name, t]) => (
               <div key={name} className="flex items-center gap-2">
-                <span className="text-[12px] text-[#999] w-[80px]">{name}</span>
+                <span className="text-(--text-xs) text-(--color-ink-3) w-[80px]">{name}</span>
                 <input
                   type="text"
                   value={t.fontFamily ?? ""}
@@ -108,7 +108,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
 
 function Label({ children }: { children: React.ReactNode }) {
   return (
-    <label className="block text-[11px] text-[#999] uppercase tracking-[0.1em] mb-2">
+    <label className="block text-(--text-sm) text-(--color-ink-3) mb-2">
       {children}
     </label>
   );

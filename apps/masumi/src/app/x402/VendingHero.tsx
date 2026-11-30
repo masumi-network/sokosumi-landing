@@ -470,26 +470,26 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
 
   return (
     <section className="pt-[140px] pb-16">
-      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12 text-center">
-        <p className="text-[11px] uppercase tracking-[0.18em] text-[#FA008C] font-mono mb-3">
+      <div className="wrap text-center">
+        <p className="text-(--text-sm) text-(--color-ink) mb-3">
           {t("VM1")}
         </p>
-        <h1 className="mx-auto text-[34px] md:text-[52px] font-normal tracking-[-1px] leading-[1.04] text-black max-w-[860px]">
+        <h1 className="mx-auto max-w-[860px]">
           {t("VM2")}
         </h1>
 
-        <div className="relative w-full mt-10 border border-black/[0.04] bg-white hover:border-black/10 transition-colors">
+        <div className="relative w-full mt-10 shadow-(--shadow-panel) bg-white transition-colors rounded-(--radius-xl)">
           <div className="px-6 py-9 md:px-10 md:py-12">
             {/* intro — collapses once the first request runs */}
             <div
-              className={`overflow-hidden text-center transition-all duration-[550ms] ease-[cubic-bezier(.6,0,.3,1)] ${
+              className={` overflow-hidden text-center transition-all duration-[550ms] ease-[cubic-bezier(.6,0,.3,1)] ${
                 started ? "max-h-0 opacity-0" : "max-h-[160px] opacity-100 mb-6"
               }`}
             >
-              <p className="text-[12px] font-mono uppercase tracking-[0.16em]" style={{ color: PINK }}>
+              <p className="text-(--text-sm)" style={{ color: PINK }}>
                 {t("VM3")}
               </p>
-              <p className="mx-auto mt-2 text-[14px] md:text-[15px] text-[#5b5b5b] leading-[1.55] max-w-[540px]">
+              <p className="mx-auto mt-2 text-(--text-sm) text-(--color-ink-3) leading-[1.55] max-w-[540px]">
                 {t("VM4")}
               </p>
             </div>
@@ -604,9 +604,9 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
           {signing && (
             <div className="absolute inset-0 z-40 flex items-center justify-center p-4">
               <button aria-label="Close" className="absolute inset-0 bg-black/30 backdrop-blur-[2px]" onClick={() => setSigning(false)} />
-              <div className="vh-pop relative w-full max-w-[420px] rounded-2xl bg-white border border-black/10 shadow-[0_24px_60px_rgba(0,0,0,0.22)] p-6 text-left">
+              <div className="vh-pop relative w-full max-w-[420px] rounded-(--radius-xl) bg-white shadow-(--shadow-panel) shadow-[0_24px_60px_rgba(0,0,0,0.22)] p-6 text-left">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#f5f5f6] border border-black/[0.06] overflow-hidden">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-(--radius-xl) bg-[#f5f5f6] shadow-(--shadow-panel) overflow-hidden">
                     {walletIcon ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={walletIcon} alt="" className="h-6 w-6" />
@@ -615,14 +615,14 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
                     )}
                   </div>
                   <div className="min-w-0">
-                    <p className="text-[10.5px] font-mono uppercase tracking-[0.12em] text-[#999] capitalize">{walletName}</p>
-                    <p className="text-[16px] font-medium text-[#0a0a0a]">{t("VM5")}</p>
+                    <p className="text-[10.5px] text-(--color-ink-3) capitalize">{walletName}</p>
+                    <p className="text-(--text-sm) font-medium text-[#0a0a0a]">{t("VM5")}</p>
                   </div>
                 </div>
-                <p className="mt-4 text-[13px] leading-[1.55] text-[#5b5b5b]">
-                  {t("VM6")} <b className="text-black font-medium">{t("VM7")}</b> {t("VM8")}
+                <p className="mt-4 text-(--text-sm) leading-[1.55] text-(--color-ink-3)">
+                  {t("VM6")} <b className="text-(--color-ink) font-medium">{t("VM7")}</b> {t("VM8")}
                 </p>
-                <dl className="mt-4 rounded-xl bg-[#f7f7f8] border border-black/[0.06] p-3.5 text-[12.5px] font-mono">
+                <dl className="mt-4 rounded-(--radius-xl) bg-[#f7f7f8] shadow-(--shadow-panel) p-3.5 text-[12.5px] font-mono">
                   <SignRow k="Amount" v={adaFromLovelace(acc?.maxAmountRequired) || "1 ADA"} strong />
                   <SignRow k="To" v={shortAddr(acc?.payTo)} />
                   <SignRow k="Network" v="Cardano mainnet" last />
@@ -633,7 +633,7 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
                   </button>
                   <button
                     onClick={signAndPay}
-                    className="text-[13px] font-medium px-5 py-2 rounded-full text-white transition hover:opacity-90"
+                    className="text-(--text-sm) font-medium px-5 py-2 rounded-full text-white transition hover:opacity-90"
                     style={{ background: PINK }}
                   >
                     {t("VM10")}
@@ -737,13 +737,13 @@ function Steps({
       <StateNode currentLabel={t("VM27")} n={2} name={paid ? "Paid" : "Sign & pay"} status={started ? st(!paid, paid) : "pending"}>
         {paid ? (
           <p className="msg-desc">
-            {t("VM12")} <b className="text-black font-medium">{ada}</b> on mainnet, signed with{" "}
-            <span className="text-black capitalize">{walletLabel}</span>.
+            {t("VM12")} <b className="text-(--color-ink) font-medium">{ada}</b> on mainnet, signed with{" "}
+            <span className="text-(--color-ink) capitalize">{walletLabel}</span>.
           </p>
         ) : (
           <>
             <p className="msg-desc">
-              Pay <b className="text-black font-medium">{ada}</b> {t("VM13")}
+              Pay <b className="text-(--color-ink) font-medium">{ada}</b> {t("VM13")}
             </p>
             {wallets.length > 0 ? (
               <div className="mt-3 flex flex-wrap gap-2">
@@ -758,7 +758,7 @@ function Steps({
                 ))}
               </div>
             ) : (
-              <p className="mt-2.5 text-[12.5px] text-[#8a8a8a]">
+              <p className="mt-2.5 text-[12.5px] text-(--color-ink-3)">
                 {t("VM14")}
               </p>
             )}
@@ -920,7 +920,7 @@ function RunButton({ onClick, busy, label }: { onClick: () => void; busy: boolea
 
 function Toggle({ open, onClick, label }: { open: boolean; onClick: () => void; label: string }) {
   return (
-    <button onClick={onClick} className={`tgl ${open ? "tgl-open" : ""}`}>
+    <button onClick={onClick} className={` tgl ${open ? "tgl-open" : ""}`}>
       <svg className="tgl-chev" width="9" height="9" viewBox="0 0 10 10" fill="none" aria-hidden>
         <path d="M3.5 1.5 L7 5 L3.5 8.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
@@ -1005,7 +1005,7 @@ function ConfirmCheck({
 // One transition arrow between two states, carrying the event that fires it.
 function Transition({ label, fired }: { label?: string; fired?: boolean }) {
   return (
-    <div className={`sd-trans ${fired ? "fired" : "pending"}`}>
+    <div className={` sd-trans ${fired ? "fired" : "pending"}`}>
       {label && <span className="sd-tlabel">{label}</span>}
     </div>
   );
@@ -1031,7 +1031,7 @@ function StateNode({
   const active = status === "active";
   const pending = status === "pending";
   return (
-    <div className={`sd-node sd-${status}${final ? " sd-final" : ""}`}>
+    <div className={` sd-node sd- ${status}${final ? " sd-final" : ""}`}>
       <div className="sd-head">
         <span className="sd-num">S{n}</span>
         <span className="sd-name">{name}</span>
@@ -1050,8 +1050,8 @@ function StateNode({
 
 function SignRow({ k, v, strong, last }: { k: string; v: string; strong?: boolean; last?: boolean }) {
   return (
-    <div className={`flex items-center justify-between ${last ? "" : "mb-1.5"}`}>
-      <span className="text-[#999]">{k}</span>
+    <div className={` flex items-center justify-between ${last ? "" : "mb-1.5"}`}>
+      <span className="text-(--color-ink-3)">{k}</span>
       <span className={strong ? "text-[#0a0a0a] font-semibold" : "text-[#0a0a0a]"}>{v}</span>
     </div>
   );

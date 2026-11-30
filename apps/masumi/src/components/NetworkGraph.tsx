@@ -149,8 +149,8 @@ export default function NetworkGraph() {
     <div ref={containerRef} onMouseMove={handleMouseMove}>
       <div className="flex items-end justify-between mb-3">
         <div>
-          <h3 className="text-[14px] font-medium text-black">Network Activity</h3>
-          <p className="text-[12px] mt-0.5 text-[#999]">
+          <h3 className="">Network Activity</h3>
+          <p className="text-(--text-xs) mt-0.5 text-(--color-ink-3)">
             {addresses.length} connected addresses - {formatNum(escrow.txCount)} transactions
           </p>
         </div>
@@ -158,16 +158,16 @@ export default function NetworkGraph() {
           {Object.entries(TYPE_COLORS).filter(([k]) => k !== "other").map(([type, color]) => (
             <div key={type} className="flex items-center gap-1">
               <div className="w-2 h-2 rounded-full" style={{ backgroundColor: color }} />
-              <span className="text-[10px] text-[#999]">{TYPE_LABELS[type] || type}</span>
+              <span className="text-(--text-xs) text-(--color-ink-3)">{TYPE_LABELS[type] || type}</span>
             </div>
           ))}
         </div>
       </div>
 
-      <div className="flex gap-0 border border-black/[0.04] rounded-sm overflow-hidden">
+      <div className="flex gap-0 shadow-(--shadow-panel) rounded-sm overflow-hidden">
         {/* Graph */}
         <div
-          className="relative flex-1 overflow-hidden bg-[#FAFAFA]"
+          className="relative flex-1 overflow-hidden bg-(--color-fill)"
           onClick={() => setSelected(null)}
         >
           <svg
@@ -301,7 +301,7 @@ export default function NetworkGraph() {
           {/* Hover tooltip */}
           {hovered && hovered.id !== "escrow" && !selected && (
             <div
-              className="absolute bg-black text-white text-[11px] px-3 py-2 rounded pointer-events-none z-10 whitespace-nowrap"
+              className="absolute bg-black text-white text-(--text-xs) px-3 py-2 rounded pointer-events-none z-10 whitespace-nowrap"
               style={{
                 left: Math.min(Math.max(mousePos.x, 0), (containerRef.current?.offsetWidth ?? 400) - 220),
                 top: Math.max(mousePos.y - 60, 0),
@@ -309,7 +309,7 @@ export default function NetworkGraph() {
             >
               <p className="font-medium">{hovered.label}</p>
               {hovered.agents.length > 0 && (
-                <p className="text-white/50 text-[10px]">{hovered.agents.join(", ")}</p>
+                <p className="text-white/50 text-(--text-xs)">{hovered.agents.join(", ")}</p>
               )}
               <p className="text-white/60 mt-0.5">
                 {formatNum(hovered.txCount)} txs
@@ -321,14 +321,14 @@ export default function NetworkGraph() {
 
         {/* Detail sidebar */}
         {selected && (
-          <div className="w-[240px] bg-white border-l border-black/[0.06] p-4 flex-shrink-0">
+          <div className="w-[240px] bg-white border-l border-(--color-rule) p-4 flex-shrink-0">
             <div className="flex items-start justify-between mb-3">
               <div className="min-w-0 flex-1">
-                <p className="text-[13px] font-medium text-black truncate">{selected.label}</p>
+                <p className="text-(--text-sm) font-medium text-(--color-ink) truncate">{selected.label}</p>
                 {selected.agents.length > 0 && (
                   <div className="mt-1 flex flex-wrap gap-1">
                     {selected.agents.map((a) => (
-                      <span key={a} className="text-[9px] bg-[#FA008C]/10 text-[#FA008C] px-1.5 py-0.5 rounded-full">
+                      <span key={a} className="btn btn--primary">
                         {a}
                       </span>
                     ))}
@@ -340,22 +340,22 @@ export default function NetworkGraph() {
               </button>
             </div>
 
-            <div className="text-[10px] text-[#999] font-mono break-all mb-4">{selected.id}</div>
+            <div className="text-(--text-xs) text-(--color-ink-3) font-mono break-all mb-4">{selected.id}</div>
 
             <div className="grid grid-cols-2 gap-3 mb-4">
               <div>
-                <p className="text-[10px] text-[#999]">Transactions</p>
-                <p className="text-[18px] font-medium text-black">{formatNum(selected.txCount)}</p>
+                <p className="text-(--text-xs) text-(--color-ink-3)">Transactions</p>
+                <p className="text-(--text-lead) font-medium text-(--color-ink)">{formatNum(selected.txCount)}</p>
               </div>
               <div>
-                <p className="text-[10px] text-[#999]">Volume</p>
-                <p className="text-[18px] font-medium text-black">
+                <p className="text-(--text-xs) text-(--color-ink-3)">Volume</p>
+                <p className="text-(--text-lead) font-medium text-(--color-ink)">
                   {selected.volume > 0 ? formatNum(selected.volume) : "-"}
                 </p>
               </div>
             </div>
 
-            <p className="text-[10px] text-[#999] mb-2">Transaction Types</p>
+            <p className="text-(--text-xs) text-(--color-ink-3) mb-2">Transaction Types</p>
             <div className="flex flex-col gap-1.5">
               {Object.entries(selected.types)
                 .sort((a, b) => b[1] - a[1])
@@ -366,11 +366,11 @@ export default function NetworkGraph() {
                       <div className="flex items-center justify-between mb-0.5">
                         <div className="flex items-center gap-1.5">
                           <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: TYPE_COLORS[type] || "#999" }} />
-                          <span className="text-[10px] text-[#666]">{TYPE_LABELS[type] || type}</span>
+                          <span className="text-(--text-xs) text-(--color-ink-3)">{TYPE_LABELS[type] || type}</span>
                         </div>
-                        <span className="text-[10px] text-[#999]">{count}</span>
+                        <span className="text-(--text-xs) text-(--color-ink-3)">{count}</span>
                       </div>
-                      <div className="h-[3px] bg-black/[0.04] rounded-full overflow-hidden">
+                      <div className="btn btn--dark h-[3px]">
                         <div
                           className="h-full rounded-full"
                           style={{ width: `${pct}%`, backgroundColor: TYPE_COLORS[type] || "#999" }}

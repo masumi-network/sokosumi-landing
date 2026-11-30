@@ -27,17 +27,17 @@ export default async function ComparePage() {
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+        <div className="wrap">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Compare" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
                 Compare
               </p>
-              <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black mb-4">
+              <h1 className="mb-4">
                 Masumi vs. the alternatives
               </h1>
-              <p className="text-[16px] md:text-[18px] text-[#5b5b5b] max-w-[560px] mx-auto leading-[1.5]">
+              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">
                 Honest, feature-by-feature comparisons with other agent payment
                 and commerce stacks.
               </p>
@@ -51,7 +51,7 @@ export default async function ComparePage() {
                 <FadeIn key={comparison.slug} delay={i * 40}>
                   <Link
                     href={`/compare/${comparison.slug}`}
-                    className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group"
+                    className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
                   >
                     <div className="flex items-center gap-3 mb-4">
                       {logo?.url && (
@@ -61,17 +61,17 @@ export default async function ComparePage() {
                           className="h-7 w-auto object-contain"
                         />
                       )}
-                      <span className="text-[13px] font-medium text-[#666]">
+                      <span className="text-(--text-sm) font-medium text-(--color-ink-3)">
                         Masumi vs. {comparison.competitor}
                       </span>
                     </div>
-                    <h2 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">
+                    <h2 className="mb-2 group-hover:opacity-70 transition-colors">
                       {comparison.title}
                     </h2>
-                    <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">
+                    <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
                       {comparison.description}
                     </p>
-                    <span className="text-[12px] text-[#FA008C] mt-4">See comparison →</span>
+                    <span className="text-(--text-xs) text-(--color-ink) mt-4">See comparison →</span>
                   </Link>
                 </FadeIn>
               );
@@ -81,22 +81,22 @@ export default async function ComparePage() {
           {pairs.length > 0 && (
             <section className="mt-20">
               <div className="mb-10 text-center">
-                <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">Tool comparisons</p>
-                <h2 className="text-[32px] md:text-[40px] font-normal tracking-[-1px] leading-[1.15] text-black mb-3">Two tools, side by side</h2>
-                <p className="text-[16px] text-[#5b5b5b] max-w-[560px] mx-auto leading-[1.5]">Prices, limits and who each one fits. Checked against the vendors&rsquo; own pages.</p>
+                <p className="text-(--text-sm) text-(--color-ink-3) mb-3">Tool comparisons</p>
+                <h2 className="mb-3">Two tools, side by side</h2>
+                <p className="text-(--text-sm) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">Prices, limits and who each one fits. Checked against the vendors&rsquo; own pages.</p>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {pairs.map((p, i) => (
                   <FadeIn key={p.slug} delay={i * 30}>
-                    <Link href={`/compare/${p.slug}`} className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group">
+                    <Link href={`/compare/${p.slug}`} className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)">
                       <div className="flex items-center gap-3 mb-4">
                         {pairLogo(p.a.key) && <img src={pairLogo(p.a.key)} alt={p.a.name} className="h-7 w-auto object-contain" />}
                         {pairLogo(p.b.key) && <img src={pairLogo(p.b.key)} alt={p.b.name} className="h-7 w-auto object-contain" />}
-                        <span className="text-[13px] font-medium text-[#666]">{p.a.name} vs {p.b.name}</span>
+                        <span className="text-(--text-sm) font-medium text-(--color-ink-3)">{p.a.name} vs {p.b.name}</span>
                       </div>
-                      <h3 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">{pairCopy(p, getRequestLocale()).c.title}</h3>
-                      <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">{pairCopy(p, getRequestLocale()).c.description}</p>
-                      <span className="text-[12px] text-[#FA008C] mt-4">See comparison →</span>
+                      <h3 className="mb-2 group-hover:opacity-70 transition-colors">{pairCopy(p, getRequestLocale()).c.title}</h3>
+                      <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">{pairCopy(p, getRequestLocale()).c.description}</p>
+                      <span className="text-(--text-xs) text-(--color-ink) mt-4">See comparison →</span>
                     </Link>
                   </FadeIn>
                 ))}
@@ -104,7 +104,7 @@ export default async function ComparePage() {
             </section>
           )}
           {comparisons.length === 0 && (
-            <p className="text-center text-[15px] text-[#999] mt-12">
+            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
               No comparisons published yet — check back soon.
             </p>
           )}

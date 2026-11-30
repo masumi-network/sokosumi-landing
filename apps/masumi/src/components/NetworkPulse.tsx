@@ -108,7 +108,7 @@ export default function NetworkPulse() {
   ];
 
   return (
-    <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-black/[0.06] border border-black/[0.06]">
+    <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-black/[0.06] shadow-(--shadow-panel) rounded-(--radius-xl)">
       {tiles.map((tile) => (
         <div key={tile.label} className="bg-white px-5 py-5 flex flex-col gap-2">
           <div className="flex items-center gap-1.5">
@@ -116,7 +116,7 @@ export default function NetworkPulse() {
               className="w-1.5 h-1.5 rounded-full"
               style={{ backgroundColor: tile.accent }}
             />
-            <span className="text-[10px] font-medium uppercase tracking-[0.07em] text-[#999]">
+            <span className="text-(--text-sm) font-medium text-(--color-ink-3)">
               {tile.label}
             </span>
             {tile.live && stats?.lastTransactionTime && (
@@ -126,7 +126,7 @@ export default function NetworkPulse() {
               </span>
             )}
           </div>
-          <span className="text-[26px] md:text-[32px] font-normal tracking-[-0.5px] text-black tabular-nums leading-none">
+          <span className="text-(--text-lead) md:text-(--text-heading) font-normal tracking-[-0.5px] text-(--color-ink) tabular-nums leading-none">
             {tile.value}
           </span>
         </div>

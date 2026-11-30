@@ -26,16 +26,16 @@ export async function GlossaryIndexView({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <main className="pt-[160px] pb-24">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+      <main className="pt-10 md:pt-14 pb-24">
+        <div className="wrap">
           <FadeIn>
-            <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3 text-center">
+            <p className="text-(--text-sm) text-(--color-ink-3) mb-3 text-center">
               {u("glossaryEyebrow")}
             </p>
-            <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black text-center mb-4">
+            <h1 className="text-center mb-4">
               {u("glossaryH1")}
             </h1>
-            <p className="text-[16px] md:text-[18px] text-[#5b5b5b] text-center max-w-[520px] mx-auto mb-14 leading-[1.5]">
+            <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) text-center max-w-[520px] mx-auto mb-14 leading-[1.5]">
               {u("glossaryLede")}
             </p>
             <div className="text-center mb-14 -mt-10">
@@ -48,22 +48,22 @@ export async function GlossaryIndexView({ locale }: { locale: Locale }) {
               <FadeIn key={t.slug} delay={i * 40}>
                 <Link
                   href={localePath(locale, `/glossary/${t.slug}`)}
-                  className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group"
+                  className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
                 >
-                  <h2 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">
+                  <h2 className="mb-2 group-hover:opacity-70 transition-colors">
                     {t.term}
                   </h2>
-                  <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">
+                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
                     {t.shortDefinition}
                   </p>
-                  <span className="text-[12px] text-[#FA008C] mt-4">{u("readDefinition")}</span>
+                  <span className="text-(--text-xs) text-(--color-ink) mt-4">{u("readDefinition")}</span>
                 </Link>
               </FadeIn>
             ))}
           </div>
 
           {terms.length === 0 && (
-            <p className="text-center text-[15px] text-[#999] mt-12">
+            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
               {u("noTerms")}
             </p>
           )}

@@ -47,7 +47,7 @@ export default async function UseCasePage({
     <>
       <main className="relative pb-24">
         <div className="absolute top-[110px] left-0 right-0 z-10">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <div className="wrap">
             <Breadcrumbs
               items={[
                 { label: "Use cases", href: "/use-cases" },
@@ -59,15 +59,15 @@ export default async function UseCasePage({
         <RenderBlocks blocks={useCase.layout} />
         {relatedAgents.length > 0 && (
           <section className="py-16">
-            <FadeIn className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
-              <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-4">
+            <FadeIn className="wrap">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
                 Works with these agents
               </p>
               <div className="flex flex-wrap gap-2">
                 {relatedAgents.map((agent) => (
                   <span
                     key={agent.agentSlug}
-                    className="text-[13px] font-medium px-4 py-2 rounded-full bg-white border border-black/[0.08] text-[#666]"
+                    className="btn btn--quiet"
                   >
                     {agent.agentSlug}
                   </span>

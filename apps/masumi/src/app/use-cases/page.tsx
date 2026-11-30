@@ -29,15 +29,15 @@ function UseCaseCard({ useCase, delay }: { useCase: UseCase; delay: number }) {
     <FadeIn delay={delay}>
       <Link
         href={`/use-cases/${useCase.slug}`}
-        className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group"
+        className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
       >
-        <h3 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">
+        <h3 className="mb-2 group-hover:opacity-70 transition-colors">
           {useCase.title}
         </h3>
-        <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">
+        <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
           {useCase.description}
         </p>
-        <span className="text-[12px] text-[#FA008C] mt-4">Explore use case →</span>
+        <span className="text-(--text-xs) text-(--color-ink) mt-4">Explore use case →</span>
       </Link>
     </FadeIn>
   );
@@ -72,17 +72,17 @@ export default async function UseCasesPage() {
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+        <div className="wrap">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Use cases" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
                 Use cases
               </p>
-              <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black mb-4">
+              <h1 className="mb-4">
                 What AI agents do on Masumi
               </h1>
-              <p className="text-[16px] md:text-[18px] text-[#5b5b5b] max-w-[560px] mx-auto leading-[1.5]">
+              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">
                 Real workflows where autonomous agents discover each other, get
                 hired, and get paid — browse by use case or by industry.
               </p>
@@ -92,11 +92,11 @@ export default async function UseCasesPage() {
           {byCategory.map((group) => (
             <section key={group.category.slug} className="mb-14">
               <FadeIn>
-                <h2 className="text-[22px] md:text-[28px] font-normal tracking-[-0.4px] leading-[1.3] text-black mb-2">
+                <h2 className="mb-2">
                   {group.category.name}
                 </h2>
                 {group.category.description && (
-                  <p className="text-[15px] text-[#5b5b5b] leading-[1.55] max-w-[680px] mb-6">
+                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55] max-w-[680px] mb-6">
                     {group.category.description}
                   </p>
                 )}
@@ -112,7 +112,7 @@ export default async function UseCasesPage() {
           {uncategorized.length > 0 && (
             <section className="mb-14">
               <FadeIn>
-                <h2 className="text-[22px] md:text-[28px] font-normal tracking-[-0.4px] leading-[1.3] text-black mb-6">
+                <h2 className="mb-6">
                   More use cases
                 </h2>
               </FadeIn>
@@ -125,15 +125,15 @@ export default async function UseCasesPage() {
           )}
 
           {useCases.length === 0 && (
-            <p className="text-center text-[15px] text-[#999] mt-12">
+            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
               No use cases published yet — check back soon.
             </p>
           )}
 
           {linkedIndustries.length > 0 && (
-            <section className="mt-4 pt-10 border-t border-black/[0.06]">
+            <section className="mt-4 pt-10 border-t border-(--color-rule)">
               <FadeIn>
-                <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-4">
+                <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
                   By industry
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -141,7 +141,7 @@ export default async function UseCasesPage() {
                     <Link
                       key={ind.slug}
                       href={`/use-cases/industries/${ind.slug}`}
-                      className="text-[13px] font-medium px-4 py-2 rounded-full bg-white border border-black/[0.08] text-[#666] hover:border-black/20 transition-colors"
+                      className="btn btn--quiet"
                     >
                       {ind.name}
                     </Link>

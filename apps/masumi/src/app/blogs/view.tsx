@@ -50,13 +50,13 @@ export async function BlogIndexView({
 
   return (
     <>
-      <main className="pt-[160px] pb-24">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+      <main className="pt-10 md:pt-14 pb-24">
+        <div className="wrap">
           <FadeIn>
-            <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black text-center mb-4">
+            <h1 className="text-center mb-4">
               {u("blogTitle")}
             </h1>
-            <p className="text-[16px] md:text-[18px] text-[#5b5b5b] text-center max-w-[500px] mx-auto mb-12 leading-[1.5]">
+            <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) text-center max-w-[500px] mx-auto mb-12 leading-[1.5]">
               {u("blogLede")}
             </p>
             <div className="text-center mb-12 -mt-6">
@@ -69,7 +69,7 @@ export async function BlogIndexView({
             <div className="flex items-center justify-center gap-2 mb-12">
               <Link
                 href={localePath(locale, "/blogs")}
-                className={`text-[13px] font-medium px-4 py-2 rounded-full transition-colors ${
+                className={` text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
                   !activeCategory
                     ? "bg-black text-white"
                     : "bg-white border border-black/[0.08] text-[#666] hover:border-black/20"
@@ -81,7 +81,7 @@ export async function BlogIndexView({
                 <Link
                   key={cat.name}
                   href={`${localePath(locale, "/blogs")}?category=${cat.name}`}
-                  className={`text-[13px] font-medium px-4 py-2 rounded-full transition-colors ${
+                  className={` text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
                     activeCategory === cat.name
                       ? "text-white"
                       : "bg-white border border-black/[0.08] text-[#666] hover:border-black/20"
@@ -104,10 +104,10 @@ export async function BlogIndexView({
               <FadeIn key={post.slug} delay={i * 80}>
                 <Link
                   href={localePath(locale, `/blogs/${post.slug}`)}
-                  className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group"
+                  className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
                 >
                   <span
-                    className="text-[11px] font-medium px-2.5 py-1 rounded-full w-fit mb-4"
+                    className="text-(--text-xs) font-medium px-2.5 py-1 rounded-full w-fit mb-4"
                     style={{
                       backgroundColor: `${categoryColors[post.category]}15`,
                       color: categoryColors[post.category],
@@ -115,17 +115,17 @@ export async function BlogIndexView({
                   >
                     {label(post.category)}
                   </span>
-                  <h2 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">
+                  <h2 className="mb-2 group-hover:opacity-70 transition-colors">
                     {post.title}
                   </h2>
-                  <p className="text-[13px] text-[#919191] leading-[1.5] mb-4 flex-1">
+                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] mb-4 flex-1">
                     {post.description}
                   </p>
-                  <div className="flex items-center justify-between pt-4 border-t border-black/[0.04]">
-                    <span className="text-[12px] text-[#bbb]">
+                  <div className="flex items-center justify-between pt-4 border-t border-(--color-rule)">
+                    <span className="text-(--text-xs) text-(--color-ink-3)">
                       {post.author}
                     </span>
-                    <span className="text-[12px] text-[#bbb]">
+                    <span className="text-(--text-xs) text-(--color-ink-3)">
                       {formatDate(locale, post.date)}
                     </span>
                   </div>
@@ -135,7 +135,7 @@ export async function BlogIndexView({
           </div>
 
           {posts.length === 0 && (
-            <p className="text-center text-[15px] text-[#999] mt-12">
+            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
               {u("noPosts")}
             </p>
           )}

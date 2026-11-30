@@ -28,23 +28,23 @@ export default function ToolsPage() {
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+        <div className="wrap">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Tools" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">Free tools</p>
-              <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black mb-4">Tools we built for ourselves</h1>
-              <p className="text-[16px] md:text-[18px] text-[#5b5b5b] max-w-[560px] mx-auto leading-[1.5]">No account needed. Use them as often as you like.</p>
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">Free tools</p>
+              <h1 className="mb-4">Tools we built for ourselves</h1>
+              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">No account needed. Use them as often as you like.</p>
             </div>
           </FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-[900px] mx-auto">
             {TOOLS.map((t, i) => (
               <FadeIn key={t.href} delay={i * 40}>
-                <Link href={t.href} className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group">
-                  <span className="text-[11px] uppercase tracking-[0.14em] text-[#999] font-mono">{t.tag}</span>
-                  <h2 className="text-[20px] font-medium text-black mt-3 group-hover:text-black/80">{t.name}</h2>
-                  <p className="text-[14px] text-[#666] leading-[1.55] mt-2 flex-1">{t.text}</p>
-                  <span className="text-[12px] text-[#FA008C] mt-4">Open →</span>
+                <Link href={t.href} className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)">
+                  <span className="text-(--text-sm) text-(--color-ink-3)">{t.tag}</span>
+                  <h2 className="mt-3 group-hover:opacity-70">{t.name}</h2>
+                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55] mt-2 flex-1">{t.text}</p>
+                  <span className="text-(--text-xs) text-(--color-ink) mt-4">Open →</span>
                 </Link>
               </FadeIn>
             ))}

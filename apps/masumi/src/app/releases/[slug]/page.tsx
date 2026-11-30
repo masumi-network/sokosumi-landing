@@ -50,7 +50,7 @@ export default async function ReleasePage({
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[720px] mx-auto px-4 md:px-8">
+        <div className="wrap max-w-[45rem]">
           <FadeIn>
             <Breadcrumbs
               items={[
@@ -61,7 +61,7 @@ export default async function ReleasePage({
             <div className="flex flex-wrap items-center gap-3 mt-12 mb-4">
               <time
                 dateTime={release.date}
-                className="text-[12px] text-[#999] font-mono uppercase tracking-[0.08em]"
+                className="text-(--text-sm) text-(--color-ink-3)"
               >
                 {new Date(release.date).toLocaleDateString("en-US", {
                   month: "long",
@@ -70,15 +70,15 @@ export default async function ReleasePage({
                 })}
               </time>
               {release.version && (
-                <span className="text-[11px] font-medium font-mono px-2 py-0.5 rounded-full bg-black text-white">
+                <span className="btn btn--dark">
                   {release.version}
                 </span>
               )}
             </div>
-            <h1 className="text-[32px] md:text-[44px] font-normal tracking-[-0.8px] leading-[1.15] text-black mb-4">
+            <h1 className="mb-4">
               {release.title}
             </h1>
-            <p className="text-[17px] text-[#5b5b5b] leading-[1.6] mb-10">
+            <p className="text-(--text-lead) text-(--color-ink-3) leading-[1.6] mb-10">
               {release.description}
             </p>
           </FadeIn>
@@ -89,7 +89,7 @@ export default async function ReleasePage({
                 {highlights.map((h, i) => (
                   <li key={i} className="flex items-start gap-2.5">
                     <span
-                      className="text-[10px] font-medium px-2 py-0.5 rounded-full shrink-0 mt-0.5"
+                      className="text-(--text-xs) font-medium px-2 py-0.5 rounded-full shrink-0 mt-0.5"
                       style={{
                         backgroundColor: `${TAG_COLORS[h.tag] ?? "#666"}15`,
                         color: TAG_COLORS[h.tag] ?? "#666",
@@ -97,7 +97,7 @@ export default async function ReleasePage({
                     >
                       {TAG_LABELS[h.tag] ?? h.tag}
                     </span>
-                    <span className="text-[15px] text-[#5b5b5b] leading-[1.55]">
+                    <span className="text-(--text-sm) text-(--color-ink-3) leading-[1.55]">
                       {h.text}
                     </span>
                   </li>

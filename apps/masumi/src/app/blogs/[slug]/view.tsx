@@ -58,11 +58,11 @@ export async function BlogPostView({
 
   return (
     <>
-      <main className="pt-[160px] pb-24">
-        <div className="max-w-[720px] mx-auto px-4 md:px-8">
+      <main className="pt-10 md:pt-14 pb-24">
+        <div className="wrap max-w-[45rem]">
           <Link
             href={localePath(locale, "/blogs")}
-            className="inline-flex items-center gap-1.5 text-[13px] text-[#999] hover:text-black transition-colors mb-8"
+            className="inline-flex items-center gap-1.5 text-(--text-sm) text-(--color-ink-3) hover:opacity-70 transition-colors mb-8"
           >
             <svg
               width="14"
@@ -81,7 +81,7 @@ export async function BlogPostView({
 
           <div>
             <span
-              className="text-[11px] font-medium px-2.5 py-1 rounded-full inline-block mb-4"
+              className="text-(--text-xs) font-medium px-2.5 py-1 rounded-full inline-block mb-4"
               style={{
                 backgroundColor: `${categoryColors[post.category]}15`,
                 color: categoryColors[post.category],
@@ -89,10 +89,10 @@ export async function BlogPostView({
             >
               {ui3(locale)(CATEGORY_KEY[post.category])}
             </span>
-            <h1 className="text-[32px] md:text-[44px] font-normal tracking-[-0.8px] leading-[1.15] text-black mb-4">
+            <h1 className="mb-4">
               {post.title}
             </h1>
-            <div className="flex items-center gap-3 text-[13px] text-[#999] mb-12">
+            <div className="flex items-center gap-3 text-(--text-sm) text-(--color-ink-3) mb-12">
               <span>{post.author}</span>
               <span className="w-1 h-1 rounded-full bg-[#ccc]" />
               <span>
@@ -106,7 +106,7 @@ export async function BlogPostView({
             dangerouslySetInnerHTML={{ __html: post.htmlContent }}
           />
 
-          <div className="mt-14 pt-8 border-t border-black/[0.06]">
+          <div className="mt-14 pt-8 border-t border-(--color-rule)">
             <LocaleSwitch locale={locale} path={`/blogs/${post.slug}`} />
           </div>
         </div>

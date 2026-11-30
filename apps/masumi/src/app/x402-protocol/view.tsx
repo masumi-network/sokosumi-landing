@@ -107,7 +107,7 @@ export function buildMetadata(locale: Locale): Metadata {
 function Section({ id, children }: { id?: string; children: React.ReactNode }) {
   return (
     <section id={id} className="py-16 md:py-20">
-      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">{children}</div>
+      <div className="wrap">{children}</div>
     </section>
   );
 }
@@ -152,11 +152,11 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
         />
 
         <Section>
-          <p className="text-xs uppercase tracking-[0.14em] text-black/50 mb-5">{t("EYEBROW")}</p>
-          <h1 className="text-4xl md:text-6xl font-light tracking-[-0.03em] leading-[1.04] max-w-[20ch]">
+          <p className="text-xs text-(--color-ink) mb-5">{t("EYEBROW")}</p>
+          <h1 className="font-light max-w-[20ch]">
             {t("H1")}
           </h1>
-          <p className="mt-7 text-lg md:text-xl leading-relaxed text-black/70 max-w-[62ch]">
+          <p className="mt-7 text-lg md:text-xl leading-relaxed text-(--color-ink) max-w-[62ch]">
             {t("LEDE")}
           </p>
           <div className="mt-9 flex flex-wrap gap-3 text-sm">
@@ -169,7 +169,7 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
             <a
               href={SPEC_URL}
               rel="noopener noreferrer"
-              className="inline-flex items-center px-5 py-2.5 border border-black/15 hover:border-black/40 transition-colors"
+              className="inline-flex items-center px-5 py-2.5 border border-(--color-rule) transition-colors"
             >
               {t("CTA_SECONDARY")}
             </a>
@@ -180,12 +180,12 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
         </Section>
 
         <Section id="on-the-wire">
-          <h2 className="text-3xl md:text-4xl font-light tracking-[-0.02em] mb-4">{t("H2_WIRE")}</h2>
-          <p className="text-black/60 max-w-[62ch] mb-10">{t("WIRE_INTRO")}</p>
-          <pre className="overflow-x-auto border border-black/[0.08] bg-black/[0.02] p-5 md:p-7 text-[12.5px] leading-[1.7] font-mono">
+          <h2 className="font-light mb-4">{t("H2_WIRE")}</h2>
+          <p className="text-(--color-ink) max-w-[62ch] mb-10">{t("WIRE_INTRO")}</p>
+          <pre className="overflow-x-auto shadow-(--shadow-panel) bg-black/[0.02] p-5 md:p-7 text-[12.5px] leading-[1.7] font-mono rounded-(--radius-xl)">
             {WIRE}
           </pre>
-          <p className="mt-5 text-sm text-black/55 max-w-[68ch]">
+          <p className="mt-5 text-sm text-(--color-ink) max-w-[68ch]">
             <a href={HTTP_SPEC_URL} rel="noopener noreferrer" className="underline underline-offset-4">
               {locale === "de" ? "Alle Felddefinitionen in der HTTP-Transport-Spezifikation" : "Full field definitions in the HTTP transport specification"}
             </a>
@@ -194,26 +194,26 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
         </Section>
 
         <Section id="payment-flows">
-          <h2 className="text-3xl md:text-4xl font-light tracking-[-0.02em] mb-4">{t("H2_FLOWS")}</h2>
-          <p className="text-black/60 max-w-[66ch] mb-10">{t("FLOWS_INTRO")}</p>
-          <div className="grid gap-px bg-black/[0.08] border border-black/[0.08] md:grid-cols-3">
+          <h2 className="font-light mb-4">{t("H2_FLOWS")}</h2>
+          <p className="text-(--color-ink) max-w-[66ch] mb-10">{t("FLOWS_INTRO")}</p>
+          <div className="grid gap-px bg-black/[0.08] shadow-(--shadow-panel) md:grid-cols-3 rounded-(--radius-xl)">
             {FLOW_NAMES.map((name) => (
               <div key={name} className="bg-white p-7">
-                <h3 className="font-mono text-sm mb-2">{name}</h3>
-                <p className="text-[13px] font-mono text-black/45 mb-3">{FLOW_ORDER[name]}</p>
-                <p className="text-black/65 leading-relaxed text-sm">
+                <h3 className="font-mono mb-2">{name}</h3>
+                <p className="text-(--text-sm) font-mono text-(--color-ink) mb-3">{FLOW_ORDER[name]}</p>
+                <p className="text-(--color-ink) leading-relaxed text-sm">
                   {t(`FLOW_${name.toUpperCase()}`)}
                 </p>
               </div>
             ))}
           </div>
 
-          <h3 className="text-xl font-medium mt-14 mb-5">{t("H3_SCHEMES")}</h3>
-          <dl className="grid gap-px bg-black/[0.08] border border-black/[0.08] md:grid-cols-2">
+          <h3 className="mt-14 mb-5">{t("H3_SCHEMES")}</h3>
+          <dl className="grid gap-px bg-black/[0.08] shadow-(--shadow-panel) md:grid-cols-2 rounded-(--radius-xl)">
             {SCHEME_NAMES.map((name) => (
               <div key={name} className="bg-white p-6">
                 <dt className="font-mono text-sm mb-1.5">{name}</dt>
-                <dd className="text-black/65 leading-relaxed text-sm">
+                <dd className="text-(--color-ink) leading-relaxed text-sm">
                   {t(`SCHEME_${name.toUpperCase().replace(/-/g, "_")}`)}
                 </dd>
               </div>
@@ -222,14 +222,14 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
         </Section>
 
         <Section id="standards">
-          <h2 className="text-3xl md:text-4xl font-light tracking-[-0.02em] mb-4">{t("H2_STANDARDS")}</h2>
-          <p className="text-black/60 max-w-[66ch] mb-10">{t("STANDARDS_INTRO")}</p>
-          <div className="overflow-x-auto border border-black/[0.08]">
+          <h2 className="font-light mb-4">{t("H2_STANDARDS")}</h2>
+          <p className="text-(--color-ink) max-w-[66ch] mb-10">{t("STANDARDS_INTRO")}</p>
+          <div className="overflow-x-auto shadow-(--shadow-panel) rounded-(--radius-xl)">
             <table className="w-full min-w-[820px] border-collapse text-sm">
               <thead>
                 <tr className="bg-black/[0.02]">
                   {TABLE_HEADS[locale].map((h) => (
-                    <th key={h} scope="col" className="text-left font-medium p-4 border-b border-black/[0.08]">
+                    <th key={h} scope="col" className="text-left font-medium p-4 border-b border-(--color-rule)">
                       {h}
                     </th>
                   ))}
@@ -240,33 +240,33 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
                   const k = name.toUpperCase();
                   return (
                     <tr key={name} className="align-top">
-                      <th scope="row" className="text-left font-medium p-4 border-b border-black/[0.06] whitespace-nowrap">
+                      <th scope="row" className="text-left font-medium p-4 border-b border-(--color-rule) whitespace-nowrap">
                         {name}
                       </th>
-                      <td className="p-4 border-b border-black/[0.06] text-black/65">{t(`STD_${k}_FROM`)}</td>
-                      <td className="p-4 border-b border-black/[0.06] text-black/65">{t(`STD_${k}_LAYER`)}</td>
-                      <td className="p-4 border-b border-black/[0.06] text-black/65">{t(`STD_${k}_SETTLES`)}</td>
-                      <td className="p-4 border-b border-black/[0.06] text-black/65">{t(`STD_${k}_NOTE`)}</td>
+                      <td className="p-4 border-b border-(--color-rule) text-(--color-ink)">{t(`STD_${k}_FROM`)}</td>
+                      <td className="p-4 border-b border-(--color-rule) text-(--color-ink)">{t(`STD_${k}_LAYER`)}</td>
+                      <td className="p-4 border-b border-(--color-rule) text-(--color-ink)">{t(`STD_${k}_SETTLES`)}</td>
+                      <td className="p-4 border-b border-(--color-rule) text-(--color-ink)">{t(`STD_${k}_NOTE`)}</td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
           </div>
-          <p className="mt-5 text-sm text-black/55 max-w-[68ch]">{t("STANDARDS_NOTE")}</p>
+          <p className="mt-5 text-sm text-(--color-ink) max-w-[68ch]">{t("STANDARDS_NOTE")}</p>
         </Section>
 
         <Section id="limits">
-          <h2 className="text-3xl md:text-4xl font-light tracking-[-0.02em] mb-6">{t("H2_LIMITS")}</h2>
+          <h2 className="font-light mb-6">{t("H2_LIMITS")}</h2>
           <div className="grid gap-8 md:grid-cols-2 max-w-[92ch]">
-            <p className="text-black/70 leading-relaxed">{t("LIMITS_P1")}</p>
-            <p className="text-black/70 leading-relaxed">
+            <p className="text-(--color-ink) leading-relaxed">{t("LIMITS_P1")}</p>
+            <p className="text-(--color-ink) leading-relaxed">
               {t("LIMITS_P2")}{" "}
               <a href={CARDANO_SPEC_URL} rel="noopener noreferrer" className="underline underline-offset-4">
                 {locale === "de" ? "Das Cardano-Binding" : "The Cardano binding"}
               </a>{" "}
               {locale === "de" ? "definiert alle drei;" : "defines all three;"}{" "}
-              <Link href={localePath(locale, "/x402")} className="underline underline-offset-4 hover:text-black">
+              <Link href={localePath(locale, "/x402")} className="underline underline-offset-4 hover:opacity-70">
                 {locale === "de" ? "unsere Cardano-Seite" : "our Cardano page"}
               </Link>{" "}
               {locale === "de"
@@ -277,23 +277,23 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
         </Section>
 
         <Section id="faq">
-          <h2 className="text-3xl md:text-4xl font-light tracking-[-0.02em] mb-10">{t("H2_FAQ")}</h2>
-          <div className="border-t border-black/[0.08] max-w-[92ch]">
+          <h2 className="font-light mb-10">{t("H2_FAQ")}</h2>
+          <div className="border-t border-(--color-rule) max-w-[92ch]">
             {faq.map((f) => (
-              <details key={f.q} className="group border-b border-black/[0.08]">
+              <details key={f.q} className="group border-b border-(--color-rule)">
                 <summary className="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-black/30 group-open:rotate-45 transition-transform shrink-0">+</span>
+                  <span className="text-(--color-ink) group-open:rotate-45 transition-transform shrink-0">+</span>
                 </summary>
-                <p className="pb-6 text-black/65 leading-relaxed max-w-[70ch]">{f.a}</p>
+                <p className="pb-6 text-(--color-ink) leading-relaxed max-w-[70ch]">{f.a}</p>
               </details>
             ))}
           </div>
         </Section>
 
         <Section>
-          <h2 className="text-xl font-medium mb-6">{t("H2_RELATED")}</h2>
-          <div className="grid gap-px bg-black/[0.08] border border-black/[0.08] md:grid-cols-3">
+          <h2 className="mb-6">{t("H2_RELATED")}</h2>
+          <div className="grid gap-px bg-black/[0.08] shadow-(--shadow-panel) md:grid-cols-3 rounded-(--radius-xl)">
             {(["/x402", "/glossary/x402", "/glossary"] as const).map((href) => {
               const k = href.replace(/[^a-z0-9]/gi, "_").toUpperCase();
               return (
@@ -303,7 +303,7 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
                   className="bg-white p-7 hover:bg-black/[0.015] transition-colors"
                 >
                   <strong className="block font-medium mb-1.5">{t(`REL_${k}_TITLE`)}</strong>
-                  <span className="text-black/60 text-sm leading-relaxed">{t(`REL_${k}_NOTE`)}</span>
+                  <span className="text-(--color-ink) text-sm leading-relaxed">{t(`REL_${k}_NOTE`)}</span>
                 </Link>
               );
             })}

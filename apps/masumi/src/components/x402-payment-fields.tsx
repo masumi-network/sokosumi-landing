@@ -311,7 +311,7 @@ export function X402PaymentFields({
                     />
                     <div className="min-w-0">
                       <span className="block text-sm">{chain.displayName}</span>
-                      <span className="block font-mono text-[11px] text-masumi-muted">
+                      <span className="block font-mono text-(--text-xs) text-masumi-muted">
                         {chain.caip2Id}
                       </span>
                     </div>
@@ -337,7 +337,7 @@ export function X402PaymentFields({
                     />
                     <div className="min-w-0">
                       <span className="block text-sm">{chain.displayName}</span>
-                      <span className="block font-mono text-[11px] text-masumi-muted">
+                      <span className="block font-mono text-(--text-xs) text-masumi-muted">
                         {chain.caip2Id}
                       </span>
                     </div>
@@ -545,7 +545,7 @@ export function X402PaymentFields({
 
       {value.payTo.trim() && value.asset.trim() && value.amount !== "0" ? (
         <div className="rounded-lg border border-masumi-border bg-white p-3">
-          <p className="text-xs font-medium uppercase tracking-wide text-masumi-muted">
+          <p className="text-xs font-medium text-masumi-muted">
             Summary
           </p>
           <p className="mt-2 flex items-center gap-2 text-sm leading-relaxed text-masumi-ink">

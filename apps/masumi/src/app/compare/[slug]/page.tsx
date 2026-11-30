@@ -60,7 +60,7 @@ export default async function ComparisonPage({
     <>
       <main className="relative pb-24">
         <div className="absolute top-[110px] left-0 right-0 z-10">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <div className="wrap">
             <Breadcrumbs
               items={[
                 { label: "Compare", href: "/compare" },

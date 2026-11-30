@@ -105,7 +105,7 @@ function Chevron({ open }: { open: boolean }) {
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`}
+      className={` transition-transform duration-300 ${open ? "rotate-180" : ""}`}
     >
       <path d="M2.5 3.75L5 6.25L7.5 3.75" />
     </svg>
@@ -168,25 +168,25 @@ function TransactionsPanel({ open, locale }: { open: boolean; locale: Locale }) 
                 {txs.map((tx) => (
                   <div
                     key={tx.tx_hash}
-                    className="flex items-center justify-between py-2.5 px-3 border border-transparent hover:border-black/[0.08] transition-colors"
+                    className="flex items-center justify-between py-2.5 px-3 border border-transparent transition-colors"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <span className="font-mono text-[12px] md:text-[13px] text-black truncate">
+                      <span className="font-mono text-(--text-xs) md:text-(--text-sm) text-(--color-ink) truncate">
                         {truncateHash(tx.tx_hash)}
                       </span>
-                      <span className="hidden md:inline text-[12px] text-[#bbb] shrink-0">
+                      <span className="hidden md:inline text-(--text-xs) text-(--color-ink-3) shrink-0">
                         Block {tx.block_height.toLocaleString()}
                       </span>
                     </div>
                     <div className="flex items-center gap-3 shrink-0">
-                      <span className="text-[12px] text-[#999]">
+                      <span className="text-(--text-xs) text-(--color-ink-3)">
                         {timeAgoFromUnix(tx.block_time)}
                       </span>
                       <a
                         href={`https://cardanoscan.io/transaction/${tx.tx_hash}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#999] hover:text-black transition-colors"
+                        className="text-(--color-ink-3) hover:opacity-70 transition-colors"
                       >
                         <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                           <path d="M9 6.75v2.75a.5.5 0 01-.5.5h-6a.5.5 0 01-.5-.5v-6a.5.5 0 01.5-.5H5.25" />
@@ -206,7 +206,7 @@ function TransactionsPanel({ open, locale }: { open: boolean; locale: Locale }) 
                 >
                   {st("STATS1")}
                 </button>
-                <span className="text-[12px] text-[#bbb]">Page {page}</span>
+                <span className="text-(--text-xs) text-(--color-ink-3)">Page {page}</span>
                 <button
                   onClick={() => fetchPage(page + 1)}
                   disabled={txs.length < 10 || loading}
@@ -239,35 +239,35 @@ function AgentCard({ agent }: { agent: Agent }) {
 
   return (
     <div
-      className="border border-black/[0.04] hover:border-black/[0.08] p-4 cursor-pointer transition-colors"
+      className="shadow-(--shadow-panel) p-4 cursor-pointer transition-colors rounded-(--radius-xl)"
       onClick={() => setExpanded(!expanded)}
     >
       <div className="flex items-center gap-2 flex-wrap">
-        <span className="text-[14px] font-medium text-black leading-tight truncate">
+        <span className="text-(--text-sm) font-medium text-(--color-ink) leading-tight truncate">
           {agent.name}
         </span>
         {agent.capability && (
-          <span className="text-[10px] text-[#999] bg-black/[0.03] px-2 py-0.5 rounded-full shrink-0">
+          <span className="btn btn--dark shrink-0">
             {agent.capability}
           </span>
         )}
       </div>
       {agent.description && (
-        <p className="text-[12px] text-[#999] leading-[1.4] mt-1 line-clamp-2">
+        <p className="text-(--text-xs) text-(--color-ink-3) leading-[1.4] mt-1 line-clamp-2">
           {agent.description}
         </p>
       )}
       <div className="flex items-center gap-2 mt-1.5">
         {(agent.author || agent.organization) && (
-          <span className="text-[11px] text-[#bbb]">
+          <span className="text-(--text-xs) text-(--color-ink-3)">
             {[agent.author, agent.organization].filter(Boolean).join(" · ")}
           </span>
         )}
         {(agent.author || agent.organization) && agent.mintedAt && (
-          <span className="text-[11px] text-[#bbb]">·</span>
+          <span className="text-(--text-xs) text-(--color-ink-3)">·</span>
         )}
         {agent.mintedAt && (
-          <span className="text-[11px] text-[#bbb]">
+          <span className="text-(--text-xs) text-(--color-ink-3)">
             {formatDate(agent.mintedAt)}
           </span>
         )}
@@ -278,15 +278,15 @@ function AgentCard({ agent }: { agent: Agent }) {
         style={{ gridTemplateRows: expanded ? "1fr" : "0fr" }}
       >
         <div className="overflow-hidden">
-          <div className="mt-3 pt-3 border-t border-black/[0.04] flex flex-col gap-1.5 text-[11px] text-[#999]">
+          <div className="mt-3 pt-3 border-t border-(--color-rule) flex flex-col gap-1.5 text-(--text-xs) text-(--color-ink-3)">
             {agent.version && <div>Version: {agent.version}</div>}
             {agent.pricingType && <div>Pricing: {agent.pricingType}</div>}
             {agent.fingerprint && (
-              <div className="font-mono text-[10px] text-[#bbb]">
+              <div className="font-mono text-(--text-xs) text-(--color-ink-3)">
                 {agent.fingerprint}
               </div>
             )}
-            <div className="font-mono text-[10px] text-[#bbb] break-all">
+            <div className="font-mono text-(--text-xs) text-(--color-ink-3) break-all">
               {agent.asset}
             </div>
           </div>
@@ -355,7 +355,7 @@ function AgentsPanel({ open, locale }: { open: boolean; locale: Locale }) {
                 >
                   {st("STATS1")}
                 </button>
-                <span className="text-[12px] text-[#bbb]">Page {page}</span>
+                <span className="text-(--text-xs) text-(--color-ink-3)">Page {page}</span>
                 <button
                   onClick={() => fetchPage(page + 1)}
                   disabled={agents.length < 10 || loading}
@@ -390,10 +390,10 @@ function ClickableStat({
       onClick={onClick}
       className="flex flex-col items-center gap-1 group cursor-pointer bg-transparent border-0 p-0"
     >
-      <span className="text-[24px] md:text-[32px] font-normal tracking-[-0.5px] text-black leading-none">
+      <span className="text-(--text-lead) md:text-(--text-heading) font-normal tracking-[-0.5px] text-(--color-ink) leading-none">
         {value}
       </span>
-      <span className="text-[11px] md:text-[12px] text-[#bbb] flex items-center gap-1">
+      <span className="text-(--text-xs) text-(--color-ink-3) flex items-center gap-1">
         {label}
         <Chevron open={active} />
       </span>
@@ -404,10 +404,10 @@ function ClickableStat({
 function Stat({ value, label }: { value: React.ReactNode; label: string }) {
   return (
     <div className="flex flex-col items-center gap-1 shrink-0">
-      <span className="text-[24px] md:text-[32px] font-normal tracking-[-0.5px] text-black leading-none whitespace-nowrap">
+      <span className="text-(--text-lead) md:text-(--text-heading) font-normal tracking-[-0.5px] text-(--color-ink) leading-none whitespace-nowrap">
         {value}
       </span>
-      <span className="text-[11px] md:text-[12px] text-[#bbb] whitespace-nowrap">{label}</span>
+      <span className="text-(--text-xs) text-(--color-ink-3) whitespace-nowrap">{label}</span>
     </div>
   );
 }
@@ -467,7 +467,7 @@ export default function MasumiStats({ locale = "en" }: { locale?: Locale }) {
                 stats.volumeUsdm != null ? (
                   <span className="flex items-baseline gap-1">
                     <AnimatedNumber value={Math.round(stats.volumeUsdm)} duration={2000} />
-                    <span className="text-[14px] md:text-[16px] text-[#999] font-normal">USD</span>
+                    <span className="text-(--text-sm) text-(--color-ink-3) font-normal">USD</span>
                   </span>
                 ) : (
                   "\u2014"
@@ -497,7 +497,7 @@ export default function MasumiStats({ locale = "en" }: { locale?: Locale }) {
 
       <Link
         href="/explorer"
-        className="text-[13px] text-[#999] hover:text-black transition-colors flex items-center gap-1"
+        className="text-(--text-sm) text-(--color-ink-3) hover:opacity-70 transition-colors flex items-center gap-1"
       >
         {st("STATS3")}
         <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">

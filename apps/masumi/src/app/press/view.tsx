@@ -26,21 +26,21 @@ export function PressPageView({ locale }: { locale: Locale }) {
   return (
     <>
       <main className="pt-[140px] pb-24">
-        <div className="max-w-[720px] mx-auto px-4 md:px-8">
-          <h1 className="text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-6">
+        <div className="wrap max-w-[45rem]">
+          <h1 className="mb-6">
             {st("PRESS1")}
           </h1>
-          <p className="text-[16px] text-[#919191] leading-[1.7] mb-16">
+          <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-16">
             {st("PRESS2")}
           </p>
 
           <div className="flex flex-col gap-16">
             {/* About */}
             <section>
-              <h2 className="text-[13px] font-medium text-[#919191] uppercase tracking-[0.08em] mb-4">
+              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
                 {st("PRESS3")}
               </h2>
-              <div className="text-[16px] text-[#333] leading-[1.7] flex flex-col gap-4">
+              <div className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] flex flex-col gap-4">
                 <p>
                   {st("PRESS4")}
                 </p>
@@ -55,17 +55,17 @@ export function PressPageView({ locale }: { locale: Locale }) {
 
             {/* Brand Assets */}
             <section>
-              <h2 className="text-[13px] font-medium text-[#919191] uppercase tracking-[0.08em] mb-4">
+              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
                 {st("PRESS6")}
               </h2>
-              <p className="text-[16px] text-[#333] leading-[1.7] mb-6">
+              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-6">
                 {st("PRESS7")}
               </p>
               <a
                 href="https://drive.google.com/drive/u/1/folders/1WbjV0HBr9ztn1C5Zyc7_xeuya3az3FEY"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 text-[14px] font-medium bg-black text-white px-5 py-2.5 rounded-full hover:bg-black/85 transition-colors"
+                className="btn btn--dark inline-flex items-center gap-2.5"
               >
                 {st("PRESS8")}
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="flex-shrink-0">
@@ -76,15 +76,15 @@ export function PressPageView({ locale }: { locale: Locale }) {
 
             {/* Contact */}
             <section>
-              <h2 className="text-[13px] font-medium text-[#919191] uppercase tracking-[0.08em] mb-4">
+              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
                 {st("PRESS9")}
               </h2>
-              <p className="text-[16px] text-[#333] leading-[1.7] mb-4">
+              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
                 {st("PRESS10")}
               </p>
               <a
                 href="mailto:info@masumi.network"
-                className="inline-flex items-center gap-2 text-[16px] text-[#FA008C] hover:text-[#460A23] transition-colors"
+                className="inline-flex items-center gap-2 text-(--text-sm) text-(--color-ink) hover:opacity-70 transition-colors"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="flex-shrink-0">
                   <rect x="1.5" y="3.5" width="13" height="9" rx="1" stroke="currentColor" strokeWidth="1.2"/>

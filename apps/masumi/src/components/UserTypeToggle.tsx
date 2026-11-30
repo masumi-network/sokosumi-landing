@@ -75,13 +75,13 @@ export default function UserTypeToggle({
   };
 
   return (
-    <div className="user-type-card bg-white border border-black/[0.04] p-4 max-w-[520px] mx-auto hover:border-black/10">
+    <div className="user-type-card bg-white shadow-(--shadow-panel) p-4 max-w-[520px] mx-auto rounded-(--radius-xl)">
       <div>
         {/* Toggle */}
-        <div ref={containerRef} className="relative flex gap-1 bg-black/[0.04] border border-black/[0.06] p-1 rounded-full mb-6">
+        <div ref={containerRef} className="btn btn--dark flex gap-1 mb-6">
           {/* Sliding indicator */}
           <div
-            className="absolute top-1 bottom-1 bg-black rounded-full transition-all duration-300 ease-out shadow-[0_1px_8px_rgba(250,0,140,0.12)]"
+            className="btn btn--dark"
             style={{ left: indicatorStyle.left, width: indicatorStyle.width }}
           />
           <button
@@ -111,19 +111,19 @@ export default function UserTypeToggle({
         {/* Content based on selection */}
         <div className="relative overflow-hidden transition-all duration-500 ease-in-out" style={{ minHeight: '100px' }}>
           <div
-            className={`absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
+            className={` absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
               userType === "human"
                 ? "opacity-100 translate-x-0 pointer-events-auto"
                 : "opacity-0 -translate-x-8 pointer-events-none"
             }`}
           >
             <div className="human-content text-center w-full px-4">
-              <p className="text-[15px] text-[#5b5b5b] mb-4 leading-[1.5]">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-4 leading-[1.5]">
                 {st("UTT3")}
               </p>
               <a
                 href="/dev"
-                className="inline-flex items-center justify-center bg-black text-white text-[14px] font-normal px-6 py-2.5 rounded-full hover:bg-black/85 transition-all duration-300 hover:scale-105"
+                className="btn btn--dark inline-flex items-center justify-center"
               >
                 {st("UTT4")}
               </a>
@@ -131,23 +131,23 @@ export default function UserTypeToggle({
           </div>
 
           <div
-            className={`absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
+            className={` absolute inset-0 flex flex-col items-center justify-center transition-all duration-700 ease-in-out ${
               userType === "agent"
                 ? "opacity-100 translate-x-0 pointer-events-auto"
                 : "opacity-0 translate-x-8 pointer-events-none"
             }`}
           >
             <div className="agent-content w-full px-4">
-              <p className="text-[15px] text-[#5b5b5b] mb-4 text-center leading-[1.5]">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-4 text-center leading-[1.5]">
                 {st("UTT5")}
               </p>
               <div className="relative group">
-                <div className="bg-[#0a0a0a] border border-black/[0.06] rounded-xl p-4 font-mono text-[13px] overflow-x-auto">
+                <div className="bg-(--color-black) shadow-(--shadow-panel) rounded-(--radius-xl) p-4 font-mono text-(--text-sm) overflow-x-auto">
                   <code className="text-white whitespace-nowrap">{skillUrl}</code>
                 </div>
                 <button
                   onClick={handleCopy}
-                  className="absolute top-3 right-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm px-3 py-1.5 rounded-lg text-white text-[12px] transition-all duration-200 opacity-0 group-hover:opacity-100"
+                  className="absolute top-3 right-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm px-3 py-1.5 rounded-lg text-white text-(--text-xs) transition-all duration-200 opacity-0 group-hover:opacity-100"
                 >
                   {copied ? (
                     <span className="flex items-center gap-1.5">

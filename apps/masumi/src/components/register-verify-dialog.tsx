@@ -88,7 +88,7 @@ export function RegisterVerifyDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby="register-verify-title"
-        className="animate-dialog-content-in relative w-full max-w-md rounded-2xl border border-masumi-border bg-white p-6 shadow-xl"
+        className="animate-dialog-content-in relative w-full max-w-md rounded-(--radius-xl) border border-masumi-border bg-white p-6 shadow-xl"
       >
         <button
           type="button"
@@ -104,7 +104,7 @@ export function RegisterVerifyDialog({
           <div className="space-y-2 px-2">
             <h3
               id="register-verify-title"
-              className="text-lg font-semibold tracking-tight text-masumi-ink"
+              className="text-masumi-ink"
             >
               Check your email
             </h3>

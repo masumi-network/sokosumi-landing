@@ -34,17 +34,17 @@ export default async function GuidesPage() {
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+        <div className="wrap">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Guides" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
                 Guides
               </p>
-              <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black mb-4">
+              <h1 className="mb-4">
                 Build and ship on Masumi
               </h1>
-              <p className="text-[16px] md:text-[18px] text-[#5b5b5b] max-w-[520px] mx-auto leading-[1.5]">
+              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[520px] mx-auto leading-[1.5]">
                 Step-by-step guides — from your first agent payment to advanced
                 integrations.
               </p>
@@ -54,7 +54,7 @@ export default async function GuidesPage() {
           {groups.map((group) => (
             <section key={group.category} className="mb-14">
               <FadeIn>
-                <h2 className="text-[22px] md:text-[28px] font-normal tracking-[-0.4px] leading-[1.3] text-black mb-6">
+                <h2 className="mb-6">
                   {GUIDE_CATEGORY_LABELS[group.category]}
                 </h2>
               </FadeIn>
@@ -63,15 +63,15 @@ export default async function GuidesPage() {
                   <FadeIn key={guide.slug} delay={i * 40}>
                     <Link
                       href={`/guides/${guide.slug}`}
-                      className="bg-white border border-black/[0.04] p-6 flex flex-col hover:border-black/10 transition-colors h-full group"
+                      className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
                     >
-                      <h3 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">
+                      <h3 className="mb-2 group-hover:opacity-70 transition-colors">
                         {guide.title}
                       </h3>
-                      <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">
+                      <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
                         {guide.description}
                       </p>
-                      <span className="text-[12px] text-[#FA008C] mt-4">Read guide →</span>
+                      <span className="text-(--text-xs) text-(--color-ink) mt-4">Read guide →</span>
                     </Link>
                   </FadeIn>
                 ))}
@@ -80,7 +80,7 @@ export default async function GuidesPage() {
           ))}
 
           {guides.length === 0 && (
-            <p className="text-center text-[15px] text-[#999] mt-12">
+            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
               No guides published yet — check back soon.
             </p>
           )}

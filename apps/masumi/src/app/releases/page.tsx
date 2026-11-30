@@ -23,34 +23,34 @@ export default async function ReleasesPage() {
   return (
     <>
       <main className="pt-10 md:pt-14 pb-24">
-        <div className="max-w-[820px] mx-auto px-4 md:px-8">
+        <div className="wrap max-w-[51.25rem]">
           <FadeIn>
             <Breadcrumbs items={[{ label: "Releases" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-[11px] text-[#999] uppercase tracking-[0.18em] font-mono mb-3">
+              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
                 Releases
               </p>
-              <h1 className="text-[40px] md:text-[56px] font-normal tracking-[-1px] leading-[1.15] text-black mb-4">
+              <h1 className="mb-4">
                 What&apos;s new in Masumi
               </h1>
-              <p className="text-[16px] md:text-[18px] text-[#5b5b5b] max-w-[520px] mx-auto leading-[1.5]">
+              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[520px] mx-auto leading-[1.5]">
                 Features, improvements, and fixes — newest first.
               </p>
             </div>
           </FadeIn>
 
-          <div className="border-l border-black/[0.08] pl-8 md:pl-12">
+          <div className="border-l border-(--color-rule) pl-8 md:pl-12">
             {releases.map((release, i) => (
               <FadeIn key={release.slug} delay={i * 60}>
                 <article className="relative pb-14">
                   <span
-                    className="absolute -left-8 md:-left-12 top-[7px] -translate-x-1/2 w-[9px] h-[9px] rounded-full bg-[#FA008C]"
+                    className="btn btn--primary md:-left-12 w-[9px] h-[9px]"
                     aria-hidden
                   />
                   <div className="flex flex-wrap items-center gap-3 mb-3">
                     <time
                       dateTime={release.date}
-                      className="text-[12px] text-[#999] font-mono uppercase tracking-[0.08em]"
+                      className="text-(--text-sm) text-(--color-ink-3)"
                     >
                       {new Date(release.date).toLocaleDateString("en-US", {
                         month: "short",
@@ -59,20 +59,20 @@ export default async function ReleasesPage() {
                       })}
                     </time>
                     {release.version && (
-                      <span className="text-[11px] font-medium font-mono px-2 py-0.5 rounded-full bg-black text-white">
+                      <span className="btn btn--dark">
                         {release.version}
                       </span>
                     )}
                   </div>
-                  <h2 className="text-[22px] md:text-[26px] font-normal tracking-[-0.4px] leading-[1.25] text-black mb-2">
+                  <h2 className="mb-2">
                     <Link
                       href={`/releases/${release.slug}`}
-                      className="hover:text-black/70 transition-colors"
+                      className="hover:opacity-70 transition-colors"
                     >
                       {release.title}
                     </Link>
                   </h2>
-                  <p className="text-[14px] text-[#5b5b5b] leading-[1.55] mb-4 max-w-[600px]">
+                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55] mb-4 max-w-[600px]">
                     {release.description}
                   </p>
                   {(release.highlights ?? []).length > 0 && (
@@ -80,7 +80,7 @@ export default async function ReleasesPage() {
                       {(release.highlights ?? []).map((h, hi) => (
                         <li key={hi} className="flex items-start gap-2.5">
                           <span
-                            className="text-[10px] font-medium px-2 py-0.5 rounded-full shrink-0 mt-0.5"
+                            className="text-(--text-xs) font-medium px-2 py-0.5 rounded-full shrink-0 mt-0.5"
                             style={{
                               backgroundColor: `${TAG_COLORS[h.tag] ?? "#666"}15`,
                               color: TAG_COLORS[h.tag] ?? "#666",
@@ -88,7 +88,7 @@ export default async function ReleasesPage() {
                           >
                             {TAG_LABELS[h.tag] ?? h.tag}
                           </span>
-                          <span className="text-[14px] text-[#5b5b5b] leading-[1.55]">
+                          <span className="text-(--text-sm) text-(--color-ink-3) leading-[1.55]">
                             {h.text}
                           </span>
                         </li>
@@ -97,7 +97,7 @@ export default async function ReleasesPage() {
                   )}
                   <Link
                     href={`/releases/${release.slug}`}
-                    className="inline-block text-[12px] text-[#FA008C] mt-4"
+                    className="inline-block text-(--text-xs) text-(--color-ink) mt-4"
                   >
                     Release notes →
                   </Link>
@@ -107,7 +107,7 @@ export default async function ReleasesPage() {
           </div>
 
           {releases.length === 0 && (
-            <p className="text-center text-[15px] text-[#999] mt-12">
+            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
               No releases published yet — check back soon.
             </p>
           )}

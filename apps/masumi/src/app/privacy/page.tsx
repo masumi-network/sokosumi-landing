@@ -10,8 +10,8 @@ export default function PrivacyPage() {
   return (
     <>
       <main className="pt-[140px] pb-24">
-        <div className="max-w-[720px] mx-auto px-4 md:px-8">
-          <h1 className="text-[32px] md:text-[40px] font-normal tracking-[-0.4px] leading-[1.2] text-black mb-16">
+        <div className="wrap max-w-[45rem]">
+          <h1 className="mb-16">
             Our privacy policy
           </h1>
 
@@ -640,7 +640,7 @@ export default function PrivacyPage() {
             </p>
 
             <hr />
-            <p className="text-[14px] text-[#999]">Status: February 2025</p>
+            <p className="text-(--text-sm) text-(--color-ink-3)">Status: February 2025</p>
           </div>
         </div>
       </main>

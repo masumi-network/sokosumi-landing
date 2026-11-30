@@ -12,7 +12,7 @@ export function MasumiMark({ size = 40, className = "" }: MasumiMarkProps) {
       alt="Masumi"
       width={size}
       height={size}
-      className={`animate-masumi-logo-enter rounded-full object-cover ${className}`}
+      className={` animate-masumi-logo-enter rounded-full object-cover ${className}`}
       style={{ width: size, height: size }}
       priority
       unoptimized

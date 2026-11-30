@@ -30,14 +30,14 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <ol className="flex flex-wrap items-center gap-1.5 text-[12px] text-[#999]">
+      <ol className="flex flex-wrap items-center gap-1.5 text-(--text-xs) text-(--color-ink-3)">
         {all.map((crumb, i) => {
           const last = i === all.length - 1;
           return (
             <li key={i} className="flex items-center gap-1.5 min-w-0">
               {last || !crumb.href ? (
                 <span
-                  className={`truncate ${last ? "text-[#666]" : ""}`}
+                  className={` truncate ${last ? "text-[#666]" : ""}`}
                   aria-current={last ? "page" : undefined}
                 >
                   {crumb.label}
@@ -45,7 +45,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
               ) : (
                 <Link
                   href={crumb.href}
-                  className="hover:text-black transition-colors whitespace-nowrap"
+                  className="hover:opacity-70 transition-colors whitespace-nowrap"
                 >
                   {crumb.label}
                 </Link>
