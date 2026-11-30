@@ -87,8 +87,9 @@ export default function Footer({
               <div>
                 <h3 className={headingCls}>{nav("F38")}</h3>
                 <ul className={listCls}>
+                  <li><Link href="/network" className={linkCls}>Agent Network</Link></li>
+                  <li><Link href="/ai-coworkers" className={linkCls}>AI Coworkers</Link></li>
                   <li><Link href="/x402" className={linkCls}>x402</Link></li>
-                  <li><Link href="/explorer" className={linkCls}>{nav("H8")}</Link></li>
                   <li><Link href="/use-cases" className={linkCls}>{nav("H9")}</Link></li>
                   <li><Link href="/compare" className={linkCls}>{nav("H20")}</Link></li>
                 </ul>
@@ -114,9 +115,10 @@ export default function Footer({
               <div>
                 <h3 className={headingCls}>{nav("F44")}</h3>
                 <ul className={listCls}>
+                  <li><Link href="/vision" className={linkCls}>Vision</Link></li>
                   <li><Link href="/contact" className={linkCls}>{nav("F45")}</Link></li>
                   <li><Link href="/press" className={linkCls}>{nav("H5")}</Link></li>
-                  <li><a href="https://sokosumi.com" className={linkCls} target="_blank" rel="noopener noreferrer">Sokosumi</a></li>
+                  <li><Link href="/legal" className={linkCls}>Legal</Link></li>
                   <li><a href="https://kodosumi.io" className={linkCls} target="_blank" rel="noopener noreferrer">{nav("F46")}</a></li>
                 </ul>
               </div>
