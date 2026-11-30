@@ -1,0 +1,43 @@
+/* Agent Network page. Same system as the home page: the graph is a framed screen, the rest reuses .work, .features, .tray and .replaces. */
+.page-network .net {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-panel);
+}
+.page-network .net__zone {
+  border-color: rgb(0 0 0 / 0.14);
+  background: var(--color-fill);
+}
+.page-network .net__dots {
+  fill: var(--color-accent);
+}
+.page-network .net__node {
+  box-shadow: 0 0 0 1px var(--color-rule), 0 10px 24px -14px rgb(0 0 0 / 0.25);
+}
+
+/* Product panels sit in the trays with the same air the identity card has on the home page */
+.page-network .tray .mini,
+.page-network .tray .chat {
+  margin-block: var(--space-2xl);
+}
+
+/* Standards, as a ruled list like "One workspace instead of seven tools" */
+.page-network .tool img {
+  width: auto;
+  height: 18px;
+}
+
+/* The install panel follows the section heading, left-aligned like every other section */
+.page-network .work > p {
+  margin-top: var(--space-xs);
+  font-size: var(--text-lead);
+}
+.page-network .work .install {
+  transform: none;
+  animation: none;
+}
+
+/* Same tray height for all four, whatever the panel inside */
+.page-network .feature .tray {
+  min-height: 22rem;
+}

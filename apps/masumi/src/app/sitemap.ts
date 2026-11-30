@@ -163,6 +163,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Only the curated hosts are indexable; everything else renders with noindex and stays out.
   const analyses = await listArchive().catch(() => []);
+  const landingRoutes: MetadataRoute.Sitemap = [
+    { url: `${baseUrl}/network`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.9 },
+    { url: `${baseUrl}/vision`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.6 },
+  ];
   const analysisRoutes: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/tools`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
     ...analyses.filter(isIndexable).map((e) => ({ url: `${baseUrl}${archivePath(e)}`, lastModified: new Date(e.createdAt), changeFrequency: "monthly" as const, priority: 0.5 })),
@@ -204,5 +208,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...comparisonRoutes,
     ...catalogueRoutes,
     ...analysisRoutes,
+    ...landingRoutes,
   ];
 }

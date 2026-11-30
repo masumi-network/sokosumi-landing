@@ -1,7 +1,12 @@
-import { HomeView, buildMetadata } from "./view";
+import type { Metadata } from "next";
+import { LandingPage } from "@/components/LandingPage";
+import { loadLanding } from "@/lib/landing";
 
-export const metadata = buildMetadata("en");
+export function generateMetadata(): Metadata {
+  const { title, description } = loadLanding("home");
+  return { title: { absolute: title }, description, alternates: { canonical: "/" } };
+}
 
 export default function Page() {
-  return <HomeView locale="en" />;
+  return <LandingPage page="home" />;
 }
