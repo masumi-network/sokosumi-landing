@@ -1,5 +1,5 @@
-/* Site map columns between the footer's logo row and its legal line. */
-.foot__cols {
+/* Site map columns between the footer's logo row and its legal line. `.foot > .foot__cols` outranks the flex rule on `.foot > div`. */
+.foot > .foot__cols {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   gap: var(--space-lg) var(--space-lg);
