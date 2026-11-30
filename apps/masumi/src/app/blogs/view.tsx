@@ -21,7 +21,7 @@ export function buildMetadata(locale: Locale): Metadata {
 }
 
 const categoryColors: Record<Category, string> = {
-  announcements: "#FA008C",
+  announcements: "#171717",
   articles: "#460A23",
   "press-releases": "#FF6400",
 };
@@ -115,7 +115,7 @@ export async function BlogIndexView({
                   >
                     {label(post.category)}
                   </span>
-                  <h2 className="mb-2 group-hover:opacity-70 transition-colors">
+                  <h2 className="text-(--text-lead) mb-2 group-hover:opacity-70 transition-colors">
                     {post.title}
                   </h2>
                   <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] mb-4 flex-1">

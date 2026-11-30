@@ -65,7 +65,7 @@ export default async function ComparePage() {
                         Masumi vs. {comparison.competitor}
                       </span>
                     </div>
-                    <h2 className="mb-2 group-hover:opacity-70 transition-colors">
+                    <h2 className="text-(--text-lead) mb-2 group-hover:opacity-70 transition-colors">
                       {comparison.title}
                     </h2>
                     <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">

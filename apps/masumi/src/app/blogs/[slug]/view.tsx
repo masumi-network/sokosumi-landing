@@ -6,7 +6,7 @@ import { type Locale, localePath, alternatesFor, ui3, ui4, formatLongDate } from
 import { LocaleSwitch } from "@/components/LocaleSwitch";
 
 const categoryColors: Record<Category, string> = {
-  announcements: "#FA008C",
+  announcements: "#171717",
   articles: "#460A23",
   "press-releases": "#FF6400",
 };

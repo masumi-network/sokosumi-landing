@@ -86,7 +86,7 @@ export default async function IndustryHubPage({
                   href={`/use-cases/${uc.slug}`}
                   className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
                 >
-                  <h2 className="mb-2 group-hover:opacity-70 transition-colors">
+                  <h2 className="text-(--text-lead) mb-2 group-hover:opacity-70 transition-colors">
                     {uc.title}
                   </h2>
                   <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
