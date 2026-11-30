@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 import path from "path";
 
 const nextConfig: NextConfig = {
+  // The content export is read from disk at request time; make sure it ships with every route.
+  outputFileTracingIncludes: { "/**": ["./content/cms/**/*.json"] },
   env: {
     NEXT_PUBLIC_MASUMI_REGISTRY_NETWORK:
       process.env.MASUMI_REGISTRY_NETWORK ??
