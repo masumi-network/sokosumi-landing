@@ -5,6 +5,7 @@ import { cmsFetch } from "@/lib/cms";
 import { getAllPairs } from "@/lib/compare-pairs";
 import { getCoworkers, getOffers } from "@/lib/coworkers";
 import { LEGAL_ORDER } from "@/lib/legal";
+import { archivePath, isIndexable, listArchive } from "@/app/tools/design-md/lib/archive";
 import {
   getAllUseCases,
   getAllGuides,
@@ -160,6 +161,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   ];
 
+  // Only the curated hosts are indexable; everything else renders with noindex and stays out.
+  const analyses = await listArchive().catch(() => []);
+  const analysisRoutes: MetadataRoute.Sitemap = [
+    { url: `${baseUrl}/tools`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
+    ...analyses.filter(isIndexable).map((e) => ({ url: `${baseUrl}${archivePath(e)}`, lastModified: new Date(e.createdAt), changeFrequency: "monthly" as const, priority: 0.5 })),
+  ];
   const catalogueRoutes: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/ai-coworkers`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.8 },
     ...getCoworkers().map((c) => ({ url: `${baseUrl}/ai-coworkers/${c.slug}`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 })),
@@ -196,5 +203,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...releaseRoutes,
     ...comparisonRoutes,
     ...catalogueRoutes,
+    ...analysisRoutes,
   ];
 }

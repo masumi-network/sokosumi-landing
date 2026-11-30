@@ -41,6 +41,10 @@ const nextConfig: NextConfig = {
       { source: "/ai-agents/:slug*", destination: "/ai-coworkers/:slug*", permanent: true },
       { source: "/agents", destination: "/ai-coworkers", permanent: true },
       { source: "/research-agents", destination: "/ai-coworkers", permanent: true },
+      // Small Sokosumi tools not ported (about 60 clicks a year combined); their URLs land on the tools index.
+      ...["seo-md", "og-checker", "llms-txt", "linkedin-formatter", "meta-description-generator", "calculators", "ai-visibility"].map((slug) => ({ source: `/tools/${slug}`, destination: "/tools", permanent: false })),
+      { source: "/tools/calculators/:slug*", destination: "/tools", permanent: false },
+      { source: "/tools/:slug(engagement-rate-calculator|cpm-calculator|roas-calculator|cac-calculator|ctr-calculator)", destination: "/tools", permanent: false },
       // Legal URLs the product app and emails link to.
       ...["terms-of-service", "privacy-policy", "cookie-policy", "dpa", "acceptable-use"].map((slug) => ({ source: `/${slug}`, destination: `/legal/${slug}`, permanent: true })),
       // The explorer briefly lived at /agent-explorer (Sept 2026).
