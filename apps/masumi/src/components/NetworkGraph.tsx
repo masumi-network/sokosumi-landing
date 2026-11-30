@@ -24,7 +24,7 @@ interface GraphData {
 }
 
 const TYPE_COLORS: Record<string, string> = {
-  SubmitResult: "#FA008C",
+  SubmitResult: "#171717",
   PaymentBatched: "#A855F7",
   CollectCompleted: "#0AFA14",
   CollectRefund: "#FF6400",
@@ -204,11 +204,11 @@ export default function NetworkGraph() {
             {/* Pulse on escrow */}
             {drawn && (
               <>
-                <circle cx={CX} cy={CY} r="20" fill="none" stroke="#FA008C" strokeWidth="0.5" opacity="0.1">
+                <circle cx={CX} cy={CY} r="20" fill="none" stroke="#171717" strokeWidth="0.5" opacity="0.1">
                   <animate attributeName="r" values="20;50" dur="3s" repeatCount="indefinite" />
                   <animate attributeName="opacity" values="0.12;0" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <circle cx={CX} cy={CY} r="20" fill="none" stroke="#FA008C" strokeWidth="0.5" opacity="0.1">
+                <circle cx={CX} cy={CY} r="20" fill="none" stroke="#171717" strokeWidth="0.5" opacity="0.1">
                   <animate attributeName="r" values="20;50" dur="3s" begin="1.5s" repeatCount="indefinite" />
                   <animate attributeName="opacity" values="0.12;0" dur="3s" begin="1.5s" repeatCount="indefinite" />
                 </circle>
@@ -289,7 +289,7 @@ export default function NetworkGraph() {
             })}
 
             {/* Center escrow node */}
-            <circle cx={CX} cy={CY} r={18} fill="#FA008C" opacity={drawn ? 1 : 0} style={{ transition: "opacity 0.8s ease" }} />
+            <circle cx={CX} cy={CY} r={18} fill="#171717" opacity={drawn ? 1 : 0} style={{ transition: "opacity 0.8s ease" }} />
             <text x={CX} y={CY + 1} textAnchor="middle" dominantBaseline="central" fill="white" style={{ fontSize: "8px", fontWeight: 600 }} opacity={drawn ? 1 : 0}>
               ESCROW
             </text>
@@ -335,7 +335,7 @@ export default function NetworkGraph() {
                   </div>
                 )}
               </div>
-              <button onClick={() => setSelected(null)} className="text-[#999] hover:text-black text-[16px] leading-none ml-2 flex-shrink-0">
+              <button onClick={() => setSelected(null)} className="text-(--color-ink-3) hover:text-(--color-ink) text-[16px] leading-none ml-2 flex-shrink-0">
                 x
               </button>
             </div>

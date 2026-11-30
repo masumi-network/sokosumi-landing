@@ -122,14 +122,14 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
     <div ref={containerRef}>
       <div className="flex items-end justify-between mb-3">
         <div>
-          <h3 className={` ${dark ? "text-white" : "text-black"}`}>{st("TIDE1")}</h3>
-          <p className={`text-(--text-xs) mt-0.5 ${dark ? "text-white/40" : "text-[#999]"}`}>{st("TIDE2")}</p>
+          <h3 className={` ${dark ? "text-white" : "text-(--color-ink)"}`}>{st("TIDE1")}</h3>
+          <p className={`text-(--text-xs) mt-0.5 ${dark ? "text-white/40" : "text-(--color-ink-3)"}`}>{st("TIDE2")}</p>
         </div>
         <div className="text-right">
-          <span className={`text-(--text-heading) font-normal tracking-[-1px] leading-none ${dark ? "text-white" : "text-black"}`}>
+          <span className={`text-(--text-heading) font-normal tracking-[-1px] leading-none ${dark ? "text-white" : "text-(--color-ink)"}`}>
             {formatUsdm(total)}
           </span>
-          <span className={`text-(--text-sm) ml-1.5 ${dark ? "text-white/40" : "text-[#999]"}`}>USD</span>
+          <span className={`text-(--text-sm) ml-1.5 ${dark ? "text-white/40" : "text-(--color-ink-3)"}`}>USD</span>
         </div>
       </div>
 
@@ -146,8 +146,8 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
         >
           <defs>
             <linearGradient id="vol-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#FA008C" stopOpacity="0.15" />
-              <stop offset="100%" stopColor="#FA008C" stopOpacity="0.01" />
+              <stop offset="0%" stopColor="#171717" stopOpacity="0.15" />
+              <stop offset="100%" stopColor="#171717" stopOpacity="0.01" />
             </linearGradient>
           </defs>
 
@@ -166,7 +166,7 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
             ref={pathRef}
             d={linePath}
             fill="none"
-            stroke="#FA008C"
+            stroke="#171717"
             strokeWidth="2.5"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -208,7 +208,7 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
                 y1={PAD_TOP}
                 x2={getX(hoveredIdx)}
                 y2={H - PAD_BOTTOM}
-                stroke="#FA008C"
+                stroke="#171717"
                 strokeWidth="1"
                 strokeDasharray="4 2"
                 opacity="0.3"
@@ -217,7 +217,7 @@ export default function VolumeTide({ dark = false, locale = "en" }: { dark?: boo
                 cx={getX(hoveredIdx)}
                 cy={getY(hovered.cumulative)}
                 r="4"
-                fill="#FA008C"
+                fill="#171717"
                 stroke="white"
                 strokeWidth="2"
               />

@@ -74,7 +74,7 @@ export default async function CmsPageRoute({
   return (
     <>
       <main className="relative pb-24">
-        <div className="absolute top-[110px] left-0 right-0 z-10">
+        <div className="pt-10 md:pt-14 -mb-6">
           <div className="wrap">
             <Breadcrumbs items={crumbs} />
           </div>

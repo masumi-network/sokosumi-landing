@@ -17,13 +17,13 @@ export function buildMetadata(locale: Locale): Metadata {
 };
 }
 
-const linkClass = "inline-flex items-center gap-2 text-[16px] text-[#FA008C] hover:text-[#460A23] transition-colors";
+const linkClass = "inline-flex items-center gap-2 text-[16px] text-(--color-ink) hover:text-[#460A23] transition-colors";
 
 export function ContactPageView({ locale }: { locale: Locale }) {
   const st = siteCopy(locale);
   return (
     <>
-      <main className="pt-[140px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="wrap max-w-[45rem]">
           <h1 className="mb-6">
             {st("CONTACT1")}

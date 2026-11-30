@@ -135,7 +135,7 @@ export async function DesignMdView({ locale }: { locale: Locale }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqJsonLd(faqs)) }}
         />
       )}
-      <main className="pt-[130px] md:pt-[140px] pb-20">
+      <main className="pt-10 md:pt-14 pb-20">
         <div className="wrap">
           <ToolHeader locale={locale} />
           <Creator examples={exampleSites(st)} locale={locale} />
@@ -357,7 +357,7 @@ function FAQ({ items, locale }: { items: CmsFaq[]; locale: Locale }) {
               </span>
             </summary>
             <div
-              className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-black [&_p+p]:mt-3"
+              className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-(--color-ink) [&_p+p]:mt-3"
               dangerouslySetInnerHTML={{ __html: it.answerHtml ?? "" }}
             />
           </details>

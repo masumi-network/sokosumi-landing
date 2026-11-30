@@ -4,7 +4,7 @@
 
 const REGISTRY = [
   { name: "Research Assistant", color: "#460A23", txns: "1.2k" },
-  { name: "Ad Visuals Generator", color: "#FA008C", txns: "892" },
+  { name: "Ad Visuals Generator", color: "#171717", txns: "892" },
   { name: "Website Audit", color: "#FF6400", txns: "567" },
 ];
 
@@ -61,7 +61,7 @@ export default function HeroGraphic() {
                   style={{ animation: "pulseFlow 2.4s ease-in-out infinite" }}
                 />
                 <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-white border border-(--color-rule) flex items-center justify-center">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#FA008C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#171717" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <rect x="5" y="11" width="14" height="9" rx="2" />
                     <path d="M8 11V8a4 4 0 018 0v3" />
                   </svg>
@@ -77,11 +77,11 @@ export default function HeroGraphic() {
             </div>
           </div>
 
-          <div className="mt-3 flex items-center justify-between bg-[#FA008C]/[0.08] rounded-lg px-3 py-2">
+          <div className="mt-3 flex items-center justify-between bg-(--color-fill) rounded-lg px-3 py-2">
             <span className="text-(--text-xs) font-medium text-(--color-ink)">Payment released</span>
             <span className="inline-flex items-center gap-1.5 text-(--text-xs) font-medium text-(--color-ink)">
               +2.50 USDM
-              <svg width="12" height="12" viewBox="0 0 12 12" fill="#FA008C">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="#171717">
                 <circle cx="6" cy="6" r="6" />
                 <path d="M3.5 6l1.5 1.5 3-3.5" stroke="white" strokeWidth="1.3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -102,7 +102,7 @@ export default function HeroGraphic() {
                   {a.name[0]}
                 </div>
                 <span className="text-(--text-xs) text-(--color-ink)">{a.name}</span>
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="#FA008C">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="#171717">
                   <circle cx="6" cy="6" r="6" />
                   <path d="M3.5 6l1.5 1.5 3-3.5" stroke="white" strokeWidth="1.3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>

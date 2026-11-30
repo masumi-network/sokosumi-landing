@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     images: ["https://c-ipfs-gw.nmkr.io/ipfs/QmYuqD4ZxtqydTNvh6kxPSub5hzEH2Y21ahr3YpohR9rMt"],
   },
   other: {
-    "theme-color": "#FA008C",
+    "theme-color": "#171717",
   },
 };
 

@@ -381,8 +381,8 @@ export default function GitHubCommitFeed() {
                   onClick={() => setRepoSort(key)}
                   className={`text-[11px] px-2.5 py-1 rounded-full border transition-colors ${
                     repoSort === key
-                      ? "border-black/[0.12] text-black bg-black/[0.03]"
-                      : "border-transparent text-[#999] hover:text-black"
+                      ? "border-black/[0.12] text-(--color-ink) bg-black/[0.03]"
+                      : "border-transparent text-(--color-ink-3) hover:text-(--color-ink)"
                   }`}
                 >
                   {label}
@@ -401,7 +401,7 @@ export default function GitHubCommitFeed() {
             <div className="mt-3 flex justify-center">
               <button
                 onClick={() => setReposExpanded((v) => !v)}
-                className="text-[12px] text-[#999] hover:text-black transition-colors px-4 py-2 rounded-full border border-black/[0.06] hover:border-black/[0.16]"
+                className="text-[12px] text-(--color-ink-3) hover:text-(--color-ink) transition-colors px-4 py-2 rounded-full shadow-(--shadow-panel) hover:border-black/[0.16]"
               >
                 {reposExpanded
                   ? "Show less"
@@ -434,7 +434,7 @@ export default function GitHubCommitFeed() {
         <div className="mt-3 flex justify-center">
           <button
             onClick={() => setExpanded((v) => !v)}
-            className="text-[12px] text-[#999] hover:text-black transition-colors px-4 py-2 rounded-full border border-black/[0.06] hover:border-black/[0.16]"
+            className="text-[12px] text-(--color-ink-3) hover:text-(--color-ink) transition-colors px-4 py-2 rounded-full shadow-(--shadow-panel) hover:border-black/[0.16]"
           >
             {expanded
               ? "Show less"

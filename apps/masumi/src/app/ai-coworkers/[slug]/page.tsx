@@ -71,7 +71,7 @@ export default async function CoworkerPage({ params }: { params: Promise<{ slug:
           {c.longBioHtml && (
             <section className="mt-16">
               <h2 className="mb-5">About {c.name}</h2>
-              <div className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-6 [&_li]:mb-2 [&_h3]:text-[18px] [&_h3]:font-medium [&_h3]:text-black [&_h3]:mt-8 [&_h3]:mb-3" dangerouslySetInnerHTML={{ __html: c.longBioHtml }} />
+              <div className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-6 [&_li]:mb-2 [&_h3]:text-[18px] [&_h3]:font-medium [&_h3]:text-(--color-ink) [&_h3]:mt-8 [&_h3]:mb-3" dangerouslySetInnerHTML={{ __html: c.longBioHtml }} />
             </section>
           )}
 

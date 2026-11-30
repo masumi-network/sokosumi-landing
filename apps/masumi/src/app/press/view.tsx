@@ -25,7 +25,7 @@ export function PressPageView({ locale }: { locale: Locale }) {
   const st = siteCopy(locale);
   return (
     <>
-      <main className="pt-[140px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="wrap max-w-[45rem]">
           <h1 className="mb-6">
             {st("PRESS1")}

@@ -90,7 +90,7 @@ export default function UserTypeToggle({
             className={`relative z-10 flex-1 px-5 py-2 rounded-full text-[13px] font-medium transition-colors duration-300 ${
               userType === "human"
                 ? "text-white"
-                : "text-[#666] hover:text-black"
+                : "text-(--color-ink-3) hover:text-(--color-ink)"
             }`}
           >
             {st("UTT1")}
@@ -101,7 +101,7 @@ export default function UserTypeToggle({
             className={`relative z-10 flex-1 px-5 py-2 rounded-full text-[13px] font-medium transition-colors duration-300 ${
               userType === "agent"
                 ? "text-white"
-                : "text-[#666] hover:text-black"
+                : "text-(--color-ink-3) hover:text-(--color-ink)"
             }`}
           >
             {st("UTT2")}

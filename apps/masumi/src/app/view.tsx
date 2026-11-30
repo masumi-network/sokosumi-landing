@@ -31,7 +31,7 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
     num: "01",
     title: st("HOME49"),
     description: st("HOME50"),
-    accent: "#FA008C",
+    accent: "#171717",
     mini: (
       <div className="pillar-mini flex flex-col gap-1.5 mt-4">
         <div className="flex items-center gap-2">
@@ -41,7 +41,7 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
         </div>
         <div className="bg-(--color-fill) px-2.5 py-1.5 flex items-center justify-between">
           <span className="text-(--text-xs) text-(--color-ink) font-medium">+2.5 USD</span>
-          <svg width="10" height="10" viewBox="0 0 10 10" fill="#FA008C"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="#171717"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
         </div>
       </div>
     ),
@@ -107,7 +107,7 @@ const pillarsFor = (st: ReturnType<typeof siteCopy>) => [
             <div className="flex items-center gap-1.5">
               <div className="w-4 h-4 rounded-full flex items-center justify-center text-white text-(--text-xs) font-medium" style={{ backgroundColor: a.c }}>{a.n[0]}</div>
               <span className="text-(--text-xs) text-(--color-ink)">{a.n}</span>
-              <svg width="8" height="8" viewBox="0 0 10 10" fill="#FA008C"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
+              <svg width="8" height="8" viewBox="0 0 10 10" fill="#171717"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
             </div>
             <span className="text-(--text-xs) text-(--color-ink-3)">{a.t}</span>
           </div>
@@ -125,7 +125,7 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
       st("HOME59"),
     badge: (
       <div className="audit-badge flex items-center gap-2 mt-6 bg-(--color-fill) shadow-(--shadow-panel) rounded-full px-4 py-2 w-fit">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FA008C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L4 6v5c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#171717" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L4 6v5c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
         <span className="text-(--text-sm) text-(--color-ink-3)">{st("HOME5")}</span>
         <img src="/images/txpipe.svg" alt={st("HOME6")} width={60} height={16} className="h-[16px] w-auto" />
         <span className="text-(--text-sm) font-medium text-(--color-ink)">{st("HOME6")}</span>
@@ -215,7 +215,7 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
         <div className="flex flex-col gap-2">
           {[
             { name: st("HOME62"), type: "Coworker", verified: true, txns: "1,204", color: "#460A23" },
-            { name: st("HOME63"), type: "Task Agent", verified: true, txns: "892", color: "#FA008C" },
+            { name: st("HOME63"), type: "Task Agent", verified: true, txns: "892", color: "#171717" },
             { name: st("HOME64"), type: "Task Agent", verified: true, txns: "2,341", color: "#FF6400" },
             { name: st("HOME65"), type: "Coworker", verified: true, txns: "567", color: "#FF6ED2" },
             { name: st("HOME66"), type: "Task Agent", verified: true, txns: "1,891", color: "#FF51FF" },
@@ -229,7 +229,7 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
                   <div className="flex items-center gap-1.5">
                     <span className="text-(--text-xs) font-medium text-(--color-ink)">{agent.name}</span>
                     {agent.verified && (
-                      <svg width="10" height="10" viewBox="0 0 10 10" fill="#FA008C"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
+                      <svg width="10" height="10" viewBox="0 0 10 10" fill="#171717"><circle cx="5" cy="5" r="5"/><path d="M3 5l1.5 1.5 2.5-3" stroke="white" strokeWidth="1.2" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg>
                     )}
                   </div>
                   <span className="text-(--text-xs) text-(--color-ink-3)">{agent.type}</span>
@@ -268,7 +268,7 @@ const featuresFor = (st: ReturnType<typeof siteCopy>) => [
                   <span className="text-(--text-xs) text-(--color-ink-3) font-mono">{log.hash}</span>
                 </div>
                 <span className={`text-(--text-xs) px-1.5 py-0.5 rounded-full ${
-                  log.status === "disputed" ? "bg-[#460A23]/10 text-[#460A23]" : "bg-[#FA008C]/10 text-[#FA008C]"
+                  log.status === "disputed" ? "bg-[#460A23]/10 text-[#460A23]" : "bg-(--color-fill-2) text-(--color-ink)"
                 }`}>{log.status}</span>
               </div>
             </div>
@@ -348,7 +348,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
                 className="w-[24px] select-none"
               />
             </div>
-            <Link href="/x402" className="x402-badge mx-6 mb-7 transition-colors hover:border-[#FA008C]/50 hover:bg-[#FA008C]/[0.08]">
+            <Link href="/x402" className="x402-badge mx-6 mb-7 transition-colors hover:border-(--color-ink) hover:bg-(--color-fill)">
               <span className="vch">
                 <svg viewBox="0 0 24 24">
                   <path d="M5 12.5l4.5 4.5L19 7" />

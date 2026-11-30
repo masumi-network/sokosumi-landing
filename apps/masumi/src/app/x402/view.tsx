@@ -81,7 +81,7 @@ function PayDot({ on, pink }: { on: boolean; pink?: boolean }) {
   return (
     <span
       className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full text-white text-(--text-xs)"
-      style={{ background: pink ? "#FA008C" : "#0a0a0a" }}
+      style={{ background: pink ? "#171717" : "#0a0a0a" }}
       aria-hidden
     >
       ✓
@@ -176,12 +176,12 @@ export function X402View({ locale }: { locale: Locale }) {
             </h2>
 
             {/* the unlock — x402 + Masumi, natively */}
-            <div className="mt-8 border border-(--color-ink) bg-[#FA008C]/[0.03] hover:border-[#FA008C]/40 transition-colors">
+            <div className="mt-8 border border-(--color-ink) bg-(--color-fill) hover:border-(--color-ink) transition-colors">
               <div className="flex flex-col md:flex-row md:items-center gap-7 md:gap-12 px-7 py-8 md:px-12 md:py-10">
                 <div className="flex items-center gap-5 flex-shrink-0">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/images/x402-logo.svg" alt="x402" className="h-9 md:h-11 w-auto" />
-                  <span className="text-(--text-lead) md:text-(--text-heading) font-light text-[#FA008C]/50" aria-hidden>+</span>
+                  <span className="text-(--text-lead) md:text-(--text-heading) font-light text-(--color-ink)/50" aria-hidden>+</span>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/images/masumi-wordmark.png" alt="Masumi" className="h-7 md:h-8 w-auto" />
                 </div>
@@ -228,7 +228,7 @@ export function X402View({ locale }: { locale: Locale }) {
                     <br className="md:hidden" />x402
                   </p>
                 </div>
-                <div className="px-1.5 py-3 md:p-6 border-l border-(--color-rule) flex flex-col items-center justify-center bg-[#FA008C]/[0.03]">
+                <div className="px-1.5 py-3 md:p-6 border-l border-(--color-rule) flex flex-col items-center justify-center bg-(--color-fill)">
                   <div className="flex items-center justify-center gap-1.5 md:gap-2 mb-2">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src="/images/cardano-ada-logo.png" alt="" aria-hidden className="h-4 w-4 md:h-5 md:w-5" />
@@ -248,7 +248,7 @@ export function X402View({ locale }: { locale: Locale }) {
                 <div
                   key={row.key}
                   className={`grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center border-t border-(--color-rule) ${
-                    row.highlight ? "bg-[#FA008C]/[0.03]" : ""
+                    row.highlight ? "bg-(--color-fill)" : ""
                   }`}
                 >
                   <div className="p-3 md:p-6 min-w-0">
@@ -272,7 +272,7 @@ export function X402View({ locale }: { locale: Locale }) {
 
             {/* connector — what interoperating with Masumi additionally unlocks */}
             <div className="mt-4 flex flex-col items-center gap-1">
-              <span className="text-(--text-lead) font-light text-[#FA008C]/50 leading-none" aria-hidden>
+              <span className="text-(--text-lead) font-light text-(--color-ink)/50 leading-none" aria-hidden>
                 +
               </span>
               <p className="text-(--text-sm) text-(--color-ink) text-center px-4">
@@ -284,7 +284,7 @@ export function X402View({ locale }: { locale: Locale }) {
               {INTEROP_ROWS.map((row, i) => (
                 <div
                   key={row.key}
-                  className={`grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center bg-[#FA008C]/[0.03] ${
+                  className={`grid grid-cols-[1fr_60px_62px_62px] md:grid-cols-[1.4fr_1fr_1fr_1fr] items-center bg-(--color-fill) ${
                     i > 0 ? "border-t border-black/[0.04]" : ""
                   }`}
                 >

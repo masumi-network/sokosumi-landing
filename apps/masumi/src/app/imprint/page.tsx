@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function ImprintPage() {
   return (
     <>
-      <main className="pt-[140px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="wrap max-w-[45rem]">
           <h1 className="mb-16">
             Imprint

@@ -105,7 +105,7 @@ function Cta({ label, href, secondary }: { label: string; href: string; secondar
       href={href}
       className={
         secondary
-          ? "inline-flex items-center text-[14px] font-medium text-black underline underline-offset-4 hover:text-black/60 transition-colors"
+          ? "inline-flex items-center text-[14px] font-medium text-(--color-ink) underline underline-offset-4 hover:text-black/60 transition-colors"
           : "inline-flex items-center gap-2 text-[14px] font-medium bg-black text-white px-6 py-3 rounded-full hover:bg-black/85 transition-colors"
       }
     >
@@ -240,14 +240,14 @@ function ComparisonCell({ value, pink }: { value: string; pink?: boolean }) {
     return (
       <span
         className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full text-white text-(--text-xs)"
-        style={{ background: pink ? "#FA008C" : "#0a0a0a" }}
+        style={{ background: pink ? "#171717" : "#0a0a0a" }}
         aria-hidden
       >
         ✓
       </span>
     );
   }
-  return <span className={`text-(--text-xs) md:text-(--text-sm) text-center leading-tight ${pink ? "text-[#FA008C] font-medium" : "text-[#666]"}`}>{value}</span>;
+  return <span className={`text-(--text-xs) md:text-(--text-sm) text-center leading-tight ${pink ? "text-(--color-ink) font-medium" : "text-(--color-ink-3)"}`}>{value}</span>;
 }
 
 function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTable" }>) {
@@ -269,9 +269,9 @@ function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTabl
             {columns.map((col, i) => (
               <div
                 key={i}
-                className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) text-center ${col.highlight ? "bg-[#FA008C]/[0.05]" : ""}`}
+                className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) text-center ${col.highlight ? "bg-(--color-fill)" : ""}`}
               >
-                <span className={`text-(--text-xs) md:text-(--text-sm) font-medium ${col.highlight ? "text-[#FA008C]" : "text-black"}`}>
+                <span className={`text-(--text-xs) md:text-(--text-sm) font-medium ${col.highlight ? "text-(--color-ink)" : "text-(--color-ink)"}`}>
                   {col.label}
                 </span>
               </div>
@@ -288,7 +288,7 @@ function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTabl
               {columns.map((col, ci) => (
                 <div
                   key={ci}
-                  className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) flex items-center justify-center ${col.highlight ? "bg-[#FA008C]/[0.03]" : ""}`}
+                  className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) flex items-center justify-center ${col.highlight ? "bg-(--color-fill)" : ""}`}
                 >
                   <ComparisonCell value={row.cells?.[ci]?.value ?? ""} pink={col.highlight} />
                 </div>
@@ -517,7 +517,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
             <div
               key={i}
               className={`bg-white p-6 flex flex-col ${
-                plan.highlight ? "border border-[#FA008C]/40 bg-[#FA008C]/[0.02]" : "border border-black/[0.04]"
+                plan.highlight ? "border border-(--color-ink) bg-(--color-fill)" : "shadow-(--shadow-panel)"
               }`}
             >
               {plan.highlight && (
@@ -537,7 +537,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
                     <li key={fi} className="flex items-start gap-2.5">
                       <span
                         className={`inline-flex items-center justify-center w-[16px] h-[16px] rounded-full text-white text-(--text-xs) shrink-0 mt-0.5 ${
-                          plan.highlight ? "bg-[#FA008C]" : "bg-black"
+                          plan.highlight ? "bg-(--color-accent)" : "bg-black"
                         }`}
                         aria-hidden
                       >
@@ -553,7 +553,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
                   href={plan.ctaHref}
                   className={`inline-flex items-center justify-center text-(--text-sm) font-medium px-6 py-3 rounded-full transition-colors mt-8 ${
                     plan.highlight
-                      ? "bg-[#FA008C] text-white hover:bg-[#FA008C]/85"
+                      ? "bg-(--color-accent) text-white hover:bg-(--color-fill-2)"
                       : "bg-black text-white hover:bg-black/85"
                   }`}
                 >

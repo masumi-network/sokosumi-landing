@@ -27,7 +27,7 @@ export default async function Page() {
 
   return (
     <>
-      <main className="pt-[130px] md:pt-[140px] pb-20">
+      <main className="pt-10 md:pt-14 pb-20">
         <div className="wrap">
           <header className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 pb-4 mb-8 border-b border-(--color-rule)">
             <div>

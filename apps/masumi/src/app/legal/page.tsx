@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function LegalIndexPage() {
   return (
     <>
-      <main className="pt-[140px] pb-24">
+      <main className="pt-10 md:pt-14 pb-24">
         <div className="wrap max-w-[45rem]">
           <h1 className="mb-12">Legal</h1>
           <ul className="flex flex-col divide-y divide-(--color-rule)">

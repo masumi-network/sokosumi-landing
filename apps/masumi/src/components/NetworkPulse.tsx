@@ -92,7 +92,7 @@ export default function NetworkPulse() {
     {
       label: "USDM settled",
       value: stats?.volumeUsdm != null ? `$${formatCompact(volume)}` : "—",
-      accent: "#FA008C",
+      accent: "#171717",
     },
     {
       label: "On-chain transactions",

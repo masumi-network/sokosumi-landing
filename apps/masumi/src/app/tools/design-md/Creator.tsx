@@ -489,7 +489,7 @@ function ModeSelect({
                 void submitUrl(s.url);
               }}
               disabled={submitting}
-              className="text-[12px] px-2.5 py-1 rounded-full border border-black/[0.08] bg-white hover:bg-black hover:text-white hover:border-black transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+              className="text-[12px] px-2.5 py-1 rounded-full shadow-(--shadow-panel) bg-white hover:bg-black hover:text-white hover:border-black transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             >
               {s.label}
             </button>
@@ -498,7 +498,7 @@ function ModeSelect({
         <span className="hidden sm:inline w-px h-3 bg-black/[0.1]" aria-hidden />
         <button
           onClick={() => setShowUpload((v) => !v)}
-          className="inline-flex items-center gap-1 text-[12px] text-[#666] hover:text-black transition-colors"
+          className="inline-flex items-center gap-1 text-[12px] text-(--color-ink-3) hover:text-(--color-ink) transition-colors"
         >
           <UploadIcon className="w-3.5 h-3.5" />
           {st("CRE3")}
@@ -734,7 +734,7 @@ function LeadModal({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full sm:max-w-[460px] bg-white rounded-t-[20px] sm:rounded-[16px] border border-black/[0.06] shadow-[0_20px_60px_rgba(0,0,0,0.18)] flex flex-col"
+        className="w-full sm:max-w-[460px] bg-white rounded-t-[20px] sm:rounded-[16px] shadow-(--shadow-panel) shadow-[0_20px_60px_rgba(0,0,0,0.18)] flex flex-col"
       >
         {/* Top accent strip */}
         <div className="h-[3px] bg-(--color-accent) rounded-t-[20px] sm:rounded-t-[16px]" />
@@ -955,9 +955,9 @@ function Loading({ targetUrl }: { targetUrl?: string | null }) {
             key={s}
             className={`flex items-center gap-3 text-(--text-sm) transition-all duration-300 ${
               i < active
-                ? "text-[#999]"
+                ? "text-(--color-ink-3)"
                 : i === active
-                  ? "text-black"
+                  ? "text-(--color-ink)"
                   : "text-[#ccc]"
             }`}
           >
@@ -1118,7 +1118,7 @@ function RenderView({
           {extractMeta?.targetUrl && onRegenerate && (
             <button
               onClick={() => onRegenerate(extractMeta.targetUrl!)}
-              className="inline-flex items-center justify-center gap-1.5 text-[13px] font-normal px-4 py-2 rounded-full border border-black/10 bg-white text-[#666] hover:text-black hover:bg-black/[0.03] transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 text-[13px] font-normal px-4 py-2 rounded-full border border-black/10 bg-white text-(--color-ink-3) hover:text-(--color-ink) hover:bg-black/[0.03] transition-colors"
               title={st("CRE48")}
             >
               <RegenerateIcon className="w-3.5 h-3.5" />
@@ -1130,8 +1130,8 @@ function RenderView({
               onClick={copyShareLink}
               className={`inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
                 shared
-                  ? "bg-[#FA008C]/[0.08] border-[#FA008C]/40 text-[#FA008C]"
-                  : "bg-white border-black/10 text-[#666] hover:text-black hover:bg-black/[0.03]"
+                  ? "bg-(--color-fill) border-(--color-ink) text-(--color-ink)"
+                  : "bg-white border-black/10 text-(--color-ink-3) hover:text-(--color-ink) hover:bg-black/[0.03]"
               }`}
               title={st("CRE49")}
             >
@@ -1152,8 +1152,8 @@ function RenderView({
             onClick={copyMarkdown}
             className={`inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
               copied
-                ? "bg-[#FA008C]/[0.08] border-[#FA008C]/40 text-[#FA008C]"
-                : "bg-white border-black/10 text-black hover:bg-black/[0.03]"
+                ? "bg-(--color-fill) border-(--color-ink) text-(--color-ink)"
+                : "bg-white border-black/10 text-(--color-ink) hover:bg-black/[0.03]"
             }`}
           >
             {copied ? (
@@ -1250,7 +1250,7 @@ function ViewTab({
       className={`text-(--text-sm) px-4 py-2 rounded-full transition-colors ${
         active
           ? "bg-black text-white"
-          : "text-[#666] hover:text-black hover:bg-black/[0.03]"
+          : "text-(--color-ink-3) hover:text-(--color-ink) hover:bg-black/[0.03]"
       }`}
     >
       {children}
@@ -1276,8 +1276,8 @@ function MarkdownView({
         onClick={onCopy}
         className={`absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 text-(--text-xs) px-3 py-1.5 rounded-full border transition-colors ${
           copied
-            ? "bg-[#FA008C]/[0.08] border-[#FA008C]/40 text-[#FA008C]"
-            : "bg-white border-black/10 text-[#666] hover:text-black"
+            ? "bg-(--color-fill) border-(--color-ink) text-(--color-ink)"
+            : "bg-white border-black/10 text-(--color-ink-3) hover:text-(--color-ink)"
         }`}
       >
         {copied ? (
@@ -1311,7 +1311,7 @@ function PostDownloadTip({
 }) {
   const st = siteCopy(locale);
   return (
-    <div className="flex flex-col sm:flex-row sm:items-start gap-3 p-4 sm:p-5 bg-[#FA008C]/[0.06] border border-(--color-ink) rounded-[8px]">
+    <div className="flex flex-col sm:flex-row sm:items-start gap-3 p-4 sm:p-5 bg-(--color-fill) border border-(--color-ink) rounded-[8px]">
       <div className="btn btn--primary flex-shrink-0 w-8 h-8 flex items-center justify-center">
         <CheckIcon className="w-4 h-4" />
       </div>

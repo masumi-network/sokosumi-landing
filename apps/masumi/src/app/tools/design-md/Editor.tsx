@@ -56,7 +56,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
                       colors: { ...fm.colors, [name]: e.target.value },
                     })
                   }
-                  className="w-8 h-8 rounded border border-black/[0.08] cursor-pointer"
+                  className="w-8 h-8 rounded shadow-(--shadow-panel) cursor-pointer"
                 />
                 <input
                   type="text"
@@ -67,7 +67,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
                       colors: { ...fm.colors, [name]: e.target.value },
                     })
                   }
-                  className="flex-1 text-[12px] font-mono px-2 py-1 border border-black/[0.08] rounded bg-white focus:outline-none focus:border-black/30"
+                  className="flex-1 text-[12px] font-mono px-2 py-1 shadow-(--shadow-panel) rounded bg-white focus:outline-none focus:border-black/30"
                 />
               </div>
             ))}
@@ -95,7 +95,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
                     })
                   }
                   placeholder="Inter"
-                  className="flex-1 text-[13px] px-2 py-1 border border-black/[0.08] rounded bg-white focus:outline-none focus:border-black/30"
+                  className="flex-1 text-[13px] px-2 py-1 shadow-(--shadow-panel) rounded bg-white focus:outline-none focus:border-black/30"
                 />
               </div>
             ))}
@@ -126,7 +126,7 @@ function Input({
       type="text"
       value={value}
       onChange={(e) => onChange(e.target.value)}
-      className="w-full text-[14px] px-3 py-2 border border-black/[0.08] rounded bg-white focus:outline-none focus:border-black/30"
+      className="w-full text-[14px] px-3 py-2 shadow-(--shadow-panel) rounded bg-white focus:outline-none focus:border-black/30"
     />
   );
 }
@@ -143,7 +143,7 @@ function Textarea({
       value={value}
       onChange={(e) => onChange(e.target.value)}
       rows={3}
-      className="w-full text-[14px] px-3 py-2 border border-black/[0.08] rounded bg-white focus:outline-none focus:border-black/30 resize-none"
+      className="w-full text-[14px] px-3 py-2 shadow-(--shadow-panel) rounded bg-white focus:outline-none focus:border-black/30 resize-none"
     />
   );
 }

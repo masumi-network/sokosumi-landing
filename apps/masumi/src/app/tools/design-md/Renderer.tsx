@@ -902,7 +902,7 @@ function renderInlineMarkdown(text: string): string {
     .replace(/`(.+?)`/g, '<code class="bg-black/[0.04] px-1 rounded text-[13px] font-mono">$1</code>')
     .replace(
       /\[(.+?)\]\(([^)]+)\)/g,
-      '<a href="$2" class="underline underline-offset-2 hover:text-black" target="_blank" rel="noopener noreferrer">$1</a>',
+      '<a href="$2" class="underline underline-offset-2 hover:text-(--color-ink)" target="_blank" rel="noopener noreferrer">$1</a>',
     )
     .replace(/\n\n/g, "<br/><br/>")
     .replace(/(?:^|\n)- (.+)/g, "<br/>• $1");

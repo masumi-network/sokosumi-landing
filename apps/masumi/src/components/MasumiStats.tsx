@@ -202,7 +202,7 @@ function TransactionsPanel({ open, locale }: { open: boolean; locale: Locale }) 
                 <button
                   onClick={() => fetchPage(page - 1)}
                   disabled={page <= 1 || loading}
-                  className="text-[12px] text-[#999] hover:text-black disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full border border-black/[0.06] hover:border-black/[0.12] transition-colors"
+                  className="text-[12px] text-(--color-ink-3) hover:text-(--color-ink) disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full shadow-(--shadow-panel) hover:border-black/[0.12] transition-colors"
                 >
                   {st("STATS1")}
                 </button>
@@ -210,7 +210,7 @@ function TransactionsPanel({ open, locale }: { open: boolean; locale: Locale }) 
                 <button
                   onClick={() => fetchPage(page + 1)}
                   disabled={txs.length < 10 || loading}
-                  className="text-[12px] text-[#999] hover:text-black disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full border border-black/[0.06] hover:border-black/[0.12] transition-colors"
+                  className="text-[12px] text-(--color-ink-3) hover:text-(--color-ink) disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full shadow-(--shadow-panel) hover:border-black/[0.12] transition-colors"
                 >
                   {st("STATS2")}
                 </button>
@@ -351,7 +351,7 @@ function AgentsPanel({ open, locale }: { open: boolean; locale: Locale }) {
                 <button
                   onClick={() => fetchPage(page - 1)}
                   disabled={page <= 1 || loading}
-                  className="text-[12px] text-[#999] hover:text-black disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full border border-black/[0.06] hover:border-black/[0.12] transition-colors"
+                  className="text-[12px] text-(--color-ink-3) hover:text-(--color-ink) disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full shadow-(--shadow-panel) hover:border-black/[0.12] transition-colors"
                 >
                   {st("STATS1")}
                 </button>
@@ -359,7 +359,7 @@ function AgentsPanel({ open, locale }: { open: boolean; locale: Locale }) {
                 <button
                   onClick={() => fetchPage(page + 1)}
                   disabled={agents.length < 10 || loading}
-                  className="text-[12px] text-[#999] hover:text-black disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full border border-black/[0.06] hover:border-black/[0.12] transition-colors"
+                  className="text-[12px] text-(--color-ink-3) hover:text-(--color-ink) disabled:opacity-30 disabled:cursor-default px-3 py-1 rounded-full shadow-(--shadow-panel) hover:border-black/[0.12] transition-colors"
                 >
                   {st("STATS2")}
                 </button>

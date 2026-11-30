@@ -17,7 +17,7 @@ export function LocaleSwitch({ locale, path }: { locale: Locale; path: string })
       onClick={() => {
         document.cookie = `masumi_locale=${other}; path=/; max-age=31536000; samesite=lax`;
       }}
-      className="text-[13px] text-black/45 hover:text-black underline underline-offset-4 transition-colors"
+      className="text-[13px] text-black/45 hover:text-(--color-ink) underline underline-offset-4 transition-colors"
     >
       {other === "de" ? u("switchToDe") : u("switchToEn")}
     </Link>

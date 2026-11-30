@@ -72,7 +72,7 @@ export async function BlogIndexView({
                 className={`text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
                   !activeCategory
                     ? "bg-black text-white"
-                    : "bg-white border border-black/[0.08] text-[#666] hover:border-black/20"
+                    : "bg-white shadow-(--shadow-panel) text-(--color-ink-3) hover:border-black/20"
                 }`}
               >
                 {u("all")} ({allPosts.length})
@@ -84,7 +84,7 @@ export async function BlogIndexView({
                   className={`text-(--text-sm) font-medium px-4 py-2 rounded-full transition-colors ${
                     activeCategory === cat.name
                       ? "text-white"
-                      : "bg-white border border-black/[0.08] text-[#666] hover:border-black/20"
+                      : "bg-white shadow-(--shadow-panel) text-(--color-ink-3) hover:border-black/20"
                   }`}
                   style={
                     activeCategory === cat.name

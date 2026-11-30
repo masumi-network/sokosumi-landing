@@ -63,7 +63,7 @@ export default function CookieConsent() {
       <div className="mt-3 flex items-center gap-2">
         <button
           onClick={() => writeConsent("declined")}
-          className="text-[12px] px-3 py-1.5 border border-black/[0.12] text-[#666] hover:text-black hover:border-black/[0.32] transition-colors"
+          className="text-[12px] px-3 py-1.5 border border-black/[0.12] text-(--color-ink-3) hover:text-(--color-ink) hover:border-black/[0.32] transition-colors"
         >
           Decline
         </button>

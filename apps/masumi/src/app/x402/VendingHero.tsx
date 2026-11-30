@@ -5,7 +5,7 @@ import { t as copy } from "./copy";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-const PINK = "#FA008C";
+const PINK = "#171717";
 const INK = "#0a0a0a";
 // Match masumi's type: Inter for UI text (inherited from <body>), this mono
 // stack only for code / data (hashes, JSON, HTTP tokens).
@@ -469,7 +469,7 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
       : null;
 
   return (
-    <section className="pt-[140px] pb-16">
+    <section className="pt-10 md:pt-14 pb-16">
       <div className="wrap text-center">
         <p className="text-(--text-sm) text-(--color-ink) mb-3">
           {t("VM1")}
@@ -628,7 +628,7 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
                   <SignRow k="Network" v="Cardano mainnet" last />
                 </dl>
                 <div className="mt-5 flex items-center justify-end gap-2">
-                  <button onClick={() => setSigning(false)} className="text-[13px] font-medium px-4 py-2 rounded-full text-[#555] hover:bg-black/[0.04] transition">
+                  <button onClick={() => setSigning(false)} className="text-[13px] font-medium px-4 py-2 rounded-full text-(--color-ink-3) hover:bg-black/[0.04] transition">
                     {t("VM9")}
                   </button>
                   <button

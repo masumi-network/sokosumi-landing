@@ -37,8 +37,8 @@ export default function NetworkToggle() {
           onClick={() => setNetwork(opt.value)}
           className={`text-[11px] px-2.5 py-1 rounded-full border transition-colors ${
             current === opt.value
-              ? "border-black/[0.12] text-black bg-black/[0.04]"
-              : "border-transparent text-[#999] hover:text-black"
+              ? "border-black/[0.12] text-(--color-ink) bg-black/[0.04]"
+              : "border-transparent text-(--color-ink-3) hover:text-(--color-ink)"
           }`}
         >
           {opt.label}
