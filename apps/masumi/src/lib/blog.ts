@@ -1,3 +1,4 @@
+import { getRequestLocale } from "./request-locale";
 import { cmsFetch, isDraftModeEnabled } from "./cms";
 import { DEFAULT_LOCALE, type Locale } from "./i18n";
 
@@ -40,7 +41,7 @@ function toMeta(doc: CmsPost): PostMeta {
   };
 }
 
-export async function getAllPosts(locale: Locale = DEFAULT_LOCALE): Promise<PostMeta[]> {
+export async function getAllPosts(locale: Locale = getRequestLocale()): Promise<PostMeta[]> {
   const res = await cmsFetch<CmsList>(
     "/posts?where[site][equals]=masumi&limit=100&sort=-date&depth=0",
     { locale },
@@ -50,13 +51,13 @@ export async function getAllPosts(locale: Locale = DEFAULT_LOCALE): Promise<Post
 
 export async function getPostsByCategory(
   category: Category,
-  locale: Locale = DEFAULT_LOCALE,
+  locale: Locale = getRequestLocale(),
 ): Promise<PostMeta[]> {
   return (await getAllPosts(locale)).filter((p) => p.category === category);
 }
 
 export async function getCategories(
-  locale: Locale = DEFAULT_LOCALE,
+  locale: Locale = getRequestLocale(),
 ): Promise<{ name: Category; count: number }[]> {
   const all = await getAllPosts(locale);
   return categories.map((name) => ({
@@ -67,7 +68,7 @@ export async function getCategories(
 
 export async function getPostBySlug(
   slug: string,
-  locale: Locale = DEFAULT_LOCALE,
+  locale: Locale = getRequestLocale(),
 ): Promise<Post | null> {
   const res = await cmsFetch<CmsList>(
     `/posts?where[slug][equals]=${encodeURIComponent(slug)}&limit=1&depth=0`,

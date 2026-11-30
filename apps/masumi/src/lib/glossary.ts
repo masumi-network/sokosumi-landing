@@ -1,3 +1,4 @@
+import { getRequestLocale } from "./request-locale";
 import { cmsFetch, isDraftModeEnabled } from "./cms";
 import { DEFAULT_LOCALE, type Locale } from "./i18n";
 
@@ -9,7 +10,7 @@ export type GlossaryTerm = {
   related?: { term: string; slug: string }[] | number[];
 };
 
-export async function getAllTerms(locale: Locale = DEFAULT_LOCALE): Promise<GlossaryTerm[]> {
+export async function getAllTerms(locale: Locale = getRequestLocale()): Promise<GlossaryTerm[]> {
   const res = await cmsFetch<{ docs: GlossaryTerm[] }>(
     "/glossary?where[site][equals]=masumi&limit=200&sort=term&depth=0",
     { locale },
@@ -19,7 +20,7 @@ export async function getAllTerms(locale: Locale = DEFAULT_LOCALE): Promise<Glos
 
 export async function getTermBySlug(
   slug: string,
-  locale: Locale = DEFAULT_LOCALE,
+  locale: Locale = getRequestLocale(),
 ): Promise<GlossaryTerm | null> {
   const res = await cmsFetch<{ docs: GlossaryTerm[] }>(
     `/glossary?where[slug][equals]=${encodeURIComponent(slug)}&where[site][equals]=masumi&limit=1&depth=1`,

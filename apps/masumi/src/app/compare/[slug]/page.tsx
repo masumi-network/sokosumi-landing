@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RenderBlocks } from "@/components/CmsBlocks";
 import { getAllComparisons, getComparisonBySlug } from "@/lib/content";
 import { getAllPairs, getPair, pairBlocks, pairCopy } from "@/lib/compare-pairs";
+import { getRequestLocale } from "@/lib/request-locale";
 
 export async function generateStaticParams() {
   try {
@@ -25,7 +26,7 @@ export async function generateMetadata({
   if (!comparison) {
     const pair = getPair(slug);
     if (!pair) return { title: "Comparison Not Found" };
-    const { c } = pairCopy(pair, "en");
+    const { c } = pairCopy(pair, getRequestLocale());
     return {
       title: c.metaTitle || c.title,
       description: c.description,
@@ -55,7 +56,7 @@ export default async function ComparisonPage({
   const pair = comparison ? undefined : getPair(slug);
   if (!comparison && !pair) notFound();
   const crumb = comparison ? `Masumi vs. ${comparison.competitor}` : `${pair!.a.name} vs ${pair!.b.name}`;
-  const blocks = comparison ? comparison.layout : pairBlocks(pair!, "en");
+  const blocks = comparison ? comparison.layout : pairBlocks(pair!, getRequestLocale());
   return (
     <>
       <Header product="masumi" />

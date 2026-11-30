@@ -4,7 +4,8 @@ import { Header, Footer, FadeIn } from "@summation/shared";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { cmsFileUrl } from "@/lib/cms";
 import { getAllComparisons, comparisonLogo } from "@/lib/content";
-import { getAllPairs, pairLogo } from "@/lib/compare-pairs";
+import { getAllPairs, pairCopy, pairLogo } from "@/lib/compare-pairs";
+import { getRequestLocale } from "@/lib/request-locale";
 
 export const metadata: Metadata = {
   title: "Compare — Masumi vs. Alternatives",
@@ -94,8 +95,8 @@ export default async function ComparePage() {
                         {pairLogo(p.b.key) && <img src={pairLogo(p.b.key)} alt={p.b.name} className="h-7 w-auto object-contain" />}
                         <span className="text-[13px] font-medium text-[#666]">{p.a.name} vs {p.b.name}</span>
                       </div>
-                      <h3 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">{p.en.title}</h3>
-                      <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">{p.en.description}</p>
+                      <h3 className="text-[18px] font-medium text-black leading-snug mb-2 group-hover:text-black/80 transition-colors">{pairCopy(p, getRequestLocale()).c.title}</h3>
+                      <p className="text-[13px] text-[#919191] leading-[1.5] flex-1">{pairCopy(p, getRequestLocale()).c.description}</p>
                       <span className="text-[12px] text-[#FA008C] mt-4">See comparison →</span>
                     </Link>
                   </FadeIn>

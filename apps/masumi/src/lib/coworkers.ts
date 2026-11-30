@@ -1,6 +1,7 @@
 // AI coworkers and agents (the former Sokosumi catalogue) and the tasks
 // each one offers, read from the content export.
 import { queryFiles } from "./cms-files";
+import { getRequestLocale } from "./request-locale";
 
 export type Vendor = { id: number; name: string; slug: string; description?: string | null; logoUrl?: string | null; logoInvert?: boolean; website?: string | null };
 export type Coworker = {
@@ -41,7 +42,7 @@ export type Offer = {
 
 export const SIGNUP = "https://app.sokosumi.com/signup";
 
-const allCoworkers = (): Coworker[] => queryFiles<Coworker>("/coworkers?limit=500&sort=order").docs;
+const allCoworkers = (): Coworker[] => queryFiles<Coworker>("/coworkers?limit=500&sort=order", getRequestLocale()).docs;
 export function getCoworkers(): Coworker[] {
   return allCoworkers().filter((c) => c.active !== false);
 }
@@ -51,7 +52,7 @@ export const getCoworker = (slug: string): Coworker | undefined => getCoworkers(
 export const vendorOf = (c: Coworker): Vendor | null => (c.vendor && typeof c.vendor === "object" ? c.vendor : null);
 
 export function getOffers(agentSlug?: string): Offer[] {
-  const all = queryFiles<Offer>("/offers?limit=500&sort=order").docs.filter((o) => o.active !== false);
+  const all = queryFiles<Offer>("/offers?limit=500&sort=order", getRequestLocale()).docs.filter((o) => o.active !== false);
   return agentSlug ? all.filter((o) => o.agentSlug === agentSlug) : all;
 }
 export const getOffer = (agentSlug: string, slug: string): Offer | undefined => getOffers(agentSlug).find((o) => o.slug === slug);

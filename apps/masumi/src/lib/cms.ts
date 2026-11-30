@@ -1,7 +1,8 @@
 // Content client. The site used to read a Payload CMS; it now reads the
 // committed export under content/cms through cms-files.ts. The call sites
 // still pass Payload-style paths, so this stays a thin adapter.
-import { DEFAULT_LOCALE, type Locale } from "./i18n";
+import type { Locale } from "./i18n";
+import { getRequestLocale } from "./request-locale";
 import { queryFiles } from "./cms-files";
 
 /** Kept for callers; there is no draft mode without a CMS. */
@@ -14,7 +15,7 @@ export async function cmsFetch<T>(
   opts?: { draft?: boolean; locale?: Locale },
 ): Promise<T | null> {
   try {
-    return queryFiles<unknown>(apiPath, opts?.locale ?? DEFAULT_LOCALE) as unknown as T;
+    return queryFiles<unknown>(apiPath, opts?.locale ?? getRequestLocale()) as unknown as T;
   } catch {
     return null;
   }
