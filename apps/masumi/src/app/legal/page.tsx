@@ -17,9 +17,9 @@ export default function LegalIndexPage() {
           <ul className="flex flex-col divide-y divide-(--color-rule)">
             {getLegalDocs().map((d) => (
               <li key={d.slug}>
-                <Link href={`/legal/${d.slug}`} className="flex items-baseline justify-between gap-6 py-4 text-(--text-sm) text-(--color-ink) hover:opacity-70">
+                <Link href={`/legal/${d.slug}`} className="flex items-baseline justify-between gap-6 py-4 text-(length:--text-sm) text-(--color-ink) hover:opacity-70">
                   <span>{d.title}</span>
-                  <span className="text-(--text-xs) text-(--color-ink-3)">{d.words.toLocaleString("en-US")} words</span>
+                  <span className="text-(length:--text-xs) text-(--color-ink-3)">{d.words.toLocaleString("en-US")} words</span>
                 </Link>
               </li>
             ))}

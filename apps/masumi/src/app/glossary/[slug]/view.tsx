@@ -75,7 +75,7 @@ export async function GlossaryTermView({
           <FadeIn>
             <Link
               href={localePath(locale, "/glossary")}
-              className="inline-flex items-center gap-1.5 text-(--text-sm) text-(--color-ink-3) hover:opacity-70 transition-colors mb-8"
+              className="inline-flex items-center gap-1.5 text-(length:--text-sm) text-(--color-ink-3) hover:opacity-70 transition-colors mb-8"
             >
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M19 12H5M12 19l-7-7 7-7" />
@@ -85,7 +85,7 @@ export async function GlossaryTermView({
             <h1 className="mb-4">
               {term.term}
             </h1>
-            <p className="text-(--text-lead) text-(--color-ink-3) leading-[1.6] mb-10">
+            <p className="text-(length:--text-lead) text-(--color-ink-3) leading-[1.6] mb-10">
               {term.shortDefinition}
             </p>
           </FadeIn>
@@ -100,7 +100,7 @@ export async function GlossaryTermView({
           {related.length > 0 && (
             <FadeIn delay={120}>
               <div className="mt-14 pt-8 border-t border-(--color-rule)">
-                <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
+                <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                   {u("relatedTerms")}
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -121,12 +121,12 @@ export async function GlossaryTermView({
           <FadeIn delay={160}>
             <div className="mt-14 bg-black text-white px-8 py-10 text-center">
               <h2 className="">{u2("ctaHeading")}</h2>
-              <p className="text-(--text-sm) text-white/60 mt-2 max-w-[400px] mx-auto leading-[1.55]">
+              <p className="text-(length:--text-sm) text-white/60 mt-2 max-w-[400px] mx-auto leading-[1.55]">
                 {u2("ctaBody")}
               </p>
               <a
                 href="https://www.masumi.network/dev/masumi/documentation"
-                className="inline-flex items-center gap-2 text-(--text-sm) font-medium bg-white text-(--color-ink) px-6 py-3 rounded-full hover:bg-white/85 transition-colors mt-6"
+                className="inline-flex items-center gap-2 text-(length:--text-sm) font-medium bg-white text-(--color-ink) px-6 py-3 rounded-full hover:bg-white/85 transition-colors mt-6"
               >
                 {u2("ctaButton")}
               </a>

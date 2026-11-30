@@ -31,20 +31,20 @@ export default async function Page() {
         <div className="wrap">
           <header className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 pb-4 mb-8 border-b border-(--color-rule)">
             <div>
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-1.5">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-1.5">
                 Gallery
               </p>
               <h1 className="">
                 Every DESIGN.md the AI has analyzed
               </h1>
-              <p className="text-(--text-sm) text-(--color-ink-3) mt-1">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mt-1">
                 {entries.length} brand{entries.length === 1 ? "" : "s"} —
                 click any card to open its rendered DESIGN.md
               </p>
             </div>
             <Link
               href="/tools/design-md"
-              className="text-(--text-sm) text-(--color-ink-3) hover:opacity-70 underline-offset-2 hover:underline transition-colors self-start sm:self-auto"
+              className="text-(length:--text-sm) text-(--color-ink-3) hover:opacity-70 underline-offset-2 hover:underline transition-colors self-start sm:self-auto"
             >
               ← Back to the tool
             </Link>
@@ -52,7 +52,7 @@ export default async function Page() {
 
           {entries.length === 0 ? (
             <div className="border border-dashed border-(--color-rule) rounded-(--radius-xl) py-20 text-center">
-              <p className="text-(--text-sm) text-(--color-ink-3)">
+              <p className="text-(length:--text-sm) text-(--color-ink-3)">
                 No entries yet. Be the first —{" "}
                 <Link
                   href="/tools/design-md"
@@ -97,7 +97,7 @@ function GalleryCard({ entry }: { entry: SavedExtraction }) {
             className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
           />
         ) : (
-          <div className="absolute inset-0 flex items-center justify-center text-white/70 text-(--text-xs)">
+          <div className="absolute inset-0 flex items-center justify-center text-white/70 text-(length:--text-xs)">
             no preview
           </div>
         )}
@@ -112,15 +112,15 @@ function GalleryCard({ entry }: { entry: SavedExtraction }) {
         )}
         <div className="min-w-0 flex-1">
           <p
-            className="text-(--text-sm) font-medium text-(--color-ink) truncate"
+            className="text-(length:--text-sm) font-medium text-(--color-ink) truncate"
             title={entry.name ?? entry.hostname}
           >
             {entry.name ?? entry.hostname}
           </p>
-          <p className="text-(--text-xs) text-(--color-ink-3) truncate font-mono">
+          <p className="text-(length:--text-xs) text-(--color-ink-3) truncate font-mono">
             {entry.hostname}
           </p>
-          <p className="text-(--text-xs) text-(--color-ink-3) mt-0.5">{created}</p>
+          <p className="text-(length:--text-xs) text-(--color-ink-3) mt-0.5">{created}</p>
         </div>
       </div>
     </Link>

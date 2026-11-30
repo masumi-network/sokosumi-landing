@@ -46,7 +46,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
                   className="w-6 h-6 rounded shadow-(--shadow-panel)"
                   style={{ background: hex }}
                 />
-                <span className="text-(--text-xs) text-(--color-ink-3) w-[80px]">{name}</span>
+                <span className="text-(length:--text-xs) text-(--color-ink-3) w-[80px]">{name}</span>
                 <input
                   type="color"
                   value={hex.length === 7 ? hex : "#000000"}
@@ -81,7 +81,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
           <div className="flex flex-col gap-2">
             {Object.entries(fm.typography).map(([name, t]) => (
               <div key={name} className="flex items-center gap-2">
-                <span className="text-(--text-xs) text-(--color-ink-3) w-[80px]">{name}</span>
+                <span className="text-(length:--text-xs) text-(--color-ink-3) w-[80px]">{name}</span>
                 <input
                   type="text"
                   value={t.fontFamily ?? ""}
@@ -108,7 +108,7 @@ export default function Editor({ system, onChange, locale = "en" }: Props) {
 
 function Label({ children }: { children: React.ReactNode }) {
   return (
-    <label className="block text-(--text-sm) text-(--color-ink-3) mb-2">
+    <label className="block text-(length:--text-sm) text-(--color-ink-3) mb-2">
       {children}
     </label>
   );

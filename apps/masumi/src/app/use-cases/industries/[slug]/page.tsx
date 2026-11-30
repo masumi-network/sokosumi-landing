@@ -65,14 +65,14 @@ export default async function IndustryHubPage({
               ]}
             />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-3">
                 Industry
               </p>
               <h1 className="mb-4">
                 AI agent use cases for {industry.name}
               </h1>
               {industry.description && (
-                <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">
+                <p className="text-(length:--text-sm) md:text-(length:--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">
                   {industry.description}
                 </p>
               )}
@@ -86,20 +86,20 @@ export default async function IndustryHubPage({
                   href={`/use-cases/${uc.slug}`}
                   className="bg-white shadow-(--shadow-panel) p-6 flex flex-col transition-colors h-full group rounded-(--radius-xl)"
                 >
-                  <h2 className="text-(--text-lead) mb-2 group-hover:opacity-70 transition-colors">
+                  <h2 className="text-(length:--text-lead) mb-2 group-hover:opacity-70 transition-colors">
                     {uc.title}
                   </h2>
-                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
+                  <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
                     {uc.description}
                   </p>
-                  <span className="text-(--text-xs) text-(--color-ink) mt-4">Explore use case →</span>
+                  <span className="text-(length:--text-xs) text-(--color-ink) mt-4">Explore use case →</span>
                 </Link>
               </FadeIn>
             ))}
           </div>
 
           {useCases.length === 0 && (
-            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
+            <p className="text-center text-(length:--text-sm) text-(--color-ink-3) mt-12">
               No use cases published for this industry yet —{" "}
               <Link href="/use-cases" className="underline underline-offset-4 hover:opacity-70 transition-colors">
                 browse all use cases

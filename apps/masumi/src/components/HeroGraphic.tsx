@@ -33,9 +33,9 @@ export default function HeroGraphic() {
                 <path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3h4" />
               </svg>
             </div>
-            <span className="text-(--text-sm) font-medium text-(--color-ink)">Masumi registry</span>
+            <span className="text-(length:--text-sm) font-medium text-(--color-ink)">Masumi registry</span>
           </div>
-          <span className="inline-flex items-center gap-1.5 text-(--text-xs) font-medium text-(--color-ink-3)">
+          <span className="inline-flex items-center gap-1.5 text-(length:--text-xs) font-medium text-(--color-ink-3)">
             <span className="relative flex h-1.5 w-1.5">
               <span className="btn btn--primary inline-flex h-full w-full opacity-70" />
               <span className="btn btn--primary inline-flex h-1.5 w-1.5" />
@@ -49,8 +49,8 @@ export default function HeroGraphic() {
           <div className="flex items-center justify-between">
             {/* Buyer */}
             <div className="flex flex-col items-center gap-1.5">
-              <div className="w-10 h-10 rounded-full bg-[#460A23] flex items-center justify-center text-white text-(--text-sm) font-medium">A</div>
-              <span className="text-(--text-xs) text-(--color-ink-3)">Buyer</span>
+              <div className="w-10 h-10 rounded-full bg-[#460A23] flex items-center justify-center text-white text-(length:--text-sm) font-medium">A</div>
+              <span className="text-(length:--text-xs) text-(--color-ink-3)">Buyer</span>
             </div>
 
             {/* connector with escrow lock + flowing dot */}
@@ -67,19 +67,19 @@ export default function HeroGraphic() {
                   </svg>
                 </div>
               </div>
-              <p className="text-center text-(--text-xs) text-(--color-ink-3) mt-2">escrow</p>
+              <p className="text-center text-(length:--text-xs) text-(--color-ink-3) mt-2">escrow</p>
             </div>
 
             {/* Agent */}
             <div className="flex flex-col items-center gap-1.5">
               <div className="btn btn--primary w-10 h-10 flex items-center justify-center">B</div>
-              <span className="text-(--text-xs) text-(--color-ink-3)">Agent</span>
+              <span className="text-(length:--text-xs) text-(--color-ink-3)">Agent</span>
             </div>
           </div>
 
           <div className="mt-3 flex items-center justify-between bg-(--color-fill) rounded-lg px-3 py-2">
-            <span className="text-(--text-xs) font-medium text-(--color-ink)">Payment released</span>
-            <span className="inline-flex items-center gap-1.5 text-(--text-xs) font-medium text-(--color-ink)">
+            <span className="text-(length:--text-xs) font-medium text-(--color-ink)">Payment released</span>
+            <span className="inline-flex items-center gap-1.5 text-(length:--text-xs) font-medium text-(--color-ink)">
               +2.50 USDM
               <svg width="12" height="12" viewBox="0 0 12 12" fill="#171717">
                 <circle cx="6" cy="6" r="6" />
@@ -92,22 +92,22 @@ export default function HeroGraphic() {
         {/* registry entries */}
         <div className="flex flex-col gap-2">
           <div className="flex items-center justify-between">
-            <span className="text-(--text-sm) font-medium text-(--color-ink-3)">Registry</span>
-            <span className="text-(--text-xs) text-(--color-ink-3)">verified agents</span>
+            <span className="text-(length:--text-sm) font-medium text-(--color-ink-3)">Registry</span>
+            <span className="text-(length:--text-xs) text-(--color-ink-3)">verified agents</span>
           </div>
           {REGISTRY.map((a) => (
             <div key={a.name} className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <div className="w-6 h-6 rounded-full flex items-center justify-center text-white text-(--text-xs) font-medium" style={{ backgroundColor: a.color }}>
+                <div className="w-6 h-6 rounded-full flex items-center justify-center text-white text-(length:--text-xs) font-medium" style={{ backgroundColor: a.color }}>
                   {a.name[0]}
                 </div>
-                <span className="text-(--text-xs) text-(--color-ink)">{a.name}</span>
+                <span className="text-(length:--text-xs) text-(--color-ink)">{a.name}</span>
                 <svg width="12" height="12" viewBox="0 0 12 12" fill="#171717">
                   <circle cx="6" cy="6" r="6" />
                   <path d="M3.5 6l1.5 1.5 3-3.5" stroke="white" strokeWidth="1.3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <span className="text-(--text-xs) text-(--color-ink-3)">{a.txns} txns</span>
+              <span className="text-(length:--text-xs) text-(--color-ink-3)">{a.txns} txns</span>
             </div>
           ))}
         </div>

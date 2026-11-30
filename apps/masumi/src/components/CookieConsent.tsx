@@ -49,7 +49,7 @@ export default function CookieConsent() {
       aria-label="Cookie consent"
       className="fixed bottom-3 left-3 right-3 sm:left-auto sm:right-4 sm:bottom-4 sm:max-w-[380px] z-[100] bg-white shadow-(--shadow-panel) shadow-[0_4px_24px_-4px_rgba(0,0,0,0.08)] p-4 rounded-(--radius-xl)"
     >
-      <p className="text-(--text-sm) text-(--color-ink) leading-[1.5]">
+      <p className="text-(length:--text-sm) text-(--color-ink) leading-[1.5]">
         We use Google Analytics to understand how visitors use the site.
         It sets cookies on your device.{" "}
         <Link

@@ -30,17 +30,17 @@ export function PressPageView({ locale }: { locale: Locale }) {
           <h1 className="mb-6">
             {st("PRESS1")}
           </h1>
-          <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-16">
+          <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-16">
             {st("PRESS2")}
           </p>
 
           <div className="flex flex-col gap-16">
             {/* About */}
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("PRESS3")}
               </h2>
-              <div className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] flex flex-col gap-4">
+              <div className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] flex flex-col gap-4">
                 <p>
                   {st("PRESS4")}
                 </p>
@@ -55,10 +55,10 @@ export function PressPageView({ locale }: { locale: Locale }) {
 
             {/* Brand Assets */}
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("PRESS6")}
               </h2>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-6">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-6">
                 {st("PRESS7")}
               </p>
               <a
@@ -76,15 +76,15 @@ export function PressPageView({ locale }: { locale: Locale }) {
 
             {/* Contact */}
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("PRESS9")}
               </h2>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
                 {st("PRESS10")}
               </p>
               <a
                 href="mailto:info@masumi.network"
-                className="inline-flex items-center gap-2 text-(--text-sm) text-(--color-ink) hover:opacity-70 transition-colors"
+                className="inline-flex items-center gap-2 text-(length:--text-sm) text-(--color-ink) hover:opacity-70 transition-colors"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="flex-shrink-0">
                   <rect x="1.5" y="3.5" width="13" height="9" rx="1" stroke="currentColor" strokeWidth="1.2"/>

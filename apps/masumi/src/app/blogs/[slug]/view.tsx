@@ -62,7 +62,7 @@ export async function BlogPostView({
         <div className="wrap max-w-[45rem]">
           <Link
             href={localePath(locale, "/blogs")}
-            className="inline-flex items-center gap-1.5 text-(--text-sm) text-(--color-ink-3) hover:opacity-70 transition-colors mb-8"
+            className="inline-flex items-center gap-1.5 text-(length:--text-sm) text-(--color-ink-3) hover:opacity-70 transition-colors mb-8"
           >
             <svg
               width="14"
@@ -81,7 +81,7 @@ export async function BlogPostView({
 
           <div>
             <span
-              className="text-(--text-xs) font-medium px-2.5 py-1 rounded-full inline-block mb-4"
+              className="text-(length:--text-xs) font-medium px-2.5 py-1 rounded-full inline-block mb-4"
               style={{
                 backgroundColor: `${categoryColors[post.category]}15`,
                 color: categoryColors[post.category],
@@ -92,7 +92,7 @@ export async function BlogPostView({
             <h1 className="mb-4">
               {post.title}
             </h1>
-            <div className="flex items-center gap-3 text-(--text-sm) text-(--color-ink-3) mb-12">
+            <div className="flex items-center gap-3 text-(length:--text-sm) text-(--color-ink-3) mb-12">
               <span>{post.author}</span>
               <span className="w-1 h-1 rounded-full bg-[#ccc]" />
               <span>

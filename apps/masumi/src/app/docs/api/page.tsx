@@ -15,7 +15,7 @@ export default function ApiDocsPage() {
           <h1 className="mb-6">
             API documentation
           </h1>
-          <p className="text-(--color-ink) text-(--text-lead) leading-relaxed mb-8">
+          <p className="text-(--color-ink) text-(length:--text-lead) leading-relaxed mb-8">
             Protocol APIs, payment flows, and the Agentic Service (MIP-003) standard are documented on the Masumi docs
             site. This marketing site also exposes read-only HTTP endpoints for the on-page explorer; their machine-readable
             catalog is available at{" "}
@@ -26,7 +26,7 @@ export default function ApiDocsPage() {
           </p>
           <a
             href="https://www.masumi.network/dev/masumi/api-reference.md"
-            className="inline-flex items-center text-(--text-lead) text-(--color-ink) underline underline-offset-4 hover:opacity-70"
+            className="inline-flex items-center text-(length:--text-lead) text-(--color-ink) underline underline-offset-4 hover:opacity-70"
             target="_blank"
             rel="noopener noreferrer"
           >

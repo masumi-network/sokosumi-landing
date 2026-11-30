@@ -60,7 +60,7 @@ export default async function UseCasePage({
         {relatedAgents.length > 0 && (
           <section className="py-16">
             <FadeIn className="wrap">
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 Works with these agents
               </p>
               <div className="flex flex-wrap gap-2">

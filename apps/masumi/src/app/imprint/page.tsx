@@ -15,7 +15,7 @@ export default function ImprintPage() {
             Imprint
           </h1>
 
-          <div className="flex flex-col gap-12 text-(--text-sm) text-(--color-ink-3) leading-[1.7]">
+          <div className="flex flex-col gap-12 text-(length:--text-sm) text-(--color-ink-3) leading-[1.7]">
             <section>
               <h2 className="mb-4">Plan.Net Group</h2>
               <p>

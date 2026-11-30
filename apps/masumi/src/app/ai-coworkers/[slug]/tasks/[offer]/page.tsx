@@ -31,15 +31,15 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
       <main className="pt-10 md:pt-14 pb-24">
         <div className="wrap max-w-[60rem]">
           <Breadcrumbs items={[{ label: "AI coworkers", href: "/ai-coworkers" }, { label: c.name, href: `/ai-coworkers/${c.slug}` }, { label: o.title }]} />
-          <p className="mt-10 text-(--text-sm) text-(--color-ink-3) mb-3">{o.category ?? "Task"}{o.output ? ` · ${o.output}` : ""} · by {c.name}</p>
+          <p className="mt-10 text-(length:--text-sm) text-(--color-ink-3) mb-3">{o.category ?? "Task"}{o.output ? ` · ${o.output}` : ""} · by {c.name}</p>
           <h1 className="">{o.title}</h1>
-          {(o.description || o.deliverable) && <p className="text-(--text-lead) text-(--color-ink-3) leading-[1.6] mt-5 max-w-[640px]">{o.description || o.deliverable}</p>}
-          {o.description && o.deliverable && <p className="text-(--text-sm) text-(--color-ink-3) mt-3 max-w-[640px]"><span className="text-(--color-ink)">You get:</span> {o.deliverable}</p>}
+          {(o.description || o.deliverable) && <p className="text-(length:--text-lead) text-(--color-ink-3) leading-[1.6] mt-5 max-w-[640px]">{o.description || o.deliverable}</p>}
+          {o.description && o.deliverable && <p className="text-(length:--text-sm) text-(--color-ink-3) mt-3 max-w-[640px]"><span className="text-(--color-ink)">You get:</span> {o.deliverable}</p>}
 
           {o.prompt && (
             <section className="mt-12">
               <h2 className="mb-4">The brief</h2>
-              <blockquote className="border-l-2 border-(--color-ink) pl-5 text-(--text-sm) text-(--color-ink-3) leading-[1.7] whitespace-pre-line">{o.prompt}</blockquote>
+              <blockquote className="border-l-2 border-(--color-ink) pl-5 text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] whitespace-pre-line">{o.prompt}</blockquote>
             </section>
           )}
 
@@ -51,9 +51,9 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
                   x.type === "image" && x.url ? (
                     <a key={i} href={x.url} target="_blank" rel="noreferrer" className="block shadow-(--shadow-panel) bg-(--color-fill) overflow-hidden rounded-(--radius-xl)"><img src={x.url} alt={`${o.title} sample ${i + 1}`} className="w-full h-auto" loading="lazy" /></a>
                   ) : x.url ? (
-                    <a key={i} href={x.url} target="_blank" rel="noreferrer" className="block shadow-(--shadow-panel) p-5 text-(--text-sm) text-(--color-ink) underline underline-offset-2 rounded-(--radius-xl)">Open sample {i + 1}{x.type ? ` (${x.type})` : ""}</a>
+                    <a key={i} href={x.url} target="_blank" rel="noreferrer" className="block shadow-(--shadow-panel) p-5 text-(length:--text-sm) text-(--color-ink) underline underline-offset-2 rounded-(--radius-xl)">Open sample {i + 1}{x.type ? ` (${x.type})` : ""}</a>
                   ) : (
-                    <pre key={i} className="shadow-(--shadow-panel) bg-(--color-fill) p-5 text-(--text-sm) text-(--color-ink-3) whitespace-pre-wrap rounded-(--radius-xl)">{x.text}</pre>
+                    <pre key={i} className="shadow-(--shadow-panel) bg-(--color-fill) p-5 text-(length:--text-sm) text-(--color-ink-3) whitespace-pre-wrap rounded-(--radius-xl)">{x.text}</pre>
                   ),
                 )}
               </div>
@@ -62,8 +62,8 @@ export default async function OfferPage({ params }: { params: Promise<{ slug: st
 
           <section className="mt-16 bg-black text-white rounded-(--radius-xl) p-10 text-center">
             <h2 className="mb-3">Run this with {c.name}</h2>
-            <p className="text-(--text-sm) text-white/70 mb-6">{c.credits ? `${c.credits} credits per run. ` : ""}Free credits on every new seat.</p>
-            <a href={SIGNUP} className="inline-flex items-center gap-2 text-(--text-sm) font-medium bg-white text-(--color-ink) px-6 py-3 rounded-full">Create a free account</a>
+            <p className="text-(length:--text-sm) text-white/70 mb-6">{c.credits ? `${c.credits} credits per run. ` : ""}Free credits on every new seat.</p>
+            <a href={SIGNUP} className="inline-flex items-center gap-2 text-(length:--text-sm) font-medium bg-white text-(--color-ink) px-6 py-3 rounded-full">Create a free account</a>
           </section>
         </div>
       </main>

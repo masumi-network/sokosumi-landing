@@ -127,11 +127,11 @@ export default function ActivityHeatmap() {
       <div className="flex items-center justify-between mb-4">
         <div>
           <h3 className="">Activity</h3>
-          <p className="text-(--text-xs) text-(--color-ink-3) mt-0.5">
+          <p className="text-(length:--text-xs) text-(--color-ink-3) mt-0.5">
             {totalTxs.toLocaleString()} transactions in the last year
           </p>
         </div>
-        <div className="flex items-center gap-1.5 text-(--text-xs) text-(--color-ink-3)">
+        <div className="flex items-center gap-1.5 text-(length:--text-xs) text-(--color-ink-3)">
           <span>Less</span>
           {[0, 1, 2, 3, 4].map((level) => (
             <div
@@ -150,7 +150,7 @@ export default function ActivityHeatmap() {
           {weeks.map((_, wi) => {
             const ml = monthLabels.find((m) => m.col === wi);
             return (
-              <div key={wi} className="flex-1 min-w-0 text-(--text-xs) text-(--color-ink-3) leading-none truncate">
+              <div key={wi} className="flex-1 min-w-0 text-(length:--text-xs) text-(--color-ink-3) leading-none truncate">
                 {ml ? ml.label : ""}
               </div>
             );
@@ -161,7 +161,7 @@ export default function ActivityHeatmap() {
           {/* Day-of-week labels */}
           <div className="flex flex-col gap-[2px] mr-1 shrink-0">
             {["", "Mon", "", "Wed", "", "Fri", ""].map((d, i) => (
-              <div key={i} className="text-(--text-xs) text-(--color-ink-3) leading-none w-[24px] text-right pr-1 aspect-square flex items-center justify-end">
+              <div key={i} className="text-(length:--text-xs) text-(--color-ink-3) leading-none w-[24px] text-right pr-1 aspect-square flex items-center justify-end">
                 {d}
               </div>
             ))}
@@ -208,7 +208,7 @@ export default function ActivityHeatmap() {
       {/* Tooltip */}
       {tooltip && (
         <div
-          className="absolute bg-black text-white text-(--text-xs) px-2.5 py-1.5 rounded whitespace-nowrap z-20 pointer-events-none"
+          className="absolute bg-black text-white text-(length:--text-xs) px-2.5 py-1.5 rounded whitespace-nowrap z-20 pointer-events-none"
           style={{ left: tooltip.x, top: tooltip.y }}
         >
           {formatTooltipDate(tooltip.date)}: {tooltip.count} transaction{tooltip.count !== 1 ? "s" : ""}

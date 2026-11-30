@@ -118,7 +118,7 @@ export default function UserTypeToggle({
             }`}
           >
             <div className="human-content text-center w-full px-4">
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-4 leading-[1.5]">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4 leading-[1.5]">
                 {st("UTT3")}
               </p>
               <a
@@ -138,16 +138,16 @@ export default function UserTypeToggle({
             }`}
           >
             <div className="agent-content w-full px-4">
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-4 text-center leading-[1.5]">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4 text-center leading-[1.5]">
                 {st("UTT5")}
               </p>
               <div className="relative group">
-                <div className="bg-(--color-black) shadow-(--shadow-panel) rounded-(--radius-xl) p-4 font-mono text-(--text-sm) overflow-x-auto">
+                <div className="bg-(--color-black) shadow-(--shadow-panel) rounded-(--radius-xl) p-4 font-mono text-(length:--text-sm) overflow-x-auto">
                   <code className="text-white whitespace-nowrap">{skillUrl}</code>
                 </div>
                 <button
                   onClick={handleCopy}
-                  className="absolute top-3 right-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm px-3 py-1.5 rounded-lg text-white text-(--text-xs) transition-all duration-200 opacity-0 group-hover:opacity-100"
+                  className="absolute top-3 right-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm px-3 py-1.5 rounded-lg text-white text-(length:--text-xs) transition-all duration-200 opacity-0 group-hover:opacity-100"
                 >
                   {copied ? (
                     <span className="flex items-center gap-1.5">

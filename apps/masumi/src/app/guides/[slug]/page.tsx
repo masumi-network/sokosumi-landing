@@ -56,13 +56,13 @@ export default async function GuidePage({
             <Breadcrumbs
               items={[{ label: "Guides", href: "/guides" }, { label: guide.title }]}
             />
-            <p className="text-(--text-sm) text-(--color-ink-3) mt-12 mb-4">
+            <p className="text-(length:--text-sm) text-(--color-ink-3) mt-12 mb-4">
               {GUIDE_CATEGORY_LABELS[guide.category] ?? guide.category}
             </p>
             <h1 className="mb-4">
               {guide.title}
             </h1>
-            <p className="text-(--text-lead) text-(--color-ink-3) leading-[1.6] mb-12">
+            <p className="text-(length:--text-lead) text-(--color-ink-3) leading-[1.6] mb-12">
               {guide.description}
             </p>
           </FadeIn>
@@ -77,7 +77,7 @@ export default async function GuidePage({
           {related.length > 0 && (
             <FadeIn delay={120}>
               <div className="mt-14 pt-8 border-t border-(--color-rule)">
-                <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
+                <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                   Related guides
                 </p>
                 <div className="flex flex-wrap gap-2">

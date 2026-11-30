@@ -311,7 +311,7 @@ export function X402PaymentFields({
                     />
                     <div className="min-w-0">
                       <span className="block text-sm">{chain.displayName}</span>
-                      <span className="block font-mono text-(--text-xs) text-masumi-muted">
+                      <span className="block font-mono text-(length:--text-xs) text-masumi-muted">
                         {chain.caip2Id}
                       </span>
                     </div>
@@ -337,7 +337,7 @@ export function X402PaymentFields({
                     />
                     <div className="min-w-0">
                       <span className="block text-sm">{chain.displayName}</span>
-                      <span className="block font-mono text-(--text-xs) text-masumi-muted">
+                      <span className="block font-mono text-(length:--text-xs) text-masumi-muted">
                         {chain.caip2Id}
                       </span>
                     </div>

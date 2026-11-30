@@ -640,7 +640,7 @@ export default function PrivacyPage() {
             </p>
 
             <hr />
-            <p className="text-(--text-sm) text-(--color-ink-3)">Status: February 2025</p>
+            <p className="text-(length:--text-sm) text-(--color-ink-3)">Status: February 2025</p>
           </div>
         </div>
       </main>

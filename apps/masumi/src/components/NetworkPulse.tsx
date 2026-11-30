@@ -116,7 +116,7 @@ export default function NetworkPulse() {
               className="w-1.5 h-1.5 rounded-full"
               style={{ backgroundColor: tile.accent }}
             />
-            <span className="text-(--text-sm) font-medium text-(--color-ink-3)">
+            <span className="text-(length:--text-sm) font-medium text-(--color-ink-3)">
               {tile.label}
             </span>
             {tile.live && stats?.lastTransactionTime && (
@@ -126,7 +126,7 @@ export default function NetworkPulse() {
               </span>
             )}
           </div>
-          <span className="text-(--text-lead) md:text-(--text-heading) font-normal tracking-[-0.5px] text-(--color-ink) tabular-nums leading-none">
+          <span className="text-(length:--text-lead) md:text-(length:--text-heading) font-normal tracking-[-0.5px] text-(--color-ink) tabular-nums leading-none">
             {tile.value}
           </span>
         </div>

@@ -28,16 +28,16 @@ export function ContactPageView({ locale }: { locale: Locale }) {
           <h1 className="mb-6">
             {st("CONTACT1")}
           </h1>
-          <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-16">
+          <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-16">
             {st("CONTACT2")}
           </p>
 
           <div className="flex flex-col gap-16">
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("CONTACT3")}
               </h2>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
                 {st("CONTACT4")}
               </p>
               <a href="mailto:info@masumi.network" className={linkClass}>
@@ -50,10 +50,10 @@ export function ContactPageView({ locale }: { locale: Locale }) {
             </section>
 
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("CONTACT6")}
               </h2>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
                 {st("CONTACT7")}
               </p>
               <div className="flex flex-col gap-3">
@@ -67,10 +67,10 @@ export function ContactPageView({ locale }: { locale: Locale }) {
             </section>
 
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("CONTACT10")}
               </h2>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
                 {st("CONTACT11")}
               </p>
               <Link href="/press" className={linkClass}>
@@ -79,10 +79,10 @@ export function ContactPageView({ locale }: { locale: Locale }) {
             </section>
 
             <section>
-              <h2 className="text-(--text-sm) text-(--color-ink-3) mb-4">
+              <h2 className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                 {st("CONTACT13")}
               </h2>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.7] mb-4">
                 {st("CONTACT14")}
               </p>
               <Link href="/imprint" className={linkClass}>

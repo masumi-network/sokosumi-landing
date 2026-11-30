@@ -424,7 +424,7 @@ function ModeSelect({
         className="flex items-stretch gap-1.5 p-1.5 border border-(--color-rule) bg-white rounded-(--radius-xl) focus-within:border-black/30 transition-colors"
       >
         <div className="flex-1 flex items-center gap-3 min-w-0 pl-3">
-          <span className="text-(--text-sm) text-(--color-ink-3) shrink-0 hidden sm:inline">
+          <span className="text-(length:--text-sm) text-(--color-ink-3) shrink-0 hidden sm:inline">
             URL
           </span>
           <input
@@ -455,7 +455,7 @@ function ModeSelect({
         <button
           type="submit"
           disabled={submitting || !valid}
-          className="inline-flex items-center justify-center gap-2 bg-black text-white text-(--text-sm) font-medium px-4 md:px-6 rounded-[10px] hover:bg-black/85 transition-colors disabled:opacity-40 disabled:cursor-not-allowed shrink-0"
+          className="inline-flex items-center justify-center gap-2 bg-black text-white text-(length:--text-sm) font-medium px-4 md:px-6 rounded-[10px] hover:bg-black/85 transition-colors disabled:opacity-40 disabled:cursor-not-allowed shrink-0"
         >
           {submitting ? (
             <>
@@ -466,7 +466,7 @@ function ModeSelect({
             <>
               <span className="hidden sm:inline">{st("CRE2")}</span>
               <span className="sm:hidden">Go</span>
-              <span className="hidden md:inline text-(--text-xs) opacity-60 border border-white/30 rounded px-1.5 py-0.5">
+              <span className="hidden md:inline text-(length:--text-xs) opacity-60 border border-white/30 rounded px-1.5 py-0.5">
                 ↵
               </span>
             </>
@@ -475,8 +475,8 @@ function ModeSelect({
       </form>
 
       {/* Secondary actions row */}
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-3 text-(--text-sm)">
-        <span className="text-(--text-sm) text-(--color-ink-3)">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-3 text-(length:--text-sm)">
+        <span className="text-(length:--text-sm) text-(--color-ink-3)">
           Try
         </span>
         <div className="flex flex-wrap items-center gap-1.5">
@@ -503,7 +503,7 @@ function ModeSelect({
           <UploadIcon className="w-3.5 h-3.5" />
           {st("CRE3")}
           <span
-            className={`text-(--text-xs) transition-transform ${showUpload ? "rotate-180" : ""}`}
+            className={`text-(length:--text-xs) transition-transform ${showUpload ? "rotate-180" : ""}`}
             aria-hidden
           >
             ▾
@@ -511,7 +511,7 @@ function ModeSelect({
         </button>
         <button
           onClick={onExample}
-          className="text-(--text-xs) text-(--color-ink-3) hover:opacity-70 transition-colors"
+          className="text-(length:--text-xs) text-(--color-ink-3) hover:opacity-70 transition-colors"
         >
           {st("CRE4")}
         </button>
@@ -546,12 +546,12 @@ function EmptyWorkspace({ locale }: { locale: Locale }) {
   return (
     <div className="mt-2 border border-dashed border-(--color-rule) rounded-(--radius-xl) py-16 md:py-20 px-6 flex flex-col items-center justify-center gap-3 text-center bg-[radial-gradient(circle_at_center,rgba(0,0,0,0.02)_1px,transparent_1px)] [background-size:20px_20px]">
       <div className="btn btn--dark w-8 h-8 flex items-center justify-center">
-        <span className="text-(--text-sm) text-(--color-ink-3)" aria-hidden>↑</span>
+        <span className="text-(length:--text-sm) text-(--color-ink-3)" aria-hidden>↑</span>
       </div>
-      <p className="text-(--text-sm) text-(--color-ink-3)">
+      <p className="text-(length:--text-sm) text-(--color-ink-3)">
         {st("CRE5")}
       </p>
-      <p className="text-(--text-xs) text-(--color-ink-3) max-w-[420px] leading-[1.5]">
+      <p className="text-(length:--text-xs) text-(--color-ink-3) max-w-[420px] leading-[1.5]">
         {st("CRE6")} <code className="font-mono">DESIGN.md</code>.
       </p>
     </div>
@@ -601,20 +601,20 @@ function ErrorBanner({
   const st = siteCopy(locale);
   return (
     <div className="flex items-start gap-3 p-4 bg-[#B8422E]/[0.05] border border-[#B8422E]/30 rounded-[8px]">
-      <div className="flex-shrink-0 w-5 h-5 rounded-full bg-[#B8422E]/15 text-[#B8422E] flex items-center justify-center text-(--text-xs) font-medium mt-0.5">
+      <div className="flex-shrink-0 w-5 h-5 rounded-full bg-[#B8422E]/15 text-[#B8422E] flex items-center justify-center text-(length:--text-xs) font-medium mt-0.5">
         !
       </div>
       <div className="flex-1 min-w-0">
-        <p className="text-(--text-sm) font-medium text-[#B8422E] mb-0.5">
+        <p className="text-(length:--text-sm) font-medium text-[#B8422E] mb-0.5">
           {st("CRE8")}
         </p>
-        <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] break-words">
+        <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.5] break-words">
           {humanizeError(message)}
         </p>
       </div>
       <button
         onClick={onDismiss}
-        className="flex-shrink-0 text-(--text-sm) text-(--color-ink-3) hover:opacity-70 px-2 py-0.5"
+        className="flex-shrink-0 text-(length:--text-sm) text-(--color-ink-3) hover:opacity-70 px-2 py-0.5"
         aria-label={st("CRE43")}
       >
         ✕
@@ -741,7 +741,7 @@ function LeadModal({
 
         <div className="p-6 md:p-8">
           <div className="flex items-start justify-between mb-1">
-            <p className="text-(--text-sm) text-(--color-ink-3)">
+            <p className="text-(length:--text-sm) text-(--color-ink-3)">
               {st("CRE10")}
             </p>
             <button
@@ -760,13 +760,13 @@ function LeadModal({
             Free competitive analysis{" "}
             <span className="text-(--color-ink)">+</span> {st("CRE11")}
           </h2>
-          <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55] mb-6">
+          <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55] mb-6">
             {st("CRE12")}
           </p>
 
           <form onSubmit={handleSubmit} className="flex flex-col gap-4">
             <label className="flex flex-col gap-2">
-              <span className="text-(--text-sm) text-(--color-ink-3)">
+              <span className="text-(length:--text-sm) text-(--color-ink-3)">
                 {st("CRE13")}
               </span>
               <input
@@ -781,7 +781,7 @@ function LeadModal({
               />
             </label>
             <label className="flex flex-col gap-2">
-              <span className="text-(--text-sm) text-(--color-ink-3)">
+              <span className="text-(length:--text-sm) text-(--color-ink-3)">
                 Email
               </span>
               <input
@@ -803,14 +803,14 @@ function LeadModal({
                 onChange={(e) => setAgreed(e.target.checked)}
                 className="mt-[3px] w-4 h-4 accent-[#FA008C] cursor-pointer"
               />
-              <span className="text-(--text-xs) text-(--color-ink-3) leading-[1.5]">
+              <span className="text-(length:--text-xs) text-(--color-ink-3) leading-[1.5]">
                 {st("CRE15")}
               </span>
             </label>
 
             {err && (
-              <p className="text-(--text-xs) text-[#B8422E] flex items-start gap-1.5">
-                <span className="inline-block w-3 h-3 rounded-full bg-[#B8422E]/15 text-[#B8422E] text-center leading-none font-medium pt-px text-(--text-xs)">
+              <p className="text-(length:--text-xs) text-[#B8422E] flex items-start gap-1.5">
+                <span className="inline-block w-3 h-3 rounded-full bg-[#B8422E]/15 text-[#B8422E] text-center leading-none font-medium pt-px text-(length:--text-xs)">
                   !
                 </span>
                 {err}
@@ -820,7 +820,7 @@ function LeadModal({
             <button
               type="submit"
               disabled={!canSubmit}
-              className="mt-1 inline-flex items-center justify-center gap-2 bg-black text-white text-(--text-sm) font-medium px-6 py-3 rounded-[10px] hover:bg-black/85 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+              className="mt-1 inline-flex items-center justify-center gap-2 bg-black text-white text-(length:--text-sm) font-medium px-6 py-3 rounded-[10px] hover:bg-black/85 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             >
               {submitting ? (
                 <>
@@ -832,7 +832,7 @@ function LeadModal({
               )}
             </button>
 
-            <p className="text-(--text-xs) text-(--color-ink-3) leading-[1.6] mt-1">
+            <p className="text-(length:--text-xs) text-(--color-ink-3) leading-[1.6] mt-1">
               *By entering your data for a free analysis, you agree to our{" "}
               <a
                 href="https://www.sokosumi.com/privacy-policy"
@@ -896,8 +896,8 @@ function FileDrop({
         if (file) onFile(file);
       }}
     >
-      <p className="text-(--text-sm) text-(--color-ink)">{st("CRE20")}</p>
-      <p className="text-(--text-xs) text-(--color-ink-3)">{st("CRE21")}</p>
+      <p className="text-(length:--text-sm) text-(--color-ink)">{st("CRE20")}</p>
+      <p className="text-(length:--text-xs) text-(--color-ink-3)">{st("CRE21")}</p>
       <input
         type="file"
         accept=".md,text/markdown,text/plain"
@@ -953,7 +953,7 @@ function Loading({ targetUrl }: { targetUrl?: string | null }) {
         {steps.map((s, i) => (
           <li
             key={s}
-            className={`flex items-center gap-3 text-(--text-sm) transition-all duration-300 ${
+            className={`flex items-center gap-3 text-(length:--text-sm) transition-all duration-300 ${
               i < active
                 ? "text-(--color-ink-3)"
                 : i === active
@@ -1083,7 +1083,7 @@ function RenderView({
       {/* Toolbar */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between pb-5 border-b border-(--color-rule)">
         <div className="flex flex-wrap items-center gap-2">
-          <p className="text-(--text-sm) text-(--color-ink-3)">
+          <p className="text-(length:--text-sm) text-(--color-ink-3)">
             {sourceLabel}
           </p>
           {extractMeta?.source === "llm" && (
@@ -1101,7 +1101,7 @@ function RenderView({
           )}
           {extractMeta?.source === "heuristic" && source === "url" && (
             <span
-              className="text-(--text-xs) px-2 py-0.5 rounded-full border border-[#B8422E]/30 text-[#B8422E]"
+              className="text-(length:--text-xs) px-2 py-0.5 rounded-full border border-[#B8422E]/30 text-[#B8422E]"
               title={st("CRE47")}
             >
               {st("CRE24")}
@@ -1111,7 +1111,7 @@ function RenderView({
         <div className="flex flex-wrap items-center gap-x-2 gap-y-2 lg:justify-end">
           <button
             onClick={onReset}
-            className="text-(--text-sm) text-(--color-ink-3) hover:opacity-70 underline-offset-2 hover:underline transition-colors mr-2"
+            className="text-(length:--text-sm) text-(--color-ink-3) hover:opacity-70 underline-offset-2 hover:underline transition-colors mr-2"
           >
             ← Start over
           </button>
@@ -1128,7 +1128,7 @@ function RenderView({
           {extractMeta?.savedId !== undefined && (
             <button
               onClick={copyShareLink}
-              className={`inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
+              className={`inline-flex items-center justify-center gap-1.5 text-(length:--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
                 shared
                   ? "bg-(--color-fill) border-(--color-ink) text-(--color-ink)"
                   : "bg-white border-black/10 text-(--color-ink-3) hover:text-(--color-ink) hover:bg-black/[0.03]"
@@ -1150,7 +1150,7 @@ function RenderView({
           )}
           <button
             onClick={copyMarkdown}
-            className={`inline-flex items-center justify-center gap-1.5 text-(--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
+            className={`inline-flex items-center justify-center gap-1.5 text-(length:--text-sm) font-normal px-4 py-2 rounded-full border transition-colors ${
               copied
                 ? "bg-(--color-fill) border-(--color-ink) text-(--color-ink)"
                 : "bg-white border-black/10 text-(--color-ink) hover:bg-black/[0.03]"
@@ -1209,10 +1209,10 @@ function RenderView({
           <div className="order-2 lg:order-1">
             <details className="lg:hidden mb-4 group">
               <summary className="cursor-pointer flex items-center justify-between p-4 bg-(--color-fill) shadow-(--shadow-panel) rounded-[8px] list-none">
-                <span className="text-(--text-sm) font-medium text-(--color-ink)">
+                <span className="text-(length:--text-sm) font-medium text-(--color-ink)">
                   {st("CRE34")}
                 </span>
-                <span className="text-(--text-sm) text-(--color-ink-3) group-open:rotate-45 transition-transform">
+                <span className="text-(length:--text-sm) text-(--color-ink-3) group-open:rotate-45 transition-transform">
                   +
                 </span>
               </summary>
@@ -1247,7 +1247,7 @@ function ViewTab({
   return (
     <button
       onClick={onClick}
-      className={`text-(--text-sm) px-4 py-2 rounded-full transition-colors ${
+      className={`text-(length:--text-sm) px-4 py-2 rounded-full transition-colors ${
         active
           ? "bg-black text-white"
           : "text-(--color-ink-3) hover:text-(--color-ink) hover:bg-black/[0.03]"
@@ -1274,7 +1274,7 @@ function MarkdownView({
     <div className="relative">
       <button
         onClick={onCopy}
-        className={`absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 text-(--text-xs) px-3 py-1.5 rounded-full border transition-colors ${
+        className={`absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 text-(length:--text-xs) px-3 py-1.5 rounded-full border transition-colors ${
           copied
             ? "bg-(--color-fill) border-(--color-ink) text-(--color-ink)"
             : "bg-white border-black/10 text-(--color-ink-3) hover:text-(--color-ink)"
@@ -1292,10 +1292,10 @@ function MarkdownView({
           </>
         )}
       </button>
-      <pre className="bg-(--color-fill) shadow-(--shadow-panel) rounded-[8px] p-6 md:p-8 overflow-x-auto text-(--text-sm) leading-[1.6] text-[#222] font-mono whitespace-pre-wrap break-words">
+      <pre className="bg-(--color-fill) shadow-(--shadow-panel) rounded-[8px] p-6 md:p-8 overflow-x-auto text-(length:--text-sm) leading-[1.6] text-[#222] font-mono whitespace-pre-wrap break-words">
         {md}
       </pre>
-      <p className="mt-4 text-(--text-xs) text-(--color-ink-3)">
+      <p className="mt-4 text-(length:--text-xs) text-(--color-ink-3)">
         {st("CRE35")} <code className="font-mono">DESIGN.md</code> {st("CRE36")}
       </p>
     </div>
@@ -1316,16 +1316,16 @@ function PostDownloadTip({
         <CheckIcon className="w-4 h-4" />
       </div>
       <div className="flex-1 min-w-0">
-        <p className="text-(--text-sm) font-medium text-(--color-ink) mb-1">
+        <p className="text-(length:--text-sm) font-medium text-(--color-ink) mb-1">
           {st("CRE37")}
         </p>
-        <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55]">
+        <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55]">
           Most AI coding agents (Claude Code, Cursor, Copilot) auto-discover{" "}
-          <code className="font-mono text-(--text-xs) bg-white px-1 py-0.5 rounded shadow-(--shadow-panel)">
+          <code className="font-mono text-(length:--text-xs) bg-white px-1 py-0.5 rounded shadow-(--shadow-panel)">
             DESIGN.md
           </code>{" "}
           when it sits next to your{" "}
-          <code className="font-mono text-(--text-xs) bg-white px-1 py-0.5 rounded shadow-(--shadow-panel)">
+          <code className="font-mono text-(length:--text-xs) bg-white px-1 py-0.5 rounded shadow-(--shadow-panel)">
             package.json
           </code>
           . No config needed.
@@ -1333,7 +1333,7 @@ function PostDownloadTip({
       </div>
       <button
         onClick={onDismiss}
-        className="self-start text-(--text-xs) text-(--color-ink-3) hover:opacity-70 px-2 py-1"
+        className="self-start text-(length:--text-xs) text-(--color-ink-3) hover:opacity-70 px-2 py-1"
         aria-label={st("CRE50")}
       >
         ✕

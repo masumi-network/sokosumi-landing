@@ -200,7 +200,7 @@ export function X402ProtocolView({ locale }: { locale: Locale }) {
             {FLOW_NAMES.map((name) => (
               <div key={name} className="bg-white p-7">
                 <h3 className="font-mono mb-2">{name}</h3>
-                <p className="text-(--text-sm) font-mono text-(--color-ink) mb-3">{FLOW_ORDER[name]}</p>
+                <p className="text-(length:--text-sm) font-mono text-(--color-ink) mb-3">{FLOW_ORDER[name]}</p>
                 <p className="text-(--color-ink) leading-relaxed text-sm">
                   {t(`FLOW_${name.toUpperCase()}`)}
                 </p>

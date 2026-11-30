@@ -80,7 +80,7 @@ function PayDot({ on, pink }: { on: boolean; pink?: boolean }) {
   }
   return (
     <span
-      className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full text-white text-(--text-xs)"
+      className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full text-white text-(length:--text-xs)"
       style={{ background: pink ? "#171717" : "#0a0a0a" }}
       aria-hidden
     >
@@ -130,20 +130,20 @@ export function X402View({ locale }: { locale: Locale }) {
             <div className="shadow-(--shadow-panel) bg-white overflow-hidden transition-colors rounded-(--radius-xl)">
               <div className="flex flex-col lg:flex-row">
                 <div className="flex-1 p-8 md:p-12 lg:p-16 flex flex-col justify-center min-w-0">
-                  <p className="text-(--text-sm) text-(--color-ink) mb-3">
+                  <p className="text-(length:--text-sm) text-(--color-ink) mb-3">
                     {t("EYEBROW_WHATIS")}
                   </p>
                   <h2 className="max-w-[480px]" style={{ overflowWrap: "anywhere" }}>
                     {t("TXT1")}
                   </h2>
-                  <p className="mt-5 text-(--text-sm) text-(--color-ink-3) leading-[1.6] max-w-[480px]">
+                  <p className="mt-5 text-(length:--text-sm) text-(--color-ink-3) leading-[1.6] max-w-[480px]">
                     {t("TXT2")}
                   </p>
                   <Link
                     href="https://www.linuxfoundation.org/x402foundation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-6 inline-flex items-center gap-1.5 text-(--text-sm) font-medium text-(--color-ink) hover:underline w-fit"
+                    className="mt-6 inline-flex items-center gap-1.5 text-(length:--text-sm) font-medium text-(--color-ink) hover:underline w-fit"
                   >
                     {t("TXT3")}
                     <span aria-hidden>→</span>
@@ -156,7 +156,7 @@ export function X402View({ locale }: { locale: Locale }) {
                     alt="Linux Foundation"
                     className="h-9 md:h-11 w-auto"
                   />
-                  <p className="text-(--text-xs) text-white/40 text-center max-w-[280px] leading-[1.5]">
+                  <p className="text-(length:--text-xs) text-white/40 text-center max-w-[280px] leading-[1.5]">
                     {t("TXT4")}
                   </p>
                 </div>
@@ -168,7 +168,7 @@ export function X402View({ locale }: { locale: Locale }) {
         {/* ── Cardano vs. other chains ── */}
         <section className="pt-0 pb-24">
           <div className="wrap">
-            <p className="text-(--text-sm) text-(--color-ink) mb-3">
+            <p className="text-(length:--text-sm) text-(--color-ink) mb-3">
               {t("EYEBROW_VS")}
             </p>
             <h2 className="max-w-[720px]">
@@ -181,16 +181,16 @@ export function X402View({ locale }: { locale: Locale }) {
                 <div className="flex items-center gap-5 flex-shrink-0">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/images/x402-logo.svg" alt="x402" className="h-9 md:h-11 w-auto" />
-                  <span className="text-(--text-lead) md:text-(--text-heading) font-light text-(--color-ink)/50" aria-hidden>+</span>
+                  <span className="text-(length:--text-lead) md:text-(length:--text-heading) font-light text-(--color-ink)/50" aria-hidden>+</span>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/images/masumi-wordmark.png" alt="Masumi" className="h-7 md:h-8 w-auto" />
                 </div>
                 <div className="hidden md:block w-[1px] self-stretch bg-(--color-fill)" aria-hidden />
                 <div className="min-w-0">
-                  <p className="text-(--text-sm) text-(--color-ink) mb-2.5">
+                  <p className="text-(length:--text-sm) text-(--color-ink) mb-2.5">
                     {t("EYEBROW_NATIVE")}
                   </p>
-                  <p className="text-(--text-lead) font-normal tracking-[-0.4px] leading-[1.3] text-(--color-ink) max-w-[560px]">
+                  <p className="text-(length:--text-lead) font-normal tracking-[-0.4px] leading-[1.3] text-(--color-ink) max-w-[560px]">
                     {t("NATIVE_LINE")}{" "}
                     <span className="text-(--color-ink)">Masumi Smart Contract</span>.
                   </p>
@@ -198,7 +198,7 @@ export function X402View({ locale }: { locale: Locale }) {
               </div>
             </div>
 
-            <p className="mt-8 text-(--text-sm) text-(--color-ink-3) leading-[1.6] max-w-[640px]">
+            <p className="mt-8 text-(length:--text-sm) text-(--color-ink-3) leading-[1.6] max-w-[640px]">
               {t("MASUMI_SC_BODY")}
             </p>
 
@@ -211,7 +211,7 @@ export function X402View({ locale }: { locale: Locale }) {
                     <EthMark className="h-4 md:h-5 w-auto" />
                     <SolMark className="h-3 md:h-3.5 w-auto" />
                   </div>
-                  <p className="text-(--text-sm) md:text-(--text-xs) text-(--color-ink-3) leading-[1.4] text-center">
+                  <p className="text-(length:--text-sm) md:text-(length:--text-xs) text-(--color-ink-3) leading-[1.4] text-center">
                     EVM · Solana
                     <br className="md:hidden" /> {t("COL_OTHERS")}{" "}
                     <br className="md:hidden" />x402
@@ -222,7 +222,7 @@ export function X402View({ locale }: { locale: Locale }) {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src="/images/cardano-ada-logo.png" alt="" aria-hidden className="h-4 w-4 md:h-5 md:w-5" />
                   </div>
-                  <p className="text-(--text-sm) md:text-(--text-xs) text-(--color-ink-3) leading-[1.4] text-center">
+                  <p className="text-(length:--text-sm) md:text-(length:--text-xs) text-(--color-ink-3) leading-[1.4] text-center">
                     Cardano
                     <br className="md:hidden" /> Regular{" "}
                     <br className="md:hidden" />x402
@@ -235,7 +235,7 @@ export function X402View({ locale }: { locale: Locale }) {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src="/images/masumi-favicon.svg" alt="" aria-hidden className="h-4 w-4 md:h-5 md:w-5" />
                   </div>
-                  <p className="text-(--text-sm) md:text-(--text-xs) text-(--color-ink) font-semibold leading-[1.4] text-center">
+                  <p className="text-(length:--text-sm) md:text-(length:--text-xs) text-(--color-ink) font-semibold leading-[1.4] text-center">
                     Cardano +
                     <br className="md:hidden" /> Masumi{" "}
                     <br className="md:hidden" />x402
@@ -252,8 +252,8 @@ export function X402View({ locale }: { locale: Locale }) {
                   }`}
                 >
                   <div className="p-3 md:p-6 min-w-0">
-                    <p className="text-[13.5px] md:text-(--text-sm) font-medium text-(--color-ink)">{t(`${row.key}_LABEL`)}</p>
-                    <p className="mt-1 text-(--text-xs) md:text-[12.5px] text-(--color-ink-3) leading-[1.5] max-w-[440px]">
+                    <p className="text-[13.5px] md:text-(length:--text-sm) font-medium text-(--color-ink)">{t(`${row.key}_LABEL`)}</p>
+                    <p className="mt-1 text-(length:--text-xs) md:text-[12.5px] text-(--color-ink-3) leading-[1.5] max-w-[440px]">
                       {t(`${row.key}_NOTE`)}
                     </p>
                   </div>
@@ -272,10 +272,10 @@ export function X402View({ locale }: { locale: Locale }) {
 
             {/* connector — what interoperating with Masumi additionally unlocks */}
             <div className="mt-4 flex flex-col items-center gap-1">
-              <span className="text-(--text-lead) font-light text-(--color-ink)/50 leading-none" aria-hidden>
+              <span className="text-(length:--text-lead) font-light text-(--color-ink)/50 leading-none" aria-hidden>
                 +
               </span>
-              <p className="text-(--text-sm) text-(--color-ink) text-center px-4">
+              <p className="text-(length:--text-sm) text-(--color-ink) text-center px-4">
                 {t("EYEBROW_INTEROP")}
               </p>
             </div>
@@ -289,8 +289,8 @@ export function X402View({ locale }: { locale: Locale }) {
                   }`}
                 >
                   <div className="p-3 md:p-6 min-w-0">
-                    <p className="text-[13.5px] md:text-(--text-sm) font-medium text-(--color-ink)">{t(`${row.key}_LABEL`)}</p>
-                    <p className="mt-1 text-(--text-xs) md:text-[12.5px] text-(--color-ink-3) leading-[1.5] max-w-[440px]">
+                    <p className="text-[13.5px] md:text-(length:--text-sm) font-medium text-(--color-ink)">{t(`${row.key}_LABEL`)}</p>
+                    <p className="mt-1 text-(length:--text-xs) md:text-[12.5px] text-(--color-ink-3) leading-[1.5] max-w-[440px]">
                       {t(`${row.key}_NOTE`)}
                     </p>
                   </div>
@@ -311,7 +311,7 @@ export function X402View({ locale }: { locale: Locale }) {
               href={SPEC_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-flex items-center gap-1.5 text-(--text-sm) font-medium text-(--color-ink) hover:underline w-fit"
+              className="mt-8 inline-flex items-center gap-1.5 text-(length:--text-sm) font-medium text-(--color-ink) hover:underline w-fit"
             >
               {t("SPEC_LINK")}
               <span aria-hidden>↗</span>

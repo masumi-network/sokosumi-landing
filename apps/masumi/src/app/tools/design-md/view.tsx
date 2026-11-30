@@ -152,14 +152,14 @@ function ToolHeader({ locale }: { locale: Locale }) {
   return (
     <header className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 pb-4 mb-6 border-b border-(--color-rule)">
       <div>
-        <p className="text-(--text-sm) text-(--color-ink-3) mb-1.5">
+        <p className="text-(length:--text-sm) text-(--color-ink-3) mb-1.5">
           {st("DMD2")}
         </p>
         <h1 className="">
           {st("DMD3")}
         </h1>
       </div>
-      <div className="flex items-center gap-4 text-(--text-xs) text-(--color-ink-3)">
+      <div className="flex items-center gap-4 text-(length:--text-xs) text-(--color-ink-3)">
         <span className="inline-flex items-center gap-1.5">
           <span className="w-1.5 h-1.5 rounded-full bg-[#16A34A]" />
           <span>{st("DMD4")}</span>
@@ -203,7 +203,7 @@ async function RecentGallery({ locale }: { locale: Locale }) {
     <section className="mt-16 md:mt-20">
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-6">
         <div>
-          <p className="text-(--text-sm) text-(--color-ink-3) mb-1.5">
+          <p className="text-(length:--text-sm) text-(--color-ink-3) mb-1.5">
             {st("DMD6")}
           </p>
           <h2 className="">
@@ -211,12 +211,12 @@ async function RecentGallery({ locale }: { locale: Locale }) {
           </h2>
         </div>
         <div className="flex items-center gap-4">
-          <p className="text-(--text-xs) text-(--color-ink-3) hidden md:block">
+          <p className="text-(length:--text-xs) text-(--color-ink-3) hidden md:block">
             {st("DMD8")}
           </p>
           <Link
             href="/tools/design-md/gallery"
-            className="text-(--text-xs) text-(--color-ink-3) hover:opacity-70 underline-offset-2 hover:underline transition-colors flex items-center gap-1 whitespace-nowrap"
+            className="text-(length:--text-xs) text-(--color-ink-3) hover:opacity-70 underline-offset-2 hover:underline transition-colors flex items-center gap-1 whitespace-nowrap"
           >
             {st("DMD9")}
             <span aria-hidden>→</span>
@@ -253,7 +253,7 @@ function GalleryCard({ entry, locale }: { entry: SavedExtraction; locale: Locale
             className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
           />
         ) : (
-          <div className="absolute inset-0 flex items-center justify-center text-white/70 text-(--text-xs)">
+          <div className="absolute inset-0 flex items-center justify-center text-white/70 text-(length:--text-xs)">
             {st("DMD10")}
           </div>
         )}
@@ -268,12 +268,12 @@ function GalleryCard({ entry, locale }: { entry: SavedExtraction; locale: Locale
         )}
         <div className="min-w-0 flex-1">
           <p
-            className="text-(--text-sm) font-medium text-(--color-ink) truncate"
+            className="text-(length:--text-sm) font-medium text-(--color-ink) truncate"
             title={entry.name ?? entry.hostname}
           >
             {entry.name ?? entry.hostname}
           </p>
-          <p className="text-(--text-xs) text-(--color-ink-3) truncate font-mono">
+          <p className="text-(length:--text-xs) text-(--color-ink-3) truncate font-mono">
             {entry.hostname}
           </p>
         </div>
@@ -286,7 +286,7 @@ function Explainer({ locale }: { locale: Locale }) {
   const st = siteCopy(locale);
   return (
     <section>
-      <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
+      <p className="text-(length:--text-sm) text-(--color-ink-3) mb-3">
         {st("DMD11")}
       </p>
       <h2 className="mb-8">
@@ -324,9 +324,9 @@ function Step({
 }) {
   return (
     <div>
-      <p className="text-(--text-sm) font-mono text-(--color-ink) mb-3">{n}</p>
+      <p className="text-(length:--text-sm) font-mono text-(--color-ink) mb-3">{n}</p>
       <h3 className="mb-2">{title}</h3>
-      <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55]">{body}</p>
+      <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55]">{body}</p>
     </div>
   );
 }
@@ -336,7 +336,7 @@ function FAQ({ items, locale }: { items: CmsFaq[]; locale: Locale }) {
   if (items.length === 0) return null;
   return (
     <section className="mt-20 md:mt-28">
-      <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
+      <p className="text-(length:--text-sm) text-(--color-ink-3) mb-3">
         {st("DMD13")}
       </p>
       <h2 className="mb-8">
@@ -349,15 +349,15 @@ function FAQ({ items, locale }: { items: CmsFaq[]; locale: Locale }) {
             className="group border-b border-(--color-rule) py-5"
           >
             <summary className="flex items-center justify-between cursor-pointer list-none">
-              <span className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink) pr-4">
+              <span className="text-(length:--text-sm) md:text-(length:--text-lead) text-(--color-ink) pr-4">
                 {it.question}
               </span>
-              <span className="text-(--text-lead) text-(--color-ink-3) group-open:rotate-45 transition-transform shrink-0">
+              <span className="text-(length:--text-lead) text-(--color-ink-3) group-open:rotate-45 transition-transform shrink-0">
                 +
               </span>
             </summary>
             <div
-              className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-(--color-ink) [&_p+p]:mt-3"
+              className="mt-4 text-(length:--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-(--color-ink) [&_p+p]:mt-3"
               dangerouslySetInnerHTML={{ __html: it.answerHtml ?? "" }}
             />
           </details>

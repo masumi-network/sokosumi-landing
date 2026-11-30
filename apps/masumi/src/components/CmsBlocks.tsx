@@ -119,13 +119,13 @@ function HeroBlock(b: Extract<PageBlock, { blockType: "hero" }>) {
     <section className="pt-10 md:pt-14 pb-16 text-center">
       <FadeIn className={container}>
         {b.eyebrow && (
-          <p className="text-(--text-sm) text-(--color-ink-3) mb-4">{b.eyebrow}</p>
+          <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4">{b.eyebrow}</p>
         )}
         <h1 className="max-w-[820px] mx-auto">
           {b.heading}
         </h1>
         {b.subheading && (
-          <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto mt-5 leading-[1.55]">
+          <p className="text-(length:--text-sm) md:text-(length:--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto mt-5 leading-[1.55]">
             {b.subheading}
           </p>
         )}
@@ -171,7 +171,7 @@ function FeatureGridBlock(b: Extract<PageBlock, { blockType: "featureGrid" }>) {
           {items.map((item, i) => (
             <div key={i} className="bg-white shadow-(--shadow-panel) p-6 rounded-(--radius-xl)">
               <h3 className="mb-2">{item.title}</h3>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55]">{item.text}</p>
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55]">{item.text}</p>
             </div>
           ))}
         </div>
@@ -189,7 +189,7 @@ function LogoStripBlock(b: Extract<PageBlock, { blockType: "logoStrip" }>) {
     <section className="py-12">
       <FadeIn className={container}>
         {b.heading && (
-          <p className="text-(--text-sm) text-(--color-ink-3) mb-6">{b.heading}</p>
+          <p className="text-(length:--text-sm) text-(--color-ink-3) mb-6">{b.heading}</p>
         )}
         <div className="flex flex-wrap items-center gap-x-12 gap-y-6">
           {logos.map((logo, i) => (
@@ -219,10 +219,10 @@ function FaqBlock(b: Extract<PageBlock, { blockType: "faq" }>) {
           {items.map((it, i) => (
             <details key={i} className="group border-b border-(--color-rule) py-5">
               <summary className="flex items-center justify-between cursor-pointer list-none">
-                <span className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink) pr-4">{it.question}</span>
-                <span className="text-(--text-lead) text-(--color-ink-3) group-open:rotate-45 transition-transform shrink-0">+</span>
+                <span className="text-(length:--text-sm) md:text-(length:--text-lead) text-(--color-ink) pr-4">{it.question}</span>
+                <span className="text-(length:--text-lead) text-(--color-ink-3) group-open:rotate-45 transition-transform shrink-0">+</span>
               </summary>
-              <p className="mt-4 text-(--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px]">{it.answer}</p>
+              <p className="mt-4 text-(length:--text-sm) text-(--color-ink-3) leading-[1.65] max-w-[680px]">{it.answer}</p>
             </details>
           ))}
         </div>
@@ -239,7 +239,7 @@ function ComparisonCell({ value, pink }: { value: string; pink?: boolean }) {
   if (v === "yes") {
     return (
       <span
-        className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full text-white text-(--text-xs)"
+        className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full text-white text-(length:--text-xs)"
         style={{ background: pink ? "#171717" : "#0a0a0a" }}
         aria-hidden
       >
@@ -247,7 +247,7 @@ function ComparisonCell({ value, pink }: { value: string; pink?: boolean }) {
       </span>
     );
   }
-  return <span className={`text-(--text-xs) md:text-(--text-sm) text-center leading-tight ${pink ? "text-(--color-ink) font-medium" : "text-(--color-ink-3)"}`}>{value}</span>;
+  return <span className={`text-(length:--text-xs) md:text-(length:--text-sm) text-center leading-tight ${pink ? "text-(--color-ink) font-medium" : "text-(--color-ink-3)"}`}>{value}</span>;
 }
 
 function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTable" }>) {
@@ -271,7 +271,7 @@ function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTabl
                 key={i}
                 className={`px-1.5 py-4 md:p-6 border-l border-(--color-rule) text-center ${col.highlight ? "bg-(--color-fill)" : ""}`}
               >
-                <span className={`text-(--text-xs) md:text-(--text-sm) font-medium ${col.highlight ? "text-(--color-ink)" : "text-(--color-ink)"}`}>
+                <span className={`text-(length:--text-xs) md:text-(length:--text-sm) font-medium ${col.highlight ? "text-(--color-ink)" : "text-(--color-ink)"}`}>
                   {col.label}
                 </span>
               </div>
@@ -280,9 +280,9 @@ function ComparisonTableBlock(b: Extract<PageBlock, { blockType: "comparisonTabl
           {rows.map((row, ri) => (
             <div key={ri} className="grid items-center border-t border-(--color-rule)" style={gridCols}>
               <div className="p-3 md:p-6 min-w-0">
-                <p className="text-(--text-sm) font-medium text-(--color-ink)">{row.label}</p>
+                <p className="text-(length:--text-sm) font-medium text-(--color-ink)">{row.label}</p>
                 {row.note && (
-                  <p className="mt-1 text-(--text-xs) md:text-(--text-sm) text-(--color-ink-3) leading-[1.5] max-w-[440px]">{row.note}</p>
+                  <p className="mt-1 text-(length:--text-xs) md:text-(length:--text-sm) text-(--color-ink-3) leading-[1.5] max-w-[440px]">{row.note}</p>
                 )}
               </div>
               {columns.map((col, ci) => (
@@ -310,11 +310,11 @@ function CtaBandBlock(b: Extract<PageBlock, { blockType: "ctaBand" }>) {
             {b.heading}
           </h2>
           {b.subheading && (
-            <p className="text-(--text-sm) text-white/60 max-w-[520px] mx-auto mt-4 leading-[1.55]">{b.subheading}</p>
+            <p className="text-(length:--text-sm) text-white/60 max-w-[520px] mx-auto mt-4 leading-[1.55]">{b.subheading}</p>
           )}
           <a
             href={b.ctaHref}
-            className="inline-flex items-center gap-2 text-(--text-sm) font-medium bg-white text-(--color-ink) px-6 py-3 rounded-full hover:bg-white/85 transition-colors mt-8"
+            className="inline-flex items-center gap-2 text-(length:--text-sm) font-medium bg-white text-(--color-ink) px-6 py-3 rounded-full hover:bg-white/85 transition-colors mt-8"
           >
             {b.ctaLabel}
           </a>
@@ -338,10 +338,10 @@ function StatsBlock(b: Extract<PageBlock, { blockType: "stats" }>) {
         <div className="flex flex-wrap justify-evenly gap-x-8 gap-y-10 text-center">
           {items.map((item, i) => (
             <div key={i}>
-              <p className="text-(--text-heading) font-normal tracking-[-1px] leading-[1.1] text-(--color-ink)">
+              <p className="text-(length:--text-heading) font-normal tracking-[-1px] leading-[1.1] text-(--color-ink)">
                 {item.value}
               </p>
-              <p className="text-(--text-sm) text-(--color-ink-3) mt-2">{item.label}</p>
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mt-2">{item.label}</p>
             </div>
           ))}
         </div>
@@ -364,16 +364,16 @@ function StepsBlock(b: Extract<PageBlock, { blockType: "steps" }>) {
           </h2>
         )}
         {b.subheading && (
-          <p className="text-(--text-sm) text-(--color-ink-3) max-w-[560px] leading-[1.55] mb-10">{b.subheading}</p>
+          <p className="text-(length:--text-sm) text-(--color-ink-3) max-w-[560px] leading-[1.55] mb-10">{b.subheading}</p>
         )}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {items.map((item, i) => (
             <div key={i} className="bg-white shadow-(--shadow-panel) p-6 rounded-(--radius-xl)">
-              <p className="text-(--text-xs) font-mono tracking-wide text-(--color-ink) mb-3">
+              <p className="text-(length:--text-xs) font-mono tracking-wide text-(--color-ink) mb-3">
                 {String(i + 1).padStart(2, "0")}
               </p>
               <h3 className="mb-2">{item.title}</h3>
-              <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55]">{item.text}</p>
+              <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55]">{item.text}</p>
             </div>
           ))}
         </div>
@@ -398,7 +398,7 @@ function TestimonialsBlock(b: Extract<PageBlock, { blockType: "testimonials" }>)
             const avatar = mediaObj(item.avatar);
             return (
               <figure key={i} className="bg-white shadow-(--shadow-panel) p-6 flex flex-col rounded-(--radius-xl)">
-                <blockquote className="text-(--text-sm) text-(--color-ink) leading-[1.65] flex-1">
+                <blockquote className="text-(length:--text-sm) text-(--color-ink) leading-[1.65] flex-1">
                   &ldquo;{item.quote}&rdquo;
                 </blockquote>
                 <figcaption className="flex items-center gap-3 mt-6">
@@ -414,8 +414,8 @@ function TestimonialsBlock(b: Extract<PageBlock, { blockType: "testimonials" }>)
                     </span>
                   )}
                   <span className="min-w-0">
-                    <span className="block text-(--text-sm) font-medium text-(--color-ink)">{item.name}</span>
-                    {item.role && <span className="block text-(--text-sm) text-(--color-ink-3)">{item.role}</span>}
+                    <span className="block text-(length:--text-sm) font-medium text-(--color-ink)">{item.name}</span>
+                    {item.role && <span className="block text-(length:--text-sm) text-(--color-ink-3)">{item.role}</span>}
                   </span>
                 </figcaption>
               </figure>
@@ -446,7 +446,7 @@ function MediaTextBlock(b: Extract<PageBlock, { blockType: "mediaText" }>) {
             <h2 className="">
               {b.heading}
             </h2>
-            <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.65] mt-4">{b.text}</p>
+            <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.65] mt-4">{b.text}</p>
             {b.ctaLabel && b.ctaHref && (
               <div className="mt-8">
                 <Cta label={b.ctaLabel} href={b.ctaHref} />
@@ -470,7 +470,7 @@ function ChecklistBlock(b: Extract<PageBlock, { blockType: "checklist" }>) {
             {b.heading}
           </h2>
         )}
-        {b.intro && <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.65] mb-8">{b.intro}</p>}
+        {b.intro && <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.65] mb-8">{b.intro}</p>}
         <ul className="flex flex-col gap-4 max-w-[680px]">
           {items.map((item, i) => (
             <li key={i} className="flex items-start gap-3">
@@ -480,7 +480,7 @@ function ChecklistBlock(b: Extract<PageBlock, { blockType: "checklist" }>) {
               >
                 ✓
               </span>
-              <span className="text-(--text-sm) text-(--color-ink) leading-[1.55]">{item.text}</span>
+              <span className="text-(length:--text-sm) text-(--color-ink) leading-[1.55]">{item.text}</span>
             </li>
           ))}
         </ul>
@@ -508,7 +508,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
           </h2>
         )}
         {b.subheading && (
-          <p className="text-(--text-sm) text-(--color-ink-3) max-w-[560px] mx-auto mt-4 leading-[1.55] text-center">
+          <p className="text-(length:--text-sm) text-(--color-ink-3) max-w-[560px] mx-auto mt-4 leading-[1.55] text-center">
             {b.subheading}
           </p>
         )}
@@ -521,29 +521,29 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
               }`}
             >
               {plan.highlight && (
-                <p className="text-(--text-sm) text-(--color-ink) mb-3">Recommended</p>
+                <p className="text-(length:--text-sm) text-(--color-ink) mb-3">Recommended</p>
               )}
               <h3 className="">{plan.name}</h3>
               <p className="mt-3">
-                <span className="text-(--text-heading) font-normal tracking-[-0.4px] text-(--color-ink)">{plan.price}</span>
-                {plan.per && <span className="text-(--text-sm) text-(--color-ink-3) ml-1">{plan.per}</span>}
+                <span className="text-(length:--text-heading) font-normal tracking-[-0.4px] text-(--color-ink)">{plan.price}</span>
+                {plan.per && <span className="text-(length:--text-sm) text-(--color-ink-3) ml-1">{plan.per}</span>}
               </p>
               {plan.description && (
-                <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55] mt-2">{plan.description}</p>
+                <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55] mt-2">{plan.description}</p>
               )}
               {(plan.features ?? []).length > 0 && (
                 <ul className="flex flex-col gap-2.5 mt-6">
                   {(plan.features ?? []).map((f, fi) => (
                     <li key={fi} className="flex items-start gap-2.5">
                       <span
-                        className={`inline-flex items-center justify-center w-[16px] h-[16px] rounded-full text-white text-(--text-xs) shrink-0 mt-0.5 ${
+                        className={`inline-flex items-center justify-center w-[16px] h-[16px] rounded-full text-white text-(length:--text-xs) shrink-0 mt-0.5 ${
                           plan.highlight ? "bg-(--color-accent)" : "bg-black"
                         }`}
                         aria-hidden
                       >
                         ✓
                       </span>
-                      <span className="text-(--text-sm) text-(--color-ink-3) leading-[1.5]">{f.text}</span>
+                      <span className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.5]">{f.text}</span>
                     </li>
                   ))}
                 </ul>
@@ -551,7 +551,7 @@ function PricingBlock(b: Extract<PageBlock, { blockType: "pricing" }>) {
               {plan.ctaLabel && plan.ctaHref && (
                 <a
                   href={plan.ctaHref}
-                  className={`inline-flex items-center justify-center text-(--text-sm) font-medium px-6 py-3 rounded-full transition-colors mt-8 ${
+                  className={`inline-flex items-center justify-center text-(length:--text-sm) font-medium px-6 py-3 rounded-full transition-colors mt-8 ${
                     plan.highlight
                       ? "bg-(--color-accent) text-white hover:bg-(--color-fill-2)"
                       : "bg-black text-white hover:bg-black/85"
@@ -621,12 +621,12 @@ function VideoEmbedBlock(b: Extract<PageBlock, { blockType: "videoEmbed" }>) {
         ) : (
           <a
             href={b.url}
-            className="text-(--text-sm) font-medium text-(--color-ink) underline underline-offset-4 hover:opacity-70 transition-colors"
+            className="text-(length:--text-sm) font-medium text-(--color-ink) underline underline-offset-4 hover:opacity-70 transition-colors"
           >
             {b.heading ?? "Watch the video"}
           </a>
         )}
-        {b.caption && <p className="text-(--text-sm) text-(--color-ink-3) mt-4">{b.caption}</p>}
+        {b.caption && <p className="text-(length:--text-sm) text-(--color-ink-3) mt-4">{b.caption}</p>}
       </FadeIn>
     </section>
   );
@@ -647,7 +647,7 @@ function ImageBlock(b: Extract<PageBlock, { blockType: "image" }>) {
             className="w-full h-auto"
           />
           {b.caption && (
-            <figcaption className="text-(--text-sm) text-(--color-ink-3) mt-3">{b.caption}</figcaption>
+            <figcaption className="text-(length:--text-sm) text-(--color-ink-3) mt-3">{b.caption}</figcaption>
           )}
         </figure>
       </FadeIn>

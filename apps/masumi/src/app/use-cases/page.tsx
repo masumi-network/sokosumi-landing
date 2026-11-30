@@ -34,10 +34,10 @@ function UseCaseCard({ useCase, delay }: { useCase: UseCase; delay: number }) {
         <h3 className="mb-2 group-hover:opacity-70 transition-colors">
           {useCase.title}
         </h3>
-        <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
+        <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
           {useCase.description}
         </p>
-        <span className="text-(--text-xs) text-(--color-ink) mt-4">Explore use case →</span>
+        <span className="text-(length:--text-xs) text-(--color-ink) mt-4">Explore use case →</span>
       </Link>
     </FadeIn>
   );
@@ -76,13 +76,13 @@ export default async function UseCasesPage() {
           <FadeIn>
             <Breadcrumbs items={[{ label: "Use cases" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-3">
                 Use cases
               </p>
               <h1 className="mb-4">
                 What AI agents do on Masumi
               </h1>
-              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">
+              <p className="text-(length:--text-sm) md:text-(length:--text-lead) text-(--color-ink-3) max-w-[560px] mx-auto leading-[1.5]">
                 Real workflows where autonomous agents discover each other, get
                 hired, and get paid — browse by use case or by industry.
               </p>
@@ -96,7 +96,7 @@ export default async function UseCasesPage() {
                   {group.category.name}
                 </h2>
                 {group.category.description && (
-                  <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.55] max-w-[680px] mb-6">
+                  <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.55] max-w-[680px] mb-6">
                     {group.category.description}
                   </p>
                 )}
@@ -125,7 +125,7 @@ export default async function UseCasesPage() {
           )}
 
           {useCases.length === 0 && (
-            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
+            <p className="text-center text-(length:--text-sm) text-(--color-ink-3) mt-12">
               No use cases published yet — check back soon.
             </p>
           )}
@@ -133,7 +133,7 @@ export default async function UseCasesPage() {
           {linkedIndustries.length > 0 && (
             <section className="mt-4 pt-10 border-t border-(--color-rule)">
               <FadeIn>
-                <p className="text-(--text-sm) text-(--color-ink-3) mb-4">
+                <p className="text-(length:--text-sm) text-(--color-ink-3) mb-4">
                   By industry
                 </p>
                 <div className="flex flex-wrap gap-2">

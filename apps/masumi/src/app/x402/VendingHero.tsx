@@ -471,7 +471,7 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
   return (
     <section className="pt-10 md:pt-14 pb-16">
       <div className="wrap text-center">
-        <p className="text-(--text-sm) text-(--color-ink) mb-3">
+        <p className="text-(length:--text-sm) text-(--color-ink) mb-3">
           {t("VM1")}
         </p>
         <h1 className="mx-auto max-w-[860px]">
@@ -486,10 +486,10 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
                 started ? "max-h-0 opacity-0" : "max-h-[160px] opacity-100 mb-6"
               }`}
             >
-              <p className="text-(--text-sm)" style={{ color: PINK }}>
+              <p className="text-(length:--text-sm)" style={{ color: PINK }}>
                 {t("VM3")}
               </p>
-              <p className="mx-auto mt-2 text-(--text-sm) text-(--color-ink-3) leading-[1.55] max-w-[540px]">
+              <p className="mx-auto mt-2 text-(length:--text-sm) text-(--color-ink-3) leading-[1.55] max-w-[540px]">
                 {t("VM4")}
               </p>
             </div>
@@ -616,10 +616,10 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
                   </div>
                   <div className="min-w-0">
                     <p className="text-[10.5px] text-(--color-ink-3) capitalize">{walletName}</p>
-                    <p className="text-(--text-sm) font-medium text-[#0a0a0a]">{t("VM5")}</p>
+                    <p className="text-(length:--text-sm) font-medium text-[#0a0a0a]">{t("VM5")}</p>
                   </div>
                 </div>
-                <p className="mt-4 text-(--text-sm) leading-[1.55] text-(--color-ink-3)">
+                <p className="mt-4 text-(length:--text-sm) leading-[1.55] text-(--color-ink-3)">
                   {t("VM6")} <b className="text-(--color-ink) font-medium">{t("VM7")}</b> {t("VM8")}
                 </p>
                 <dl className="mt-4 rounded-(--radius-xl) bg-[#f7f7f8] shadow-(--shadow-panel) p-3.5 text-[12.5px] font-mono">
@@ -633,7 +633,7 @@ export default function VendingHero({ locale = "en" }: { locale?: Locale }) {
                   </button>
                   <button
                     onClick={signAndPay}
-                    className="text-(--text-sm) font-medium px-5 py-2 rounded-full text-white transition hover:opacity-90"
+                    className="text-(length:--text-sm) font-medium px-5 py-2 rounded-full text-white transition hover:opacity-90"
                     style={{ background: PINK }}
                   >
                     {t("VM10")}

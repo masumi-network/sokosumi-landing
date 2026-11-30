@@ -30,7 +30,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <ol className="flex flex-wrap items-center gap-1.5 text-(--text-xs) text-(--color-ink-3)">
+      <ol className="flex flex-wrap items-center gap-1.5 text-(length:--text-xs) text-(--color-ink-3)">
         {all.map((crumb, i) => {
           const last = i === all.length - 1;
           return (

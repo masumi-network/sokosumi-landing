@@ -38,13 +38,13 @@ export default async function GuidesPage() {
           <FadeIn>
             <Breadcrumbs items={[{ label: "Guides" }]} />
             <div className="mt-10 mb-14 text-center">
-              <p className="text-(--text-sm) text-(--color-ink-3) mb-3">
+              <p className="text-(length:--text-sm) text-(--color-ink-3) mb-3">
                 Guides
               </p>
               <h1 className="mb-4">
                 Build and ship on Masumi
               </h1>
-              <p className="text-(--text-sm) md:text-(--text-lead) text-(--color-ink-3) max-w-[520px] mx-auto leading-[1.5]">
+              <p className="text-(length:--text-sm) md:text-(length:--text-lead) text-(--color-ink-3) max-w-[520px] mx-auto leading-[1.5]">
                 Step-by-step guides — from your first agent payment to advanced
                 integrations.
               </p>
@@ -68,10 +68,10 @@ export default async function GuidesPage() {
                       <h3 className="mb-2 group-hover:opacity-70 transition-colors">
                         {guide.title}
                       </h3>
-                      <p className="text-(--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
+                      <p className="text-(length:--text-sm) text-(--color-ink-3) leading-[1.5] flex-1">
                         {guide.description}
                       </p>
-                      <span className="text-(--text-xs) text-(--color-ink) mt-4">Read guide →</span>
+                      <span className="text-(length:--text-xs) text-(--color-ink) mt-4">Read guide →</span>
                     </Link>
                   </FadeIn>
                 ))}
@@ -80,7 +80,7 @@ export default async function GuidesPage() {
           ))}
 
           {guides.length === 0 && (
-            <p className="text-center text-(--text-sm) text-(--color-ink-3) mt-12">
+            <p className="text-center text-(length:--text-sm) text-(--color-ink-3) mt-12">
               No guides published yet — check back soon.
             </p>
           )}
