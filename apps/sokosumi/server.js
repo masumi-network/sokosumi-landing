@@ -313,14 +313,32 @@ const TYPES = {
   ".txt": "text/plain; charset=utf-8",
 };
 
+// Portrait overrides: local assets for coworkers whose upstream image URL
+// points to the offline dev Azure instance (agentic-coworkers-dev.*).
+const PORTRAIT_OVERRIDES = {
+  elena:  "/assets/product/coworkers/elena.webp",
+  alex:   "/assets/product/coworkers/alex.webp",
+  hannah: "/assets/product/coworkers/hannah.webp",
+};
+function applyPortraitOverrides(cat) {
+  if (!cat || !Array.isArray(cat.coworkers)) return cat;
+  return {
+    ...cat,
+    coworkers: cat.coworkers.map((cw) => {
+      const override = PORTRAIT_OVERRIDES[cw && cw.slug];
+      return override ? { ...cw, image: override } : cw;
+    }),
+  };
+}
+
 // ── catalog cache (landing page + nightly CMS sync source) ───────────────
 let catalog = { fetchedAt: null, coworkers: [], agents: [], categories: [] };
 try {
-  catalog = JSON.parse(fs.readFileSync(cacheFile, "utf8"));
+  catalog = applyPortraitOverrides(JSON.parse(fs.readFileSync(cacheFile, "utf8")));
   console.log(`[catalog] loaded disk cache from ${catalog.fetchedAt}`);
 } catch {
   try {
-    catalog = JSON.parse(fs.readFileSync(seedFile, "utf8"));
+    catalog = applyPortraitOverrides(JSON.parse(fs.readFileSync(seedFile, "utf8")));
     console.log(`[catalog] no disk cache: loaded committed seed from ${catalog.fetchedAt}`);
   } catch {
     /* no cache, no seed */
@@ -507,7 +525,8 @@ async function attachBlurbs(coworkers) {
   for (const c of coworkers) {
     const editorial = byCatalogSlug.get(c.slug) || byPublicSlug.get(c.slug);
     if (editorial?.blurb) c.blurb = editorial.blurb;
-    if (editorial?.image) c.image = editorial.image;
+    // Skip CMS image if a local portrait override exists for this coworker.
+    if (editorial?.image && !PORTRAIT_OVERRIDES[c.slug]) c.image = editorial.image;
   }
 }
 
@@ -627,7 +646,7 @@ async function refresh() {
   await attachBlurbs(fresh.coworkers);
   const now = fresh.fetchedAt;
   const agents = agRaw ? fresh.agents : catalog.agents;
-  catalog = withFallbackOffers({
+  catalog = applyPortraitOverrides(withFallbackOffers({
     fetchedAt: now,
     coworkersFetchedAt: cwRaw ? now : catalog.coworkersFetchedAt || catalog.fetchedAt,
     agentsFetchedAt: agRaw ? now : catalog.agentsFetchedAt || catalog.fetchedAt,
@@ -635,7 +654,7 @@ async function refresh() {
     agents,
     categories: agRaw ? fresh.categories : catalog.categories,
     stats: computeStats(agents, tasksTotal, catalog.stats),
-  });
+  }));
   catalogJsonCache = null;
   fs.mkdirSync(dataDir, { recursive: true });
   fs.writeFileSync(cacheFile, JSON.stringify(catalog));
@@ -773,6 +792,10 @@ const routes = [
   {
     m: (s) => s.length === 1 && s[0] === "press" && {},
     h: async (ctx) => (await pagesTpl.cmsPage({ ...ctx, params: { slug: "press" } })) || misc.press(),
+  },
+  {
+    m: (s) => s.length === 1 && s[0] === "home-new" && {},
+    h: () => fs.readFileSync(path.join(root, "home-new.html"), "utf8"),
   },
 ];
 

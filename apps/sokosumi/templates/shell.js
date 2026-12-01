@@ -1009,7 +1009,7 @@ function footerHtml(opts) {
             <a href="/" aria-label="Sokosumi">
               <img class="foot-mark" src="/assets/sokosumi-wordmark.svg" alt="Sokosumi" width="121" height="16" />
             </a>
-            <p class="foot-tag">${esc(t("Hire AI coworkers for marketing work that comes back as finished files."))}</p>
+            <p class="foot-tag">${esc(t("Hire AI coworkers that work as part of your team."))}</p>
           </div>
           <nav class="foot-cols" aria-label="Footer">
             <div class="foot-col">
@@ -1028,12 +1028,14 @@ function footerHtml(opts) {
                 <li><a href="/use-cases">${esc(t("Use cases"))}</a></li>
                 <li><a href="/pricing">${esc(t("Pricing"))}</a></li>
                 <li><a href="/compare">${esc(t("Compare"))}</a></li>
+                <li><a href="/enterprise">${esc(t("Enterprise"))}</a></li>
               </ul>
             </div>
             <div class="foot-col">
               <h2 class="foot-h">${esc(t("Resources"))}</h2>
               <ul>
                 <li><a href="/guides">${esc(t("Guides"))}</a></li>
+                <li><a href="/ai-employees">${esc(t("What is an AI employee?"))}</a></li>
                 <li><a href="/ai-marketing-agency">${esc(t("AI marketing agency guide"))}</a></li>
                 <li><a href="/agency-run-by-ai">${esc(t("An agency run by AI"))}</a></li>
                 <li><a href="/blog">${esc(t("Blog"))}</a></li>
@@ -1045,10 +1047,23 @@ function footerHtml(opts) {
             <div class="foot-col">
               <h2 class="foot-h">${esc(t("Free tools"))}</h2>
               <ul>
-                <li><a href="/tools/llms-txt">${esc(t("Llms.txt Validator"))}</a></li>
-                <li><a href="/tools/og-checker">${esc(t("Link Previewer"))}</a></li>
-                <li><a href="/tools/design-md">${esc(t("Brand Guide Generator"))}</a></li>
-                <li><a href="/tools/website-analyzer">${esc(t("Website Audit"))}</a></li>
+                <li><a href="/tools/llms-txt">${esc(t("llms.txt checker"))}</a></li>
+                <li><a href="/tools/og-checker">${esc(t("Open Graph checker"))}</a></li>
+                <li><a href="/tools/design-md">${esc(t("DESIGN.md generator"))}</a></li>
+                <li><a href="/tools/website-analyzer">${esc(t("SEO.md generator"))}</a></li>
+                <li><a href="/tools/robots-txt-generator">${esc(t("Robots.txt generator"))}</a></li>
+                <li><a href="/tools/linkedin-post-checker">${esc(t("LinkedIn post analyzer"))}</a></li>
+                <li><a href="/tools/x-algorithm-analyzer">${esc(t("X post analyzer"))}</a></li>
+                <li><a href="/tools/landing-page-copy-analyzer">${esc(t("Website copy analyzer"))}</a></li>
+                <li><a href="/tools/landing-page-teardown">${esc(t("Landing page audit"))}</a></li>
+                <li><a href="/tools/competitor-positioning">${esc(t("Competitor comparison"))}</a></li>
+                <li><a href="/tools/internal-linking-finder">${esc(t("Internal link finder"))}</a></li>
+                <li><a href="/tools/keyword-extractor">${esc(t("Keyword extractor"))}</a></li>
+                <li><a href="/tools/re-engagement-builder">${esc(t("Win-back email generator"))}</a></li>
+                <li><a href="/tools/csv-dashboard">${esc(t("CSV dashboard generator"))}</a></li>
+                <li><a href="/tools/orphan-pages">${esc(t("Orphan page finder"))}</a></li>
+                <li><a href="/tools/core-web-vitals">${esc(t("Web vitals explainer"))}</a></li>
+                <li><a href="/tools/ai-search-visibility">${esc(t("AI readiness analyzer"))}</a></li>
                 <li><a href="/tools">${esc(t("All tools"))}</a></li>
               </ul>
             </div>
