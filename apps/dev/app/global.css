@@ -242,7 +242,7 @@ header a:has(.masumi-brand-mark):not([class*="bg-"]):not([class*="text-fd-muted"
 }
 
 .masumi-product-tile--sokosumi {
-  background: #7c3aed;
+  background: #FF51FF;
 }
 
 .masumi-product-tile--roadmap {
@@ -4059,7 +4059,7 @@ body:has(.devhub-docs-context) .masumi-docs-layout {
   --flow-faint: #999999;
   --flow-hairline: rgba(0, 0, 0, 0.08);
   --flow-line: rgba(0, 0, 0, 0.18);
-  --flow-purple: #6400ff;
+  --flow-purple: #FF51FF;
   --flow-pink: #fa008c;
   --flow-orange: #ff6400;
   --flow-plum: #460a23;

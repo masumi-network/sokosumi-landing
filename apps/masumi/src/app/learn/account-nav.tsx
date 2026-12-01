@@ -26,7 +26,7 @@ export function LearnAccountNav() {
   if (user === undefined) return <div className="h-[30px] w-24 shrink-0" aria-hidden="true" />;
   if (!user) {
     return (
-      <Link href="/learn/login" className="ml-1 shrink-0 rounded-full bg-[#6400FF] px-4 py-[7px] text-[13px] font-medium leading-[1.2] text-white transition-colors duration-200 hover:bg-[#5200d0]">
+      <Link href="/learn/login" className="ml-1 shrink-0 rounded-full bg-[#FF51FF] px-4 py-[7px] text-[13px] font-medium leading-[1.2] text-white transition-colors duration-200 hover:bg-[#5200d0]">
         Sign in
       </Link>
     );
@@ -37,7 +37,7 @@ export function LearnAccountNav() {
       {user.canAccessAdmin && (
         <Link
           href="/learn/admin"
-          className="rounded-full bg-[#FA008C] px-3 py-[7px] text-[13px] font-medium leading-[1.2] text-white transition-colors duration-200 hover:bg-[#d90079] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]"
+          className="rounded-full bg-[#FA008C] px-3 py-[7px] text-[13px] font-medium leading-[1.2] text-white transition-colors duration-200 hover:bg-[#d90079] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]"
         >
           <span className="sm:hidden">Admin</span>
           <span className="hidden sm:inline">Admin analytics</span>

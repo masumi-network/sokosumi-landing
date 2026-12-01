@@ -256,7 +256,7 @@
       ".cc-detail{display:flex;flex-direction:column;gap:12px;padding-top:2px;}" +
       ".cc-detail[hidden]{display:none;}" +
       ".cc-row{display:grid;grid-template-columns:20px 1fr;gap:12px;align-items:start;cursor:pointer;}" +
-      ".cc-row input{margin-top:3px;accent-color:var(--primary,#6400ff);width:16px;height:16px;}" +
+      ".cc-row input{margin-top:3px;accent-color:var(--primary,#FF51FF);width:16px;height:16px;}" +
       ".cc-row input:disabled{opacity:.5;cursor:not-allowed;}" +
       ".cc-row strong{display:block;font-size:13.5px;font-weight:500;}" +
       ".cc-row small{display:block;font-size:12.5px;line-height:1.55;color:var(--muted-foreground,#6b6b6b);margin-top:2px;}" +

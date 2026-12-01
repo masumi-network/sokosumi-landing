@@ -34,8 +34,8 @@ const FONTS = [300, 400, 500].map((weight) => ({
   data: fs.readFileSync(path.join(root, "assets", "fonts", "og", `inter-${weight}.woff`)),
 }));
 
-// The shipped app icon is still Wisteria purple. assets/og-mark.png is the
-// same glyph with the purple field knocked out to white, so it reads on the
+// The shipped app icon is Iris Flower pink. assets/og-mark.png is the
+// same glyph with the pink field knocked out to white, so it reads on the
 // deep stage band these cards close with. The app icon itself is untouched.
 const markUri = (f) => "data:image/png;base64," + fs.readFileSync(path.join(root, "assets", f)).toString("base64");
 // Two knockouts of the same glyph: the field drops out on the dark closing

@@ -151,8 +151,8 @@ export function AdminDashboard() {
             <p className="mt-3 max-w-2xl text-[16px] leading-6 text-[#5b5b5b]">Aggregate course and credential signals for operating Masumi Learn. No learner identities or answer-level records appear here.</p>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Link href="/learn/admin/participants" className="rounded-full border border-[#bbbbbb] bg-white px-5 py-2.5 text-[14px] font-medium hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">Participants</Link>
-            <button type="button" onClick={() => void load(appliedFilters)} disabled={loading} className="w-fit rounded-full bg-[#6400FF] px-6 py-2.5 text-[14px] font-medium tracking-[0.01em] text-white transition-colors hover:bg-[#5200d0] disabled:cursor-wait disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">
+            <Link href="/learn/admin/participants" className="rounded-full border border-[#bbbbbb] bg-white px-5 py-2.5 text-[14px] font-medium hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">Participants</Link>
+            <button type="button" onClick={() => void load(appliedFilters)} disabled={loading} className="w-fit rounded-full bg-[#FF51FF] px-6 py-2.5 text-[14px] font-medium tracking-[0.01em] text-white transition-colors hover:bg-[#5200d0] disabled:cursor-wait disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">
               {loading ? "Refreshing…" : "Refresh report"}
             </button>
           </div>
@@ -168,13 +168,13 @@ export function AdminDashboard() {
           {report && <div className="flex flex-wrap items-center gap-2 text-[12px] leading-5 text-[#5b5b5b]" aria-live="polite">{isAllTime && <span className="rounded-full bg-[#FA008C]/10 px-2.5 py-0.5 font-medium text-[#9d0058]">All time</span>}<span>Generated {dateTime(report.generatedAt)}</span></div>}
         </div>
         <form onSubmit={apply} className="mt-5 grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1fr_auto] lg:items-end">
-          <Field label="From"><input type="date" value={from} max={to || undefined} onChange={(event) => setFrom(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]" /></Field>
-          <Field label="To"><input type="date" value={to} min={from || undefined} onChange={(event) => setTo(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]" /></Field>
-          <Field label="Fundamentals version"><select value={courseVersion} onChange={(event) => setCourseVersion(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]"><option value="">Current version</option>{versions.map((version) => <option key={version} value={version}>{version}</option>)}</select></Field>
-          <Field label="Builder version"><select value={builderVersion} onChange={(event) => setBuilderVersion(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]"><option value="">Current version</option>{builderVersions.map((version) => <option key={version} value={version}>{version}</option>)}</select></Field>
+          <Field label="From"><input type="date" value={from} max={to || undefined} onChange={(event) => setFrom(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]" /></Field>
+          <Field label="To"><input type="date" value={to} min={from || undefined} onChange={(event) => setTo(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]" /></Field>
+          <Field label="Fundamentals version"><select value={courseVersion} onChange={(event) => setCourseVersion(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]"><option value="">Current version</option>{versions.map((version) => <option key={version} value={version}>{version}</option>)}</select></Field>
+          <Field label="Builder version"><select value={builderVersion} onChange={(event) => setBuilderVersion(event.target.value)} className="min-w-0 max-w-full rounded-lg border border-black/15 bg-white px-3 py-2.5 text-[14px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]"><option value="">Current version</option>{builderVersions.map((version) => <option key={version} value={version}>{version}</option>)}</select></Field>
           <div className="flex flex-wrap gap-2">
-            <button type="submit" disabled={loading} className="rounded-full bg-black px-5 py-2.5 text-[14px] font-medium text-white hover:bg-black/80 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">Apply</button>
-            {(appliedFilters.from || appliedFilters.to || appliedFilters.courseVersion || appliedFilters.builderVersion) && <button type="button" onClick={clearFilters} className="rounded-full border border-[#bbbbbb] bg-white px-5 py-2.5 text-[14px] font-medium hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">Clear</button>}
+            <button type="submit" disabled={loading} className="rounded-full bg-black px-5 py-2.5 text-[14px] font-medium text-white hover:bg-black/80 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">Apply</button>
+            {(appliedFilters.from || appliedFilters.to || appliedFilters.courseVersion || appliedFilters.builderVersion) && <button type="button" onClick={clearFilters} className="rounded-full border border-[#bbbbbb] bg-white px-5 py-2.5 text-[14px] font-medium hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">Clear</button>}
           </div>
         </form>
       </section>
@@ -185,7 +185,7 @@ export function AdminDashboard() {
         <section role="alert" className="mt-6 border border-[#fa140a]/20 bg-[#fa140a]/10 p-5 text-[#6b1009]">
           <h2 className="text-[17px] font-medium">Report unavailable</h2>
           <p className="mt-1 text-[14px] leading-6">{error}</p>
-          <button type="button" onClick={() => void load(appliedFilters)} className="mt-4 rounded-full border border-[#6b1009]/30 bg-white px-5 py-2 text-[14px] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">Try again</button>
+          <button type="button" onClick={() => void load(appliedFilters)} className="mt-4 rounded-full border border-[#6b1009]/30 bg-white px-5 py-2 text-[14px] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">Try again</button>
         </section>
       )}
 

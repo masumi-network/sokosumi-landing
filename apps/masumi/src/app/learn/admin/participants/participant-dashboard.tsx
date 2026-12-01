@@ -76,8 +76,8 @@ export function ParticipantDashboard() {
             <p className="mt-3 max-w-2xl text-[16px] leading-6 text-[#5b5b5b]">Identified learner records and current-version progress. Access is restricted and every list request is audited.</p>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Link href="/learn/admin" className="rounded-full border border-[#bbbbbb] bg-white px-5 py-2.5 text-[14px] font-medium hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">Aggregate analytics</Link>
-            <button type="button" onClick={() => void load()} disabled={loading} className="rounded-full bg-[#6400FF] px-5 py-2.5 text-[14px] font-medium text-white hover:bg-[#5200d0] disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6400FF]">{loading ? "Refreshing…" : "Refresh"}</button>
+            <Link href="/learn/admin" className="rounded-full border border-[#bbbbbb] bg-white px-5 py-2.5 text-[14px] font-medium hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">Aggregate analytics</Link>
+            <button type="button" onClick={() => void load()} disabled={loading} className="rounded-full bg-[#FF51FF] px-5 py-2.5 text-[14px] font-medium text-white hover:bg-[#5200d0] disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF51FF]">{loading ? "Refreshing…" : "Refresh"}</button>
           </div>
         </div>
       </header>

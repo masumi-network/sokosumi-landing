@@ -19,7 +19,7 @@ export default async function LearnAccountPage() {
 
   return (
     <div className="mx-auto max-w-3xl">
-      <Link href="/learn/course" className="text-[14px] font-medium tracking-[0.01em] text-[#5b5b5b] transition-colors duration-200 hover:text-[#6400FF]">
+      <Link href="/learn/course" className="text-[14px] font-medium tracking-[0.01em] text-[#5b5b5b] transition-colors duration-200 hover:text-[#FF51FF]">
         ← My learning
       </Link>
 
@@ -56,7 +56,7 @@ export default async function LearnAccountPage() {
             <p className="text-[13px] uppercase tracking-[0.02em] text-[#FA008C]">Learning snapshot</p>
             <h2 className="mt-2 text-[17px] font-medium leading-snug text-black">What this account holds</h2>
           </div>
-          <Link href="/learn/course" className="rounded-full bg-[#6400FF] px-6 py-2.5 text-center text-[14px] font-medium tracking-[0.01em] text-white transition-colors duration-200 hover:bg-[#5200d0]">
+          <Link href="/learn/course" className="rounded-full bg-[#FF51FF] px-6 py-2.5 text-center text-[14px] font-medium tracking-[0.01em] text-white transition-colors duration-200 hover:bg-[#5200d0]">
             Open My learning →
           </Link>
         </div>

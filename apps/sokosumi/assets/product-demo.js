@@ -763,7 +763,7 @@
 
 ## Brand
 - Name: Sokosumi
-- Accent: #6400FF (Wisteria)
+- Accent: #FF51FF (Iris Flower)
 - Type: Inter, light headings
 
 ## Tone
@@ -796,7 +796,7 @@
     },
     credits() {
       dialog(`<button type="button" class="pd-ib pd-ib-7 pd-dialog-x" data-pd-close aria-label="Close">${ico("x", 14)}</button><div><h2>Get more credits</h2><p class="pd-dialog-desc">Credits pay for coworker time. Buy a pack once or upgrade the plan for a monthly allowance.</p></div>
-        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">${[["1,000", "credits"], ["5,000", "credits"], ["20,000", "credits"]].map(([n, l], i) => `<button type="button" class="pd-btn pd-btn-outline" style="height:auto;padding:14px 8px;flex-direction:column;gap:2px;${i === 1 ? "border-color:#6400ff" : ""}" data-pd-act="buy"><strong style="font-size:16px">${n}</strong><span style="font-size:12px;color:var(--mfg);font-weight:400">${l}</span></button>`).join("")}</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">${[["1,000", "credits"], ["5,000", "credits"], ["20,000", "credits"]].map(([n, l], i) => `<button type="button" class="pd-btn pd-btn-outline" style="height:auto;padding:14px 8px;flex-direction:column;gap:2px;${i === 1 ? "border-color:#FF51FF" : ""}" data-pd-act="buy"><strong style="font-size:16px">${n}</strong><span style="font-size:12px;color:var(--mfg);font-weight:400">${l}</span></button>`).join("")}</div>
         <div class="pd-dialog-foot"><button type="button" class="pd-btn pd-btn-outline pd-btn-sm" data-pd-close>Close</button><a class="pd-btn pd-btn-primary pd-btn-sm" href="/pricing" style="text-decoration:none">See plans</a></div>`, { cls: "pd-dialog-sm" });
     },
     settings() {

@@ -304,7 +304,7 @@
   transition: color 0.2s var(--ease);
 }
 .nav-panel-foot a:hover { color: var(--foreground); }
-/* the one accent in the panel: the strongest way onward, in Sokosumi purple */
+/* the one accent in the panel: the strongest way onward, in Iris Flower pink */
 .nav-panel-foot .nav-foot-accent { color: var(--primary-ink); }
 .nav-panel-foot .nav-foot-accent:hover { color: var(--primary-ink); opacity: 0.75; }
 /* .site-nav a sets nowrap for the bar itself; inside a panel that stops the

@@ -3668,7 +3668,7 @@ figcaption {
   color: #fafafa;
   text-align: center;
   text-transform: capitalize;
-  background-color: #6400ff;
+  background-color: #FF51FF;
   border-radius: .5rem;
   justify-content: center;
   align-items: center;
@@ -8020,7 +8020,7 @@ figcaption {
   }
 
   .button-2 {
-    background-color: #6400ff;
+    background-color: #FF51FF;
     padding: .5rem 1rem;
   }
 

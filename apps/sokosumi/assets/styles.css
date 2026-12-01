@@ -4,50 +4,32 @@
    /assets/landing.css. Header/footer chrome lives in /assets/nav.css. */
 
 :root {
-  --background: #f5f5f5;
-  /* Same dark stage ramp as before, recoloured from navy to iris/plum: the UI
-     stays the same, only the hue changes (navy -> pink). */
-  --stage-deep: linear-gradient(180deg, #0a0a0a 0%, #1e0f1c 45%, #3f1f38 100%);
-  --stage: linear-gradient(180deg, #0a0a0a 0%, #1e0f1c 22%, #3f1f38 52%, #9b7d92 78%, #e2d9df 94%, #f0eef0 100%);
+  --background: #fafaf9;
   --ink: #0f0e0d;
   --card: #ffffff;
-  --muted: #ebeae9;
+  --muted: #f2f1f0;
   --foreground: #0f0e0d;
-  /* 0.55 measured 4.13-4.28 against the three light surfaces: under the 4.5
+  /* 0.55 measured 4.13-4.28 against the three light surfaces — under the 4.5
      WCAG AA needs for body text, which failed the whole footer and the cookie
      banner. 0.60 clears it on all three (4.90-5.03) and is a small enough step
      from 0.55 to leave the hierarchy looking the same. */
   --muted-foreground: rgba(15, 14, 13, 0.6);
   --border: rgba(15, 14, 13, 0.12);
   --hairline-dark: rgba(255, 255, 255, 0.16);
-  /* Masumi family brand (shared palette). Iris Flower is the primary, used
-     sparingly as a fill/accent/focus colour only (primary buttons, focus rings,
-     active fills), matching the Sokosumi app: neutral surfaces, black text, with
-     magenta reserved for the key action. Text sitting ON an Iris fill is black,
-     never white (brand rule: on colour, use black or white). Link/accent TEXT
-     stays neutral (--primary-ink = foreground) rather than coloured, so the page
-     reads clean instead of pink everywhere. The old Sokosumi blue is retired. */
-  --primary: #ff51ff;
-  --primary-soft: rgba(255, 81, 255, 0.1);
-  --primary-foreground: #0c0c0c;
-  /* Link/accent text: neutral, like the app. Links carry an underline for
-     affordance rather than a colour. */
-  --primary-ink: var(--foreground);
-  /* Hover/darken for an Iris fill (buttons). */
-  --primary-hover: #e636e6;
-  /* Iris Flower on the dark bands: lightened a touch so it reads on near-black. */
-  --primary-on-dark: #ff8cff;
+  --primary: #FF51FF;
+  --primary-soft: rgba(255, 81, 255, 0.08);
+  /* Iris Flower #FF51FF — the brand primary. Bright on dark surfaces. */
+  --primary-on-dark: #FF51FF;
   --r-sm: 4px;
   --r-md: 6px;
   --r-lg: 8px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  /* Two families, no more: Inter for everything a reader reads, and the
-     platform's own monospace for code. --display is the same face as --sans
-     today (different weights carry the contrast); swapping in a real display
-     face later is a one-line token change, not a per-surface edit. */
   --sans: "Inter", -apple-system, system-ui, sans-serif;
-  --display: "Inter", -apple-system, system-ui, sans-serif;
-  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Aliases so landing.css can say "serif" without shipping a second face.
+     Both resolve to Inter — a real serif later is a token change, not a
+     per-surface edit. */
+  --serif: "Inter", -apple-system, system-ui, sans-serif;
+  --mono: "Inter", -apple-system, system-ui, sans-serif;
 }
 * { margin: 0; box-sizing: border-box; }
 /* `clip` rather than `hidden`: it stops a full-bleed band from ever producing
@@ -55,7 +37,7 @@
 html { scroll-behavior: smooth; overflow-x: clip; }
 /* No overflow-x on body: html's clip above already contains horizontal
    overflow, and overflow-x: hidden here made <body> its own (never-scrolling)
-   scroll container: which silently broke the sticky header, so it scrolled
+   scroll container — which silently broke the sticky header, so it scrolled
    away with the page instead of pinning to the top. */
 body {
   font-family: var(--sans); font-size: 15px;
@@ -81,7 +63,7 @@ button { font-family: inherit; }
 }
 /* The first block on the page is the LCP element on nearly every route, and
    starting it at opacity 0 meant the largest paint could not happen until the
-   deferred site.js had run its observer: about half a second of LCP bought
+   deferred site.js had run its observer — about half a second of LCP bought
    for an animation nobody sees, because it is already in view on load.
    Everything below the fold still animates. */
 .page-head[data-reveal],
@@ -94,7 +76,7 @@ button { font-family: inherit; }
   transform: none;
 }
 
-/* ===== buttons: same scale and states as the landing page ===== */
+/* ===== buttons — same scale and states as the landing page ===== */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   height: 40px; padding: 0 18px; border-radius: var(--r-md);
@@ -103,8 +85,8 @@ button { font-family: inherit; }
   transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--primary); color: var(--primary-foreground); }
-.btn-primary:hover { background: var(--primary-hover); }
+.btn-primary { background: var(--ink); color: #fff; }
+.btn-primary:hover { background: #2b2926; }
 .btn-outline { background: transparent; color: var(--foreground); border-color: var(--border); }
 .btn-outline:hover { border-color: rgba(15, 14, 13, 0.4); }
 .btn-ghost { background: transparent; color: var(--muted-foreground); }
@@ -115,8 +97,8 @@ button { font-family: inherit; }
 .btn .orb { display: none; }
 
 /* ===== header =====
-   The whole site header: bar, dropdown panels, burger, mobile drawer, and
-   the homepage's transparent overlay state: lives in /assets/nav.css, the
+   The whole site header — bar, dropdown panels, burger, mobile drawer, and
+   the homepage's transparent overlay state — lives in /assets/nav.css, the
    one stylesheet both index.html and the server-rendered sub-pages load.
    Do not re-add header rules here: that is exactly how the two surfaces
    drifted apart before. */
@@ -171,7 +153,7 @@ main.page { min-height: 60vh; }
 /* ===== vendor wordmarks =====
    Aspect ratios vary wildly, so height is fixed and width follows.
    .invert flattens white-on-transparent marketplace artwork to ink so it
-   reads on paper: the mirror of .band-dark .trust-logo on the landing page. */
+   reads on paper — the mirror of .band-dark .trust-logo on the landing page. */
 .vendor-logo { display: inline-flex; align-items: center; flex-shrink: 0; }
 .vendor-logo img { height: 22px; width: auto; max-width: 190px; object-fit: contain; display: block; }
 .vendor-logo.sm { margin-right: 11px; vertical-align: middle; }
@@ -181,7 +163,7 @@ main.page { min-height: 60vh; }
 .vendor-logo.invert img { filter: brightness(0); }
 
 /* a vendor section head: wordmark, name, and the featured chip on one line.
-   The name is a group label over a grid, not a headline: so it takes the
+   The name is a group label over a grid, not a headline — so it takes the
    quiet uppercase label treatment (.filter-label, .nav-intro-label) instead
    of the display h2. The tag stays an h2 for the document outline. */
 .vendor-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
@@ -201,7 +183,7 @@ main.page { min-height: 60vh; }
 .vendor-desc { font-size: 14.5px; line-height: 1.6; color: var(--muted-foreground); max-width: 60ch; margin-bottom: 6px; }
 
 /* ===== vendor pages (/vendors, /vendors/<slug>) ===== */
-/* the computed facts row in the hero: counts derived from the catalog, so
+/* the computed facts row in the hero — counts derived from the catalog, so
    the line is always true without editing (reuses the .cw-stats look) */
 .vendor-facts { margin-top: 20px; }
 
@@ -223,11 +205,11 @@ main.page { min-height: 60vh; }
 .vcw-foot { margin-top: auto; padding-top: 4px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
 /* what the vendor's coworkers can do: one column per offer category, on the
-   .uc-steps/.stat pattern: a rule, a quiet label with the count, the tasks */
+   .uc-steps/.stat pattern — a rule, a quiet label with the count, the tasks */
 .cap-grid { display: grid; gap: 22px 28px; grid-template-columns: 1fr; }
 @media (min-width: 680px) { .cap-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1020px) { .cap-grid { grid-template-columns: repeat(3, 1fr); } }
-.cap-col { border-top: 1px solid var(--border); padding-top: 14px; display: flex; flex-direction: column; align-items: flex-start; }
+.cap-col { border-top: 1px solid var(--foreground); padding-top: 14px; display: flex; flex-direction: column; align-items: flex-start; }
 .cap-label {
   font-size: 11.5px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
   color: var(--muted-foreground); margin-bottom: 8px;
@@ -236,13 +218,13 @@ main.page { min-height: 60vh; }
 .cap-label em { font-style: normal; font-variant-numeric: tabular-nums; opacity: 0.7; }
 .cap-task { display: block; padding: 5px 0; font-size: 14px; line-height: 1.45; transition: color 0.2s var(--ease); }
 .cap-task small { font-size: 12px; color: var(--muted-foreground); margin-left: 6px; white-space: nowrap; }
-.cap-task:hover { color: var(--primary-ink); }
+.cap-task:hover { color: var(--primary); }
 .cap-more { margin-top: 5px; font-size: 12.5px; color: var(--muted-foreground); }
 .cap-browse {
   display: inline-flex; align-items: center; gap: 8px; margin-top: 28px;
   font-size: 13.5px; color: var(--muted-foreground); transition: color 0.25s var(--ease);
 }
-.cap-browse:hover { color: var(--primary-ink); }
+.cap-browse:hover { color: var(--primary); }
 
 /* models + hosting, aggregated across the vendor's coworkers */
 .stack-rows { display: flex; flex-direction: column; gap: 14px; max-width: 720px; }
@@ -316,7 +298,7 @@ main.page { min-height: 60vh; }
 @media (min-width: 1100px) { .uc-grid { grid-template-columns: repeat(3, 1fr); } }
 .uc-card { padding-top: 20px; }
 /* The card's banner is the page's own seeded abstract field (templates/
-   art.js) at thumbnail size: the card previews the page it links to, and
+   art.js) at thumbnail size — the card previews the page it links to, and
    the composition varies per slug, so the colour still does the
    distinguishing without putting one coworker's face on the work. */
 .uc-card.has-art { padding-top: 0; }
@@ -340,19 +322,19 @@ main.page { min-height: 60vh; }
 
 .uc-steps { list-style: none; display: grid; gap: 14px; grid-template-columns: 1fr; counter-reset: none; }
 @media (min-width: 800px) { .uc-steps { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
-.uc-steps li { display: flex; flex-direction: column; gap: 7px; padding-top: 16px; border-top: 1px solid var(--border); }
+.uc-steps li { display: flex; flex-direction: column; gap: 7px; padding-top: 16px; border-top: 1px solid var(--foreground); }
 .uc-steps .n { font-size: 12px; letter-spacing: 0.08em; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
 .uc-steps strong { font-size: 16px; font-weight: 500; letter-spacing: -0.01em; }
 .uc-steps li > span:last-child { font-size: 14px; line-height: 1.55; color: var(--muted-foreground); }
 
 /* ===== use-case detail: the HubSpot-shaped hero =====
    Centred, outcome-led copy over a seeded abstract field (templates/art.js)
-: the platform is what the hero names, the way HubSpot's hero names the
+   — the platform is what the hero names, the way HubSpot's hero names the
    Hub; no coworker portrait fronts the page. The art layer is decorative
    and absolutely positioned, so a page whose field fails to generate is
    simply a plain centred hero. */
 /* The art is an absolutely positioned panel filling this section, and .crumbs
-   has no bottom padding, so the tinted block sat flush against the breadcrumb:
+   has no bottom padding, so the tinted block sat flush against the breadcrumb —
    measured gap: 0px. The section's own top padding only moves the text, not the
    panel, so the breathing room has to come from a margin. */
 .uc-hero-hs {
@@ -371,7 +353,7 @@ main.page { min-height: 60vh; }
 .uc-hero-hs .no-card { margin-top: 10px; }
 
 /* ===== use-case detail: the centred value-prop intro =====
-   The page's first rich text block, hoisted under the hero: HubSpot's
+   The page's first rich text block, hoisted under the hero — HubSpot's
    "Use the Hub to…" paragraph. A centred measure, a touch larger than
    body prose; pages without rich text simply have no intro. */
 .uc-intro .prose { max-width: 68ch; margin: 0; font-size: 16.5px; line-height: 1.7; }
@@ -379,7 +361,7 @@ main.page { min-height: 60vh; }
 
 /* ===== use-case detail: the mid-page CTA =====
    The outcome restated after the capability sections, with the same two
-   doors as the hero: HubSpot's mid-page close, kept lighter than the ink
+   doors as the hero — HubSpot's mid-page close, kept lighter than the ink
    band the page still ends with. */
 .uc-mid-cta { text-align: left; }
 /* industry why-panel: same split as /ai-coworkers, list items slightly tighter */
@@ -394,7 +376,7 @@ main.page { min-height: 60vh; }
 
 /* ===== use-case detail: the numbered chapters =====
    The steps block, promoted from three small cards to the spine of the
-   page: a big purple numeral, a display-size title, room to breathe. */
+   page: a big pink numeral, a display-size title, room to breathe. */
 /* the chapters' head is HubSpot's centred value-prop lead-in */
 .blk-chapters .blk-head { max-width: 640px; }
 
@@ -403,11 +385,11 @@ main.page { min-height: 60vh; }
   display: grid; grid-template-columns: minmax(56px, 92px) minmax(0, 1fr);
   gap: 10px clamp(20px, 4vw, 48px);
   padding: clamp(26px, 4vw, 42px) 0;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--foreground);
 }
 .ch-num {
   font-weight: 300; font-size: clamp(28px, 3.4vw, 44px); line-height: 1;
-  letter-spacing: -0.02em; color: var(--primary-ink); font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em; color: var(--primary); font-variant-numeric: tabular-nums;
 }
 .chapter h3 {
   font-weight: 300; font-size: clamp(21px, 2.6vw, 30px);
@@ -417,7 +399,7 @@ main.page { min-height: 60vh; }
 @media (max-width: 640px) { .chapter { grid-template-columns: 1fr; gap: 8px; } }
 
 /* ===== use-case detail: the team and their tasks =====
-   Named coworkers with the template tasks behind the workflow: the proof
+   Named coworkers with the template tasks behind the workflow — the proof
    this site can honestly make: real work a visitor can open and run. */
 .uc-team { display: grid; gap: 14px; grid-template-columns: 1fr; }
 @media (min-width: 760px) { .uc-team { grid-template-columns: repeat(2, 1fr); } }
@@ -432,7 +414,7 @@ main.page { min-height: 60vh; }
   transition: color 0.25s var(--ease);
 }
 .uc-mate-tasks a:hover { color: var(--foreground); }
-.uc-mate-tasks .icon { position: relative; top: 1px; color: var(--primary-ink); }
+.uc-mate-tasks .icon { position: relative; top: 1px; color: var(--primary); }
 
 /* the nav panel's "Browse by industry" link lands on the hub's filter bar */
 .filter-bar { scroll-margin-top: 84px; }
@@ -442,31 +424,13 @@ main.page { min-height: 60vh; }
 @media (max-width: 720px) { .vendor-list .row-item { grid-template-columns: minmax(0, 1fr) auto; } }
 
 /* ===== quiet index rows (lists: guides, vendors, releases…) ===== */
-/* No rule of its own: the section already opens with one, and a second line
-   100px under the heading reads as clutter. The rows carry their own
-   separators and the last one drops its rule (below). */
-.row-list { border-top: 0; }
+.row-list { border-top: 1px solid var(--border); }
 
-/* Long lists collapse to their first 12 rows. Every row stays in the HTML:
-   the rest are hidden with CSS, not withheld from the response: so crawlers
+/* Long lists collapse to their first 12 rows. Every row stays in the HTML —
+   the rest are hidden with CSS, not withheld from the response — so crawlers
    still see all 40 specialist agents while the page stops being a 40KB wall.
    `is-collapsed` is added by site.js, so with JS off the full list renders. */
 .row-list.is-collapsed > :nth-child(n + 13) { display: none; }
-/* the list ends where the section ends: a last rule here would stack against
-   the next .page-section border-top with nothing between the two */
-.row-list > :last-child { border-bottom: 0; }
-
-/* ===== no trailing rule on a repeated list =====
-   Every list whose items carry a border-bottom ends level with the next
-   section's border-top, which stacks two rules with empty space between them.
-   The rule belongs *between* items, so the last one always drops it. Add new
-   item selectors here rather than re-solving this per component. */
-.faq-item:last-of-type,
-.blk-checklist li:last-child,
-.entity-list li:last-child,
-.data-grid .dg-row:last-child {
-  border-bottom: 0;
-}
 .row-more {
   display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
   height: 40px; padding: 0 18px; border-radius: var(--r-md);
@@ -474,7 +438,7 @@ main.page { min-height: 60vh; }
   font-size: 14px; font-weight: 500; color: var(--foreground);
   transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
 }
-.row-more:hover { border-color: var(--primary-ink); background: var(--primary-soft); }
+.row-more:hover { border-color: var(--primary); background: var(--primary-soft); }
 .row-item {
   display: grid; grid-template-columns: minmax(150px, 260px) 1fr auto;
   gap: 10px clamp(24px, 4vw, 64px); align-items: baseline;
@@ -531,7 +495,7 @@ a.card:hover .go { opacity: 1; transform: none; }
 
 /* article lead image, sized to the prose measure rather than the full grid */
 .post-cover { margin: 0 0 clamp(28px, 4vw, 44px); max-width: 900px; }
-/* aspect-ratio, not height:auto: the cover sits above the fold on articles,
+/* aspect-ratio, not height:auto — the cover sits above the fold on articles,
    and without a reserved box the whole article jumped down by ~480px the
    moment the image arrived. The product screenshots are already 16:9, so
    cover crops nothing for them. */
@@ -567,20 +531,6 @@ a.card:hover .go { opacity: 1; transform: none; }
    strokes keep their weight instead of being cropped to fill a portrait frame */
 .cw-portrait.is-icon { background: var(--card); border: 1px solid var(--border); }
 .cw-portrait.is-icon img { object-fit: contain; padding: 26%; }
-/* A marketplace icon is a glyph, not a portrait: at portrait size it is a huge
-   piece of line art carrying one bit of information. Cap it and let the copy
-   lead. */
-.cw-hero .cw-portrait.is-icon { width: min(160px, 40%); aspect-ratio: 1; align-self: start; }
-/* the maker's own copy runs long; keep it to a readable measure */
-.cw-vendor-copy { max-width: 72ch; }
-/* maker-supplied tables: hairlines only, and they scroll rather than push the
-   page sideways on a phone */
-.cw-table-wrap { overflow-x: auto; margin: 1.4em 0; }
-.cw-vendor-copy table { border-collapse: collapse; width: 100%; min-width: 420px; font-size: 15px; }
-.cw-vendor-copy th, .cw-vendor-copy td { text-align: left; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
-.cw-vendor-copy th { font-weight: 500; font-size: 13px; color: var(--muted-foreground); }
-.cw-vendor-copy tbody tr:last-child td { border-bottom: 0; }
-.cw-vendor-copy h3 { margin-top: 1.6em; }
 .portrait.is-icon img, .cw-tile .portrait.is-icon img { object-fit: contain; padding: 24%; }
 .avatar.is-icon { background: var(--muted); }
 .avatar.is-icon img { object-fit: contain; padding: 18%; }
@@ -590,45 +540,6 @@ a.card:hover .go { opacity: 1; transform: none; }
 .cw-info .role { font-size: 16px; color: var(--muted-foreground); }
 .cw-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .cw-desc { font-size: 15.5px; line-height: 1.65; color: var(--muted-foreground); text-wrap: pretty; }
-
-/* ---- related comparisons rail (templates/compare.js) ----
-   42 compare pages used to carry two internal links each, both to the same
-   static cards. This is the cluster they were missing. */
-.cmp-related-grid { display: grid; gap: 14px; margin-top: 24px; }
-@media (min-width: 700px) { .cmp-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1040px) { .cmp-related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.cmp-related-link {
-  display: flex; flex-direction: column; gap: 3px; padding-top: 14px;
-  border-top: 1px solid var(--border); text-decoration: none; color: var(--foreground);
-  transition: border-color 160ms ease-out;
-}
-.cmp-related-link:hover { border-color: var(--primary-ink); }
-.cmp-related-link strong { font-size: 15.5px; font-weight: 500; }
-.cmp-related-link span { font-size: 14px; color: var(--muted-foreground); line-height: 1.5; }
-.cmp-related-all { margin-top: 22px; font-size: 14.5px; }
-.cmp-related-all a { display: inline-flex; align-items: center; gap: 6px; color: var(--primary-ink); font-weight: 500; }
-
-/* ---- editorial overlay blocks (templates/coworkerBoost.js) ----
-   Only render on the handful of profiles that have an entry; the rest of the
-   coworker pages never see these rules. */
-.cw-spec-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-lg); margin-top: 26px; }
-.cw-spec { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; }
-.cw-spec th, .cw-spec td { padding: 14px 18px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
-.cw-spec thead th { background: var(--card); color: var(--muted-foreground); font-size: 12.5px; font-weight: 500; }
-.cw-spec tbody tr:last-child th, .cw-spec tbody tr:last-child td { border-bottom: 0; }
-.cw-spec tbody th { width: 26%; color: var(--foreground); font-weight: 500; white-space: nowrap; }
-.cw-spec tbody td { color: var(--muted-foreground); line-height: 1.55; }
-
-.cw-boost-links { display: grid; gap: 14px; margin-top: 24px; }
-@media (min-width: 760px) { .cw-boost-links { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.cw-boost-link {
-  display: flex; flex-direction: column; gap: 4px; padding-top: 15px;
-  border-top: 1px solid var(--border); text-decoration: none; color: var(--foreground);
-  transition: border-color 160ms ease-out;
-}
-.cw-boost-link:hover { border-color: var(--primary-ink); }
-.cw-boost-link strong { font-size: 15.5px; font-weight: 500; }
-.cw-boost-link span { font-size: 14px; color: var(--muted-foreground); line-height: 1.5; }
 .cw-cta { margin-top: 8px; }
 .cta-note { margin-top: 10px; font-size: 12.5px; line-height: 1.5; color: var(--muted-foreground); max-width: 46ch; }
 /* the reassurance line under every signup button (never in the nav).
@@ -662,7 +573,7 @@ a.card:hover .go { opacity: 1; transform: none; }
   padding: 4px 9px; border-radius: var(--r-sm);
   background: var(--muted); color: var(--muted-foreground); white-space: nowrap;
 }
-.offer-type[data-out="html"] { background: rgba(255, 81, 255, 0.07); color: #5b21c9; }
+.offer-type[data-out="html"] { background: rgba(255, 81, 255, 0.07); color: #cc00cc; }
 .offer-type[data-out="pdf"] { background: rgba(178, 60, 44, 0.08); color: #96473a; }
 .offer-type[data-out="doc"] { background: rgba(43, 84, 156, 0.08); color: #3d5d99; }
 .offer-type[data-out="slides"] { background: rgba(176, 116, 24, 0.1); color: #8a651f; }
@@ -750,12 +661,12 @@ a.card:hover .go { opacity: 1; transform: none; }
 @keyframes embed-veil-timeout { to { opacity: 0; visibility: hidden; } }
 .embed-spinner {
   width: 22px; height: 22px; border-radius: 999px;
-  border: 2px solid var(--border); border-top-color: var(--primary-ink);
+  border: 2px solid var(--border); border-top-color: var(--primary);
   animation: embed-spin 0.8s linear infinite;
 }
 @keyframes embed-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) {
-  /* no spin: the veil becomes a static "Loading the sample…" notice; the
+  /* no spin — the veil becomes a static "Loading the sample…" notice; the
      delayed timeout keyframe stays, because it is a state change, not motion */
   .embed-spinner { animation: none; }
 }
@@ -800,8 +711,8 @@ a.card:hover .go { opacity: 1; transform: none; }
 .prose a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--border); transition: text-decoration-color 0.25s var(--ease); }
 .prose a:hover { text-decoration-color: var(--foreground); }
 /* A quote in a guide is almost always an example briefing: show it as the
-   thing itself: a card you could paste into the app, not as a citation. */
-.prose blockquote { margin: 1.4em 0 !important; padding: 22px 24px 22px 26px; border: 1px solid var(--border); border-left: 2px solid var(--primary); border-radius: var(--r-lg); background: var(--card); font-size: 16.5px; line-height: 1.7; color: var(--foreground); }
+   thing itself — a card you could paste into the app — not as a citation. */
+.prose blockquote { margin: 1.4em 0 !important; padding: 22px 24px 22px 26px; border: 1px solid var(--border); border-left: 2px solid var(--foreground); border-radius: var(--r-lg); background: var(--card); font-size: 16.5px; line-height: 1.7; color: var(--foreground); }
 .prose blockquote::before { content: "Example"; display: block; margin-bottom: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
 html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .prose blockquote p { color: inherit; }
@@ -830,7 +741,7 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 
 .blk-stats { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 860px) { .blk-stats { grid-template-columns: repeat(var(--n, 4), 1fr); } }
-.stat { border-top: 1px solid var(--border); padding-top: 14px; }
+.stat { border-top: 1px solid var(--foreground); padding-top: 14px; }
 .stat .value { font-weight: 300; font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -0.02em; line-height: 1.05; }
 .stat .label { margin-top: 6px; font-size: 13.5px; color: var(--muted-foreground); }
 
@@ -881,52 +792,25 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary:hover { color: rgba(15, 14, 13, 0.65); }
 .faq-item summary .faq-x {
-  position: relative; flex-shrink: 0; width: 28px; height: 28px;
-  border-radius: var(--r-sm); border: 1px solid var(--border); display: inline-flex;
-  /* The "+" in the markup is decorative: the glyph is drawn from the two bars
-     below, so only the bars rotate (+ -> x) while the box stays square. The old
-     rule rotated the whole bordered box, which turned it into a diamond. */
-  font-size: 0; color: var(--muted-foreground);
-  transition: color 0.3s var(--ease), background-color 0.3s var(--ease), border-color 0.3s var(--ease);
+  flex-shrink: 0; width: 28px; height: 28px; border-radius: var(--r-sm);
+  border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center;
+  font-size: 15px; font-weight: 300; color: var(--muted-foreground);
+  transition: transform 0.35s var(--ease), background-color 0.35s var(--ease), color 0.35s var(--ease);
 }
-.faq-item summary .faq-x::before,
-.faq-item summary .faq-x::after {
-  content: ""; position: absolute; inset: 0; margin: auto;
-  width: 11px; height: 1.6px; border-radius: 2px; background: currentColor;
-  transition: transform 0.3s var(--ease);
-}
-.faq-item summary .faq-x::after { transform: rotate(90deg); }
-.faq-item summary:hover .faq-x { color: var(--foreground); border-color: currentColor; }
-.faq-item[open] summary .faq-x {
-  color: var(--foreground); border-color: currentColor;
-  background: color-mix(in srgb, currentColor 8%, transparent);
-}
-.faq-item[open] summary .faq-x::before { transform: rotate(45deg); }
-.faq-item[open] summary .faq-x::after { transform: rotate(135deg); }
+.faq-item[open] summary .faq-x { transform: rotate(45deg); background: var(--ink); color: #fff; border-color: var(--ink); }
 .faq-item .faq-a { padding: 0 44px 24px 4px; font-size: 15px; line-height: 1.7; color: var(--muted-foreground); max-width: 64ch; }
-/* Smooth open/close height where the browser supports it (Chromium/Safari);
-   a graceful instant toggle everywhere else. */
-@supports (interpolate-size: allow-keywords) {
-  :root { interpolate-size: allow-keywords; }
-  .faq-item::details-content {
-    block-size: 0; overflow: hidden; opacity: 0;
-    transition: block-size 0.32s var(--ease), opacity 0.28s var(--ease), content-visibility 0.32s allow-discrete;
-  }
-  .faq-item[open]::details-content { block-size: auto; opacity: 1; }
-}
 /* Homepage #faq is an ink band. Without these the shared paper FAQ
    colours would sit dark-on-ink and the questions would vanish. */
 .band-dark .faq-item { border-color: var(--hairline-dark); }
 .band-dark .faq-item summary:hover { color: rgba(255, 255, 255, 0.75); }
-.band-dark .faq-item summary .faq-x { border-color: var(--hairline-dark); color: rgba(255, 255, 255, 0.55); }
-.band-dark .faq-item summary:hover .faq-x { color: #fff; }
-.band-dark .faq-item[open] summary .faq-x { color: #fff; border-color: rgba(255, 255, 255, 0.7); background: rgba(255, 255, 255, 0.1); }
+.band-dark .faq-item summary .faq-x { border-color: var(--hairline-dark); color: rgba(255, 255, 255, 0.6); }
+.band-dark .faq-item[open] summary .faq-x { background: #fff; color: var(--ink); border-color: #fff; }
 .band-dark .faq-item .faq-a { color: rgba(255, 255, 255, 0.6); }
 
 .cmp-table-wrap { position: relative; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--card); }
 .cmp-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
 .cmp-table th, .cmp-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--border); }
-/* column separators, without them the highlighted column floats */
+/* column separators — without them the highlighted column floats */
 .cmp-table tr > * + * { border-left: 1px solid var(--border); }
 .cmp-table tbody tr:last-child th, .cmp-table tbody tr:last-child td { border-bottom: none; }
 .cmp-table thead td, .cmp-table thead th { border-bottom-color: rgba(15, 14, 13, 0.22); }
@@ -948,61 +832,25 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
    out: name, price, who it is for, what a seat gets, one action. Name and
    price sit at the top of each card; the included line and the button are
    pinned to the foot, so across a row the buttons share a baseline however
-   long a tagline runs. Enterprise closes the board as an ink band: the fifth
+   long a tagline runs. Enterprise closes the board as an ink band — the fifth
    plan, a peer with a different route in, not a footnote. */
 .plan-board { background: var(--muted); border-radius: var(--r-lg); padding: clamp(12px, 1.6vw, 20px); }
 /* ── team-size control, at the head of the board ──
    A label, a number field and a few quick-pick chips (the task browse
    filter chips, so the picked one takes the same accent). The submit button
    only matters with script off; pricing.js hides it. */
-/* ===== team-size slider ===== */
-.seat-picker { display: grid; gap: 14px; padding: 6px 6px 22px; max-width: 620px; }
-.seat-top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
-.seat-readout { font-size: 15px; color: var(--muted-foreground); }
-.seat-readout strong { font-size: 22px; font-weight: 400; color: var(--foreground); font-variant-numeric: tabular-nums; margin-right: 4px; }
-.seat-slider { position: relative; padding-bottom: 22px; }
-.seat-range {
-  -webkit-appearance: none; appearance: none; width: 100%; height: 22px;
-  background: transparent; margin: 0; display: block; cursor: pointer;
-}
-/* the track, with the travelled part filled to --pct */
-.seat-range::-webkit-slider-runnable-track {
-  height: 4px; border-radius: 999px;
-  background: linear-gradient(to right, var(--primary) 0 var(--pct, 0%), rgba(15, 14, 13, 0.14) var(--pct, 0%) 100%);
-}
-.seat-range::-moz-range-track {
-  height: 4px; border-radius: 999px;
-  background: linear-gradient(to right, var(--primary) 0 var(--pct, 0%), rgba(15, 14, 13, 0.14) var(--pct, 0%) 100%);
-}
-.seat-range::-webkit-slider-thumb {
-  -webkit-appearance: none; appearance: none;
-  width: 22px; height: 22px; margin-top: -9px; border-radius: 999px;
-  background: #fff; border: 1px solid var(--border); outline: 3px solid var(--primary); outline-offset: -3px;
-}
-.seat-range::-moz-range-thumb {
-  width: 22px; height: 22px; border-radius: 999px; box-sizing: border-box;
-  background: #fff; border: 3px solid var(--primary);
-}
-.seat-range:focus-visible { outline: none; }
-.seat-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px var(--primary-soft); }
-.seat-range:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px var(--primary-soft); }
-/* preset marks stay as orientation, not as controls */
-.seat-ticks { position: absolute; left: 0; right: 0; bottom: 0; height: 20px; pointer-events: none; }
-.seat-tick { position: absolute; left: var(--at); transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.seat-tick i { width: 1px; height: 4px; background: rgba(15, 14, 13, 0.18); display: block; }
-.seat-tick b { font-size: 11px; font-weight: 400; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
-.seat-picker .seat-submit { justify-self: start; }
+.seat-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 6px 6px 18px; }
 .seat-label { font-size: 14px; font-weight: 500; letter-spacing: -0.005em; }
 .seat-field { display: inline-flex; align-items: center; gap: 10px; }
 .seat-input {
   width: 92px; height: 40px; padding: 0 12px; font: inherit; font-size: 15px;
   font-variant-numeric: tabular-nums; color: var(--foreground);
-  background: var(--card); border: 1px solid var(--border); border-radius: var(--r-md);
+  background: var(--card); border: 1px solid rgba(15, 14, 13, 0.48); border-radius: var(--r-md);
 }
 .seat-unit { font-size: 14px; color: var(--muted-foreground); }
 .seat-presets { display: inline-flex; flex-wrap: wrap; gap: 8px; }
 .seat-presets .fchip { padding: 6px 12px; font-variant-numeric: tabular-nums; }
-.seat-presets .fchip:not(.active) { border-color: var(--border); color: var(--foreground); }
+.seat-presets .fchip:not(.active) { border-color: rgba(15, 14, 13, 0.48); color: var(--foreground); }
 .seat-submit { height: 40px; }
 .seat-submit[hidden] { display: none; }
 @media (max-width: 639px) { .seat-picker { gap: 10px 14px; } .seat-presets { flex-basis: 100%; } }
@@ -1015,9 +863,9 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
   background: var(--card); border: 1px solid var(--border); border-radius: var(--r-lg);
 }
 /* the one accent border on the page: the plan most teams land on */
-.plan-card.featured { border-color: var(--primary-ink); }
+.plan-card.featured { border-color: var(--primary); }
 .plan-name { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 17px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; }
-.plan-card.featured .chip { color: var(--primary-ink); border-color: rgba(255, 81, 255, 0.6); }
+.plan-card.featured .chip { color: var(--primary); border-color: rgba(255, 81, 255, 0.6); }
 /* the price is the headline figure of each card, so it takes the display weight */
 .plan-price { margin-top: 18px; }
 .plan-price .amount { display: block; font-weight: 300; font-size: clamp(32px, 2.8vw, 38px); line-height: 1; letter-spacing: -0.03em; }
@@ -1037,7 +885,7 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .plan-card .btn { margin-top: 20px; width: 100%; }
 /* the outline button's hairline is 1.3:1 on white; a control's edge needs
    3:1, so the plan buttons take a firmer border (0.48 → 3.4:1) */
-.plan-card .btn-outline { border-color: var(--border); }
+.plan-card .btn-outline { border-color: rgba(15, 14, 13, 0.48); }
 .plan-card .btn-outline:hover { border-color: rgba(15, 14, 13, 0.8); }
 
 .plan-enterprise {
@@ -1049,8 +897,8 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .plan-enterprise .plan-tagline { color: rgba(255, 255, 255, 0.6); max-width: 46ch; margin-top: 6px; }
 .plan-enterprise .plan-price { margin-top: 0; }
 .plan-enterprise .plan-price .per { color: rgba(255, 255, 255, 0.6); }
-.plan-enterprise .btn-primary { background: var(--primary); color: var(--primary-foreground); }
-.plan-enterprise .btn-primary:hover { background: var(--primary-hover); }
+.plan-enterprise .btn-primary { background: #fff; color: var(--ink); }
+.plan-enterprise .btn-primary:hover { background: #e9e8e6; }
 .plan-enterprise :focus-visible { outline-color: var(--primary-on-dark); }
 @media (max-width: 639px) { .plan-enterprise .btn { width: 100%; } }
 @media (min-width: 640px) {
@@ -1091,12 +939,12 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .cmp-lockup span:last-child { color: var(--muted-foreground); }
 
 /* generic band for any block that should sit on the gradient */
-.grad-band { border-radius: var(--r-lg); padding: clamp(14px, 2.4vw, 32px); background: #ece6fb url(/assets/gradients/g1.webp) center / cover no-repeat; }
+.grad-band { border-radius: var(--r-lg); padding: clamp(14px, 2.4vw, 32px); background: #fbe5fb url(/assets/gradients/g1.webp) center / cover no-repeat; }
 .grad-band.g2 { background-image: url(/assets/gradients/g2.webp); }
 .grad-band.g3 { background-image: url(/assets/gradients/g3.webp); }
 .grad-band.g4 { background-image: url(/assets/gradients/g4.webp); }
 .grad-band.g5 { background-image: url(/assets/gradients/g5.webp); }
-.grad-band > .cw-split { border-color: rgba(15, 14, 13, 0.1); }
+.grad-band > .cw-split { box-shadow: 0 24px 60px -28px rgba(40, 10, 90, 0.4); border-color: rgba(15, 14, 13, 0.1); }
 .shot-fig figcaption {
   margin-top: 12px; font-size: 14px; line-height: 1.55;
   color: var(--muted-foreground); max-width: 62ch;
@@ -1142,18 +990,13 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
   .blk-cta .cta-action { align-items: flex-end; text-align: right; }
 }
 .blk-cta h2 { font-weight: 300; font-size: clamp(30px, 3.5vw, 48px); letter-spacing: -0.025em; line-height: 1.1; max-width: 22ch; text-wrap: balance; }
-.blk-cta p { font-size: 16px; color: var(--muted-foreground); }
-.blk-cta .btn-primary { background: var(--primary); color: var(--primary-foreground); }
-/* a few coworker faces so the ink band reads as people, not a wall.
-   No ring: an --ink border drew a hard black outline on every portrait, and
-   the band's gradient is nowhere near --ink for most of its height, so it read
-   as an outline rather than as the gap between overlapping circles it was
-   meant to be. The overlap tightens from 12px to 6px to compensate: each
-   portrait carries its own colour, which separates them well enough. */
+.blk-cta p { font-size: 16px; color: rgba(255, 255, 255, 0.6); }
+.blk-cta .btn-primary { background: #fff; color: var(--ink); }
+/* a few coworker faces so the ink band reads as people, not a wall */
 .cta-faces { display: inline-flex; align-items: center; }
 .cta-faces img {
   width: 40px; height: 40px; border-radius: 999px; object-fit: cover;
-  margin-right: -6px; display: block;
+  border: 2px solid var(--ink); margin-right: -12px; display: block;
 }
 .cta-faces img:last-child { margin-right: 0; }
 
@@ -1201,7 +1044,7 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 /* ===== agent listing form ===== */
 .list-form { max-width: 720px; }
 .form-section { border: none; padding: 0; margin: 0 0 clamp(34px, 4vw, 48px); display: flex; flex-direction: column; gap: 20px; }
-/* A <legend> is not a flex item: in a flex fieldset it renders at the top of
+/* A <legend> is not a flex item — in a flex fieldset it renders at the top of
    the box and the first real item slides underneath it. Floating it puts it
    back in flow so the intro below clears instead of overlapping. */
 .form-section legend {
@@ -1216,18 +1059,18 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .field-label .opt { font-style: normal; font-weight: 400; color: var(--muted-foreground); }
 .choice-set { display: flex; flex-direction: column; gap: 10px; }
 .choice { display: flex; align-items: flex-start; gap: 10px; font-size: 14.5px; line-height: 1.5; cursor: pointer; }
-.choice input { margin-top: 3px; accent-color: var(--primary-ink); flex-shrink: 0; }
+.choice input { margin-top: 3px; accent-color: var(--primary); flex-shrink: 0; }
 .form-confirm {
   border: 1px solid var(--border); border-radius: var(--r-lg);
   padding: 20px 22px; background: var(--card); margin-bottom: 24px;
 }
 .form-confirm ul { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 9px; }
 .form-confirm li { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; line-height: 1.55; color: var(--muted-foreground); }
-.form-confirm .icon { color: var(--primary-ink); margin-top: 3px; }
+.form-confirm .icon { color: var(--primary); margin-top: 3px; }
 
 /* ===== legal documents =====
    Long contracts: a tighter measure than marketing prose, and numbering that
-   survives: the Terms carry clause numbers via <ol start> and cross-reference
+   survives — the Terms carry clause numbers via <ol start> and cross-reference
    themselves, so the counters must not restart. */
 .legal-nav {
   display: flex; flex-wrap: wrap; gap: 8px;
@@ -1256,7 +1099,7 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 .legal-doc .prose th, .legal-doc .prose td { padding: 10px 14px; text-align: left; border: 1px solid var(--border); vertical-align: top; }
 .legal-doc .prose th { font-weight: 500; background: var(--muted); }
 
-/* .foot-social / .foot-legal rules moved to nav.css: the footer is shared
+/* .foot-social / .foot-legal rules moved to nav.css — the footer is shared
    chrome and index.html does not load this sheet. */
 
 /* ===== Talk to Sales form ===== */
@@ -1341,7 +1184,7 @@ fieldset.field > legend + * { clear: both; }
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
-/* Skip link for keyboard users: first focusable element on every
+/* Skip link for keyboard users — first focusable element on every
    server-rendered page (templates/shell.js pageStart); the landing page
    carries its own identical copy in its inline style block. */
 .skip-link {
@@ -1351,43 +1194,43 @@ fieldset.field > legend + * { clear: both; }
 }
 .skip-link:focus { top: 16px; }
 
-/* The cookie-consent banner styles itself: assets/consent.js injects them
+/* The cookie-consent banner styles itself — assets/consent.js injects them
    so a missing stylesheet cannot leave the banner unstyled. */
 
 
 /* ===== accent =====================================================
    Purple earns its place in four roles and stays out of everything else:
    the eyebrow that opens a section, the arrow on a row you can follow,
-   the focus ring, and text selection. Everything else stays ink on paper:
+   the focus ring, and text selection. Everything else stays ink on paper —
    the accent only reads as an accent while it is rare. */
 
-/* the small label above a heading: the one mark on nearly every page */
+/* the small label above a heading — the one mark on nearly every page */
 .page-head .eyebrow,
 .cw-info .eyebrow,
 .blk-hero .eyebrow,
-.uc-eyebrow { color: var(--primary-ink); }
+.uc-eyebrow { color: var(--primary); }
 
 /* on the dark bands the same role needs the lifted tone */
 .band-dark .eyebrow,
 .blk-cta .eyebrow { color: var(--primary-on-dark); }
 
 /* where you can go: the arrow on a row, and a link in body copy */
-.row-item:hover .row-go { color: var(--primary-ink); }
+.row-item:hover .row-go { color: var(--primary); }
 a.card:hover { border-color: rgba(255, 81, 255, 0.45); }
 .prose a { text-decoration-color: rgba(255, 81, 255, 0.4); }
-.prose a:hover { color: var(--primary-ink); text-decoration-color: var(--primary-ink); }
-.legal-nav a[aria-current] { color: var(--primary-ink); border-color: rgba(255, 81, 255, 0.45); }
+.prose a:hover { color: var(--primary); text-decoration-color: var(--primary); }
+.legal-nav a[aria-current] { color: var(--primary); border-color: rgba(255, 81, 255, 0.45); }
 
 /* the uppercase kicker above a block, where a page uses one */
-.kicker { color: var(--primary-ink); }
+.kicker { color: var(--primary); }
 
 /* the two remaining "this one is live" states: a task card under the pointer
    (DESIGN.md specifies hover border-primary here) and the filter you picked */
 .offer-card:hover { border-color: rgba(255, 81, 255, 0.45); }
-.fchip.active { background: var(--primary); border-color: var(--primary-ink); color: var(--primary-foreground); }
+.fchip.active { background: var(--primary); border-color: var(--primary); color: #fff; }
 
 /* a blog post's own tag, the one coloured mark on the index */
-.tag-quiet { color: var(--primary-ink); }
+.tag-quiet { color: var(--primary); }
 
 /* Shared focus ring. Homepage used to ship a 3px offset in its inline
    block; 2px is the one value now. */
@@ -1409,7 +1252,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 @media (max-width: 859px) {
   h1, h2, h3 { hyphens: auto; }
   /* CTA labels carry coworker names ("Product Reality Check (Bansumi)
-     kostenlos testen"): on a phone the button wraps instead of forcing
+     kostenlos testen") — on a phone the button wraps instead of forcing
      the whole column past the viewport. */
   .cw-cta, .cta-inner .btn, .blk-hero .btn {
     white-space: normal; height: auto; min-height: 44px;
@@ -1417,7 +1260,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
   }
 }
 
-/* 404 recovery links: for people and for agents reading the markdown variant */
+/* 404 recovery links — for people and for agents reading the markdown variant */
 .notice-links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: center; padding: 22px 0 0; margin: 0; }
 .notice-links a { font-size: 14px; color: var(--muted-foreground); text-decoration: underline; }
 .notice-links a:hover { color: var(--foreground); }
@@ -1427,9 +1270,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
    person and to a machine alike, which is why the facts tables use it. */
 .data-grid { margin: 0; border-top: 1px solid var(--border); }
 .data-grid .dg-row { display: grid; grid-template-columns: minmax(140px, 220px) 1fr; gap: 12px 24px; padding: 14px 0; border-bottom: 1px solid var(--border); }
-/* The grid ends where its content ends: a closing rule here would stack
-   against the next section's border-top with empty space between the two. */
-.data-grid .dg-row:last-child { border-bottom: 0; }
 .data-grid dt { font-size: 13px; color: var(--muted-foreground); padding-top: 2px; }
 .data-grid dd { margin: 0; font-size: 15px; line-height: 1.55; text-wrap: pretty; }
 .data-grid dd a { text-decoration: underline; text-underline-offset: 3px; }
@@ -1447,7 +1287,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .cmp-mark { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap; }
 .cmp-mark img { display: block; }
 .cmp-mark-logo img, .cmp-mark-logo b { width: 24px; height: 24px; border-radius: 6px; object-fit: contain; filter: grayscale(1) contrast(1.15); }
-.cmp-mark-logo b { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); font-weight: 500; font-size: 12px; }
+.cmp-mark-logo b { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--foreground); font-weight: 500; font-size: 12px; }
 .cmp-versus-head { padding-top: clamp(36px, 5vw, 64px); }
 .cmp-versus-head + .blk-hero { padding-top: 12px; }
 .cmp-versus.is-lg { gap: 18px; margin-bottom: 0; }
@@ -1474,11 +1314,8 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 /* ===== tool-vs-tool pages ===== */
 .pair-hero .guide-meta { margin-top: 14px; }
-/* The two column rules ARE this section's opening line: the page-section's
-   own full-width rule would sit ~70px above them with nothing in between. */
-.page-section.pair-picks { border-top: 0; }
 .pair-picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
-.pair-pick { border-top: 1px solid var(--border); padding-top: 18px; }
+.pair-pick { border-top: 1px solid var(--foreground); padding-top: 18px; }
 .pair-pick h3, .pair-limits-grid h3 { font-size: 18px; font-weight: 500; letter-spacing: -0.01em; margin-bottom: 12px; }
 .pair-pick ul, .pair-limits-grid ul { list-style: none; margin: 0; padding: 0; }
 .pair-pick li, .pair-limits-grid li { position: relative; padding-left: 22px; font-size: 15.5px; line-height: 1.6; color: rgba(15, 14, 13, 0.78); }
@@ -1488,7 +1325,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .pair-limits h2, .pair-verdict h2 { font-weight: 300; font-size: clamp(24px, 2.8vw, 34px); letter-spacing: -0.02em; margin-bottom: 18px; }
 .pair-limits-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
 .pair-verdict-text { font-size: clamp(18px, 2vw, 22px); line-height: 1.5; max-width: 60ch; text-wrap: pretty; }
-.pair-bridge-box { border: 1px solid var(--border); border-radius: var(--r-lg); padding: clamp(24px, 3.5vw, 44px); background: var(--card); }
+.pair-bridge-box { border: 1px solid var(--foreground); border-radius: var(--r-lg); padding: clamp(24px, 3.5vw, 44px); background: var(--card); }
 .pair-bridge-box .eyebrow { display: block; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); margin-bottom: 12px; }
 .pair-bridge-box h2 { font-weight: 300; font-size: clamp(24px, 2.8vw, 34px); letter-spacing: -0.02em; max-width: 30ch; text-wrap: balance; }
 .pair-bridge-box > p { margin-top: 14px; font-size: 16px; line-height: 1.65; max-width: 66ch; color: rgba(15, 14, 13, 0.78); }
@@ -1516,13 +1353,8 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .cmp-group-head .sub { color: var(--muted-foreground); max-width: 60ch; margin: 0; }
 .cmp-pairs { margin-top: 32px; }
 .cmp-pairs h3 { font-size: 13px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-foreground); margin-bottom: 12px; }
-/* Separator on the TOP of each item, not the bottom. In a two-column grid the
-   last DOM item is not reliably the bottom row (an odd count leaves one alone),
-   but the first row is always the first N items: so this is the only side that
-   can be cleared deterministically, and the list never ends on a rule. */
-.pair-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.pair-rows > :nth-child(-n + 2) { border-top: 0; }
-.pair-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px; padding: 16px 4px; border-top: 1px solid var(--border); text-decoration: none; color: var(--foreground); }
+.pair-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--border); }
+.pair-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px; padding: 16px 4px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--foreground); }
 .pair-row .cmp-versus { margin: 0; flex-shrink: 0; }
 .pair-row .cmp-mark { font-size: 0; gap: 0; }
 .pair-row .cmp-mark-logo img, .pair-row .cmp-mark-logo b { width: 28px; height: 28px; }
@@ -1532,10 +1364,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .pair-bridge-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
 .pair-bridge-head .eyebrow { margin: 0; }
 .pair-bridge-head .cmp-mark img { filter: none; border-radius: 6px; }
-@media (max-width: 799px) {
-  .cmp-group-head, .pair-rows { grid-template-columns: 1fr; }
-  .pair-rows > :nth-child(2) { border-top: 1px solid var(--border); }
-}
+@media (max-width: 799px) { .cmp-group-head, .pair-rows { grid-template-columns: 1fr; } }
 
 /* Serviceplan Group and AI section */
 .sp-head { position: relative; }
@@ -1562,7 +1391,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .sp-pn-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
 .sp-pn-title { font-size: 17px; }
 a.sp-pn:hover .sp-pn-title { text-decoration: underline; text-underline-offset: 3px; }
-.sp-bridge-box { border: 1px solid var(--border); border-radius: var(--r-lg); padding: clamp(24px, 3.5vw, 44px); background: var(--card); }
+.sp-bridge-box { border: 1px solid var(--foreground); border-radius: var(--r-lg); padding: clamp(24px, 3.5vw, 44px); background: var(--card); }
 .sp-bridge-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
 .sp-bridge-head .eyebrow { margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
 .sp-bridge-head .cmp-mark img { filter: none; border-radius: 6px; }
@@ -1583,7 +1412,7 @@ a.sp-pn:hover .sp-pn-title { text-decoration: underline; text-underline-offset: 
 .tg-article .prose h2 { scroll-margin-top: 90px; }
 .tg-article .prose blockquote::before { content: "Prompt"; }
 html[lang="de"] .tg-article .prose blockquote::before { content: "Prompt"; }
-.tg-article .prose blockquote { font-family: var(--mono); font-size: 13.5px; line-height: 1.6; white-space: pre-wrap; }
+.tg-article .prose blockquote { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; line-height: 1.6; white-space: pre-wrap; }
 .tg-article .prose blockquote p { font-family: inherit; font-size: inherit; }
 .tg-card .tg-logo { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted-foreground); margin-bottom: 12px; }
 .tg-card .tg-logo img, .tg-card .tg-logo b { width: 28px; height: 28px; object-fit: contain; border: 1px solid var(--border); border-radius: 8px; padding: 4px; background: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 500; color: var(--foreground); }
@@ -1591,80 +1420,3 @@ html[lang="de"] .tg-article .prose blockquote::before { content: "Prompt"; }
 .tg-index .blk-head .sub { color: var(--muted-foreground); max-width: 72ch; margin-top: 8px; }
 .tg-tool-head { font-size: 13px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-foreground); margin: 28px 0 12px; }
 @media (max-width: 599px) { .tg-toc ol { columns: 1; } }
-
-/* One stage gradient everywhere a product visual sits on a backdrop. */
-.grad-band, .grad-band.g2, .grad-band.g3, .grad-band.g4, .grad-band.g5,
-.pd-feat, .pd-stage, .uc-art.is-grad {
-  background-color: #1a0f17 !important;
-  background-image: var(--stage) !important;
-}
-.uc-art.is-grad img { mix-blend-mode: normal; }
-/* The stage itself is square; only what floats on it is rounded. */
-.grad-band, .pd-feat, .pd-stage, .uc-art.is-grad, .sk-stage { border-radius: 0 !important; }
-
-/* CTA bands: light, soft brand-pink panel (Peach Blossom base, Vivid Sakura
-   glow) with dark copy and an Iris primary button, matching the app. */
-.blk-cta, .sp-bridge {
-  background:
-    radial-gradient(90% 150% at 12% 0%, rgba(255, 110, 210, 0.28) 0%, transparent 55%),
-    linear-gradient(135deg, #ffe7f6 0%, #ffd9f1 55%, #ffeafb 100%) !important;
-  color: var(--foreground) !important;
-}
-
-/* Ink surfaces that stay dark for now (code blocks, enterprise plan, product
-   visuals). Primary buttons and the dm-submit are pulled OUT: they are pink in
-   the new branding (see .btn-primary above), not dark. */
-.cw-split-side.is-coworker, .prose pre, .faq-item[open] summary .faq-x,
-.cmp-yes, .plan-enterprise, .skip-link, .sp-nav a.is-current, section.band-dark, .shot-nav:hover,
-.pd-btn-dark, .pd-btn-dark:hover, .pd-ib-dark,
-.pd-mi.is-checked .pd-mi-check-box, .pd-bigsearch-in, .pd-nt-ctx .pd-ctx-chip,
-.sp-map-foundation, .sp-stack-foundation, .sp-chips-row.is-dark {
-  background-color: #1a0f17 !important;
-  background-image: var(--stage-deep) !important;
-}
-/* Primary buttons are pink on any background (light page or dark band), so the
-   old "invert to white on a dark surface" rule is gone. Outline buttons on the
-   dark bands keep white text. */
-/* Dark bands: outline buttons keep white text/border. */
-/* Light CTA bands: outline buttons take dark text/border. Enterprise plan card
-   stays dark, so its outline keeps white. */
-.blk-cta .btn-outline, .sp-bridge .btn-outline { background: transparent !important; color: var(--foreground) !important; border-color: var(--border) !important; }
-.plan-enterprise .btn-outline { background: transparent !important; color: #fff !important; border-color: rgba(255, 255, 255, 0.4) !important; }
-/* The coworker half of the comparison sits on the stage: keep it separated. */
-.grad-band .cw-split-side.is-coworker { border: 1px solid rgba(255, 255, 255, 0.22); }
-
-/* ===== use-case study cards on the stage ===== */
-.uc-stage {
-  display: block; margin: 0 -22px 6px; padding: 26px 24px;
-  background: var(--stage); border: 0;
-}
-.uc-stage.is-compact { aspect-ratio: 5 / 2; display: flex; align-items: center; justify-content: center; padding: 18px 24px; }
-.uc-hero-media .uc-stage { margin: 0; padding: clamp(28px, 4vw, 48px); min-height: 100%; display: flex; align-items: center; justify-content: center; }
-.uc-study {
-  display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 380px;
-  background: #fff; border: 1px solid rgba(15, 14, 13, 0.1); border-radius: 12px; padding: 16px;
-  color: var(--foreground); text-align: left;
-}
-.uc-stage.is-compact .uc-study { max-width: 290px; padding: 10px 16px 10px 10px; gap: 0; }
-.uc-study-head { display: flex; flex-direction: column; gap: 10px; }
-.uc-stage.is-compact .uc-study-head { flex-direction: row; align-items: center; gap: 12px; }
-.uc-mock { display: block; width: 100%; height: auto; background: var(--muted); border-radius: 8px; }
-.uc-stage.is-compact .uc-mock { width: 112px; flex-shrink: 0; border-radius: 6px; }
-.uc-study-title { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
-.uc-study-title strong { font-size: 14px; font-weight: 500; }
-.uc-study-title small { font-size: 12px; color: var(--muted-foreground); }
-.uc-study-crew { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--border); display: grid; gap: 10px; }
-.uc-study-crew li { display: flex; align-items: center; gap: 10px; }
-.uc-study-crew .avatar { width: 32px; height: 32px; }
-.uc-study-crew .avatar img { width: 32px; height: 32px; }
-.uc-study-crew span { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
-.uc-study-crew strong { font-size: 13.5px; font-weight: 500; }
-.uc-study-crew small { font-size: 12px; color: var(--muted-foreground); }
-.uc-study-foot { font-size: 12px; color: var(--muted-foreground); border-top: 1px solid var(--border); padding-top: 10px; }
-.uc-stage.is-compact .uc-study-foot { display: none; }
-.uc-hero-media { border-radius: 0; }
-.card.uc-card.has-art { border-top: 0; overflow: hidden; }
-.card.uc-card .uc-stage { border-bottom: 0; }
-
-/* the currency equivalent of a credit price: present, but the credits lead */
-.cw-stat-alt { color: var(--muted-foreground); }

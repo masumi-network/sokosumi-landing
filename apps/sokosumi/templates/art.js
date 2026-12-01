@@ -1,6 +1,6 @@
 // Deterministic abstract artwork for the use-case surfaces: soft radial
 // colour fields, one thin ring, and sometimes a dotted disc: all drawn from
-// the brand purple's neighbourhood. Seeded by the page slug, so a page always
+// the brand pink's neighbourhood. Seeded by the page slug, so a page always
 // renders the same composition and no two pages share one. Pure inline SVG:
 // no requests, no fonts, no faces, no photography. field() answers "" on any
 // failure, and every caller treats "" as "render a plain surface instead".
@@ -40,8 +40,8 @@ function field(seed, opts) {
       "-" +
       w;
 
-    // Two hues out of the brand's neighbourhood: the purple itself, nudged,
-    // and a companion a step toward indigo or magenta, never far enough to
+    // Two hues out of the brand's neighbourhood: the pink itself, nudged,
+    // and a companion a step toward red or violet, never far enough to
     // read as a different brand.
     const hueA = BASE_HUE + Math.round((rand() - 0.5) * 18);
     const hueB = hueA + (rand() < 0.5 ? -30 : 26);
