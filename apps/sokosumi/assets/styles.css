@@ -85,8 +85,8 @@ button { font-family: inherit; }
   transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--ink); color: #fff; }
-.btn-primary:hover { background: #2b2926; }
+.btn-primary { background: var(--primary); color: #0c0c0c; }
+.btn-primary:hover { background: #e640e6; }
 .btn-outline { background: transparent; color: var(--foreground); border-color: var(--border); }
 .btn-outline:hover { border-color: rgba(15, 14, 13, 0.4); }
 .btn-ghost { background: transparent; color: var(--muted-foreground); }
@@ -991,7 +991,8 @@ html[lang="de"] .prose blockquote::before { content: "Beispiel"; }
 }
 .blk-cta h2 { font-weight: 300; font-size: clamp(30px, 3.5vw, 48px); letter-spacing: -0.025em; line-height: 1.1; max-width: 22ch; text-wrap: balance; }
 .blk-cta p { font-size: 16px; color: rgba(255, 255, 255, 0.6); }
-.blk-cta .btn-primary { background: #fff; color: var(--ink); }
+.blk-cta .btn-primary { background: var(--primary); color: #0c0c0c; }
+.blk-cta .btn-primary:hover { background: #e640e6; }
 /* a few coworker faces so the ink band reads as people, not a wall */
 .cta-faces { display: inline-flex; align-items: center; }
 .cta-faces img {

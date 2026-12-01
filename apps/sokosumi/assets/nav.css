@@ -60,7 +60,7 @@
 .site-header.is-overlay:not(.scrolled) .actions .btn-ghost:hover { color: #fff; }
 .site-header.is-overlay:not(.scrolled) .actions .btn-outline { color: #fff; border-color: rgba(255, 255, 255, 0.4); }
 .site-header.is-overlay:not(.scrolled) .actions .btn-outline:hover { border-color: rgba(255, 255, 255, 0.75); }
-.site-header.is-overlay:not(.scrolled) .actions .btn-primary { background: #fff; color: var(--ink); }
+.site-header.is-overlay:not(.scrolled) .actions .btn-primary { background: var(--primary); color: #0c0c0c; }
 .site-header.is-overlay:not(.scrolled) .nav-burger { color: #fff; border-color: rgba(255, 255, 255, 0.4); }
 /* past the hero (nav.js adds .scrolled) the overlay bar IS the paper bar */
 /* Still over the hero, but the visitor has started scrolling. The bar keeps

@@ -189,8 +189,8 @@
 /* hero actions: the same two the nav carries, in the nav's order so the
    eye does not have to re-learn which one is primary */
 .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
-.hero-cta-signup { background: #fff; color: var(--ink); }
-.hero-cta-signup:hover { background: rgba(255, 255, 255, 0.88); }
+.hero-cta-signup { background: var(--primary); color: #0c0c0c; border-color: var(--primary); }
+.hero-cta-signup:hover { background: #e640e6; border-color: #e640e6; }
 .hero-cta-sales { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.42); }
 .hero-cta-sales:hover { border-color: rgba(255, 255, 255, 0.8); background: rgba(255, 255, 255, 0.08); }
 .hero-note {
@@ -616,8 +616,8 @@ section.band-dark {
 .hero.is-aurora .hero-social .count { color: var(--muted-foreground); }
 
 /* Same two buttons in the same order; only the palette flips for paper. */
-.hero.is-aurora .hero-cta-signup { background: var(--ink); color: #fff; border-color: var(--ink); }
-.hero.is-aurora .hero-cta-signup:hover { background: #000; }
+.hero.is-aurora .hero-cta-signup { background: var(--primary); color: #0c0c0c; border-color: var(--primary); }
+.hero.is-aurora .hero-cta-signup:hover { background: #e640e6; border-color: #e640e6; }
 .hero.is-aurora .hero-cta-sales { background: transparent; color: var(--ink); border-color: var(--border); }
 .hero.is-aurora .hero-cta-sales:hover { border-color: var(--ink); background: rgba(15,14,13,0.04); }
 
@@ -645,7 +645,7 @@ body.hero-aurora .site-header.is-overlay:not(.scrolled) .site-nav > a[aria-curre
 body.hero-aurora .site-header.is-overlay:not(.scrolled) .site-nav .nav-drop > a:hover { color: var(--ink); }
 body.hero-aurora .site-header.is-overlay:not(.scrolled) .btn-ghost { color: var(--muted-foreground); }
 body.hero-aurora .site-header.is-overlay:not(.scrolled) .btn-outline { color: var(--ink); border-color: var(--border); }
-body.hero-aurora .site-header.is-overlay:not(.scrolled) .btn-primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+body.hero-aurora .site-header.is-overlay:not(.scrolled) .btn-primary { background: var(--primary); color: #0c0c0c; border-color: var(--primary); }
 body.hero-aurora .site-header.is-overlay:not(.scrolled) .nav-burger span { background: var(--ink); }
 body.hero-aurora .site-header.is-overlay:not(.scrolled) .nav-burger { color: var(--ink); border-color: var(--border); }
 /* Scrolling has started but the hero is still behind the bar. The dark-video
