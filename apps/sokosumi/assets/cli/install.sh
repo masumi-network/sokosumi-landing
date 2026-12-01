@@ -28,7 +28,7 @@ set -eu
 PACKAGE="@masumi_network/sokosumi"
 NODE_MAJOR=26
 RELEASES="https://github.com/masumi-network/sokosumi/releases"
-API="https://api.github.com/repos/masumi-network/sokosumi/releases?per_page=100"
+API="https://api.github.com/repos/masumi-network/sokosumi/releases?per_page=30"
 INSTALLER="https://www.sokosumi.com/cli/install.sh"
 
 say() { printf '%s\n' "$*"; }
@@ -52,14 +52,24 @@ is_version() {
   node -e 'process.exit(/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(-[0-9A-Za-z-]+(\.[0-9A-Za-z-]+)*)?$/.test(process.argv[1]) ? 0 : 1)' "$1"
 }
 
-# The newest published CLI release. The API lists newest first, and the same
-# repo also has macos-v* releases, drafts and prereleases to skip.
+# The highest published CLI release that has its SHA256SUMS. The same repo
+# also has macos-v* releases, drafts and prereleases to skip, and CLI publish
+# attaches the files a few minutes after the release exists.
 newest_version() {
   node -e '
     const list = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
-    const r = Array.isArray(list) && list.find((r) => r && !r.draft && !r.prerelease && typeof r.tag_name === "string" && r.tag_name.startsWith("cli-v"));
-    if (!r) process.exit(1);
-    process.stdout.write(r.tag_name.slice("cli-v".length));
+    const key = (v) => v.split(".").map(Number);
+    const newer = (a, b) => { const x = key(a), y = key(b); for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] > y[i]; return false; };
+    let best = null;
+    for (const r of Array.isArray(list) ? list : []) {
+      if (!r || r.draft || r.prerelease || typeof r.tag_name !== "string") continue;
+      const v = r.tag_name.startsWith("cli-v") ? r.tag_name.slice(5) : "";
+      if (!/^\d+\.\d+\.\d+$/.test(v)) continue;
+      if (!Array.isArray(r.assets) || !r.assets.some((a) => a && a.name === "SHA256SUMS")) continue;
+      if (!best || newer(v, best)) best = v;
+    }
+    if (!best) process.exit(1);
+    process.stdout.write(best);
   ' "$1"
 }
 

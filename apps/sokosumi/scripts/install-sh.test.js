@@ -14,7 +14,7 @@ const os = require("node:os");
 const path = require("node:path");
 
 const SCRIPT = path.join(__dirname, "..", "assets", "cli", "install.sh");
-const API = "api.github.com/repos/masumi-network/sokosumi/releases?per_page=100";
+const API = "api.github.com/repos/masumi-network/sokosumi/releases?per_page=30";
 const DOWNLOAD = "github.com/masumi-network/sokosumi/releases/download";
 
 // Absolute path of a tool on the real PATH, or null.
@@ -25,13 +25,16 @@ function which(bin) {
 const has = (bin) => Boolean(which(bin));
 
 // The releases API, newest first: a newer macOS app release, a draft and a
-// prerelease CLI release, then the CLI releases an install should pick from.
+// prerelease CLI release, a CLI release whose files CLI publish hasn't
+// attached yet, then the CLI releases an install should pick from.
+const SUMS = [{ name: "SHA256SUMS" }];
 const RELEASES = [
-  { tag_name: "macos-v3.0.0", draft: false, prerelease: false },
-  { tag_name: "cli-v2.2.0", draft: true, prerelease: false },
-  { tag_name: "cli-v2.1.0-rc.1", draft: false, prerelease: true },
-  { tag_name: "cli-v2.0.0", draft: false, prerelease: false },
-  { tag_name: "cli-v1.9.0", draft: false, prerelease: false },
+  { tag_name: "macos-v3.0.0", draft: false, prerelease: false, assets: SUMS },
+  { tag_name: "cli-v2.2.0", draft: true, prerelease: false, assets: SUMS },
+  { tag_name: "cli-v2.1.0-rc.1", draft: false, prerelease: true, assets: SUMS },
+  { tag_name: "cli-v2.0.1", draft: false, prerelease: false, assets: [] },
+  { tag_name: "cli-v1.9.0", draft: false, prerelease: false, assets: SUMS },
+  { tag_name: "cli-v2.0.0", draft: false, prerelease: false, assets: SUMS },
 ];
 const tarball = (version) => `fake tarball ${version}\n`;
 const sha256 = (s) => crypto.createHash("sha256").update(s).digest("hex");
@@ -179,7 +182,8 @@ test("installs the newest cli-v release from GitHub, checks the binary, and prin
   const box = sandbox();
   const r = run(box);
   assert.equal(r.code, 0, r.out);
-  // Skips the newer macos-v release, the draft and the prerelease.
+  // Skips the newer macos-v release, the draft, the prerelease and the
+  // release without SHA256SUMS, and takes the highest version, not the first.
   assert.equal(r.curlCalls[0], `https://${API}`);
   assert.ok(r.curlCalls.includes(`https://${DOWNLOAD}/cli-v2.0.0/SHA256SUMS`), r.curlCalls.join("\n"));
   assert.ok(r.curlCalls.includes(`https://${DOWNLOAD}/cli-v2.0.0/masumi_network-sokosumi-2.0.0.tgz`), r.curlCalls.join("\n"));
