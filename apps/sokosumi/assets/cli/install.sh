@@ -28,7 +28,7 @@ set -eu
 PACKAGE="@masumi_network/sokosumi"
 NODE_MAJOR=26
 RELEASES="https://github.com/masumi-network/sokosumi/releases"
-API="https://api.github.com/repos/masumi-network/sokosumi/releases?per_page=30"
+API="https://api.github.com/repos/masumi-network/sokosumi/releases?per_page=100"
 INSTALLER="https://www.sokosumi.com/cli/install.sh"
 
 say() { printf '%s\n' "$*"; }

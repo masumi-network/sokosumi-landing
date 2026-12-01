@@ -14,7 +14,7 @@ const os = require("node:os");
 const path = require("node:path");
 
 const SCRIPT = path.join(__dirname, "..", "assets", "cli", "install.sh");
-const API = "api.github.com/repos/masumi-network/sokosumi/releases?per_page=30";
+const API = "api.github.com/repos/masumi-network/sokosumi/releases?per_page=100";
 const DOWNLOAD = "github.com/masumi-network/sokosumi/releases/download";
 
 // Absolute path of a tool on the real PATH, or null.
