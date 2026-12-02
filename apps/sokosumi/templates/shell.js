@@ -1049,23 +1049,11 @@ function footerHtml(opts) {
               <ul>
                 <li><a href="/tools/llms-txt">${esc(t("llms.txt checker"))}</a></li>
                 <li><a href="/tools/og-checker">${esc(t("Open Graph checker"))}</a></li>
-                <li><a href="/tools/design-md">${esc(t("DESIGN.md generator"))}</a></li>
                 <li><a href="/tools/website-analyzer">${esc(t("SEO.md generator"))}</a></li>
-                <li><a href="/tools/robots-txt-generator">${esc(t("Robots.txt generator"))}</a></li>
                 <li><a href="/tools/linkedin-post-checker">${esc(t("LinkedIn post analyzer"))}</a></li>
-                <li><a href="/tools/x-algorithm-analyzer">${esc(t("X post analyzer"))}</a></li>
-                <li><a href="/tools/landing-page-copy-analyzer">${esc(t("Website copy analyzer"))}</a></li>
-                <li><a href="/tools/landing-page-teardown">${esc(t("Landing page audit"))}</a></li>
-                <li><a href="/tools/competitor-positioning">${esc(t("Competitor comparison"))}</a></li>
-                <li><a href="/tools/internal-linking-finder">${esc(t("Internal link finder"))}</a></li>
-                <li><a href="/tools/keyword-extractor">${esc(t("Keyword extractor"))}</a></li>
-                <li><a href="/tools/re-engagement-builder">${esc(t("Win-back email generator"))}</a></li>
-                <li><a href="/tools/csv-dashboard">${esc(t("CSV dashboard generator"))}</a></li>
-                <li><a href="/tools/orphan-pages">${esc(t("Orphan page finder"))}</a></li>
-                <li><a href="/tools/core-web-vitals">${esc(t("Web vitals explainer"))}</a></li>
                 <li><a href="/tools/ai-search-visibility">${esc(t("AI readiness analyzer"))}</a></li>
-                <li><a href="/tools">${esc(t("All tools"))}</a></li>
               </ul>
+              <a class="btn btn-sm btn-outline foot-all-tools" href="/tools">${esc(t("View all tools →"))}</a>
             </div>
             <div class="foot-col">
               <h2 class="foot-h">${esc(t("Company"))}</h2>
