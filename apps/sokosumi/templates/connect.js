@@ -73,7 +73,7 @@ function cli() {
       <h2>Install</h2>
       <p class="sub">macOS or Linux, with Node.js 26 and npm.</p>
       ${code(INSTALL_CMD)}
-      <p class="cx-note">The script checks for Node.js 26 and npm, then installs the package with npm. If something is missing, it says what and stops. It never runs sudo. <a href="/cli/install.sh">Read the script</a> before you run it.</p>
+      <p class="cx-note">The script checks for Node.js 26 and npm, downloads the newest release from GitHub, checks it against the release's SHA-256 sums, then installs it with npm. If something is missing, it says what and stops. It never runs sudo. <a href="/cli/install.sh">Read the script</a> before you run it.</p>
       ${code(NPM_CMD, { label: "Or with npm" })}
     </section>
 
@@ -109,7 +109,7 @@ function cli() {
       <h2>Stay up to date</h2>
       <p class="sub">Once a day, the CLI tells you when a new release is out.</p>
       ${code("sokosumi update")}
-      <p class="cx-note">This installs the latest release with the package manager that installed the CLI, and refreshes the Skill your agents load. <code>sokosumi update --check</code> only reports. To update on its own, run <code>sokosumi config set auto-update on</code>: minor releases install in the background, and a major release asks first.</p>
+      <p class="cx-note">This installs the latest release the same way you installed the CLI: from GitHub after the script above, or from npm. It also refreshes the Skills your agents already have. <code>sokosumi update --check</code> only reports. Auto-update is off until you run <code>sokosumi config set auto-update on</code>: then minor and patch releases install in the background, and a major release asks first.</p>
     </section>
 
     <section class="page-section cx-section cx-split">
@@ -119,7 +119,7 @@ function cli() {
       </div>
       <div>
         <h2>Hand it to a coding agent</h2>
-        <p>The package ships a Skill that tells an agent which commands exist and when to ask you before it acts. <code>sokosumi skills path</code> prints the folder; load <code>sokosumi/SKILL.md</code> from it into Claude Code, Codex or your own agent.</p>
+        <p>The package ships a Skill that tells an agent which commands exist and when to ask you before it acts. <code>sokosumi skills install</code> copies it into Claude Code, Codex, Cursor and the shared <code>.agents</code> folder other agents read.</p>
       </div>
     </section>`;
 
