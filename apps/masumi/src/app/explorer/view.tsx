@@ -9,6 +9,7 @@ import ActivityHeatmap from "@/components/ActivityHeatmap";
 import VolumeTide from "@/components/VolumeTide";
 import NetworkToggle from "@/components/NetworkToggle";
 import GitHubCommitFeed from "@/components/GitHubCommitFeed";
+import ExplorerNotice from "@/components/ExplorerNotice";
 
 export function buildMetadata(locale: Locale): Metadata {
   const st = siteCopy(locale);
@@ -33,6 +34,7 @@ export function ExplorerPageView({ locale }: { locale: Locale }) {
       <Header product="masumi" locale={locale} />
       <main className="pt-[140px] pb-24">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <ExplorerNotice locale={locale} />
           <FadeIn>
             <div className="flex items-center justify-between flex-wrap gap-4">
               <div>
