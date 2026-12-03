@@ -1053,7 +1053,7 @@ function footerHtml(opts) {
                 <li><a href="/tools/linkedin-post-checker">${esc(t("LinkedIn post analyzer"))}</a></li>
                 <li><a href="/tools/ai-search-visibility">${esc(t("AI readiness analyzer"))}</a></li>
               </ul>
-              <a class="btn btn-sm btn-outline foot-all-tools" href="/tools">${esc(t("View all tools →"))}</a>
+              <a class="foot-all-tools" href="/tools">${esc(t("View all tools →"))}</a>
             </div>
             <div class="foot-col">
               <h2 class="foot-h">${esc(t("Company"))}</h2>
