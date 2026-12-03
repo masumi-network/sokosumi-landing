@@ -11,6 +11,7 @@ import GitHubCommitFeed from "@/components/GitHubCommitFeed";
 import AgentRegistry from "@/components/AgentRegistry";
 import NetworkPulse from "@/components/NetworkPulse";
 import HeroGraphic from "@/components/HeroGraphic";
+import ExplorerNotice from "@/components/ExplorerNotice";
 
 export const metadata: Metadata = {
   alternates: alternatesFor("en", "/explorer"),
@@ -57,6 +58,7 @@ export default function ExplorerPage() {
       <Header product="masumi" />
       <main className="pt-[140px] pb-24 overflow-x-clip">
         <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-12">
+          <ExplorerNotice locale="en" />
           {/* ---------- Hero ---------- */}
           <FadeIn>
             <div className="flex items-center justify-between gap-4 mb-10">

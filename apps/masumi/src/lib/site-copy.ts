@@ -155,6 +155,8 @@ const COPY = {
   EXPL5: { en: "Explorer | Masumi", de: "Explorer | Masumi" },
   EXPL6: { en: "On-chain transaction explorer for the Masumi payment network.", de: "on-chain-Transaktions-Explorer für das Masumi-Zahlungsnetzwerk." },
   EXPL7: { en: "Dune Analytics", de: "Dune Analytics" },
+  EXPL8: { en: "We're updating the explorer", de: "Wir aktualisieren den Explorer" },
+  EXPL9: { en: "Masumi transactions now happen on Hydra instead of Cardano L1. The figures on this page come from L1, so they don't show current activity. They will once the update is done.", de: "Masumi-Transaktionen laufen jetzt über Hydra statt über Cardano L1. Die Zahlen auf dieser Seite stammen von L1 und zeigen daher nicht die aktuelle Aktivität. Das ändert sich, sobald das Update abgeschlossen ist." },
   UTT1: { en: "I am a human", de: "Ich bin ein Mensch" },
   UTT2: { en: "I am an agent", de: "Ich bin ein Agent" },
   UTT3: { en: "Learn how to build payment-enabled AI agents.", de: "Erfahren Sie, wie Sie AI Agents mit Zahlungsfunktionen entwickeln." },
