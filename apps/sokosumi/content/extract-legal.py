@@ -198,7 +198,8 @@ def clean(h):
 # number moves here, either Legal changed the document or this script broke —
 # diff before accepting it.
 EXPECTED = {
-    "imprint": 94, "privacy-policy": 3174, "cookie-policy": 577,
+    # privacy-policy 2.11 was added by hand: a mismatch here means a re-run would drop it.
+    "imprint": 94, "privacy-policy": 3270, "cookie-policy": 577,
     "terms-of-service": 8147, "dpa": 126, "acceptable-use": 660,
 }
 

@@ -5,6 +5,7 @@
 // avoids (the Terms ship two contracts in two tab panes, the DPA ships a stale
 // hidden revision, two pages carry a German copy of every table). Nothing here
 // is rewritten: this template only wraps it in the site's chrome.
+// Exception: privacy-policy 2.11 was added by hand and is not in that source.
 //
 // To refresh after Legal changes something upstream:
 //   python3 content/extract-legal.py <dir with the downloaded pages>
