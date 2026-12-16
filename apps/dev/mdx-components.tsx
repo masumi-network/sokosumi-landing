@@ -7,6 +7,7 @@ import { Banner } from '@/components/banner';
 import { createAPIPage } from 'fumadocs-openapi/ui';
 import { openapi } from '@/lib/source';
 import { mediaAdapters } from '@/lib/media-adapters';
+import { isRawUpload } from '@/lib/raw-upload.mjs';
 import { APIPlayground } from 'fumadocs-openapi/playground';
 import type { MDXComponents } from 'mdx/types';
 import { withBasePath } from '@/lib/base-path';
@@ -18,7 +19,7 @@ const APIPage = createAPIPage(openapi, {
   playground: {
     // The playground labels every file with the first media type, so raw uploads get none.
     render: ({ path, method, ctx }) =>
-      Object.keys(method.requestBody?.content ?? {}).some((type) => type in mediaAdapters) ? null : (
+      isRawUpload(method.requestBody?.content, mediaAdapters) ? null : (
         <APIPlayground path={path} method={method} ctx={{ ...ctx, playground: undefined }} />
       ),
   },
