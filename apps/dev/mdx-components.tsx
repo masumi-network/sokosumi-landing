@@ -7,13 +7,22 @@ import { Banner } from '@/components/banner';
 import { createAPIPage } from 'fumadocs-openapi/ui';
 import { openapi } from '@/lib/source';
 import { mediaAdapters } from '@/lib/media-adapters';
-import apiPageClient from '@/components/api-page-client';
+import { APIPlayground } from 'fumadocs-openapi/playground';
 import type { MDXComponents } from 'mdx/types';
 import { withBasePath } from '@/lib/base-path';
 import {Mermaid}  from '@/components/mermaid';
 import * as icons from "lucide-react"
 
-const APIPage = createAPIPage(openapi, { mediaAdapters, client: apiPageClient });
+const APIPage = createAPIPage(openapi, {
+  mediaAdapters,
+  playground: {
+    // The playground labels every file with the first media type, so raw uploads get none.
+    render: ({ path, method, ctx }) =>
+      Object.keys(method.requestBody?.content ?? {}).some((type) => type in mediaAdapters) ? null : (
+        <APIPlayground path={path} method={method} ctx={{ ...ctx, playground: undefined }} />
+      ),
+  },
+});
 
 // use this function to get MDX components, you will need it for rendering MDX
 export function getMDXComponents(components?: MDXComponents): MDXComponents {

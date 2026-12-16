@@ -45,9 +45,10 @@ on local dev and standalone deployments.
 
 `fumadocs-openapi` fails the whole build on a request media type it does not
 know (it did so on the sticker upload's `image/png`). The Sokosumi generator
-lists those types and `lib/media-adapters.ts` sends each one as a raw body, so
-a new upload type needs no code change. The Masumi payment and registry specs
-do not go through this list.
+(`scripts/sokosumi/raw-uploads.mjs`) lists those types, including ones in a
+referenced request body, so a new upload type needs no code change. Such
+endpoints get cURL, JavaScript and Python samples that send the file, and no
+playground. The Masumi payment and registry specs do not go through this.
 
 ## Local development
 

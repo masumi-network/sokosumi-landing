@@ -1,12 +1,12 @@
 import type { CreateAPIPageOptions } from 'fumadocs-openapi/ui/base';
 import mediaTypes from './media-types.generated.json';
 
-// Sends the file or text as it is. Code samples leave the body out.
 type MediaAdapter = NonNullable<CreateAPIPageOptions['mediaAdapters']>[string];
 
+// Only tells the page these types exist: their code samples are written by
+// scripts/sokosumi/raw-uploads.mjs and they have no playground.
 const rawBody: MediaAdapter = {
-  encode: ({ body }) =>
-    body instanceof Blob || typeof body === 'string' ? body : JSON.stringify(body),
+  encode: ({ body }) => body as BodyInit,
   generateExample: () => undefined,
 };
 

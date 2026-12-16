@@ -2,24 +2,11 @@ import { generateFiles } from 'fumadocs-openapi';
 import { createOpenAPI } from 'fumadocs-openapi/server';
 import { mkdirSync, rmSync, writeFileSync, readFileSync, readdirSync, statSync } from 'fs';
 import { join } from 'path';
+import { prepareRawUploads } from './raw-uploads.mjs';
 
 const specUrl = 'https://api.sokosumi.com/v1/openapi.json';
 const specSnapshotPath = './content/sokosumi/openapi.json';
 const mediaTypesPath = './lib/media-types.generated.json';
-
-// Request media types fumadocs-openapi can encode without help.
-const builtInMediaType =
-  /^(multipart\/form-data|application\/(x-ndjson|x-www-form-urlencoded|octet-stream|([\w.-]+\+)?(json|xml)))$/;
-
-/** Request media types that need the raw-body adapter (lib/media-adapters.ts). */
-function rawMediaTypes(spec) {
-  const types = Object.values(spec.paths ?? {})
-    .flatMap((path) => Object.values(path))
-    .flatMap((operation) => Object.keys(operation?.requestBody?.content ?? {}))
-    .map((type) => type.split(';')[0].trim().toLowerCase())
-    .filter((type) => !builtInMediaType.test(type));
-  return [...new Set(types)].sort();
-}
 
 /**
  * Recursively find all .mdx files and convert to page paths
@@ -234,8 +221,8 @@ async function generateOpenAPI() {
 
     const spec = await response.json();
     mkdirSync('./content/sokosumi', { recursive: true });
+    const mediaTypes = prepareRawUploads(spec, specUrl);
     writeFileSync(specSnapshotPath, JSON.stringify(spec, null, 2));
-    const mediaTypes = rawMediaTypes(spec);
     writeFileSync(mediaTypesPath, JSON.stringify(mediaTypes));
     console.log(`📎 Raw request media types: ${mediaTypes.join(', ') || 'none'}`);
     cleanGeneratedOutput(outputDir);
