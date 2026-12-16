@@ -33,7 +33,9 @@ function dirContainsMdx(dir) {
   return false;
 }
 
-if (!dirContainsMdx(projectsDir)) {
+const mediaTypesFile = join(root, 'lib/media-types.generated.json');
+
+if (!dirContainsMdx(projectsDir) || !existsSync(mediaTypesFile)) {
   console.log(
     '[api-docs] Generated API pages missing under api-reference/projects. Running scripts/generate-openapi.mjs …',
   );

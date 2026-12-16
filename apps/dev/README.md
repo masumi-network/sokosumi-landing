@@ -30,6 +30,8 @@ on local dev and standalone deployments.
   - `content/masumi/api-reference/(generated)/` — Masumi payment/registry OpenAPI
   - `content/masumi/mips`, `n8n-node`, `_*.mdx` — fetched READMEs (`scripts/fetch-readme.mjs`)
   - `content/sokosumi/api-reference/**` — Sokosumi OpenAPI (`scripts/sokosumi/generate-openapi.mjs`)
+  - `content/sokosumi/openapi.json`, `lib/media-types.generated.json` — spec snapshot and the
+    request media types the docs library cannot encode itself
   - `content/sokosumi/cli_docs`, `content/sokosumi/mcp` — fetched READMEs (`scripts/sokosumi/*.mjs`)
 - **Legacy URL redirects**: old root paths (`/dev/documentation`, `/dev/core-concepts`, …)
   301 to `/dev/masumi/*` (see `next.config.mjs`).
@@ -38,6 +40,14 @@ on local dev and standalone deployments.
   `/md-index`) on every request. Citation links from old docs domains, local
   paths, and source files are normalized to `https://www.masumi.network/dev/...`
   before they render in the chat UI.
+
+## Request media types
+
+`fumadocs-openapi` fails the whole build on a request media type it does not
+know (it did so on the sticker upload's `image/png`). The Sokosumi generator
+lists those types and `lib/media-adapters.ts` sends each one as a raw body, so
+a new upload type needs no code change. The Masumi payment and registry specs
+do not go through this list.
 
 ## Local development
 
